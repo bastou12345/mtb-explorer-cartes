@@ -13,3 +13,11 @@ Ces fichiers sont une base de données dérivée d'OpenStreetMap, diffusée sous
 Construits avec Planetiler (Apache 2.0) à partir des extraits Geofabrik. Aucune garantie d'exactitude ni de praticabilité des chemins.
 
 Ce dépôt est republié en un seul instantané à chaque mise à jour des données (pas d'historique), pour rester sous les limites de GitHub Pages.
+
+## Catalogue des vélos (`catalogue/`)
+
+`catalogue/<marque>.json` : modèles VTT par marque, géométrie par taille et équipement d'origine par version de
+montage, lus par le Garage de l'appli (`src/bikeCatalog.js`). `catalogue/index.json` : liste des marques et compteurs.
+Sources : pages produit des fabricants (pièces, poids, prix, géométrie quand elle est publiée) et Bike Insights
+(géométrie recopiée des tableaux des fabricants). Construit par `scripts/catalog/specs` du dépôt de l'appli.
+À garder lors d'une republication des cartes.
