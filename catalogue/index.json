@@ -1,0 +1,299 @@
+{
+ "updated": "2026-12-06",
+ "brands": {
+  "Amflow": {
+   "file": "amflow.json",
+   "models": 4,
+   "withGeo": 4,
+   "withBuilds": 4,
+   "builds": 7
+  },
+  "BMC": {
+   "file": "bmc.json",
+   "models": 3,
+   "withGeo": 3,
+   "withBuilds": 0,
+   "builds": 0
+  },
+  "Banshee": {
+   "file": "banshee.json",
+   "models": 2,
+   "withGeo": 2,
+   "withBuilds": 0,
+   "builds": 0
+  },
+  "Bergamont": {
+   "file": "bergamont.json",
+   "models": 1,
+   "withGeo": 1,
+   "withBuilds": 0,
+   "builds": 0
+  },
+  "Cannondale": {
+   "file": "cannondale.json",
+   "models": 5,
+   "withGeo": 5,
+   "withBuilds": 0,
+   "builds": 0
+  },
+  "Canyon": {
+   "file": "canyon.json",
+   "models": 14,
+   "withGeo": 14,
+   "withBuilds": 13,
+   "builds": 68
+  },
+  "Commencal": {
+   "file": "commencal.json",
+   "models": 14,
+   "withGeo": 14,
+   "withBuilds": 13,
+   "builds": 118
+  },
+  "Cube": {
+   "file": "cube.json",
+   "models": 5,
+   "withGeo": 5,
+   "withBuilds": 0,
+   "builds": 0
+  },
+  "Evil": {
+   "file": "evil.json",
+   "models": 2,
+   "withGeo": 2,
+   "withBuilds": 0,
+   "builds": 0
+  },
+  "Focus": {
+   "file": "focus.json",
+   "models": 1,
+   "withGeo": 1,
+   "withBuilds": 0,
+   "builds": 0
+  },
+  "GT": {
+   "file": "gt.json",
+   "models": 1,
+   "withGeo": 1,
+   "withBuilds": 0,
+   "builds": 0
+  },
+  "Ghost": {
+   "file": "ghost.json",
+   "models": 1,
+   "withGeo": 1,
+   "withBuilds": 0,
+   "builds": 0
+  },
+  "Giant": {
+   "file": "giant.json",
+   "models": 7,
+   "withGeo": 7,
+   "withBuilds": 0,
+   "builds": 0
+  },
+  "Ibis": {
+   "file": "ibis.json",
+   "models": 5,
+   "withGeo": 5,
+   "withBuilds": 0,
+   "builds": 0
+  },
+  "Knolly": {
+   "file": "knolly.json",
+   "models": 1,
+   "withGeo": 1,
+   "withBuilds": 0,
+   "builds": 0
+  },
+  "Kona": {
+   "file": "kona.json",
+   "models": 13,
+   "withGeo": 13,
+   "withBuilds": 0,
+   "builds": 0
+  },
+  "Marin": {
+   "file": "marin.json",
+   "models": 5,
+   "withGeo": 5,
+   "withBuilds": 0,
+   "builds": 0
+  },
+  "Merida": {
+   "file": "merida.json",
+   "models": 5,
+   "withGeo": 5,
+   "withBuilds": 0,
+   "builds": 0
+  },
+  "Mondraker": {
+   "file": "mondraker.json",
+   "models": 4,
+   "withGeo": 4,
+   "withBuilds": 0,
+   "builds": 0
+  },
+  "Nicolai": {
+   "file": "nicolai.json",
+   "models": 2,
+   "withGeo": 2,
+   "withBuilds": 0,
+   "builds": 0
+  },
+  "Norco": {
+   "file": "norco.json",
+   "models": 6,
+   "withGeo": 6,
+   "withBuilds": 0,
+   "builds": 0
+  },
+  "Nukeproof": {
+   "file": "nukeproof.json",
+   "models": 5,
+   "withGeo": 5,
+   "withBuilds": 0,
+   "builds": 0
+  },
+  "Orange": {
+   "file": "orange.json",
+   "models": 1,
+   "withGeo": 1,
+   "withBuilds": 0,
+   "builds": 0
+  },
+  "Orbea": {
+   "file": "orbea.json",
+   "models": 6,
+   "withGeo": 6,
+   "withBuilds": 0,
+   "builds": 0
+  },
+  "Pivot": {
+   "file": "pivot.json",
+   "models": 8,
+   "withGeo": 8,
+   "withBuilds": 0,
+   "builds": 0
+  },
+  "Pole": {
+   "file": "pole.json",
+   "models": 1,
+   "withGeo": 1,
+   "withBuilds": 0,
+   "builds": 0
+  },
+  "Privateer": {
+   "file": "privateer.json",
+   "models": 1,
+   "withGeo": 1,
+   "withBuilds": 0,
+   "builds": 0
+  },
+  "Propain": {
+   "file": "propain.json",
+   "models": 1,
+   "withGeo": 1,
+   "withBuilds": 0,
+   "builds": 0
+  },
+  "RAAW": {
+   "file": "raaw.json",
+   "models": 1,
+   "withGeo": 1,
+   "withBuilds": 0,
+   "builds": 0
+  },
+  "Radon": {
+   "file": "radon.json",
+   "models": 3,
+   "withGeo": 3,
+   "withBuilds": 0,
+   "builds": 0
+  },
+  "Ragley": {
+   "file": "ragley.json",
+   "models": 4,
+   "withGeo": 4,
+   "withBuilds": 0,
+   "builds": 0
+  },
+  "Revel": {
+   "file": "revel.json",
+   "models": 1,
+   "withGeo": 1,
+   "withBuilds": 0,
+   "builds": 0
+  },
+  "Rocky Mountain": {
+   "file": "rocky-mountain.json",
+   "models": 5,
+   "withGeo": 5,
+   "withBuilds": 0,
+   "builds": 0
+  },
+  "Santa Cruz": {
+   "file": "santa-cruz.json",
+   "models": 11,
+   "withGeo": 11,
+   "withBuilds": 0,
+   "builds": 0
+  },
+  "Scott": {
+   "file": "scott.json",
+   "models": 4,
+   "withGeo": 4,
+   "withBuilds": 0,
+   "builds": 0
+  },
+  "Specialized": {
+   "file": "specialized.json",
+   "models": 17,
+   "withGeo": 16,
+   "withBuilds": 17,
+   "builds": 671
+  },
+  "Transition": {
+   "file": "transition.json",
+   "models": 6,
+   "withGeo": 6,
+   "withBuilds": 0,
+   "builds": 0
+  },
+  "Trek": {
+   "file": "trek.json",
+   "models": 12,
+   "withGeo": 12,
+   "withBuilds": 0,
+   "builds": 0
+  },
+  "Vitus": {
+   "file": "vitus.json",
+   "models": 3,
+   "withGeo": 3,
+   "withBuilds": 0,
+   "builds": 0
+  },
+  "Whyte": {
+   "file": "whyte.json",
+   "models": 3,
+   "withGeo": 3,
+   "withBuilds": 0,
+   "builds": 0
+  },
+  "YT Industries": {
+   "file": "yt-industries.json",
+   "models": 5,
+   "withGeo": 4,
+   "withBuilds": 4,
+   "builds": 12
+  },
+  "Yeti": {
+   "file": "yeti.json",
+   "models": 5,
+   "withGeo": 5,
+   "withBuilds": 0,
+   "builds": 0
+  }
+ }
+}
