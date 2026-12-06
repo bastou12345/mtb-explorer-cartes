@@ -9,6 +9,9 @@ Sources :
   avec leur affiche.
 - Engage-sports (engage-sports.com), plateforme d'inscription : disciplines VTT et VTT-Enduro,
   avec l'affiche de la manifestation quand l'organisateur en a mis une.
+- Vélo en France (veloenfrance.fr, FFVélo) : agenda des randonnées organisées par les clubs FFVélo,
+  gardées seulement si elles ont un parcours VTT (parcours, tarifs, lien d'inscription, flyer du club).
+- VTTrando.fr : randos, courses et enduros amateurs publiés par les clubs, avec leur affiche.
 
 Affiche : seulement l'image fournie par la source, et seulement si l'adresse répond bien avec une image.
 Sinon l'événement est gardé sans affiche (jamais d'image fabriquée).
@@ -388,6 +391,160 @@ def engage_detail(oid, url, when="", show=False):
             "dept": code, "url": url, "register": url.rstrip("/") + "/inscription/", "poster": poster}
 
 
+# ---------------------------------------------------------------- Vélo en France (FFVélo, clubs)
+VEF = "https://veloenfrance.fr"
+
+
+def _specific_url(u):
+    """Lien d'inscription utilisable : pas la page d'accueil nue d'une plateforme ni une page de connexion."""
+    u = (u or "").strip()
+    if not re.match(r"https?://", u):
+        return None
+    pu = urllib.parse.urlparse(u)
+    if re.search(r"connexion|login|auth\.", u, re.I):
+        return None
+    if pu.path.strip("/") == "" and re.search(r"helloasso|engage-sports|klikego|ikinoa|protiming|njuko", pu.netloc):
+        return None
+    return u
+
+
+def veloenfrance_events():
+    rows = json.loads(get(f"{VEF}/data-cache/agenda-randonnees/liste.json?v=2", timeout=90))
+    out = []
+    for r in rows:
+        if not r.get("vtt") or "permanente" in norm(r.get("type")):
+            continue
+        title = re.sub(r"\s+", " ", (r.get("nom") or "").replace('"', " ")).strip(" -")
+        if title.isupper():  # titres saisis tout en majuscules : « RANDO DES COTEAUX » -> « Rando des coteaux »
+            title = title[0] + title[1:].lower()
+        page = VEF + r["url"] if r.get("url") else None
+        if not title or not page:
+            continue
+        dists = sorted({x["dist"] for x in r["vtt"] if x.get("dist")})
+        infos = []
+        if dists:
+            infos.append("Parcours VTT : " + ", ".join(str(d) for d in dists) + " km")
+        if r.get("gravelDistMax"):
+            infos.append("gravel")
+        if r.get("marcheDistMax"):
+            infos.append("marche")
+        prix = r.get("tarifAdulteNonLic")
+        if prix is not None:
+            infos.append("gratuit" if not prix else f"{prix:g} € non licencié")
+        reg = _specific_url(r.get("inscriptionWeb")) or _specific_url(r.get("contactWeb")) or page
+        poster, docs = None, []
+        fl = (r.get("fichierFlyer") or "").strip().replace("http://ffcyclo.org/", "https://ffcyclo.org/")
+        if fl.startswith("https://"):
+            if re.search(r"\.(jpe?g|png|webp)$", fl, re.I) and image_ok(fl):
+                poster = fl
+            elif fl.lower().endswith(".pdf"):
+                docs.append({"label": "Flyer (PDF)", "url": fl})
+        club = re.sub(r"^\d+\s*-\s*", "", r.get("club") or "").strip().title()
+        lat, lng = r.get("latitudeDepart"), r.get("longitudeDepart")
+        try:
+            coords = (float(lat), float(lng)) if lat and lng else None
+        except ValueError:
+            coords = None
+        typ = r.get("type") or ""
+        out.append({"id": "vef-" + r["url"].rstrip("/").rsplit("/", 1)[-1], "source": "Vélo en France (FFVélo)",
+                    "cat": classify(title, "rando"), "discipline": "VTT", "level": "Club FFVélo · " + typ.split(" / ")[0],
+                    "organizer": club, "title": title, "start": r["date"], "end": r["date"],
+                    "dept": dept_from_postcode(r.get("cpAccueil")), "city": (r.get("communeAccueil") or r.get("commune") or "").title(),
+                    "url": page, "register": reg, "regInfo": " • ".join(infos), "poster": poster, "docs": docs, "coords": coords})
+    log(f"Vélo en France : {len(out)} randos de clubs avec parcours VTT, {sum(1 for e in out if e.get('poster'))} avec flyer")
+    return out
+
+
+# ---------------------------------------------------------------- VTTrando.fr (clubs)
+VTR = "https://www.vttrando.fr"
+VTR_DISC = {"enduro": "enduro", "descente": "descente", "four-cross": "descente", "dirt": "freestyle", "trial": "freestyle"}
+VTR_SKIP = ("vttrando.fr", "gravelagenda", "calendrierdestrails", "randopedestre", "lankeleisi", "effiliation",
+            "linksynergy", "google.", "outlook.", "facebook.com/sharer", "gmpg.org")
+
+
+def vttrando_events():
+    page = get(f"{VTR}/calendrier/")
+    links = list(dict.fromkeys(re.findall(r'href="(https://www\.vttrando\.fr/evenement/[^"/]+/)"', page)))
+    # département affiché dans la liste : « (29) Finistère »
+    row_dept = {}
+    for row in page.split("<tr>"):
+        m = re.search(r'href="(https://www\.vttrando\.fr/evenement/[^"/]+/)".*?<strong>\((\d{2,3}|2[AB])\)', row, re.S)
+        if m:
+            row_dept[m.group(1)] = m.group(2)
+    out = []
+    for u in links:
+        try:
+            ev = vttrando_detail(u)
+            if ev and not ev.get("dept"):
+                ev["dept"] = row_dept.get(u) or commune_dept(ev.get("city"))
+            if ev:
+                out.append(ev)
+        except Exception as e:
+            log("VTTrando erreur", u, e)
+        time.sleep(0.5)
+    log(f"VTTrando : {len(out)} événements de clubs, {sum(1 for e in out if e.get('poster'))} avec affiche")
+    return out
+
+
+def commune_dept(name):
+    """Département d'une commune française par son nom (geo.api.gouv.fr, service public sans clé)."""
+    name = (name or "").strip()
+    for q in dict.fromkeys([name, re.sub(r"\s+", "-", name), name.split(" ")[0] if "-" in name.split(" ")[0] else ""]):
+        if not q:
+            continue
+        try:
+            r = json.loads(get("https://geo.api.gouv.fr/communes?" + urllib.parse.urlencode(
+                {"nom": q, "fields": "codeDepartement", "boost": "population", "limit": 1}), timeout=20))
+            if r and r[0].get("_score", 0) >= 0.2:
+                return r[0]["codeDepartement"]
+        except Exception:
+            pass
+    return None
+
+
+def vttrando_detail(url):
+    page = get(url)
+    ld = None
+    for m in re.findall(r'application/ld\+json">(.*?)</script>', page, re.S):
+        if "SportsEvent" in m:
+            ld = json.loads(m)
+            break
+    if not ld:
+        return None
+    title = html.unescape(ld.get("name") or "").strip()
+    a, b = (ld.get("startDate") or "")[:10], (ld.get("endDate") or ld.get("startDate") or "")[:10]
+    addr = (ld.get("location") or {}).get("address") or {}
+    if (addr.get("addressCountry") or "FR") != "FR":
+        return None
+    disc = re.findall(r"/discipline/([^/\"]+)/", page.split("Infos &amp; Disponibilit")[0][-30000:]) or \
+        re.findall(r"/discipline/([^/\"]+)/", page)
+    cat = classify(title, "rando")
+    for d in disc:
+        for k, v in VTR_DISC.items():
+            if k in d and cat == "rando":
+                cat = v
+    org = ld.get("organizer") or {}
+    reg = None
+    ou = (org.get("url") or "").strip()
+    if ou.startswith("http") and "vttrando" not in ou:
+        reg = ou
+    body = page.split("Infos &amp; Disponibilit", 1)[-1]
+    body = body.split("SE LOGER DANS LES ENVIRONS", 1)[0]
+    cands = [html.unescape(x).rstrip(".,);") for x in re.findall(r'https?://[^\s"<>\']+', body)]
+    cands = [c for c in cands if not any(k in c for k in VTR_SKIP) and not re.search(r"\.(css|js|png|jpe?g|webp|svg)(\?|$)", c)]
+    best = [c for c in cands if re.search(r"inscri|helloasso|engage-sports|klikego|njuko|protiming|ikinoa|chronometrage", c, re.I)]
+    reg = _specific_url(best[0]) if best else (reg or (_specific_url(cands[0]) if cands else None))
+    img = ld.get("image")
+    img = img.get("url") if isinstance(img, dict) else img
+    poster = img if img and "/uploads/" in img and image_ok(img) else None
+    sub = re.search(r'eventlinktable"><strong><a href="%s">.*?<small>([^<]*)</small>' % re.escape(url), page, re.S)
+    return {"id": "vtr-" + url.rstrip("/").rsplit("/", 1)[-1], "source": "VTTrando.fr", "cat": cat, "discipline": "VTT",
+            "organizer": "" if "vttrando" in norm(org.get("name")) else html.unescape(org.get("name") or "").strip()[:80],
+            "title": title, "start": a, "end": b,
+            "dept": dept_from_postcode(addr.get("postalCode")), "city": (addr.get("addressLocality") or "").strip(),
+            "url": url, "register": reg or url, "poster": poster}
+
+
 # ---------------------------------------------------------------- assemblage
 def finish(ev):
     code, dname, region = dept_info(ev.get("dept"))
@@ -400,7 +557,8 @@ def finish(ev):
 
 def main():
     events = []
-    for name, fn in (("FFC", ffc_events), ("Ikinoa", ikinoa_events), ("Engage", engage_events)):
+    for name, fn in (("FFC", ffc_events), ("Ikinoa", ikinoa_events), ("Engage", engage_events),
+                     ("Vélo en France", veloenfrance_events), ("VTTrando", vttrando_events)):
         try:
             events += fn()
         except Exception as e:
@@ -420,7 +578,8 @@ def main():
             best[k] = e
     events = sorted(best.values(), key=lambda e: (e["start"], e["title"]))
     data = {"updated": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
-            "sources": ["FFC – competitions.ffc.fr", "Ikinoa Sport – sport.ikinoa.com", "Engage-sports – engage-sports.com"],
+            "sources": ["FFC – competitions.ffc.fr", "Ikinoa Sport – sport.ikinoa.com", "Engage-sports – engage-sports.com",
+                        "Vélo en France (FFVélo) – veloenfrance.fr", "VTTrando.fr – vttrando.fr"],
             "events": events}
     cats = {}
     for e in events:
