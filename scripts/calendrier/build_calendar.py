@@ -12,12 +12,17 @@ Sources :
 - Vélo en France (veloenfrance.fr, FFVélo) : agenda des randonnées organisées par les clubs FFVélo,
   gardées seulement si elles ont un parcours VTT (parcours, tarifs, lien d'inscription, flyer du club).
 - VTTrando.fr : randos, courses et enduros amateurs publiés par les clubs, avec leur affiche.
+- Vetete.com : événements VTT référencés par leurs organisateurs (randos, chronos, enduro, descente), lus
+  depuis le sitemap public, une fiche par seconde ; les fiches inchangées sont reprises du fichier précédent.
+
+Si une source ne répond pas, ses événements déjà publiés sont gardés (le fichier n'est jamais vidé).
+--full (passage mensuel) : relit toutes les fiches sans cache.
 
 Affiche : seulement l'image fournie par la source, et seulement si l'adresse répond bien avec une image.
 Sinon l'événement est gardé sans affiche (jamais d'image fabriquée).
 
 Sortie : src/data/calendrier.json (embarqué dans l'appli) et dist-calendrier/events.json (copie à publier).
-Usage : python3 scripts/calendrier/build_calendar.py [--days 365] [--debug] [--out calendrier/events.json]
+Usage : python3 scripts/calendrier/build_calendar.py [--days 365] [--full] [--debug] [--out calendrier/events.json]
 """
 import datetime as dt
 import html
@@ -40,6 +45,7 @@ OUT_ONLY = Path(sys.argv[sys.argv.index("--out") + 1]).resolve() if "--out" in s
 UA = {"User-Agent": "Mozilla/5.0 (compatible; MTB-Explorer-calendrier/1.0)", "Accept-Language": "fr-FR,fr;q=0.9"}
 DEPTS = json.load(open(HERE / "departements.json", encoding="utf-8"))
 DEBUG = "--debug" in sys.argv
+FULL = "--full" in sys.argv  # passage mensuel : relit toutes les fiches, sans cache
 DAYS = int(sys.argv[sys.argv.index("--days") + 1]) if "--days" in sys.argv else 365
 TODAY = dt.date.today()
 
@@ -545,6 +551,141 @@ def vttrando_detail(url):
             "url": url, "register": reg or url, "poster": poster}
 
 
+# ---------------------------------------------------------------- Vetete.com (événements référencés par les organisateurs)
+VTE = "https://vetete.com"
+VTE_CAT = {"rando": "rando", "enduro": "enduro", "descente": "descente"}
+VTE_SKIP = ("vetete.com", "facebook.com/sharer", "twitter.com", "wa.me", "t.me/", "uptimerobot", "sportsdenature", "cdn.jsdelivr")
+VTE_DELAY = 1.0  # site amateur bénévole : une page par seconde au plus
+
+
+def _slug_end_date(u):
+    """Date de fin lue dans l'adresse (« …-le-dimanche-13-decembre-2026 », « …-et-dimanche-7-mars-2027 »)."""
+    ds = re.findall(r"-(\d{1,2})(?:er)?-([a-z]+)-(\d{4})", u)
+    for d, mo, y in reversed(ds):
+        if mo in MONTHS:
+            try:
+                return dt.date(int(y), MONTHS[mo], int(d))
+            except ValueError:
+                pass
+    return None
+
+
+def _previous_events():
+    """Fichier déjà publié : sert de cache (pages Vetete inchangées) et de secours si une source tombe."""
+    for f in ([OUT_ONLY] if OUT_ONLY else [DIST, OUT]):
+        try:
+            return json.load(open(f, encoding="utf-8")).get("events", [])
+        except Exception:
+            continue
+    return []
+
+
+PREVIOUS = _previous_events()
+
+
+def vetete_events():
+    """Sitemap public (robots.txt l'annonce) -> fiches des événements à venir. Une fiche déjà lue et non modifiée
+    depuis (même date « lastmod ») est reprise du fichier précédent sans être retéléchargée, sauf avec --full."""
+    import gzip
+    sm = gzip.decompress(get(VTE + "/sitemap.xml.gz", binary=True, timeout=60)[0]).decode("utf-8", "replace")
+    entries = re.findall(r"<loc>(https://vetete\.com/[^<]+)</loc>\s*<lastmod>([^<]+)</lastmod>", sm)
+    horizon = TODAY + dt.timedelta(days=DAYS + 31)
+    cache = {e["url"]: e for e in PREVIOUS if e.get("source") == "Vetete.com" and e.get("srcMod")}
+    out, fetched = [], 0
+    for url, mod in entries:
+        end = _slug_end_date(url)
+        if not end or end < TODAY or end > horizon:
+            continue
+        old = cache.get(url)
+        if old and old.get("srcMod") == mod and not FULL:
+            out.append({k: v for k, v in old.items() if k not in ("deptName", "region")})
+            continue
+        try:
+            ev = vetete_detail(url, show=DEBUG and fetched < 3)
+            if ev:
+                ev["srcMod"] = mod
+                out.append(ev)
+        except Exception as e:
+            log("Vetete erreur", url, e)
+        fetched += 1
+        time.sleep(VTE_DELAY)
+    log(f"Vetete : {len(out)} événements ({fetched} fiches lues, {len(out) - sum(1 for e in out if e.get('_new'))} reprises du cache), "
+        f"{sum(1 for e in out if e.get('poster'))} avec affiche")
+    for e in out:
+        e.pop("_new", None)
+    return out
+
+
+def vetete_detail(url, show=False):
+    page = get(url)
+    ld = None
+    for m in re.findall(r'<script type="application/ld\+json">(.*?)</script>', page, re.S):
+        try:
+            j = json.loads(m)
+        except ValueError:
+            continue
+        if j.get("@type") == "Event":
+            ld = j
+            break
+    if not ld:
+        return None
+    if "Cancelled" in (ld.get("eventStatus") or ""):
+        return None  # annulé : pas au calendrier
+    title = re.sub(r"\s+", " ", html.unescape(ld.get("name") or "")).strip()
+    if title.isupper():
+        title = title[0] + title[1:].lower()
+    a, b = (ld.get("startDate") or "")[:10], (ld.get("endDate") or ld.get("startDate") or "")[:10]
+    addr = (ld.get("location") or {}).get("address") or {}
+    if (addr.get("addressCountry") or "FR") != "FR":
+        return None
+    typ = re.search(r"</svg>\s*\n([a-zé ]+)\n</div>\s*<div class='text-gray-400 text-sm uppercase'>", page)
+    typ = norm(typ.group(1)) if typ else ""
+    if typ in VTE_CAT:
+        cat = VTE_CAT[typ]
+    elif typ == "chrono":
+        cat = classify(title, "xc")
+    else:
+        cat = classify(title, "vtt")
+    code = None
+    dm = re.search(r"<div class='text-sm text-gray-400'>\s*<span>[^<]*<svg.*?</svg>\s*([^<]+)</span>", page, re.S)
+    if dm:
+        code = DEPT_BY_NAME.get(norm(html.unescape(dm.group(1))))
+    code = code or dept_from_postcode(addr.get("postalCode"))
+    lat = re.search(r"data-map-lat='([\d.-]+)' data-map-lng='([\d.-]+)'", page)
+    coords = (float(lat.group(1)), float(lat.group(2))) if lat else None
+    reg, site = None, None
+    for m in re.finditer(r'<a[^>]+href="(https?://[^"]+)"[^>]*>(.*?)</a>', page, re.S):
+        u = html.unescape(m.group(1))
+        if any(k in u for k in VTE_SKIP):
+            continue
+        lab = norm(text(m.group(2)))
+        if not reg and "inscri" in lab:
+            reg = _specific_url(u)
+        elif not site and "site web" in lab:
+            site = _specific_url(u)
+    dists = sorted({int(x) for x in re.findall(r"<div class='font-bold'>(\d{1,3})</div>\s*<div class='block'>km</div>", page)})
+    prices = re.findall(r"<div>(\d+(?:,\d\d)?)€</div>", page)
+    infos = []
+    if dists:
+        infos.append("Parcours : " + ", ".join(str(d) for d in dists) + " km")
+    if prices:
+        infos.append("dès " + min(prices, key=lambda x: float(x.replace(",", "."))).replace(",00", "") + " €")
+    if "Postponed" in (ld.get("eventStatus") or "") or "Rescheduled" in (ld.get("eventStatus") or ""):
+        infos.append("reporté")
+    img = ld.get("image")
+    img = img.get("url") if isinstance(img, dict) else img
+    poster = img if img and "/rails/active_storage/" in img and image_ok(img) else None
+    org = (ld.get("organizer") or {}).get("name") or ""
+    ev = {"id": "vte-" + url.rstrip("/").rsplit("/", 1)[-1][:80], "source": "Vetete.com", "cat": cat,
+          "discipline": "VTT", "level": typ.capitalize() if typ else None,
+          "organizer": html.unescape(org).strip()[:80], "title": title, "start": a, "end": b,
+          "dept": code, "city": html.unescape(addr.get("addressLocality") or "").strip(), "url": url,
+          "register": reg or site or url, "regInfo": " • ".join(infos), "poster": poster, "coords": coords, "_new": True}
+    if show:
+        log("---- Vetete détail", url); log(json.dumps(ev, ensure_ascii=False)[:900])
+    return ev
+
+
 # ---------------------------------------------------------------- assemblage
 def finish(ev):
     code, dname, region = dept_info(ev.get("dept"))
@@ -555,31 +696,108 @@ def finish(ev):
     return {k: v for k, v in ev.items() if v not in (None, "", [])}
 
 
+SOURCES = (("FFC", "FFC", ffc_events), ("Ikinoa", "Ikinoa Sport", ikinoa_events),
+           ("Engage", "Engage-sports", engage_events), ("Vélo en France", "Vélo en France (FFVélo)", veloenfrance_events),
+           ("VTTrando", "VTTrando.fr", vttrando_events), ("Vetete", "Vetete.com", vetete_events))
+# ordre de préférence en cas de doublon (à affiche égale) : officiel d'abord, puis les fiches les plus complètes
+PRIO = {"FFC": 0, "Vélo en France (FFVélo)": 1, "VTTrando.fr": 2, "Vetete.com": 3, "Engage-sports": 4, "Ikinoa Sport": 5}
+STOP = {"la", "le", "les", "de", "du", "des", "d", "l", "a", "au", "aux", "en", "et", "vtt", "rando", "randonnee", "edition",
+        "eme", "e", "er", "ere", "the", "sur", "par"}
+
+
+def title_words(t):
+    t = re.sub(r"\d+\s*(?:e|eme|er|ere)\b", " ", norm(t))
+    return {w for w in re.findall(r"[a-z0-9]+", t) if w not in STOP and not w.isdigit() and len(w) > 1}
+
+
+# mots trop courants pour prouver à eux seuls qu'il s'agit du même événement
+GENERIC = {"telethon", "noel", "hivernale", "randos", "randonnees", "raid", "course", "courses", "enduro", "randuro",
+           "xc", "xco", "descente", "trail", "nocturne", "velo", "profit", "kids", "coupe", "championnat", "regional",
+           "departemental", "france", "open", "challenge", "manche", "journee", "sortie", "balade", "ronde", "boucle",
+           "boucles", "circuit", "circuits", "club", "cyclo", "vttae", "gravel", "marche", "familiale", "hiver", "printemps",
+           "ete", "automne", "vtt", "pour", "tous"}
+
+
+def same_event(x, y):
+    """Même jour + même département + titres qui partagent des mots distinctifs (pas seulement « Téléthon »,
+    « Noël »…). Même commune le même jour = même événement ; deux communes différentes = deux événements, sauf titres
+    quasi identiques."""
+    if x["start"] != y["start"]:
+        return False
+    if x.get("dept") and y.get("dept") and x["dept"] != y["dept"]:
+        return False
+    wx, wy = title_words(x["title"]) - GENERIC, title_words(y["title"]) - GENERIC
+    common = wx & wy
+    cx, cy = re.sub(r"[^a-z]", "", norm(x.get("city"))), re.sub(r"[^a-z]", "", norm(y.get("city")))
+    if cx and cy and cx != cy:
+        return bool(common) and len(common) / max(len(wx), len(wy)) >= 0.8
+    if cx and cx == cy:
+        return True  # même jour, même commune : le même rendez-vous
+    if not common:
+        return False
+    return len(common) / min(len(wx), len(wy)) >= 0.6
+
+
+def better(a, b):
+    """True si a est préférable à b."""
+    ra = (a["source"] != "FFC", not a.get("poster"), PRIO.get(a["source"], 9))
+    rb = (b["source"] != "FFC", not b.get("poster"), PRIO.get(b["source"], 9))
+    return ra < rb
+
+
+def dedupe(events):
+    kept = []
+    by_day = {}
+    for e in events:
+        twin = next((k for k in by_day.get(e["start"], []) if same_event(k, e)), None)
+        if twin is None:
+            kept.append(e)
+            by_day.setdefault(e["start"], []).append(e)
+            continue
+        win, lose = (e, twin) if better(e, twin) else (twin, e)
+        for f in ("lat", "lng", "poster", "city", "organizer"):  # on complète avec ce que l'autre fiche apporte
+            if not win.get(f) and lose.get(f):
+                win[f] = lose[f]
+        if win is e:
+            kept[kept.index(twin)] = e
+            lst = by_day[e["start"]]
+            lst[lst.index(twin)] = e
+    return kept
+
+
 def main():
     events = []
-    for name, fn in (("FFC", ffc_events), ("Ikinoa", ikinoa_events), ("Engage", engage_events),
-                     ("Vélo en France", veloenfrance_events), ("VTTrando", vttrando_events)):
+    for name, label, fn in SOURCES:
         try:
-            events += fn()
+            got = fn()
         except Exception as e:
             log(name, "source indisponible :", e)
+            got = []
+        if not got:
+            # source muette cette fois : on garde ses événements déjà publiés plutôt que de les effacer
+            old = [{k: v for k, v in x.items() if k not in ("deptName", "region")}
+                   for x in PREVIOUS if x.get("source") == label]
+            if old:
+                log(f"{name} : rien reçu, {len(old)} événements du fichier précédent conservés")
+                for x in old:
+                    if "lat" in x and "lng" in x:
+                        x["coords"] = (x.pop("lat"), x.pop("lng"))
+                got = old
+        events += got
     events = [finish(e) for e in events if e and e.get("start") and e.get("title")]
     # Hors FFC, un événement sans département français (ex. Suisse) n'est pas gardé.
     events = [e for e in events if e["source"] == "FFC" or e.get("dept")]
     horizon = (TODAY + dt.timedelta(days=DAYS + 31)).isoformat()
     events = [e for e in events if (e.get("end") or e["start"]) >= TODAY.isoformat() and e["start"] <= horizon]
-    # doublons entre sources : même date + titres proches -> on garde la FFC (officielle), sinon celle qui a une affiche
-    def key(e):
-        return e["start"] + "|" + re.sub(r"[^a-z0-9]", "", norm(e["title"]))[:18]
-    best = {}
-    for e in events:
-        k = key(e)
-        if k not in best or (best[k]["source"] != "FFC" and (e["source"] == "FFC" or (e.get("poster") and not best[k].get("poster")))):
-            best[k] = e
-    events = sorted(best.values(), key=lambda e: (e["start"], e["title"]))
+    # doublons entre sources : même date, même département, titres proches -> la FFC (officielle), sinon celle qui
+    # a une affiche ; la fiche gardée est complétée (coordonnées, affiche…) par l'autre.
+    n0 = len(events)
+    events = sorted(dedupe(events), key=lambda e: (e["start"], e["title"]))
+    log(f"Doublons retirés : {n0 - len(events)}")
     data = {"updated": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
             "sources": ["FFC – competitions.ffc.fr", "Ikinoa Sport – sport.ikinoa.com", "Engage-sports – engage-sports.com",
-                        "Vélo en France (FFVélo) – veloenfrance.fr", "VTTrando.fr – vttrando.fr"],
+                        "Vélo en France (FFVélo) – veloenfrance.fr", "VTTrando.fr – vttrando.fr",
+                        "Vetete.com – vetete.com"],
             "events": events}
     cats = {}
     for e in events:
