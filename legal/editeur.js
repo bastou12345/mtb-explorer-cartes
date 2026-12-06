@@ -3,7 +3,7 @@
 // À COMPLÉTER par seb : tant qu'un champ est vide, les pages affichent « [à compléter] ».
 // Doit rester identique à EDITOR dans src/legal.js de l'appli.
 window.EDITEUR = {
-  nom: '',    // prénom et nom, ou nom de l'association
+  nom: 'Sébastien de Barberin', // prénom et nom
   email: '',  // adresse de contact publique (questions, demandes RGPD, suppression)
   ville: '',  // facultatif
 };
