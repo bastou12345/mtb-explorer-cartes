@@ -1,0 +1,291 @@
+{
+ "licence": "Données © les contributeurs d’OpenStreetMap, ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+ "regions": [
+  {
+   "id": "alsace",
+   "url": "sentiers-alsace.pmtiles",
+   "bbox": [
+    6.8389,
+    47.3845,
+    8.3064,
+    49.208
+   ],
+   "maxzoom": 14,
+   "mo": 20,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "aquitaine",
+   "url": "sentiers-aquitaine.pmtiles",
+   "bbox": [
+    -1.8428,
+    42.6116,
+    1.4506,
+    45.7172
+   ],
+   "maxzoom": 14,
+   "mo": 37,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "auvergne",
+   "url": "sentiers-auvergne.pmtiles",
+   "bbox": [
+    2.0605,
+    44.6146,
+    4.4929,
+    46.8067
+   ],
+   "maxzoom": 14,
+   "mo": 26,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "basse-normandie",
+   "url": "sentiers-basse-normandie.pmtiles",
+   "bbox": [
+    -2.0875,
+    48.178,
+    0.9791,
+    49.8852
+   ],
+   "maxzoom": 14,
+   "mo": 16,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "bourgogne",
+   "url": "sentiers-bourgogne.pmtiles",
+   "bbox": [
+    2.8433,
+    46.1548,
+    5.52,
+    48.4014
+   ],
+   "maxzoom": 14,
+   "mo": 28,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "bretagne",
+   "url": "sentiers-bretagne.pmtiles",
+   "bbox": [
+    -5.8839,
+    47.0772,
+    -1.0145,
+    49.4145
+   ],
+   "maxzoom": 14,
+   "mo": 35,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "centre",
+   "url": "sentiers-centre.pmtiles",
+   "bbox": [
+    0.0515,
+    46.3459,
+    3.1299,
+    48.9423
+   ],
+   "maxzoom": 14,
+   "mo": 31,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "champagne-ardenne",
+   "url": "sentiers-champagne-ardenne.pmtiles",
+   "bbox": [
+    3.3824,
+    47.5755,
+    5.8922,
+    50.2206
+   ],
+   "maxzoom": 14,
+   "mo": 19,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "corse",
+   "url": "sentiers-corse.pmtiles",
+   "bbox": [
+    8.3179,
+    41.311,
+    9.7512,
+    43.1659
+   ],
+   "maxzoom": 14,
+   "mo": 7,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "franche-comte",
+   "url": "sentiers-franche-comte.pmtiles",
+   "bbox": [
+    5.2508,
+    46.2597,
+    7.1444,
+    48.0254
+   ],
+   "maxzoom": 14,
+   "mo": 20,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "haute-normandie",
+   "url": "sentiers-haute-normandie.pmtiles",
+   "bbox": [
+    0.0095,
+    48.6657,
+    1.804,
+    50.0877
+   ],
+   "maxzoom": 14,
+   "mo": 10,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "ile-de-france",
+   "url": "sentiers-ile-de-france.pmtiles",
+   "bbox": [
+    1.4451,
+    48.1192,
+    3.5604,
+    49.2427
+   ],
+   "maxzoom": 14,
+   "mo": 30,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "languedoc-roussillon",
+   "url": "sentiers-languedoc-roussillon.pmtiles",
+   "bbox": [
+    1.6863,
+    42.1666,
+    4.848,
+    44.9782
+   ],
+   "maxzoom": 14,
+   "mo": 48,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "limousin",
+   "url": "sentiers-limousin.pmtiles",
+   "bbox": [
+    0.6271,
+    44.9184,
+    2.6138,
+    46.4578
+   ],
+   "maxzoom": 14,
+   "mo": 13,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "lorraine",
+   "url": "sentiers-lorraine.pmtiles",
+   "bbox": [
+    4.886,
+    47.8119,
+    7.6895,
+    49.6195
+   ],
+   "maxzoom": 14,
+   "mo": 29,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "midi-pyrenees",
+   "url": "sentiers-midi-pyrenees.pmtiles",
+   "bbox": [
+    -0.3275,
+    42.5333,
+    3.4533,
+    45.0478
+   ],
+   "maxzoom": 14,
+   "mo": 50,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "nord-pas-de-calais",
+   "url": "sentiers-nord-pas-de-calais.pmtiles",
+   "bbox": [
+    1.2783,
+    49.9676,
+    4.2733,
+    51.2812
+   ],
+   "maxzoom": 14,
+   "mo": 16,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "paca",
+   "url": "sentiers-paca.pmtiles",
+   "bbox": [
+    4.1447,
+    42.3154,
+    7.8877,
+    45.1289
+   ],
+   "maxzoom": 14,
+   "mo": 59,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "pays-de-la-loire",
+   "url": "sentiers-pays-de-la-loire.pmtiles",
+   "bbox": [
+    -2.6747,
+    46.2188,
+    0.919,
+    48.57
+   ],
+   "maxzoom": 14,
+   "mo": 34,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "picardie",
+   "url": "sentiers-picardie.pmtiles",
+   "bbox": [
+    1.3601,
+    48.836,
+    4.2567,
+    50.3713
+   ],
+   "maxzoom": 14,
+   "mo": 16,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "poitou-charentes",
+   "url": "sentiers-poitou-charentes.pmtiles",
+   "bbox": [
+    -1.8986,
+    45.0868,
+    1.215,
+    47.1784
+   ],
+   "maxzoom": 14,
+   "mo": 22,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "rhone-alpes",
+   "url": "sentiers-rhone-alpes.pmtiles",
+   "bbox": [
+    3.6861,
+    44.1127,
+    7.2773,
+    46.573
+   ],
+   "maxzoom": 14,
+   "mo": 77,
+   "date": "2026-12-05"
+  }
+ ]
+}
