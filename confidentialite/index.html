@@ -77,8 +77,9 @@ Contact (questions, exercice de tes droits) : <span data-ed="email"></span>.</p>
 <tr><td>Overpass API (OpenStreetMap)</td><td>Pistes, bike parks et points d'intérêt de la zone affichée</td></tr>
 <tr><td>BRouter (brouter.de)</td><td>Calcul d'itinéraire VTT entre les points que tu places</td></tr>
 <tr><td>Firebase (Google LLC, États-Unis)</td><td>Compte et amis, seulement si tu crées un compte</td></tr>
-<tr><td>Strava et Cloudflare Workers (États-Unis)</td><td>Seulement si tu relies Strava : connexion à ton compte Strava (autorisation « lecture des activités ») puis import de tes activités sur le téléphone. Le petit serveur Cloudflare de l'éditeur ne fait que transmettre la demande de connexion à Strava ; il ne stocke rien.</td></tr>
-<tr><td>Expo (650 Industries, États-Unis)</td><td>Mises à jour automatiques de l'appli (version de l'appli et type d'appareil)</td></tr>
+<tr><td>Cloudflare Workers (Cloudflare Inc., États-Unis)</td><td>Serveur d'envoi des notifications des amis en direct : vérifie l'action d'un ami puis transmet la notification. Il ne garde qu'une trace « déjà envoyé ».</td></tr>
+<tr><td>Expo (650 Industries, États-Unis)</td><td>Mises à jour automatiques de l'appli (version de l'appli et type d'appareil) et acheminement des notifications des amis (jeton de notification)</td></tr>
+<tr><td>Firebase Cloud Messaging (Google) / Apple Push Notification service</td><td>Livraison des notifications des amis sur ton téléphone</td></tr>
 <tr><td>Google Play / Apple App Store</td><td>Installation de l'appli, selon leurs propres règles</td></tr>
 </table>
 <p>Google, GitHub et Cloudflare adhèrent au cadre de protection des données UE–États-Unis (Data Privacy Framework).</p>
@@ -107,7 +108,7 @@ Contact (questions, exercice de tes droits) : <span data-ed="email"></span>.</p>
 <h2 id="english">English summary</h2>
 <p>MTB Explorer works <strong>without an account</strong>. Rides, GPS tracks, bikes, maintenance logs and profile are stored <strong>only on your device</strong>. Location is used to show your position on the map and to record rides you start yourself, including with the screen off (a persistent "ride in progress" notification is shown on Android); tracking stops when you end the ride or after 30 minutes without moving. Location is never sent to the publisher. Reminders (coach session, calendar events, friends available, maintenance) are <strong>local notifications</strong> scheduled by the device itself, only if you enable them. For live friend notifications (friend request, comment, new ride), your device's Expo push token, chosen categories, quiet hours and time zone are stored with your account; our relay (Cloudflare Workers) checks each action and sends the notification through Expo Push and Firebase Cloud Messaging / Apple Push Notification service. The token is deleted when you sign out or delete your account.</p>
 <p>An optional account (Firebase by Google) is used only for the friends feature: e-mail and password (authentication), username and initials, friend list, rides you choose to share (visible to accepted friends only) and calendar availability. You can delete your account and all server data in the app at any time (<a href="../suppression-compte/">how to delete your account</a>).</p>
-<p>The app downloads public map data (GitHub Pages, OpenFreeMap, OpenTopoMap, CyclOSM, IGN, OpenStreetMap Overpass, BRouter); these services see your IP address and the map area requested. Optional Strava linking imports your activities to your device. App updates are delivered by Expo. <strong>No ads, no analytics, no tracking, no data sale.</strong> Contact: <span data-ed="email"></span>.</p>
+<p>The app downloads public map data (GitHub Pages, OpenFreeMap, OpenTopoMap, CyclOSM, IGN, OpenStreetMap Overpass, BRouter); these services see your IP address and the map area requested. App updates are delivered by Expo. <strong>No ads, no analytics, no tracking, no data sale.</strong> Contact: <span data-ed="email"></span>.</p>
 
 <nav class="links"><a href="../assistance/">Assistance</a><a href="../suppression-compte/">Supprimer mon compte</a></nav>
 </main>
