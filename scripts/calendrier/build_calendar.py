@@ -1,0 +1,439 @@
+#!/usr/bin/env python3
+"""Calendrier des événements vélo (BMX, pump track, enduro, descente / bike park, XC, randos VTT).
+
+Aucune donnée inventée : chaque événement vient d'une source publique et garde son lien.
+Sources :
+- FFC, calendrier fédéral officiel (competitions.ffc.fr) : BMX Race, BMX Freestyle, Pump Track,
+  VTT Descente, VTT Enduro, VTT Cross-country, sur 12 mois, par tranches de 14 jours.
+- Ikinoa Sport (sport.ikinoa.com/fr/agenda/vtt) : randos et courses VTT publiées par les organisateurs,
+  avec leur affiche.
+- Engage-sports (engage-sports.com), plateforme d'inscription : disciplines VTT et VTT-Enduro,
+  avec l'affiche de la manifestation quand l'organisateur en a mis une.
+
+Affiche : seulement l'image fournie par la source, et seulement si l'adresse répond bien avec une image.
+Sinon l'événement est gardé sans affiche (jamais d'image fabriquée).
+
+Sortie : src/data/calendrier.json (embarqué dans l'appli) et dist-calendrier/events.json (copie à publier).
+Usage : python3 scripts/calendrier/build_calendar.py [--days 365] [--debug] [--out calendrier/events.json]
+"""
+import datetime as dt
+import html
+import json
+import re
+import sys
+import time
+import unicodedata
+import urllib.error
+import urllib.parse
+import urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent.parent
+HERE = Path(__file__).resolve().parent
+OUT = ROOT / "src" / "data" / "calendrier.json"
+DIST = ROOT / "dist-calendrier" / "events.json"
+# --out <fichier> : écrit seulement ce fichier (utilisé par le dépôt des cartes, calendrier/events.json).
+OUT_ONLY = Path(sys.argv[sys.argv.index("--out") + 1]).resolve() if "--out" in sys.argv else None
+UA = {"User-Agent": "Mozilla/5.0 (compatible; MTB-Explorer-calendrier/1.0)", "Accept-Language": "fr-FR,fr;q=0.9"}
+DEPTS = json.load(open(HERE / "departements.json", encoding="utf-8"))
+DEBUG = "--debug" in sys.argv
+DAYS = int(sys.argv[sys.argv.index("--days") + 1]) if "--days" in sys.argv else 365
+TODAY = dt.date.today()
+
+FFC = "https://competitions.ffc.fr"
+# discipline FFC -> section de l'appli
+FFC_DISC = {4: "bmx", 5: "freestyle", 15: "pumptrack", 7: "descente", 13: "enduro", 9: "xc"}
+MONTHS = {m: i + 1 for i, m in enumerate(["janvier", "fevrier", "mars", "avril", "mai", "juin", "juillet",
+                                          "aout", "septembre", "octobre", "novembre", "decembre"])}
+MONTHS.update({"janv": 1, "fevr": 2, "fev": 2, "avr": 4, "juil": 7, "sept": 9, "oct": 10, "nov": 11, "dec": 12})
+
+
+def log(*a):
+    print(*a, flush=True)
+
+
+def norm(s):
+    s = unicodedata.normalize("NFD", s or "")
+    return "".join(c for c in s if unicodedata.category(c) != "Mn").lower().strip()
+
+
+DEPT_BY_NAME = {norm(v[0]): k for k, v in DEPTS.items()}
+
+
+def get(url, tries=3, binary=False, timeout=40):
+    for i in range(tries):
+        try:
+            req = urllib.request.Request(url, headers=UA)
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                b = r.read()
+                return (b, r.headers.get("content-type", "")) if binary else b.decode("utf-8", "replace")
+        except urllib.error.HTTPError as e:
+            if e.code in (404, 410, 403):
+                raise
+            time.sleep(3 * (i + 1))
+        except Exception:
+            time.sleep(3 * (i + 1))
+    raise RuntimeError("injoignable : " + url)
+
+
+def text(s):
+    s = re.sub(r"<script.*?</script>|<style.*?</style>", " ", s or "", flags=re.S)
+    s = re.sub(r"<br\s*/?>", "\n", s)
+    s = re.sub(r"<[^>]+>", " ", s)
+    return re.sub(r"[ \t\r\f\v]+", " ", html.unescape(s)).strip()
+
+
+_img_cache = {}
+
+
+def image_ok(url):
+    """L'adresse renvoie-t-elle vraiment une image (et pas une page ou un logo par défaut) ?"""
+    if not url:
+        return False
+    if url in _img_cache:
+        return _img_cache[url]
+    ok = False
+    try:
+        b, ct = get(url, tries=2, binary=True, timeout=30)
+        ok = ct.startswith("image/") and len(b) > 3000
+    except Exception:
+        ok = False
+    _img_cache[url] = ok
+    return ok
+
+
+def dept_info(code):
+    code = (code or "").upper()
+    if code in ("2A", "2B", "20"):
+        return code, DEPTS[code][0], "Corse"
+    if code.isdigit() and len(code) == 1:
+        code = "0" + code
+    if code in DEPTS:
+        return code, DEPTS[code][0], DEPTS[code][1]
+    return None, None, None
+
+
+def dept_from_postcode(cp):
+    cp = (cp or "").strip()
+    if not re.fullmatch(r"\d{5}", cp):
+        return None
+    if cp.startswith("97"):
+        return cp[:3]
+    if cp.startswith("20"):
+        return "2A" if int(cp) < 20200 else "2B"
+    return cp[:2]
+
+
+def classify(title, default="vtt"):
+    t = norm(title)
+    if re.search(r"\bpump ?track|pumptrack", t):
+        return "pumptrack"
+    if re.search(r"freestyle|\bdirt\b|slopestyle", t):
+        return "freestyle"
+    if re.search(r"\bbmx\b", t):
+        return "bmx"
+    if re.search(r"enduro|randuro", t):
+        return "enduro"
+    if re.search(r"descente|\bdh\b|downhill|bike ?park|\bdual\b|\b4x\b|freeride", t):
+        return "descente"
+    if re.search(r"\bxc\b|cross[- ]country|\bxco\b|marathon|\bxcm\b", t):
+        return "xc"
+    if re.search(r"rando|balade|sortie", t):
+        return "rando"
+    return default
+
+
+def parse_fr_dates(s):
+    """« Le 6 mars 2027 », « Du 27 au 28 février 2027 », « 16/18 AVRIL 2027 », « 06/12/2026 »… -> (début, fin)."""
+    s = norm(html.unescape(s))
+    m = re.findall(r"(\d{1,2})/(\d{1,2})/(\d{4})", s)
+    if m:
+        ds = [dt.date(int(y), int(mo), int(d)) for d, mo, y in m]
+        return ds[0], ds[-1]
+    m = re.search(r"(\d{1,2})(?:er)?\s*([a-z]+)?\.?\s*(?:au|-|/|et)\s*(\d{1,2})(?:er)?\s+([a-z]+)\.?\s*(\d{4})?", s)
+    mo2 = m and (MONTHS.get(m.group(4)) or MONTHS.get(m.group(4)[:4]))
+    if mo2:
+        mo1 = MONTHS.get(m.group(2) or "") or MONTHS.get((m.group(2) or "")[:4]) or mo2
+        y = int(m.group(5)) if m.group(5) else guess_year(mo1)
+        try:
+            a, b = dt.date(y if mo1 <= mo2 else y - 1, mo1, int(m.group(1))), dt.date(y, mo2, int(m.group(3)))
+            return a, b
+        except ValueError:
+            pass
+    m = re.search(r"(\d{1,2})(?:er)?\s+([a-z]+)\.?\s*(\d{4})?", s)
+    if m and (m.group(2) in MONTHS or m.group(2)[:4] in MONTHS):
+        mo = MONTHS.get(m.group(2)) or MONTHS.get(m.group(2)[:4])
+        y = int(m.group(3)) if m.group(3) else guess_year(mo)
+        try:
+            d = dt.date(y, mo, int(m.group(1)))
+            return d, d
+        except ValueError:
+            pass
+    return None, None
+
+
+def guess_year(month):
+    return TODAY.year if month >= TODAY.month - 1 else TODAY.year + 1
+
+
+# ---------------------------------------------------------------- FFC
+def ffc_events():
+    found = {}
+    for disc, cat in FFC_DISC.items():
+        start = TODAY
+        n = 0
+        while start <= TODAY + dt.timedelta(days=DAYS):
+            url = f"{FFC}/calendrier/calendrier.aspx?discipline={disc}&debut={start:%d/%m/%Y}&nbjours=14"
+            try:
+                page = get(url)
+            except Exception as e:
+                log("FFC erreur", url, e)
+                start += dt.timedelta(days=14)
+                continue
+            coords = {}
+            for m in re.finditer(r'class="map-marker" lat="([\d,.-]+)" lng="([\d,.-]+)" href="(/calendrier/competition/[^"]+)"', page):
+                coords[m.group(3).rstrip("/")] = (float(m.group(1).replace(",", ".")), float(m.group(2).replace(",", ".")))
+            for m in re.finditer(r'<div class="organisation[^"]*"><a class="organisation-titre[^"]*" href="([^"]+)">(.*?)</a>', page, re.S):
+                href, block = m.group(1), m.group(2)
+                g = lambda cls: text((re.search(r'class="%s">(.*?)</div>' % cls, block, re.S) or [None, ""])[1])
+                cid = re.search(r"/competition/\d{4}/([^/]+)", href).group(1)
+                if cid in found:
+                    continue
+                loc = re.search(r'organisation-titre-localisation">.*?</div>([^<]*)</div>', block, re.S)
+                dname = html.unescape(loc.group(1)).strip() if loc else ""
+                code = DEPT_BY_NAME.get(norm(dname))
+                a, b = parse_fr_dates(g("organisation-titre-jours"))
+                key = re.match(r"(/calendrier/competition/\d{4}/[^/]+)", href).group(1)
+                found[cid] = {
+                    "id": "ffc-" + cid, "source": "FFC", "cat": cat,
+                    "discipline": g("organisation-titre-discipline"), "level": g("organisation-titre-calendrierType"),
+                    "title": g("organisation-titre-libelle"), "start": a and a.isoformat(), "end": b and b.isoformat(),
+                    "dept": code, "url": FFC + href, "coords": coords.get(key),
+                }
+                n += 1
+            start += dt.timedelta(days=14)
+            time.sleep(0.4)
+        log(f"FFC discipline {disc} ({cat}) : {n} compétitions")
+    out = []
+    for i, ev in enumerate(found.values()):
+        try:
+            ffc_detail(ev, show=DEBUG and i < 6)
+        except Exception as e:
+            log("FFC détail erreur", ev["url"], e)
+        out.append(ev)
+        time.sleep(0.3)
+    return out
+
+
+def ffc_detail(ev, show=False):
+    page = get(ev["url"])
+    body = page.split('id="cpContent', 1)[-1]
+    docs, poster = [], None
+    for m in re.finditer(r'href="([^"]*(?:ciclefile|\.pdf|\.jpe?g|\.png)[^"]*)"[^>]*>(.*?)</a>', body, re.S | re.I):
+        u = urllib.parse.urljoin(ev["url"], html.unescape(m.group(1)))
+        label = text(m.group(2)) or "Document"
+        if re.search(r"\.(jpe?g|png|webp)(\?|$)", u, re.I) and not poster and image_ok(u):
+            poster = u
+        elif u not in [d["url"] for d in docs]:
+            docs.append({"label": label[:60], "url": u})
+    for m in re.finditer(r'<img[^>]+src="([^"]+)"', body):
+        u = urllib.parse.urljoin(ev["url"], html.unescape(m.group(1)))
+        if "ciclefile" in u and not poster and image_ok(u):
+            poster = u
+    t = re.sub(r"\s+", " ", text(body))
+    org = re.search(r"Organisateur\s+(.+?)\s+(?:Dur[ée]e|Code|R[ée]sultats|$)", t)
+    if org:
+        ev["organizer"] = org.group(1)[:80]
+    ev["docs"] = docs[:6]
+    if poster:
+        ev["poster"] = poster
+    # Les engagements FFC se font sur la page officielle de l'épreuve (espace licencié).
+    ev["register"] = ev["url"]
+    st = re.search(r"(Engagements? (?:ferm|ouvert|possible)\w*[^0-9]{0,40}\d{2}/\d{2}/\d{4}(?: \d{1,2}h\d{0,2})?)", t)
+    if st:
+        ev["regInfo"] = re.sub(r"\s+", " ", st.group(1)).strip()
+    if show:
+        log("---- FFC détail", ev["url"]); log(t[:1500]); log("docs", docs, "poster", poster, "regInfo", ev.get("regInfo"))
+
+
+# ---------------------------------------------------------------- Ikinoa
+IKI = "https://sport.ikinoa.com"
+
+
+def ikinoa_events():
+    out, seen = [], set()
+    for agenda in ("vtt",):
+        page = get(f"{IKI}/fr/agenda/{agenda}")
+        cards = re.split(r'(?=<a[^>]+href="/fr/evt/)', page)
+        for c in cards:
+            m = re.match(r'<a[^>]+href="(/fr/evt/[^"#?]+)"', c)
+            if not m or m.group(1) in seen:
+                continue
+            seen.add(m.group(1))
+            try:
+                out.append(ikinoa_detail(IKI + m.group(1), show=DEBUG and len(out) < 3))
+            except Exception as e:
+                log("Ikinoa erreur", m.group(1), e)
+            time.sleep(0.5)
+    # Affiches : vignettes de la page agenda, rattachées à leur événement par l'ordre d'apparition.
+    thumbs = {}
+    for m in re.finditer(r'href="(/fr/evt/[^"#?]+)".{0,1500}?<img[^>]+src="(/picture/\d+/poster_thumb_[^"]+)"', page, re.S):
+        thumbs.setdefault(m.group(1), m.group(2))
+    for ev in out:
+        th = thumbs.get(ev["url"].replace(IKI, ""))
+        if th:
+            for cand in (th.replace("poster_thumb_", "poster_"), th.replace("poster_thumb_", ""), th):
+                if image_ok(IKI + cand):
+                    ev["poster"] = IKI + cand
+                    break
+    log(f"Ikinoa : {len(out)} événements, {sum(1 for e in out if e.get('poster'))} avec affiche")
+    return [e for e in out if e]
+
+
+def ikinoa_detail(url, show=False):
+    page = get(url)
+    t = text(page)
+    og = re.search(r'<meta content="([^"]*)" property="og:title"', page) or re.search(r"<title>(.*?)</title>", page, re.S)
+    title = re.sub(r"\s+", " ", html.unescape(og.group(1))).split(" - ")[0].strip()
+    m = re.search(r"Calendrier \w+ (.+?) à ([^()]+?) \((\w{2,3})\)", t)
+    a, b = parse_fr_dates(m.group(1)) if m else (None, None)
+    city = m.group(2).strip().title() if m else None
+    code = m.group(3) if m else None
+    cp = re.search(r"Adresse de l'évènement .*?(\d{5})", t)
+    if cp and not code:
+        code = dept_from_postcode(cp.group(1))
+    reg = None
+    for rm in re.finditer(r'<a[^>]+href="(https?://[^"]+)"[^>]*>(.*?)</a>', page, re.S):
+        if re.search(r"site web|inscri", norm(text(rm.group(2)))) and "ikinoa" not in rm.group(1):
+            reg = html.unescape(rm.group(1))
+            break
+    if not reg:
+        lm = re.search(r"Lien web : (https?://\S+)", t)
+        reg = lm.group(1) if lm else None
+    if show:
+        log("---- Ikinoa détail", url); log(t[:800]); log("reg", reg)
+    return {"id": "iki-" + url.rstrip("/").rsplit("/", 1)[-1], "source": "Ikinoa Sport", "cat": classify(title, "rando"),
+            "discipline": "VTT", "title": title, "start": a and a.isoformat(), "end": b and b.isoformat(),
+            "dept": code, "city": city, "url": url, "register": reg or url}
+
+
+# ---------------------------------------------------------------- Engage-sports
+ENG = "https://www.engage-sports.com"
+
+
+def engage_events():
+    out, seen = [], set()
+    for disc in ("vtt", "vtt-enduro"):
+        for pg in range(1, 8):
+            url = f"{ENG}/competition/rechercher?discipline={disc}&page={pg}"
+            try:
+                page = get(url)
+            except Exception as e:
+                log("Engage erreur", url, e)
+                break
+            items = re.findall(r'data-object-id="(\d+)">\s*<a href="(/[^"]+/)".*?asc-c-ManifItem-dates">([^<]*)<', page, re.S)
+            new = [(i, h, d) for i, h, d in items if h not in seen]
+            if not new:
+                break
+            for oid, href, when in new:
+                seen.add(href)
+                try:
+                    ev = engage_detail(oid, ENG + href, when, show=DEBUG and len(out) < 3)
+                    if ev:
+                        out.append(ev)
+                except Exception as e:
+                    log("Engage détail erreur", href, e)
+                time.sleep(0.5)
+    log(f"Engage-sports : {len(out)} manifestations vélo, {sum(1 for e in out if e.get('poster'))} avec affiche")
+    return out
+
+
+def engage_detail(oid, url, when="", show=False):
+    page = get(url)
+    t = text(page)
+    tm = re.search(r"<title>(.*?)</title>", page, re.S)
+    full = re.sub(r"\s+", " ", html.unescape(tm.group(1))).replace("engage-sports.com -", "").strip() if tm else ""
+    title, _, disc = full.rpartition(" - ")
+    title = title or full
+    if not re.search(r"vtt|velo|bmx|pump|enduro|cross country|gravel", norm(disc + " " + title)):
+        return None
+    if re.search(r"neige|ski", norm(disc)) and not re.search(r"vtt", norm(disc)):
+        return None
+    # Date de la carte de la liste (« 13 DÉCEMBRE », « 16/18 AVRIL 2027 ») : la page détail mélange
+    # dates d'épreuve et période d'inscription.
+    a, b = parse_fr_dates(when) if when.strip() else (None, None)
+    if not a:
+        a, b = parse_fr_dates(re.sub(r"\s+", " ", t)[:1500])
+    loc = re.search(r"Lieu du rassemblement.*?([A-ZÉÈ][\w' -]+?)\s*\((\d{2,3}|[A-Z' -]+)\)", t)
+    code = None
+    cps = re.findall(r"\b(\d{5})\b", t)
+    for cp in cps:
+        d = dept_from_postcode(cp)
+        if d in DEPTS:
+            code = d
+            break
+    t1 = re.sub(r"\s+", " ", t)
+    lm = re.search(r"\(([0-9]{2,3}|[2][AB]|[A-ZÉÈÔÎ' -]{3,})\)", t1[:3000])
+    if lm:
+        v = lm.group(1).strip()
+        code = v if v[0].isdigit() else (DEPT_BY_NAME.get(norm(v)) or code)
+    poster = None
+    pm = re.search(r'href="(https://media\.engage-sports\.com/competition/[^"]+\.(?:png|jpe?g))"', page)
+    if pm and image_ok(pm.group(1)):
+        poster = pm.group(1)
+    if show:
+        log("---- Engage détail", url); log(t[:900]); log("poster", poster, "dept", code)
+    return {"id": "eng-" + oid, "source": "Engage-sports", "cat": classify(title + " " + disc, "vtt"),
+            "discipline": disc or "VTT", "title": title, "start": a and a.isoformat(), "end": b and b.isoformat(),
+            "dept": code, "url": url, "register": url.rstrip("/") + "/inscription/", "poster": poster}
+
+
+# ---------------------------------------------------------------- assemblage
+def finish(ev):
+    code, dname, region = dept_info(ev.get("dept"))
+    ev["dept"], ev["deptName"], ev["region"] = code, dname, region
+    if ev.get("coords"):
+        ev["lat"], ev["lng"] = ev.pop("coords")
+    ev.pop("coords", None)
+    return {k: v for k, v in ev.items() if v not in (None, "", [])}
+
+
+def main():
+    events = []
+    for name, fn in (("FFC", ffc_events), ("Ikinoa", ikinoa_events), ("Engage", engage_events)):
+        try:
+            events += fn()
+        except Exception as e:
+            log(name, "source indisponible :", e)
+    events = [finish(e) for e in events if e and e.get("start") and e.get("title")]
+    # Hors FFC, un événement sans département français (ex. Suisse) n'est pas gardé.
+    events = [e for e in events if e["source"] == "FFC" or e.get("dept")]
+    horizon = (TODAY + dt.timedelta(days=DAYS + 31)).isoformat()
+    events = [e for e in events if (e.get("end") or e["start"]) >= TODAY.isoformat() and e["start"] <= horizon]
+    # doublons entre sources : même date + titres proches -> on garde la FFC (officielle), sinon celle qui a une affiche
+    def key(e):
+        return e["start"] + "|" + re.sub(r"[^a-z0-9]", "", norm(e["title"]))[:18]
+    best = {}
+    for e in events:
+        k = key(e)
+        if k not in best or (best[k]["source"] != "FFC" and (e["source"] == "FFC" or (e.get("poster") and not best[k].get("poster")))):
+            best[k] = e
+    events = sorted(best.values(), key=lambda e: (e["start"], e["title"]))
+    data = {"updated": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
+            "sources": ["FFC – competitions.ffc.fr", "Ikinoa Sport – sport.ikinoa.com", "Engage-sports – engage-sports.com"],
+            "events": events}
+    cats = {}
+    for e in events:
+        cats[e["cat"]] = cats.get(e["cat"], 0) + 1
+    log("Total", len(events), "événements", cats, "avec affiche :", sum(1 for e in events if e.get("poster")))
+    if not events:
+        log("Aucun événement trouvé : fichier précédent conservé")
+        sys.exit(1)
+    targets = [OUT_ONLY] if OUT_ONLY else [OUT, DIST]
+    for f in targets:
+        f.parent.mkdir(parents=True, exist_ok=True)
+        f.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main()

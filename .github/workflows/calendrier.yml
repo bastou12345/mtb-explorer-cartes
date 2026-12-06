@@ -1,0 +1,35 @@
+name: Calendrier - événements vélo (mise à jour hebdo)
+# Chaque lundi : relit les calendriers publics (FFC officiel, Ikinoa Sport, Engage-sports), vérifie chaque
+# affiche, puis enregistre calendrier/events.json, lu par l'appli MTB Explorer (onglet Calendrier).
+# Aucune donnée inventée, aucun secret : seul le jeton automatique du dépôt sert à enregistrer le fichier.
+on:
+  schedule:
+    - cron: '41 4 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: calendrier
+  cancel-in-progress: false
+jobs:
+  calendrier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          lfs: false
+          sparse-checkout: |
+            scripts/calendrier
+            calendrier
+      - name: Lire les calendriers
+        run: python3 scripts/calendrier/build_calendar.py --out calendrier/events.json
+      - name: Enregistrer
+        run: |
+          if git diff --quiet -- calendrier/events.json; then echo "Aucun changement"; exit 0; fi
+          git config user.name "mtb-explorer-bot"
+          git config user.email "mtb-explorer-bot@users.noreply.github.com"
+          git add calendrier/events.json
+          git commit -m "Calendrier : événements vélo mis à jour"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
