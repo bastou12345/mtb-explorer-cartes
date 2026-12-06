@@ -1,0 +1,55 @@
+{
+ "version": 1,
+ "updated": "2026-12-06",
+ "tutorials": [
+  {
+   "id": "premiers-pas",
+   "video": "premiers-pas.mp4",
+   "poster": "premiers-pas.jpg",
+   "sec": 86
+  },
+  {
+   "id": "carte",
+   "video": "carte.mp4",
+   "poster": "carte.jpg",
+   "sec": 83
+  },
+  {
+   "id": "sortie",
+   "video": "sortie.mp4",
+   "poster": "sortie.jpg",
+   "sec": 47
+  },
+  {
+   "id": "import",
+   "video": "import.mp4",
+   "poster": "import.jpg",
+   "sec": 48
+  },
+  {
+   "id": "pisteur",
+   "video": "pisteur.mp4",
+   "poster": "pisteur.jpg",
+   "sec": 61
+  },
+  {
+   "id": "garage",
+   "video": "garage.mp4",
+   "poster": "garage.jpg",
+   "sec": 50
+  },
+  {
+   "id": "coach",
+   "video": "coach.mp4",
+   "poster": "coach.jpg",
+   "sec": 63
+  },
+  {
+   "id": "amis",
+   "video": "amis.mp4",
+   "poster": "amis.jpg",
+   "sec": 57
+  }
+ ],
+ "exercises": {}
+}
