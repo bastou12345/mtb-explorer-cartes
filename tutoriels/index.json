@@ -46,9 +46,24 @@
   },
   {
    "id": "amis",
-   "video": "amis.mp4?v=2",
-   "poster": "amis.jpg?v=2",
-   "sec": 57
+   "video": "amis.mp4?v=3",
+   "poster": "amis.jpg?v=3",
+   "sec": 121,
+   "title": "Amis et profil"
+  },
+  {
+   "id": "reglages",
+   "title": "Réglages des suspensions",
+   "video": "reglages.mp4?v=3",
+   "poster": "reglages.jpg?v=3",
+   "sec": 161
+  },
+  {
+   "id": "calendrier",
+   "title": "Le calendrier des courses et des sorties",
+   "video": "calendrier.mp4?v=3",
+   "poster": "calendrier.jpg?v=3",
+   "sec": 80
   }
  ],
  "exercises": {}
