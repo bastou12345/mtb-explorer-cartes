@@ -687,6 +687,45 @@ def vetete_detail(url, show=False):
 
 
 # ---------------------------------------------------------------- assemblage
+# ---------------------------------------------------------------- Clubs de BMX (annuaire FFC)
+CLUBS_URL = "https://bastou12345.github.io/mtb-explorer-cartes/clubs/bmx-clubs.json"
+
+
+def load_clubs():
+    """Clubs de BMX (scripts/clubs/build_clubs.py) : fichier local du dépôt, sinon celui publié sur GitHub Pages."""
+    for f in (ROOT / "clubs" / "bmx-clubs.json", ROOT / "scripts" / "clubs" / "bmx_clubs.json"):
+        if f.exists():
+            return json.loads(f.read_text(encoding="utf-8")).get("clubs", [])
+    try:
+        return json.loads(get(CLUBS_URL)).get("clubs", [])
+    except Exception as e:
+        log("Clubs BMX indisponibles :", e)
+        return []
+
+
+def club_key(s):
+    return re.sub(r"[^a-z0-9]", "", norm(s or ""))
+
+
+def link_clubs(events):
+    """Relie chaque événement BMX / freestyle / pumptrack à son club organisateur (même nom que dans l'annuaire FFC)."""
+    clubs = load_clubs()
+    by = {}
+    for c in clubs:
+        for k in (c.get("nomFFC"), c.get("nom")):
+            if k:
+                by[club_key(k)] = c
+    n = 0
+    for e in events:
+        if e.get("cat") not in ("bmx", "freestyle", "pumptrack") or not e.get("organizer"):
+            continue
+        c = by.get(club_key(e["organizer"]))
+        if c:
+            e["club"] = {"name": c["nom"], "town": c.get("ville"), "url": c.get("site") or c["fiche"], "own": 1 if c.get("site") else 0}
+            n += 1
+    log(f"Clubs BMX : {len(clubs)} clubs connus, {n} événements reliés à leur club")
+
+
 def finish(ev):
     code, dname, region = dept_info(ev.get("dept"))
     ev["dept"], ev["deptName"], ev["region"] = code, dname, region
@@ -785,6 +824,7 @@ def main():
                 got = old
         events += got
     events = [finish(e) for e in events if e and e.get("start") and e.get("title")]
+    link_clubs(events)
     # Hors FFC, un événement sans département français (ex. Suisse) n'est pas gardé.
     events = [e for e in events if e["source"] == "FFC" or e.get("dept")]
     horizon = (TODAY + dt.timedelta(days=DAYS + 31)).isoformat()

@@ -1,0 +1,3467 @@
+{
+"date": "2026-12-06",
+"source": "FFC - velo.ffc.fr/trouver-un-club",
+"clubs": [
+{
+"cod": "4101101",
+"nom": "Ain'pulsion Cotiere BMX",
+"nomFFC": "AIN'PULSION COTIERE BMX",
+"ville": "Thil",
+"cp": "01120",
+"lat": 45.85947,
+"lon": 5.04815,
+"web": "http://beynostbmxcotiere.fr",
+"site": "http://beynostbmxcotiere.fr",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4101101",
+"pourquoi": [
+"nom",
+"site",
+"organisateur"
+]
+},
+{
+"cod": "4702125",
+"nom": "BMX de Saint Quentin",
+"nomFFC": "BMX DE SAINT QUENTIN",
+"ville": "Saint Quentin",
+"cp": "02100",
+"lat": 49.87063,
+"lon": 3.31227,
+"web": "https://bmx-saint-quentin.com",
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4702125",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4103005",
+"nom": "Montlucon BMX",
+"nomFFC": "MONTLUCON BMX",
+"ville": "Montlucon",
+"cp": "03100",
+"lat": 46.32359,
+"lon": 2.60275,
+"web": "https://montlucon-bmx.fr",
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4103005",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4103108",
+"nom": "BMX Yzeure",
+"nomFFC": "BMX YZEURE",
+"ville": "Yzeure Cedex",
+"cp": "03401",
+"lat": 46.56365,
+"lon": 3.37978,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4103108",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "5306053",
+"nom": "Collerider BMX",
+"nomFFC": "COLLERIDER BMX",
+"ville": "La Colle sur Loup",
+"cp": "06480",
+"lat": 43.68717,
+"lon": 7.09774,
+"web": "https://bikeparkcollerider.fr",
+"site": "https://bikeparkcollerider.fr",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=5306053",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "5306046",
+"nom": "US Cagnes BMX",
+"nomFFC": "US CAGNES BMX",
+"ville": "Cagnes sur Mer",
+"cp": "06800",
+"lat": 43.67152,
+"lon": 7.15276,
+"web": "https://bmxcagnes.fr",
+"site": "https://bmxcagnes.fr",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=5306046",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4107004",
+"nom": "BMX Riders 07",
+"nomFFC": "BMX RIDERS 07",
+"ville": "Lavilledieu",
+"cp": "07170",
+"lat": 44.58192,
+"lon": 4.48685,
+"web": "https://www.bmxriders07.com",
+"site": "https://www.bmxriders07.com",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4107004",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4107008",
+"nom": "BMX Club de Mauves",
+"nomFFC": "BMX CLUB DE MAUVES",
+"ville": "Mauves",
+"cp": "07300",
+"lat": 45.05691,
+"lon": 4.78293,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4107008",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "5109326",
+"nom": "Zero Nine BMX",
+"nomFFC": "ZERO NINE BMX",
+"ville": "Pamiers Cedex",
+"cp": "09104",
+"lat": 43.12349,
+"lon": 1.61523,
+"web": "https://www.09bmx-pamiers.fr",
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=5109326",
+"pourquoi": [
+"nom",
+"site",
+"organisateur"
+]
+},
+{
+"cod": "4610032",
+"nom": "BMX Roller Skate Troyes",
+"nomFFC": "BMX ROLLER SKATE TROYES",
+"ville": "Troyes",
+"cp": "10000",
+"lat": 48.29671,
+"lon": 4.07828,
+"web": "http://www.brst.info",
+"site": "http://www.brst.info",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4610032",
+"pourquoi": [
+"nom",
+"organisateur"
+]
+},
+{
+"cod": "4610008",
+"nom": "U.V.C.A Troyes",
+"nomFFC": "U.V.C.A TROYES",
+"ville": "Troyes",
+"cp": "10000",
+"lat": 48.29671,
+"lon": 4.07828,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4610008",
+"pourquoi": [
+"organisateur"
+]
+},
+{
+"cod": "5112186",
+"nom": "Aveyron BMX",
+"nomFFC": "AVEYRON BMX",
+"ville": "Valady",
+"cp": "12330",
+"lat": 44.4723,
+"lon": 2.4704,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=5112186",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "5313212",
+"nom": "Vitrolles Velo Club BMX",
+"nomFFC": "VITROLLES VELO CLUB BMX",
+"ville": "Vitrolles",
+"cp": "13127",
+"lat": 43.44978,
+"lon": 5.26358,
+"web": "https://www.vitrolles-bmx.com",
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=5313212",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "5313013",
+"nom": "Family BMX Tarascon",
+"nomFFC": "FAMILY BMX TARASCON",
+"ville": "Tarascon",
+"cp": "13150",
+"lat": 43.841,
+"lon": 4.68036,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=5313013",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "5313221",
+"nom": "BMX Club les Pennes Mirabeau",
+"nomFFC": "BMX CLUB LES PENNES MIRABEAU",
+"ville": "Les Pennes Mirabeau",
+"cp": "13170",
+"lat": 43.40268,
+"lon": 5.31547,
+"web": "https://www.bmxpennesmirabeau.fr",
+"site": "https://www.bmxpennesmirabeau.fr",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=5313221",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "5313215",
+"nom": "BMX Cornillon",
+"nomFFC": "BMX CORNILLON",
+"ville": "Cornillon - Confoux",
+"cp": "13250",
+"lat": 43.56102,
+"lon": 5.07495,
+"web": "https://www.bmx-cornillon.com",
+"site": "https://www.bmx-cornillon.com",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=5313215",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "5313222",
+"nom": "BMX Club Ste Victoire",
+"nomFFC": "BMX CLUB STE VICTOIRE",
+"ville": "Trets",
+"cp": "13530",
+"lat": 43.43781,
+"lon": 5.69995,
+"web": "https://bmxsaintevictoire.com",
+"site": "https://bmxsaintevictoire.com",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=5313222",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4914300",
+"nom": "Caen BMX",
+"nomFFC": "CAEN BMX",
+"ville": "Caen",
+"cp": "14000",
+"lat": 49.18479,
+"lon": -0.3698,
+"web": "https://caenbmx.fr",
+"site": "https://caenbmx.fr",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4914300",
+"pourquoi": [
+"nom",
+"site",
+"organisateur"
+]
+},
+{
+"cod": "4914324",
+"nom": "BMX Virois",
+"nomFFC": "BMX VIROIS",
+"ville": "Vire",
+"cp": "14500",
+"lat": 48.87028,
+"lon": -0.91244,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4914324",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "4914575",
+"nom": "BMX Riding Club",
+"nomFFC": "BMX RIDING CLUB",
+"ville": "Pont d Ouilly",
+"cp": "14690",
+"lat": 48.88201,
+"lon": -0.37842,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4914575",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "4914306",
+"nom": "BMX Martragny",
+"nomFFC": "BMX MARTRAGNY",
+"ville": "Moulins en Bessin",
+"cp": "14740",
+"lat": 49.21749,
+"lon": -0.53343,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4914306",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "5016230",
+"nom": "Cognac BMX",
+"nomFFC": "COGNAC BMX",
+"ville": "Cognac",
+"cp": "16100",
+"lat": 45.69514,
+"lon": -0.34247,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=5016230",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "5017126",
+"nom": "BMX Club Saintais",
+"nomFFC": "BMX CLUB SAINTAIS",
+"ville": "Saintes",
+"cp": "17100",
+"lat": 45.76527,
+"lon": -0.59085,
+"web": "https://www.bmx-saintes.com",
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=5017126",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "5017190",
+"nom": "BMX la Rochelle",
+"nomFFC": "BMX LA ROCHELLE",
+"ville": "Aytre",
+"cp": "17440",
+"lat": 46.13427,
+"lon": -1.11455,
+"web": "http://bmxlarochelle.free.fr",
+"site": "http://bmxlarochelle.free.fr",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=5017190",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "5017205",
+"nom": "BMX Breuillet",
+"nomFFC": "BMX BREUILLET",
+"ville": "Breuillet",
+"cp": "17920",
+"lat": 45.69396,
+"lon": -1.05446,
+"web": "http://www.bmxbreuillet.com/",
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=5017205",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4418319",
+"nom": "Bourges BMX Rc",
+"nomFFC": "BOURGES BMX RC",
+"ville": "Bourges",
+"cp": "18000",
+"lat": 47.07496,
+"lon": 2.40417,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4418319",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "4418353",
+"nom": "Bicross Riannais Berry",
+"nomFFC": "BICROSS RIANNAIS BERRY",
+"ville": "Rians",
+"cp": "18220",
+"lat": 47.19602,
+"lon": 2.59442,
+"web": "https://bicrossrians18.fr",
+"site": "https://bicrossrians18.fr",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4418353",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4418236",
+"nom": "BC St Germinois",
+"nomFFC": "BC ST GERMINOIS",
+"ville": "St Germain du Puy",
+"cp": "18390",
+"lat": 47.09049,
+"lon": 2.52386,
+"web": "http://bmx-germinois.clubeo.com",
+"site": "http://bmx-germinois.clubeo.com",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4418236",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4520025",
+"nom": "BMX Race Biguglia",
+"nomFFC": "BMX RACE BIGUGLIA",
+"ville": "Biguglia",
+"cp": "20620",
+"lat": 42.61642,
+"lon": 9.44048,
+"web": "https://www.bmx-race.corsica",
+"site": "https://www.bmx-race.corsica",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4520025",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4221024",
+"nom": "Beaune BMX",
+"nomFFC": "BEAUNE BMX",
+"ville": "Beaune",
+"cp": "21200",
+"lat": 47.00487,
+"lon": 4.88629,
+"web": "https://beaune-bmx.fr",
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4221024",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4221080",
+"nom": "BC Messigny et Vantoux",
+"nomFFC": "BC MESSIGNY ET VANTOUX",
+"ville": "Clenay",
+"cp": "21490",
+"lat": 47.39231,
+"lon": 5.11545,
+"web": "https://www.bcmv.fr",
+"site": "https://www.bcmv.fr",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4221080",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "4221099",
+"nom": "B.c.saulon",
+"nomFFC": "B.C.SAULON",
+"ville": "Saulon la Chapelle",
+"cp": "21910",
+"lat": 47.19741,
+"lon": 5.0715,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4221099",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "4322502",
+"nom": "BMX Quevert",
+"nomFFC": "BMX QUEVERT",
+"ville": "Quevert",
+"cp": "22100",
+"lat": 48.43712,
+"lon": -2.06064,
+"web": "https://bmxquevert.com",
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4322502",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4322540",
+"nom": "Saint Brieuc BMX",
+"nomFFC": "SAINT BRIEUC BMX",
+"ville": "Ploufragan",
+"cp": "22440",
+"lat": 48.50568,
+"lon": -2.83457,
+"web": "https://hhp://saintbrieucbmx.com",
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4322540",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4322504",
+"nom": "BMX Tregueux C.d'armor",
+"nomFFC": "BMX TREGUEUX C.D'ARMOR",
+"ville": "Tregueux",
+"cp": "22950",
+"lat": 48.48008,
+"lon": -2.74506,
+"web": "https://bmx-tregueux.fr",
+"site": "https://bmx-tregueux.fr",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4322504",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "5024276",
+"nom": "Bicross Club du Terrassonnais",
+"nomFFC": "BICROSS CLUB DU TERRASSONNAIS",
+"ville": "Terrasson Lavilledieu",
+"cp": "24120",
+"lat": 45.11798,
+"lon": 1.30812,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=5024276",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "4225013",
+"nom": "BMX Besancon",
+"nomFFC": "BMX BESANCON",
+"ville": "Besancon",
+"cp": "25000",
+"lat": 47.25539,
+"lon": 6.01949,
+"web": "https://www.bmx-besancon.fr",
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4225013",
+"pourquoi": [
+"nom",
+"site",
+"organisateur"
+]
+},
+{
+"cod": "4225051",
+"nom": "Baume les Dames BMX",
+"nomFFC": "BAUME LES DAMES BMX",
+"ville": "Baume les Dames",
+"cp": "25110",
+"lat": 47.35089,
+"lon": 6.36457,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4225051",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "4126290",
+"nom": "Valence Chabeuil BMX Club",
+"nomFFC": "VALENCE CHABEUIL BMX CLUB",
+"ville": "Chabeuil",
+"cp": "26120",
+"lat": 44.86838,
+"lon": 5.03612,
+"web": "https://www.chabeuilbmx.fr",
+"site": "https://www.chabeuilbmx.fr",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4126290",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4126315",
+"nom": "B.C. St Paul 3 Chateaux",
+"nomFFC": "B.C. ST PAUL 3 CHATEAUX",
+"ville": "Saint Paul Trois Chateaux",
+"cp": "26130",
+"lat": 44.35365,
+"lon": 4.80855,
+"web": "http://bmxclubstpaul.free.fr",
+"site": "http://bmxclubstpaul.free.fr",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4126315",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4126302",
+"nom": "Montelimar BMX Racing",
+"nomFFC": "MONTELIMAR BMX RACING",
+"ville": "Montelimar",
+"cp": "26200",
+"lat": 44.56694,
+"lon": 4.73452,
+"web": "https://montelimarbmxracing.com",
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4126302",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4126304",
+"nom": "BMX Livron",
+"nomFFC": "BMX LIVRON",
+"ville": "Livron sur Drome",
+"cp": "26250",
+"lat": 44.78742,
+"lon": 4.83899,
+"web": "https://bmxlivron.free.fr",
+"site": "http://bmxlivron.free.fr",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4126304",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4126305",
+"nom": "BMX Mours-Romans",
+"nomFFC": "BMX MOURS-ROMANS",
+"ville": "Mours St Eusebe",
+"cp": "26540",
+"lat": 45.07101,
+"lon": 5.05924,
+"web": "https://www.bmxmours.romans.com",
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4126305",
+"pourquoi": [
+"nom",
+"site",
+"organisateur"
+]
+},
+{
+"cod": "4126320",
+"nom": "BMX Club Pierrelatte",
+"nomFFC": "BMX CLUB PIERRELATTE",
+"ville": "Pierrelatte",
+"cp": "26700",
+"lat": 44.37586,
+"lon": 4.71855,
+"web": "https://www.bmxpierrelatte.fr",
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4126320",
+"pourquoi": [
+"nom",
+"site",
+"organisateur"
+]
+},
+{
+"cod": "4126303",
+"nom": "B.C. Portois",
+"nomFFC": "B.C. PORTOIS",
+"ville": "Portes les Valence",
+"cp": "26800",
+"lat": 44.83052,
+"lon": 4.90077,
+"web": "https://www.bmxporteslesvalence.fr",
+"site": "https://www.bmxporteslesvalence.fr",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4126303",
+"pourquoi": [
+"nom",
+"site",
+"organisateur"
+]
+},
+{
+"cod": "4927303",
+"nom": "Evreux BMX",
+"nomFFC": "EVREUX BMX",
+"ville": "Evreux",
+"cp": "27000",
+"lat": 49.02015,
+"lon": 1.14164,
+"web": "https://www.evreuxbmx.fr",
+"site": "https://www.evreuxbmx.fr",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4927303",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4927304",
+"nom": "Verneuil BMX",
+"nomFFC": "VERNEUIL BMX",
+"ville": "Verneuil sur Avre",
+"cp": "27130",
+"lat": 48.73734,
+"lon": 0.90659,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4927304",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "4428176",
+"nom": "C Chartres BMX",
+"nomFFC": "C CHARTRES BMX",
+"ville": "Chartres",
+"cp": "28000",
+"lat": 48.44715,
+"lon": 1.50571,
+"web": "https://www.bmxchartres.fr",
+"site": "https://www.bmxchartres.fr",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4428176",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4428326",
+"nom": "Luisant BMX Club",
+"nomFFC": "LUISANT BMX CLUB",
+"ville": "Vieuvicq",
+"cp": "28120",
+"lat": 48.33212,
+"lon": 1.2748,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4428326",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "4428291",
+"nom": "BMX Club 28",
+"nomFFC": "BMX CLUB 28",
+"ville": "Serazereux",
+"cp": "28170",
+"lat": 48.60244,
+"lon": 1.26813,
+"web": "https://www.bmx-club-28.fr",
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4428291",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4428252",
+"nom": "BMX Nogent le Roi",
+"nomFFC": "BMX NOGENT LE ROI",
+"ville": "Nogent le Roi",
+"cp": "28210",
+"lat": 48.65608,
+"lon": 1.51948,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4428252",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "4329541",
+"nom": "Cornouaille BMX",
+"nomFFC": "CORNOUAILLE BMX",
+"ville": "Plogonnec",
+"cp": "29180",
+"lat": 48.08234,
+"lon": -4.17805,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4329541",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "4329547",
+"nom": "Brest BMX 29",
+"nomFFC": "BREST BMX 29",
+"ville": "Brest",
+"cp": "29200",
+"lat": 48.4005,
+"lon": -4.50279,
+"web": "https://www.brestbmx.com",
+"site": "https://www.brestbmx.com",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4329547",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4329511",
+"nom": "Locmaria BMX",
+"nomFFC": "LOCMARIA BMX",
+"ville": "Locmaria Plouzane",
+"cp": "29280",
+"lat": 48.37412,
+"lon": -4.62462,
+"web": "https://locmariabmx.fr",
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4329511",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4329543",
+"nom": "Plougastel BMX",
+"nomFFC": "PLOUGASTEL BMX",
+"ville": "Plougastel Daoulas",
+"cp": "29470",
+"lat": 48.37211,
+"lon": -4.34837,
+"web": "https://plougastelbmx.fr",
+"site": "https://www.facebook.com/PlouGasteLBMX",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4329543",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4329013",
+"nom": "Guipavas BMX",
+"nomFFC": "GUIPAVAS BMX",
+"ville": "Guipavas",
+"cp": "29490",
+"lat": 48.4307,
+"lon": -4.39621,
+"web": "http://guipavasbmx.fr",
+"site": "http://guipavasbmx.fr",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4329013",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "5131170",
+"nom": "Blagnac BMX",
+"nomFFC": "BLAGNAC BMX",
+"ville": "Blagnac",
+"cp": "31700",
+"lat": 43.66179,
+"lon": 1.3246,
+"web": "http://www.blagnacbmx.fr",
+"site": "http://www.blagnacbmx.fr",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=5131170",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "5033064",
+"nom": "Stade Bordelais BMX",
+"nomFFC": "STADE BORDELAIS BMX",
+"ville": "Bordeaux Cedex",
+"cp": "33019",
+"lat": 44.85724,
+"lon": -0.5737,
+"web": "https://www.stadebordelais-bmx.com",
+"site": "https://www.stadebordelais-bmx.com",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=5033064",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "5033045",
+"nom": "US Bouscataise BMX",
+"nomFFC": "US BOUSCATAISE BMX",
+"ville": "Le Bouscat",
+"cp": "33110",
+"lat": 44.86613,
+"lon": -0.60212,
+"web": "https://usbbmx.over-blog.com",
+"site": "https://usbbmx.over-blog.com",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=5033045",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "5033066",
+"nom": "Artigues Velo Club",
+"nomFFC": "ARTIGUES VELO CLUB",
+"ville": "Artigues Pres Bordeaux",
+"cp": "33370",
+"lat": 44.84122,
+"lon": -0.43668,
+"web": "http://www.artiguesbmx.com",
+"site": "http://www.artiguesbmx.com",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=5033066",
+"pourquoi": [
+"site"
+]
+},
+{
+"cod": "5033078",
+"nom": "BMX Gujanais",
+"nomFFC": "BMX GUJANAIS",
+"ville": "Gujan Mestras",
+"cp": "33470",
+"lat": 44.58607,
+"lon": -1.05427,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=5033078",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "5033049",
+"nom": "Avensan Velo Nature",
+"nomFFC": "AVENSAN VELO NATURE",
+"ville": "Avensan",
+"cp": "33480",
+"lat": 45.02466,
+"lon": -0.84154,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=5033049",
+"pourquoi": [
+"organisateur"
+]
+},
+{
+"cod": "5033074",
+"nom": "Canejan BMX Club",
+"nomFFC": "CANEJAN BMX CLUB",
+"ville": "Canejan",
+"cp": "33610",
+"lat": 44.74182,
+"lon": -0.6919,
+"web": "https://www.canejan-bmx-club.com",
+"site": "https://www.canejan-bmx-club.com",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=5033074",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "5033079",
+"nom": "Cavignac BMX Club",
+"nomFFC": "CAVIGNAC BMX CLUB",
+"ville": "Cavignac",
+"cp": "33620",
+"lat": 45.08925,
+"lon": -0.36711,
+"web": "https://www.bmxcavignac.fr",
+"site": "https://www.bmxcavignac.fr",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=5033079",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "5033080",
+"nom": "Bicross de Mios",
+"nomFFC": "BICROSS DE MIOS",
+"ville": "Mios",
+"cp": "33830",
+"lat": 44.47757,
+"lon": -0.851,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=5033080",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "5134100",
+"nom": "BMX Club Frontignan",
+"nomFFC": "BMX CLUB FRONTIGNAN",
+"ville": "Frontignan",
+"cp": "34110",
+"lat": 43.48386,
+"lon": 3.78524,
+"web": "https://bmx-frontignan.com",
+"site": "https://bmx-frontignan.com",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=5134100",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "5134057",
+"nom": "Passion BMX Serignan",
+"nomFFC": "PASSION BMX SERIGNAN",
+"ville": "Serignan",
+"cp": "34410",
+"lat": 43.28218,
+"lon": 3.27566,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=5134057",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "4335516",
+"nom": "ASC BMX Chantepie",
+"nomFFC": "ASC BMX CHANTEPIE",
+"ville": "Chantepie",
+"cp": "35135",
+"lat": 48.08171,
+"lon": -1.60383,
+"web": "http://chantepiebmx.fr/",
+"site": "https://chantepie.fr/culture-loisirs-et-sport/faire-sport-chantepie/",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4335516",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4335533",
+"nom": "BMX Pays de Vitre",
+"nomFFC": "BMX PAYS DE VITRE",
+"ville": "Vitre",
+"cp": "35500",
+"lat": 48.13511,
+"lon": -1.21305,
+"web": "https://bmxpaysdevitre.wix.com",
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4335533",
+"pourquoi": [
+"nom",
+"site",
+"organisateur"
+]
+},
+{
+"cod": "4335515",
+"nom": "Team Acigne BMX",
+"nomFFC": "TEAM ACIGNE BMX",
+"ville": "Acigne",
+"cp": "35690",
+"lat": 48.1464,
+"lon": -1.5188,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4335515",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "4436309",
+"nom": "BC Castelroussin",
+"nomFFC": "BC CASTELROUSSIN",
+"ville": "Chateauroux",
+"cp": "36000",
+"lat": 46.80296,
+"lon": 1.694,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4436309",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "4437273",
+"nom": "Descartes BMX",
+"nomFFC": "DESCARTES BMX",
+"ville": "Descartes",
+"cp": "37160",
+"lat": 46.99475,
+"lon": 0.69495,
+"web": "https://www.bmxdescartes.com/",
+"site": "https://www.bmxdescartes.com/",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4437273",
+"pourquoi": [
+"nom",
+"site",
+"organisateur"
+]
+},
+{
+"cod": "4437311",
+"nom": "Azay BMX Club",
+"nomFFC": "AZAY BMX CLUB",
+"ville": "Azay sur Cher",
+"cp": "37270",
+"lat": 47.34964,
+"lon": 0.84745,
+"web": "https://www.azaybmxclub.org",
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4437311",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4437189",
+"nom": "BMX Club Joue l Tours",
+"nomFFC": "BMX CLUB JOUE L TOURS",
+"ville": "Joue les Tours",
+"cp": "37300",
+"lat": 47.33356,
+"lon": 0.65455,
+"web": "http://bmxclub-jouelestours.fr/",
+"site": "http://bmxclub-jouelestours.fr/",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4437189",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4437385",
+"nom": "As Chanceaux BMX",
+"nomFFC": "AS CHANCEAUX BMX",
+"ville": "Chanceaux sur Choisille",
+"cp": "37390",
+"lat": 47.46418,
+"lon": 0.65008,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4437385",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "4437196",
+"nom": "St Avertin Sports BMX",
+"nomFFC": "ST AVERTIN SPORTS BMX",
+"ville": "Saint Avertin",
+"cp": "37550",
+"lat": 47.35716,
+"lon": 0.73754,
+"web": "http://www.sasbmx.com/",
+"site": "http://www.sasbmx.com/",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4437196",
+"pourquoi": [
+"nom",
+"site",
+"organisateur"
+]
+},
+{
+"cod": "4138008",
+"nom": "Voiron Voreppe BMX",
+"nomFFC": "VOIRON VOREPPE BMX",
+"ville": "Voreppe",
+"cp": "38340",
+"lat": 45.30495,
+"lon": 5.66073,
+"web": "http://voironvoreppebmx.fr",
+"site": "http://voironvoreppebmx.fr",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4138008",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4138306",
+"nom": "BMX Grenoble Isere",
+"nomFFC": "BMX GRENOBLE ISERE",
+"ville": "Le Versoud",
+"cp": "38420",
+"lat": 45.19809,
+"lon": 5.86206,
+"web": "https://www.bmxgrenoble.fr",
+"site": "https://www.bmxgrenoble.com/",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4138306",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4138301",
+"nom": "Bmx. Pont Eveque",
+"nomFFC": "BMX. PONT EVEQUE",
+"ville": "Pont Eveque",
+"cp": "38780",
+"lat": 45.52775,
+"lon": 4.97955,
+"web": "https://bmxpteveque.jimdofree.com",
+"site": "https://bmxpteveque.jimdofree.com",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4138301",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4239029",
+"nom": "AC Damparis Tavaux",
+"nomFFC": "AC DAMPARIS TAVAUX",
+"ville": "Damparis",
+"cp": "39500",
+"lat": 47.03942,
+"lon": 5.40046,
+"web": "https://vtt-acdtr.fr",
+"site": "https://vtt-acdtr.fr",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4239029",
+"pourquoi": [
+"site"
+]
+},
+{
+"cod": "5040173",
+"nom": "Stade Montois BMX",
+"nomFFC": "STADE MONTOIS BMX",
+"ville": "Mont de Marsan",
+"cp": "40000",
+"lat": 43.89936,
+"lon": -0.49072,
+"web": "https://stade-montois.fr/bmx/",
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=5040173",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4441247",
+"nom": "Theillay BMX Club",
+"nomFFC": "THEILLAY BMX CLUB",
+"ville": "Theillay",
+"cp": "41300",
+"lat": 47.39989,
+"lon": 2.05283,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4441247",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "4441210",
+"nom": "Cj Mont Près Chambord BMX",
+"nomFFC": "CJ MONT PRÈS CHAMBORD BMX",
+"ville": "St Claude de Diray",
+"cp": "41350",
+"lat": 47.59906,
+"lon": 1.4139,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4441210",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "4441381",
+"nom": "Bicross Club Merois",
+"nomFFC": "BICROSS CLUB MEROIS",
+"ville": "Mer",
+"cp": "41500",
+"lat": 47.70357,
+"lon": 1.46827,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4441381",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "4142103",
+"nom": "St Etienne BMX",
+"nomFFC": "ST ETIENNE BMX",
+"ville": "Saint Etienne",
+"cp": "42000",
+"lat": 45.43012,
+"lon": 4.37914,
+"web": "http://st-etienne-bmx.com/",
+"site": "http://st-etienne-bmx.com/",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4142103",
+"pourquoi": [
+"nom",
+"site",
+"organisateur"
+]
+},
+{
+"cod": "4142026",
+"nom": "Union BMX du Roannais",
+"nomFFC": "UNION BMX DU ROANNAIS",
+"ville": "Roanne",
+"cp": "42300",
+"lat": 46.04485,
+"lon": 4.05695,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4142026",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "4142106",
+"nom": "Fouillouse BMX",
+"nomFFC": "FOUILLOUSE BMX",
+"ville": "La Fouillouse",
+"cp": "42480",
+"lat": 45.501,
+"lon": 4.31921,
+"web": "https://www.fouillouse-bmx.org",
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4142106",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4142107",
+"nom": "BMX Speed Racing",
+"nomFFC": "BMX SPEED RACING",
+"ville": "Saint Genest Malivaux",
+"cp": "42660",
+"lat": 45.34208,
+"lon": 4.4319,
+"web": "https://bicross.speed.racing.fr",
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4142107",
+"pourquoi": [
+"nom",
+"site",
+"organisateur"
+]
+},
+{
+"cod": "4142110",
+"nom": "BMX Marcellinois",
+"nomFFC": "BMX MARCELLINOIS",
+"ville": "Saint Marcellin en Forez",
+"cp": "42680",
+"lat": 45.48929,
+"lon": 4.16818,
+"web": "http://bmx.saint.marcellin.free.fr",
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4142110",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4142109",
+"nom": "BMX St Paul Vallee du Gier",
+"nomFFC": "BMX ST PAUL VALLEE DU GIER",
+"ville": "Saint Paul en Jarez",
+"cp": "42740",
+"lat": 45.44555,
+"lon": 4.58234,
+"web": "http://www.bmx-vdg.com/",
+"site": "http://www.bmx-vdg.com/",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4142109",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "5244007",
+"nom": "UC Nantes Atlantique",
+"nomFFC": "UC NANTES ATLANTIQUE",
+"ville": "Nantes",
+"cp": "44000",
+"lat": 47.23164,
+"lon": -1.54831,
+"web": "https://www.ucna.fr",
+"site": "https://www.ucna.fr",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=5244007",
+"pourquoi": [
+"organisateur"
+]
+},
+{
+"cod": "5244634",
+"nom": "BMX Club la Chevroliere",
+"nomFFC": "BMX CLUB LA CHEVROLIERE",
+"ville": "La Chevroliere",
+"cp": "44118",
+"lat": 47.08911,
+"lon": -1.5962,
+"web": "https://www.lachevrolierebmx.com",
+"site": "https://www.lachevrolierebmx.com",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=5244634",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "5244603",
+"nom": "Nos BMX Club-Nozay",
+"nomFFC": "NOS BMX CLUB-NOZAY",
+"ville": "Nozay",
+"cp": "44170",
+"lat": 47.57453,
+"lon": -1.61593,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=5244603",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "5244612",
+"nom": "BMX Savenay",
+"nomFFC": "BMX SAVENAY",
+"ville": "Savenay",
+"cp": "44260",
+"lat": 47.34209,
+"lon": -1.94066,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=5244612",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "5244607",
+"nom": "Machecoul BMX Club",
+"nomFFC": "MACHECOUL BMX CLUB",
+"ville": "Machecoul",
+"cp": "44270",
+"lat": 46.97138,
+"lon": -1.75971,
+"web": "https://bmxmachecoul.blogsport.fr",
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=5244607",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "5244623",
+"nom": "BMX Club de Vallet",
+"nomFFC": "BMX CLUB DE VALLET",
+"ville": "Vallet",
+"cp": "44330",
+"lat": 47.16044,
+"lon": -1.28501,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=5244623",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "5244635",
+"nom": "Presqu'ile BMX",
+"nomFFC": "PRESQU'ILE BMX",
+"ville": "La Turballe",
+"cp": "44420",
+"lat": 47.37488,
+"lon": -2.49217,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=5244635",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "5244633",
+"nom": "Carquefou BMX Club",
+"nomFFC": "CARQUEFOU BMX CLUB",
+"ville": "Carquefou",
+"cp": "44470",
+"lat": 47.29806,
+"lon": -1.43572,
+"web": null,
+"site": "https://carquefoubmx.wordpress.com",
+"siteSrc": "osm",
+"fiche": "https://velo.ffc.fr/contact/?id=5244633",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "5244609",
+"nom": "Saint Nazaire BMX Club",
+"nomFFC": "SAINT NAZAIRE BMX CLUB",
+"ville": "Saint Nazaire",
+"cp": "44600",
+"lat": 47.28029,
+"lon": -2.2538,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=5244609",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "4445327",
+"nom": "Olivet Bicross",
+"nomFFC": "OLIVET BICROSS",
+"ville": "Olivet",
+"cp": "45160",
+"lat": 47.83098,
+"lon": 1.86836,
+"web": "https://www.olivetbicross.fr",
+"site": "https://www.olivetbicross.fr",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4445327",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4445317",
+"nom": "Bcc Quiers S/bezonde",
+"nomFFC": "BCC QUIERS S/BEZONDE",
+"ville": "Quiers sur Bezonde",
+"cp": "45270",
+"lat": 47.99694,
+"lon": 2.48551,
+"web": "http://bccqb-bmx.com",
+"site": "http://bccqb-bmx.com",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4445317",
+"pourquoi": [
+"site"
+]
+},
+{
+"cod": "5249608",
+"nom": "Cholet BMX",
+"nomFFC": "CHOLET BMX",
+"ville": "Cholet",
+"cp": "49300",
+"lat": 47.04544,
+"lon": -0.87789,
+"web": "https://www.choletbmx.fr",
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=5249608",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "5249629",
+"nom": "Turquant BMX",
+"nomFFC": "TURQUANT BMX",
+"ville": "Turquant",
+"cp": "49730",
+"lat": 47.22343,
+"lon": 0.02988,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=5249629",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "4950560",
+"nom": "BMX Centre Manche",
+"nomFFC": "BMX CENTRE MANCHE",
+"ville": "La Haye du Puits",
+"cp": "50250",
+"lat": 49.32301,
+"lon": -1.52104,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4950560",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "4950363",
+"nom": "Cherbourg BMX",
+"nomFFC": "CHERBOURG BMX",
+"ville": "Cherbourg en Cotentin",
+"cp": "50460",
+"lat": 49.64735,
+"lon": -1.69933,
+"web": "https://www.cherbourgbmx.fr/",
+"site": "https://www.cherbourgbmx.fr/",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4950363",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4651009",
+"nom": "Betheniville Open BMX Race",
+"nomFFC": "BETHENIVILLE OPEN BMX RACE",
+"ville": "Betheniville",
+"cp": "51490",
+"lat": 49.27381,
+"lon": 4.31729,
+"web": "https://bethenivillebmx.wordpress.com",
+"site": "https://bethenivillebmx.wordpress.com",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4651009",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "5253636",
+"nom": "BMX Chateau-Gontier",
+"nomFFC": "BMX CHATEAU-GONTIER",
+"ville": "Chateau Gontier sur Mayenne",
+"cp": "53200",
+"lat": 47.82194,
+"lon": -0.69734,
+"web": "http://www.bmxchateaugontier.fr",
+"site": "http://www.bmxchateaugontier.fr",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=5253636",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "5253626",
+"nom": "BMX Argentre",
+"nomFFC": "BMX ARGENTRE",
+"ville": "Argentre",
+"cp": "53210",
+"lat": 48.06925,
+"lon": -0.6084,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=5253626",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "5253638",
+"nom": "US Argentre BMX",
+"nomFFC": "US ARGENTRE BMX",
+"ville": "Argentre",
+"cp": "53210",
+"lat": 48.06925,
+"lon": -0.6084,
+"web": "https://bmx.usargentre.fr/contact/",
+"site": "https://bmx.usargentre.fr/contact/",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=5253638",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "5253606",
+"nom": "US Change BMX",
+"nomFFC": "US CHANGE BMX",
+"ville": "Change",
+"cp": "53810",
+"lat": 48.10798,
+"lon": -0.8001,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=5253606",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "4655188",
+"nom": "BMX Contrisson",
+"nomFFC": "BMX CONTRISSON",
+"ville": "Contrisson",
+"cp": "55800",
+"lat": 48.83564,
+"lon": 4.99171,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4655188",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "4356525",
+"nom": "Lorient BMX",
+"nomFFC": "LORIENT BMX",
+"ville": "Lorient",
+"cp": "56100",
+"lat": 47.75005,
+"lon": -3.37823,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4356525",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "4356245",
+"nom": "Plouay BMX",
+"nomFFC": "PLOUAY BMX",
+"ville": "Plouay",
+"cp": "56240",
+"lat": 47.92818,
+"lon": -3.30573,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4356245",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "4335545",
+"nom": "BMX Club de Redon",
+"nomFFC": "BMX CLUB DE REDON",
+"ville": "Saint Jean la Poterie",
+"cp": "56350",
+"lat": 47.64413,
+"lon": -2.16835,
+"web": "https://bmxclubderedon.wix.com",
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4335545",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4356496",
+"nom": "Rhuys BMX",
+"nomFFC": "RHUYS BMX",
+"ville": "Sarzeau",
+"cp": "56370",
+"lat": 47.52644,
+"lon": -2.70235,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4356496",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "4356523",
+"nom": "BMX Theix",
+"nomFFC": "BMX THEIX",
+"ville": "Theix Noyalo",
+"cp": "56450",
+"lat": 47.58715,
+"lon": -2.66927,
+"web": "https://bmx-theix.over-blog.fr",
+"site": "https://bmx-theix.over-blog.fr",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4356523",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4356538",
+"nom": "Hennebont BMX",
+"nomFFC": "HENNEBONT BMX",
+"ville": "Hennebont",
+"cp": "56700",
+"lat": 47.76363,
+"lon": -3.22782,
+"web": "http://hennebont-bmx.com",
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4356538",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4258062",
+"nom": "ASGU Bertranges BMX",
+"nomFFC": "ASGU BERTRANGES BMX",
+"ville": "Urzy",
+"cp": "58130",
+"lat": 47.0798,
+"lon": 3.24159,
+"web": "https://bmx-nievre-asgu.fr",
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4258062",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4759258",
+"nom": "Luc BMX",
+"nomFFC": "LUC BMX",
+"ville": "Lille",
+"cp": "59000",
+"lat": 50.63172,
+"lon": 3.04783,
+"web": "https://www.lucbmxrace.fr",
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4759258",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4759275",
+"nom": "BMX Arleux",
+"nomFFC": "BMX ARLEUX",
+"ville": "Arleux",
+"cp": "59151",
+"lat": 50.28547,
+"lon": 3.11126,
+"web": "http://bmx-arleux.assoconnect.com",
+"site": "http://bmx-arleux.assoconnect.com",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4759275",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4759267",
+"nom": "BMX Club Roncq",
+"nomFFC": "BMX CLUB  RONCQ",
+"ville": "Roncq",
+"cp": "59223",
+"lat": 50.74735,
+"lon": 3.11816,
+"web": "https://bmxroncq.jimdo.com",
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4759267",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4759270",
+"nom": "BMX la Gorgue",
+"nomFFC": "BMX LA GORGUE",
+"ville": "La Gorgue",
+"cp": "59253",
+"lat": 50.63093,
+"lon": 2.73946,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4759270",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "4759261",
+"nom": "Nord BMX Club",
+"nomFFC": "NORD BMX CLUB",
+"ville": "Marcq en Bareuil",
+"cp": "59700",
+"lat": 50.67533,
+"lon": 3.10094,
+"web": "https://nordbmxclub.fr",
+"site": "https://nordbmxclub.fr",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4759261",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4759259",
+"nom": "BMX Club de Marchiennes",
+"nomFFC": "BMX CLUB DE MARCHIENNES",
+"ville": "Marchiennes",
+"cp": "59870",
+"lat": 50.40856,
+"lon": 3.28123,
+"web": "http://bmxmarchiennes.wixsite.com",
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4759259",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4760011",
+"nom": "Estrees BMX",
+"nomFFC": "ESTREES BMX",
+"ville": "Estrees Saint Denis",
+"cp": "60190",
+"lat": 49.44145,
+"lon": 2.62744,
+"web": "http://estreesbmx.com",
+"site": "http://estreesbmx.com",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4760011",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4760170",
+"nom": "BMX Compiegne Venette",
+"nomFFC": "BMX COMPIEGNE VENETTE",
+"ville": "Venette",
+"cp": "60280",
+"lat": 49.43541,
+"lon": 2.81494,
+"web": "https://www.bmxcompiegnevenette.fr",
+"site": "https://www.bmxcompiegnevenette.fr",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4760170",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4760020",
+"nom": "Crepy BMX",
+"nomFFC": "CREPY BMX",
+"ville": "Crepy en Valois",
+"cp": "60800",
+"lat": 49.22878,
+"lon": 2.84969,
+"web": "https://crepybmx.com",
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4760020",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4760007",
+"nom": "BMX Bailleul sur Therain",
+"nomFFC": "BMX BAILLEUL SUR THERAIN",
+"ville": "Bailleul sur Therain",
+"cp": "60930",
+"lat": 49.38516,
+"lon": 2.23033,
+"web": "https://www.bstbmx.fr",
+"site": "https://www.bstbmx.fr",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4760007",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4961412",
+"nom": "BMX Corbenois Pays d'alencon",
+"nomFFC": "BMX CORBENOIS PAYS D'ALENCON",
+"ville": "St Germain du Corbeis",
+"cp": "61000",
+"lat": 48.43124,
+"lon": 0.09368,
+"web": "https://www.bmxcorbenoispaysdalencon.com",
+"site": "http://www.bmxcorbenoispaysdalencon.com",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4961412",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4961515",
+"nom": "Argentan BMX",
+"nomFFC": "ARGENTAN BMX",
+"ville": "Argentan",
+"cp": "61200",
+"lat": 48.7405,
+"lon": -0.02563,
+"web": "http://www.argentanbmx.fr",
+"site": "http://www.argentanbmx.fr",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4961515",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4961323",
+"nom": "BMX Club de Flers",
+"nomFFC": "BMX CLUB DE FLERS",
+"ville": "Messei",
+"cp": "61440",
+"lat": 48.70823,
+"lon": -0.51782,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4961323",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "4762254",
+"nom": "Calais BMX",
+"nomFFC": "CALAIS BMX",
+"ville": "Calais",
+"cp": "62100",
+"lat": 50.95021,
+"lon": 1.87576,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4762254",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "4762257",
+"nom": "Longuenesse BMX",
+"nomFFC": "LONGUENESSE BMX",
+"ville": "Longuenesse",
+"cp": "62219",
+"lat": 50.73131,
+"lon": 2.21783,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4762257",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4762253",
+"nom": "Lievin BMX",
+"nomFFC": "LIEVIN BMX",
+"ville": "Ecurie",
+"cp": "62223",
+"lat": 50.31292,
+"lon": 2.79359,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4762253",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "4762256",
+"nom": "Fleurbaix BMX",
+"nomFFC": "FLEURBAIX BMX",
+"ville": "Fleurbaix",
+"cp": "62840",
+"lat": 50.61113,
+"lon": 2.79681,
+"web": "https://www.fleurbaixbmx.fr",
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4762256",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4163103",
+"nom": "Mozac BMX",
+"nomFFC": "MOZAC BMX",
+"ville": "Mozac",
+"cp": "63200",
+"lat": 45.91793,
+"lon": 3.11385,
+"web": "https://www.mozacbmx.com",
+"site": "https://www.mozacbmx.com",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4163103",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4163121",
+"nom": "Gerzat Arverne BMX",
+"nomFFC": "GERZAT ARVERNE BMX",
+"ville": "Gerzat",
+"cp": "63360",
+"lat": 45.84013,
+"lon": 3.18848,
+"web": "http://clubbmxgerzat.wordpress-hebergement.fr/",
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4163121",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4163104",
+"nom": "Lempdes BMX Auvergne",
+"nomFFC": "LEMPDES BMX AUVERGNE",
+"ville": "Lempdes",
+"cp": "63370",
+"lat": 45.77248,
+"lon": 3.19296,
+"web": "https://www.lempdes-bmx.com",
+"site": "https://www.lempdes-bmx.com",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4163104",
+"pourquoi": [
+"nom",
+"site",
+"organisateur"
+]
+},
+{
+"cod": "4163102",
+"nom": "U. S. Issoire BMX",
+"nomFFC": "U. S. ISSOIRE BMX",
+"ville": "Issoire",
+"cp": "63500",
+"lat": 45.54372,
+"lon": 3.24999,
+"web": "https://www.issoirebmx.fr",
+"site": "https://www.issoirebmx.fr",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4163102",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4163097",
+"nom": "BMX Club Cournon d'auvergne",
+"nomFFC": "BMX CLUB COURNON D'AUVERGNE",
+"ville": "Cournon d'auvergne Cedex",
+"cp": "63800",
+"lat": 45.72756,
+"lon": 3.23215,
+"web": "https://www.bmxclubcournon.com",
+"site": "https://www.bmxclubcournon.com",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4163097",
+"pourquoi": [
+"nom",
+"site",
+"organisateur"
+]
+},
+{
+"cod": "4163146",
+"nom": "BMX Club Orcines",
+"nomFFC": "BMX CLUB ORCINES",
+"ville": "Orcines",
+"cp": "63870",
+"lat": 45.78675,
+"lon": 2.99704,
+"web": "https://www.bmx-club-orcines.fr",
+"site": "https://www.bmx-club-orcines.fr",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4163146",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "5064351",
+"nom": "Pau BMX Club",
+"nomFFC": "PAU BMX CLUB",
+"ville": "Pau",
+"cp": "64000",
+"lat": 43.32002,
+"lon": -0.35034,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=5064351",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "5064335",
+"nom": "Bicross Club Denguin",
+"nomFFC": "BICROSS CLUB DENGUIN",
+"ville": "Denguin",
+"cp": "64230",
+"lat": 43.38008,
+"lon": -0.45572,
+"web": "https://www.denguin-bmx.com",
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=5064335",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "5165174",
+"nom": "Barbazan BMX",
+"nomFFC": "BARBAZAN BMX",
+"ville": "Tarbes",
+"cp": "65000",
+"lat": 43.23479,
+"lon": 0.06601,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=5165174",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "5165169",
+"nom": "Soues Omnisport BMX",
+"nomFFC": "SOUES OMNISPORT BMX",
+"ville": "Soues",
+"cp": "65430",
+"lat": 43.20561,
+"lon": 0.09949,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=5165169",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "4667054",
+"nom": "BMX Strasbourg",
+"nomFFC": "BMX STRASBOURG",
+"ville": "Strasbourg",
+"cp": "67000",
+"lat": 48.57127,
+"lon": 7.76753,
+"web": "https://www.bmxstrasbourg.fr",
+"site": "http://www.bmxstrasbourg.fr",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4667054",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4667032",
+"nom": "VCU Schwenheim",
+"nomFFC": "VCU SCHWENHEIM",
+"ville": "Schwenheim",
+"cp": "67440",
+"lat": 48.68425,
+"lon": 7.38396,
+"web": "https://www.vcus.fr",
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4667032",
+"pourquoi": [
+"organisateur"
+]
+},
+{
+"cod": "4668202",
+"nom": "BMX Cernay",
+"nomFFC": "BMX CERNAY",
+"ville": "Guebershwihr",
+"cp": "68420",
+"lat": 48.02306,
+"lon": 7.285,
+"web": "http://www.bmxcernay.com",
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4668202",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4169119",
+"nom": "BMX Neuville",
+"nomFFC": "BMX NEUVILLE",
+"ville": "Neuville sur Saone",
+"cp": "69250",
+"lat": 45.86799,
+"lon": 4.83429,
+"web": "https://www.bmxneuville.com",
+"site": "https://www.bmxneuville.com",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4169119",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4169111",
+"nom": "Sainte Consorce BMX Team",
+"nomFFC": "SAINTE CONSORCE BMX TEAM",
+"ville": "Ste Consorce",
+"cp": "69280",
+"lat": 45.77985,
+"lon": 4.70302,
+"web": "https://www.sainteconsorcebmx.clubeo.com",
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4169111",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4169118",
+"nom": "BMX Club de Meyzieu",
+"nomFFC": "BMX CLUB DE MEYZIEU",
+"ville": "Meyzieu",
+"cp": "69330",
+"lat": 45.78057,
+"lon": 5.04834,
+"web": "https://www.bmxmeyzieu.sportsregions.fr",
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4169118",
+"pourquoi": [
+"nom",
+"site",
+"organisateur"
+]
+},
+{
+"cod": "4169063",
+"nom": "Val de Reins Cycliste",
+"nomFFC": "VAL DE REINS CYCLISTE",
+"ville": "Amplepuis",
+"cp": "69550",
+"lat": 46.00511,
+"lon": 4.37175,
+"web": "http://www.vrcamplepuis.com/",
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4169063",
+"pourquoi": [
+"organisateur"
+]
+},
+{
+"cod": "4169112",
+"nom": "BMX Vtt Dardilly",
+"nomFFC": "BMX VTT DARDILLY",
+"ville": "Dardilly Cedex",
+"cp": "69570",
+"lat": 45.812,
+"lon": 4.74664,
+"web": "https://www.bmxvttdardilly.com",
+"site": "https://www.bmxvttdardilly.com",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4169112",
+"pourquoi": [
+"site"
+]
+},
+{
+"cod": "4169116",
+"nom": "BMX Vtt Limonest",
+"nomFFC": "BMX VTT LIMONEST",
+"ville": "Limonest",
+"cp": "69760",
+"lat": 45.83033,
+"lon": 4.77168,
+"web": "https://WWW.bmxvttlimonest.com",
+"site": "https://WWW.bmxvttlimonest.com",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4169116",
+"pourquoi": [
+"site"
+]
+},
+{
+"cod": "4270078",
+"nom": "BMX Champey Pays d'hericourt",
+"nomFFC": "BMX CHAMPEY PAYS D'HERICOURT",
+"ville": "Villafans",
+"cp": "70110",
+"lat": 47.55983,
+"lon": 6.4487,
+"web": "https://www.bmxchampey.fr",
+"site": "https://www.bmxchampey.fr",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4270078",
+"pourquoi": [
+"nom",
+"site",
+"organisateur"
+]
+},
+{
+"cod": "4173310",
+"nom": "Montmelian BMX",
+"nomFFC": "MONTMELIAN BMX",
+"ville": "Montmelian",
+"cp": "73800",
+"lat": 45.5004,
+"lon": 6.06127,
+"web": "https://montmelian-savoie-bmx.com",
+"site": "https://montmelian-savoie-bmx.com",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4173310",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4174312",
+"nom": "Annecy BMX Club",
+"nomFFC": "ANNECY BMX CLUB",
+"ville": "Cran Gevrier",
+"cp": "74960",
+"lat": 45.91012,
+"lon": 6.09833,
+"web": "http://bicrosscrangevrier.weebly.com/",
+"site": "http://bicrosscrangevrier.weebly.com/",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4174312",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4976314",
+"nom": "CO Bolbec Nointot BMX",
+"nomFFC": "CO BOLBEC NOINTOT BMX",
+"ville": "Bolbec",
+"cp": "76210",
+"lat": 49.58699,
+"lon": 0.4943,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4976314",
+"pourquoi": [
+"nom",
+"organisateur"
+]
+},
+{
+"cod": "4976520",
+"nom": "AST BMX Race",
+"nomFFC": "AST BMX RACE",
+"ville": "Le Mesnil Reaume",
+"cp": "76260",
+"lat": 49.99028,
+"lon": 1.42755,
+"web": "https://www.astbmxrace.com",
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4976520",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4976570",
+"nom": "BMX Club Montivilliers",
+"nomFFC": "BMX CLUB MONTIVILLIERS",
+"ville": "Montivilliers",
+"cp": "76290",
+"lat": 49.55709,
+"lon": 0.18384,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4976570",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "4976319",
+"nom": "Normandy BMX Club Sottevillais",
+"nomFFC": "NORMANDY BMX CLUB SOTTEVILLAIS",
+"ville": "Sotteville les Rouen",
+"cp": "76300",
+"lat": 49.41049,
+"lon": 1.0951,
+"web": "https://bmxsotteville.canalblog.com",
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4976319",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4976313",
+"nom": "Aac BMX Petit Couronne",
+"nomFFC": "AAC BMX  PETIT COURONNE",
+"ville": "Petit Couronne",
+"cp": "76650",
+"lat": 49.38076,
+"lon": 1.03423,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4976313",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "4877118",
+"nom": "Marin Tournan Bicross",
+"nomFFC": "MARIN TOURNAN BICROSS",
+"ville": "Solers",
+"cp": "77111",
+"lat": 48.65233,
+"lon": 2.71738,
+"web": "http://tournan-bmx.e-monsite.com/",
+"site": "http://tournan-bmx.e-monsite.com/",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4877118",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4877137",
+"nom": "Val BMX",
+"nomFFC": "VAL BMX",
+"ville": "Torcy",
+"cp": "77200",
+"lat": 48.85326,
+"lon": 2.65123,
+"web": "https://valbmxtorcy.wordpress.com/",
+"site": "https://valbmxtorcy.wordpress.com/",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4877137",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4877125",
+"nom": "Bicross 2000",
+"nomFFC": "BICROSS 2000",
+"ville": "Villeparisis",
+"cp": "77270",
+"lat": 48.942,
+"lon": 2.617,
+"web": "http://bc2000-villeparisis.blogspot.fr",
+"site": "http://bc2000-villeparisis.blogspot.fr",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4877125",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "4877147",
+"nom": "BC Boutigny",
+"nomFFC": "BC BOUTIGNY",
+"ville": "Boutigny",
+"cp": "77470",
+"lat": 48.93892,
+"lon": 2.95613,
+"web": "http://boutignybicrossclub.fr/",
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4877147",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4877148",
+"nom": "BC Chelles",
+"nomFFC": "BC CHELLES",
+"ville": "Chelles",
+"cp": "77500",
+"lat": 48.88396,
+"lon": 2.59686,
+"web": "http://www.bmxchelles.fr/",
+"site": "http://www.bmxchelles.fr/",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4877148",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4878219",
+"nom": "BMX les Clayes Sous Bois",
+"nomFFC": "BMX LES CLAYES SOUS BOIS",
+"ville": "Les Clayes Sous Bois",
+"cp": "78340",
+"lat": 48.81864,
+"lon": 1.98406,
+"web": "http://www.bmxlesclayes.fr",
+"site": "http://www.bmxlesclayes.fr",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4878219",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4878244",
+"nom": "Montesson BMX",
+"nomFFC": "MONTESSON BMX",
+"ville": "Montesson",
+"cp": "78360",
+"lat": 48.91723,
+"lon": 2.13993,
+"web": "http://www.montesson-bmx.fr/",
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4878244",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4878205",
+"nom": "BC St Nom la Breteche",
+"nomFFC": "BC ST NOM LA BRETECHE",
+"ville": "Saint Nom la Breteche",
+"cp": "78860",
+"lat": 48.86341,
+"lon": 2.01915,
+"web": "http://www.bmxstnomlabreteche.org/",
+"site": "http://www.bmxstnomlabreteche.org/",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4878205",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4878208",
+"nom": "Voisins BMX Club",
+"nomFFC": "VOISINS BMX CLUB",
+"ville": "Voisins le Bretonneux",
+"cp": "78960",
+"lat": 48.75868,
+"lon": 2.04851,
+"web": "http://voisinsbmx.fr/",
+"site": "http://voisinsbmx.fr/",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4878208",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "5079130",
+"nom": "BMX Club Niortais",
+"nomFFC": "BMX CLUB NIORTAIS",
+"ville": "Niort",
+"cp": "79000",
+"lat": 46.33036,
+"lon": -0.48456,
+"web": "https://www.bcn-79.fr",
+"site": "https://www.bmxclubniortais.com/",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=5079130",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "5079175",
+"nom": "Saint Leger BMX",
+"nomFFC": "SAINT LEGER BMX",
+"ville": "St Leger de la Martiniere",
+"cp": "79500",
+"lat": 46.20421,
+"lon": -0.12747,
+"web": "http://bmx-stleger.fr/",
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=5079175",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "5383033",
+"nom": "BMX Maximois",
+"nomFFC": "BMX MAXIMOIS",
+"ville": "Sainte Maxime",
+"cp": "83120",
+"lat": 43.34746,
+"lon": 6.57959,
+"web": "https://www.bmxmaximois.fr",
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=5383033",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "5383016",
+"nom": "BMX Ghostriders",
+"nomFFC": "BMX GHOSTRIDERS",
+"ville": "Toulon",
+"cp": "83200",
+"lat": 43.15933,
+"lon": 5.93903,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=5383016",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "5383048",
+"nom": "BMX Dracenois",
+"nomFFC": "BMX DRACENOIS",
+"ville": "Draguignan",
+"cp": "83300",
+"lat": 43.57961,
+"lon": 6.44502,
+"web": "https://bmxdracenois.fr",
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=5383048",
+"pourquoi": [
+"nom",
+"site",
+"organisateur"
+]
+},
+{
+"cod": "5383062",
+"nom": "BMX Lucois",
+"nomFFC": "BMX LUCOIS",
+"ville": "Le Luc en Provence",
+"cp": "83340",
+"lat": 43.38721,
+"lon": 6.29629,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=5383062",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "5383089",
+"nom": "BMX Puget Ville",
+"nomFFC": "BMX PUGET VILLE",
+"ville": "Puget Ville",
+"cp": "83390",
+"lat": 43.25069,
+"lon": 6.13235,
+"web": "http://www.bmxpugetville.fr/",
+"site": "http://www.bmxpugetville.fr/",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=5383089",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "5383014",
+"nom": "BMX Club de Hyeres",
+"nomFFC": "BMX CLUB DE HYERES",
+"ville": "Hyeres",
+"cp": "83400",
+"lat": 43.10187,
+"lon": 6.18899,
+"web": "http://bmxhyeres.com",
+"site": "http://bmxhyeres.com",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=5383014",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "5384210",
+"nom": "BMX Club Avignon les Angles",
+"nomFFC": "BMX CLUB AVIGNON LES ANGLES",
+"ville": "Avignon",
+"cp": "84000",
+"lat": 43.93524,
+"lon": 4.84072,
+"web": "https://www.bmxavignonlesangles.com",
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=5384210",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "5384245",
+"nom": "BMX Club Entrechaux",
+"nomFFC": "BMX CLUB ENTRECHAUX",
+"ville": "Entrechaux",
+"cp": "84110",
+"lat": 44.24639,
+"lon": 5.05861,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=5384245",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "5384211",
+"nom": "BMX Carpentras",
+"nomFFC": "BMX CARPENTRAS",
+"ville": "Carpentras",
+"cp": "84200",
+"lat": 44.05938,
+"lon": 5.06135,
+"web": "https://www.bmxcarpentras.com",
+"site": "https://www.bmxcarpentras.com",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=5384211",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "5384155",
+"nom": "BMX Organisation",
+"nomFFC": "BMX ORGANISATION",
+"ville": "Pernes les Fontaines",
+"cp": "84210",
+"lat": 43.99058,
+"lon": 5.08405,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=5384155",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "5384170",
+"nom": "BMX Pernois",
+"nomFFC": "BMX PERNOIS",
+"ville": "Pernes les Fontaines",
+"cp": "84210",
+"lat": 43.99058,
+"lon": 5.08405,
+"web": "https://www.bmxpernois.com",
+"site": "https://www.bmxpernois.com",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=5384170",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "5384236",
+"nom": "BMX Club Sarrians",
+"nomFFC": "BMX CLUB SARRIANS",
+"ville": "Sarrians",
+"cp": "84260",
+"lat": 44.09931,
+"lon": 4.95727,
+"web": "https://bmx-sarrians.fr",
+"site": "http://bmx-sarrians.fr",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=5384236",
+"pourquoi": [
+"nom",
+"site",
+"organisateur"
+]
+},
+{
+"cod": "5384203",
+"nom": "BMX Club Cavaillon",
+"nomFFC": "BMX CLUB CAVAILLON",
+"ville": "Cavaillon",
+"cp": "84300",
+"lat": 43.84119,
+"lon": 5.06543,
+"web": "https://www.bmx-cavaillon.fr",
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=5384203",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "5384047",
+"nom": "AC Bollene",
+"nomFFC": "AC BOLLENE",
+"ville": "Bollene",
+"cp": "84500",
+"lat": 44.2882,
+"lon": 4.75236,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=5384047",
+"pourquoi": [
+"organisateur"
+]
+},
+{
+"cod": "5285604",
+"nom": "BMX Club la Roche sur Yon",
+"nomFFC": "BMX CLUB LA ROCHE SUR YON",
+"ville": "La Roche sur Yon",
+"cp": "85000",
+"lat": 46.689,
+"lon": -1.43455,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=5285604",
+"pourquoi": [
+"nom",
+"organisateur"
+]
+},
+{
+"cod": "5285614",
+"nom": "Aizenay BMX Club",
+"nomFFC": "AIZENAY BMX CLUB",
+"ville": "Notre Dame de Riez",
+"cp": "85270",
+"lat": 46.74825,
+"lon": -1.92896,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=5285614",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "5285605",
+"nom": "BMX Club Champagnelais",
+"nomFFC": "BMX CLUB CHAMPAGNELAIS",
+"ville": "Champagne les Marais",
+"cp": "85450",
+"lat": 46.38428,
+"lon": -1.04361,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=5285605",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "5087042",
+"nom": "As St Junien BMX",
+"nomFFC": "AS ST JUNIEN BMX",
+"ville": "Saint Junien",
+"cp": "87200",
+"lat": 45.88227,
+"lon": 0.91763,
+"web": "https://www.assjb.canalblog.com",
+"site": "http://www.assjb.canalblog.com",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=5087042",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "5087044",
+"nom": "BMX Club de Limoges",
+"nomFFC": "BMX  CLUB DE LIMOGES",
+"ville": "Limoges",
+"cp": "87280",
+"lat": 45.85425,
+"lon": 1.24876,
+"web": "https://www.bmxclubdelimoges.fr",
+"site": "https://www.bmxclubdelimoges.fr",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=5087044",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "5087054",
+"nom": "BMX Val du Taurion",
+"nomFFC": "BMX VAL DU TAURION",
+"ville": "Saint Priest Taurion",
+"cp": "87480",
+"lat": 45.89766,
+"lon": 1.39663,
+"web": "http://www.bmxvaldutaurion.fr/accueil.html",
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=5087054",
+"pourquoi": [
+"nom",
+"site",
+"organisateur"
+]
+},
+{
+"cod": "5087029",
+"nom": "Condat BMX Club",
+"nomFFC": "CONDAT BMX CLUB",
+"ville": "Condat/vienne",
+"cp": "87920",
+"lat": 45.78333,
+"lon": 1.24008,
+"web": "http://club.quomodo.com/condat-bmx-club/accueil.html",
+"site": "http://club.quomodo.com/condat-bmx-club/accueil.html",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=5087029",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4688077",
+"nom": "Cornimont BMX",
+"nomFFC": "CORNIMONT BMX",
+"ville": "Saulxures sur Moselotte",
+"cp": "88290",
+"lat": 47.95857,
+"lon": 6.75243,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4688077",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "4289015",
+"nom": "Association Jeunesse Auxerroise BMX",
+"nomFFC": "ASSOCIATION JEUNESSE AUXERROISE BMX",
+"ville": "Auxerre",
+"cp": "89000",
+"lat": 47.80738,
+"lon": 3.54268,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4289015",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "4289076",
+"nom": "Club Avenir Saint Georges",
+"nomFFC": "CLUB AVENIR SAINT GEORGES",
+"ville": "Saint Georges sur Baulches",
+"cp": "89000",
+"lat": 47.80738,
+"lon": 3.54268,
+"web": "https://bmxsaintgeorges.fr",
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4289076",
+"pourquoi": [
+"site"
+]
+},
+{
+"cod": "4891315",
+"nom": "Montgeron BC",
+"nomFFC": "MONTGERON BC",
+"ville": "Montgeron",
+"cp": "91230",
+"lat": 48.69515,
+"lon": 2.4625,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=4891315",
+"pourquoi": [
+"nom",
+"organisateur"
+]
+},
+{
+"cod": "4891310",
+"nom": "VC Massy Palaiseau BC",
+"nomFFC": "VC MASSY PALAISEAU BC",
+"ville": "Massy",
+"cp": "91300",
+"lat": 48.72779,
+"lon": 2.27513,
+"web": "https://www.massybmx91.fr",
+"site": "http://www.massybmx91.fr",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4891310",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4893507",
+"nom": "B.C. Noisy le Grand",
+"nomFFC": "B.C. NOISY LE GRAND",
+"ville": "Noisy le Grand",
+"cp": "93160",
+"lat": 48.83618,
+"lon": 2.56444,
+"web": "https://www.facebook.com/bcng93",
+"site": "https://www.facebook.com/bcng93",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4893507",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "4894612",
+"nom": "BMX Sucy 94",
+"nomFFC": "BMX SUCY 94",
+"ville": "Sucy en Brie",
+"cp": "94370",
+"lat": 48.76565,
+"lon": 2.53306,
+"web": "http://www.bmxsucy.com",
+"site": "http://www.bmxsucy.com",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4894612",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4895701",
+"nom": "Bcvo Franconville",
+"nomFFC": "BCVO FRANCONVILLE",
+"ville": "Franconville",
+"cp": "95130",
+"lat": 48.99585,
+"lon": 2.22896,
+"web": "http://bmx.franconville.free.fr/bcvo/",
+"site": "http://bmx.franconville.free.fr/bcvo/",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4895701",
+"pourquoi": [
+"site"
+]
+},
+{
+"cod": "4895726",
+"nom": "Osny BMX Club",
+"nomFFC": "OSNY BMX CLUB",
+"ville": "Osny",
+"cp": "95520",
+"lat": 49.06766,
+"lon": 2.06312,
+"web": "http://www.osnybmxclub.com",
+"site": "http://www.osnybmxclub.com",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4895726",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "4895727",
+"nom": "BC Eragny",
+"nomFFC": "BC ERAGNY",
+"ville": "Eragny sur Oise",
+"cp": "95610",
+"lat": 49.02046,
+"lon": 2.10137,
+"web": "https://www.bmxeragny.fr",
+"site": "https://www.bmxeragny.fr",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=4895727",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "6297007",
+"nom": "Club Sportif Saint Denis BMX 974",
+"nomFFC": "CLUB SPORTIF SAINT DENIS BMX 974",
+"ville": "Saint-Denis",
+"cp": "97400",
+"lat": -20.93297,
+"lon": 55.44687,
+"web": "https://clicbmx-reunion.com",
+"site": "https://clicbmx-reunion.com",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=6297007",
+"pourquoi": [
+"nom",
+"site"
+]
+},
+{
+"cod": "6297002",
+"nom": "Bicross Club Omega",
+"nomFFC": "BICROSS CLUB OMEGA",
+"ville": "Bois de Nefles St-Paul",
+"cp": "97411",
+"lat": -21.04453,
+"lon": 55.32233,
+"web": "https://www.bco.re",
+"site": "https://www.bco.re",
+"siteSrc": "ffc",
+"fiche": "https://velo.ffc.fr/contact/?id=6297002",
+"pourquoi": [
+"nom"
+]
+},
+{
+"cod": "6297079",
+"nom": "BMX Race Possession",
+"nomFFC": "BMX RACE POSSESSION",
+"ville": "La Possession",
+"cp": "97419",
+"lat": -20.99403,
+"lon": 55.39751,
+"web": null,
+"site": null,
+"siteSrc": null,
+"fiche": "https://velo.ffc.fr/contact/?id=6297079",
+"pourquoi": [
+"nom"
+]
+}
+]
+}
