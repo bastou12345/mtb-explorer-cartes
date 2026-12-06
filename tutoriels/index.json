@@ -4,50 +4,50 @@
  "tutorials": [
   {
    "id": "premiers-pas",
-   "video": "premiers-pas.mp4",
-   "poster": "premiers-pas.jpg",
-   "sec": 86
+   "video": "premiers-pas.mp4?v=2",
+   "poster": "premiers-pas.jpg?v=2",
+   "sec": 85
   },
   {
    "id": "carte",
-   "video": "carte.mp4",
-   "poster": "carte.jpg",
+   "video": "carte.mp4?v=2",
+   "poster": "carte.jpg?v=2",
    "sec": 83
   },
   {
    "id": "sortie",
-   "video": "sortie.mp4",
-   "poster": "sortie.jpg",
-   "sec": 47
+   "video": "sortie.mp4?v=2",
+   "poster": "sortie.jpg?v=2",
+   "sec": 55
   },
   {
    "id": "import",
-   "video": "import.mp4",
-   "poster": "import.jpg",
-   "sec": 48
+   "video": "import.mp4?v=2",
+   "poster": "import.jpg?v=2",
+   "sec": 52
   },
   {
    "id": "pisteur",
-   "video": "pisteur.mp4",
-   "poster": "pisteur.jpg",
-   "sec": 61
+   "video": "pisteur.mp4?v=2",
+   "poster": "pisteur.jpg?v=2",
+   "sec": 59
   },
   {
    "id": "garage",
-   "video": "garage.mp4",
-   "poster": "garage.jpg",
-   "sec": 50
+   "video": "garage.mp4?v=2",
+   "poster": "garage.jpg?v=2",
+   "sec": 65
   },
   {
    "id": "coach",
-   "video": "coach.mp4",
-   "poster": "coach.jpg",
-   "sec": 63
+   "video": "coach.mp4?v=2",
+   "poster": "coach.jpg?v=2",
+   "sec": 72
   },
   {
    "id": "amis",
-   "video": "amis.mp4",
-   "poster": "amis.jpg",
+   "video": "amis.mp4?v=2",
+   "poster": "amis.jpg?v=2",
    "sec": 57
   }
  ],
