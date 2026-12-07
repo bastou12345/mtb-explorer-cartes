@@ -4,8 +4,8 @@
  "tutorials": [
   {
    "id": "premiers-pas",
-   "video": "premiers-pas.mp4?v=2",
-   "poster": "premiers-pas.jpg?v=2",
+   "video": "premiers-pas.mp4?v=3",
+   "poster": "premiers-pas.jpg?v=3",
    "sec": 85
   },
   {
@@ -16,15 +16,15 @@
   },
   {
    "id": "sortie",
-   "video": "sortie.mp4?v=2",
-   "poster": "sortie.jpg?v=2",
-   "sec": 55
+   "video": "sortie.mp4?v=3",
+   "poster": "sortie.jpg?v=3",
+   "sec": 54
   },
   {
    "id": "import",
-   "video": "import.mp4?v=2",
-   "poster": "import.jpg?v=2",
-   "sec": 52
+   "video": "import.mp4?v=4",
+   "poster": "import.jpg?v=4",
+   "sec": 62
   },
   {
    "id": "pisteur",
@@ -46,9 +46,9 @@
   },
   {
    "id": "amis",
-   "video": "amis.mp4?v=3",
-   "poster": "amis.jpg?v=3",
-   "sec": 121,
+   "video": "amis.mp4?v=4",
+   "poster": "amis.jpg?v=4",
+   "sec": 122,
    "title": "Amis et profil"
   },
   {
