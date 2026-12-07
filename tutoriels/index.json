@@ -4,8 +4,8 @@
   "tutorials": [
     {
       "id": "premiers-pas",
-      "video": "premiers-pas.mp4?v=3",
-      "poster": "premiers-pas.jpg?v=3",
+      "video": "premiers-pas.mp4?v=4",
+      "poster": "premiers-pas.jpg?v=4",
       "sec": 85
     },
     {
@@ -30,20 +30,20 @@
     },
     {
       "id": "import",
-      "video": "import.mp4?v=4",
-      "poster": "import.jpg?v=4",
+      "video": "import.mp4?v=5",
+      "poster": "import.jpg?v=5",
       "sec": 62
     },
     {
       "id": "pisteur",
-      "video": "pisteur.mp4?v=2",
-      "poster": "pisteur.jpg?v=2",
+      "video": "pisteur.mp4?v=3",
+      "poster": "pisteur.jpg?v=3",
       "sec": 59
     },
     {
       "id": "garage",
-      "video": "garage.mp4?v=2",
-      "poster": "garage.jpg?v=2",
+      "video": "garage.mp4?v=3",
+      "poster": "garage.jpg?v=3",
       "sec": 65
     },
     {
@@ -54,23 +54,23 @@
     },
     {
       "id": "amis",
-      "video": "amis.mp4?v=4",
-      "poster": "amis.jpg?v=4",
+      "video": "amis.mp4?v=5",
+      "poster": "amis.jpg?v=5",
       "sec": 122,
       "title": "Amis et profil"
     },
     {
       "id": "reglages",
       "title": "Réglages des suspensions",
-      "video": "reglages.mp4?v=3",
-      "poster": "reglages.jpg?v=3",
+      "video": "reglages.mp4?v=4",
+      "poster": "reglages.jpg?v=4",
       "sec": 161
     },
     {
       "id": "calendrier",
       "title": "Le calendrier des courses et des sorties",
-      "video": "calendrier.mp4?v=3",
-      "poster": "calendrier.jpg?v=3",
+      "video": "calendrier.mp4?v=4",
+      "poster": "calendrier.jpg?v=4",
       "sec": 80
     }
   ],
