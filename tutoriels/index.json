@@ -258,6 +258,38 @@
    "loop": true,
    "desc": "Le mouvement en boucle, muscles travaillés en orange.",
    "poster": "coach/tirage.jpg?v=1"
+  },
+  "pont-fessier": {
+   "title": "Pont fessier",
+   "video": "coach/pont-fessier.mp4?v=1",
+   "sec": 13,
+   "loop": true,
+   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
+   "poster": "coach/pont-fessier.jpg?v=1"
+  },
+  "fentes": {
+   "title": "Fentes",
+   "video": "coach/fentes.mp4?v=1",
+   "sec": 13,
+   "loop": true,
+   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
+   "poster": "coach/fentes.jpg?v=1"
+  },
+  "fente-basse": {
+   "title": "Fente basse (psoas)",
+   "video": "coach/fente-basse.mp4?v=1",
+   "sec": 12,
+   "loop": true,
+   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
+   "poster": "coach/fente-basse.jpg?v=1"
+  },
+  "back": {
+   "title": "Pont fessier",
+   "video": "coach/pont-fessier.mp4?v=1",
+   "sec": 13,
+   "loop": true,
+   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
+   "poster": "coach/pont-fessier.jpg?v=1"
   }
  }
 }
