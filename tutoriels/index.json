@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "tutorials": [
   {
    "id": "premiers-pas",
@@ -66,5 +66,18 @@
    "sec": 80
   }
  ],
- "exercises": {}
+ "exercises": {
+  "Squats et fentes": {
+   "title": "Squat",
+   "video": "coach/squat.mp4?v=1",
+   "sec": 13,
+   "desc": "Mannequin MTB Explorer : la bonne exécution en boucle."
+  },
+  "breath": {
+   "title": "Cohérence cardiaque",
+   "video": "coach/respiration.mp4?v=1",
+   "sec": 25,
+   "desc": "Inspire 5 s, expire 5 s, en suivant la bulle."
+  }
+ }
 }
