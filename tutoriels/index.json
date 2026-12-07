@@ -666,6 +666,70 @@
    "loop": true,
    "desc": "Le geste en boucle, avec les consignes.",
    "poster": "coach/bmx-manual-bosses.jpg?v=1"
+  },
+  "bmx-position-depart": {
+   "title": "Position de départ",
+   "video": "coach/bmx-position-depart.mp4?v=1",
+   "sec": 18,
+   "loop": true,
+   "desc": "Le geste en boucle, avec les consignes.",
+   "poster": "coach/bmx-position-depart.jpg?v=1"
+  },
+  "bmx-pump-bosses": {
+   "title": "Pumper la section rythmique",
+   "video": "coach/bmx-pump-bosses.mp4?v=1",
+   "sec": 15,
+   "loop": true,
+   "desc": "Le geste en boucle, avec les consignes.",
+   "poster": "coach/bmx-pump-bosses.jpg?v=1"
+  },
+  "bmx-sauter-double": {
+   "title": "Sauter un double",
+   "video": "coach/bmx-sauter-double.mp4?v=1",
+   "sec": 16,
+   "loop": true,
+   "desc": "Le geste en boucle, avec les consignes.",
+   "poster": "coach/bmx-sauter-double.jpg?v=1"
+  },
+  "bmx-sprint-ligne": {
+   "title": "Sprint de la première ligne droite",
+   "video": "coach/bmx-sprint-ligne.mp4?v=1",
+   "sec": 18,
+   "loop": true,
+   "desc": "Le geste en boucle, avec les consignes.",
+   "poster": "coach/bmx-sprint-ligne.jpg?v=1"
+  },
+  "bmx-tour-chrono": {
+   "title": "Tour complet chronométré",
+   "video": "coach/bmx-tour-chrono.mp4?v=1",
+   "sec": 15,
+   "loop": true,
+   "desc": "Le geste en boucle, avec les consignes.",
+   "poster": "coach/bmx-tour-chrono.jpg?v=1"
+  },
+  "bmx-virage-releve": {
+   "title": "Virages relevés",
+   "video": "coach/bmx-virage-releve.mp4?v=1",
+   "sec": 16,
+   "loop": true,
+   "desc": "Le geste en boucle, avec les consignes.",
+   "poster": "coach/bmx-virage-releve.jpg?v=1"
+  },
+  "xc-relances": {
+   "title": "Relances",
+   "video": "coach/xc-relances.mp4?v=1",
+   "sec": 16,
+   "loop": true,
+   "desc": "Le geste en boucle, avec les consignes.",
+   "poster": "coach/xc-relances.jpg?v=1"
+  },
+  "xc-seuil": {
+   "title": "Seuil en côte",
+   "video": "coach/xc-seuil.mp4?v=1",
+   "sec": 14,
+   "loop": true,
+   "desc": "Le geste en boucle, avec les consignes.",
+   "poster": "coach/xc-seuil.jpg?v=1"
   }
  }
 }
