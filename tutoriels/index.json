@@ -218,6 +218,38 @@
    "loop": true,
    "desc": "Le mouvement en boucle, muscles travaillés en orange.",
    "poster": "coach/chat-vache.jpg?v=1"
+  },
+  "squat-saute": {
+   "title": "Squat sauté",
+   "video": "coach/squat-saute.mp4?v=1",
+   "sec": 11,
+   "loop": true,
+   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
+   "poster": "coach/squat-saute.jpg?v=1"
+  },
+  "fentes-sautees": {
+   "title": "Fentes sautées",
+   "video": "coach/fentes-sautees.mp4?v=1",
+   "sec": 10,
+   "loop": true,
+   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
+   "poster": "coach/fentes-sautees.jpg?v=1"
+  },
+  "pompes-explosives": {
+   "title": "Pompes explosives",
+   "video": "coach/pompes-explosives.mp4?v=1",
+   "sec": 11,
+   "loop": true,
+   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
+   "poster": "coach/pompes-explosives.jpg?v=1"
+  },
+  "gainage-dynamique": {
+   "title": "Gainage dynamique",
+   "video": "coach/gainage-dynamique.mp4?v=1",
+   "sec": 12,
+   "loop": true,
+   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
+   "poster": "coach/gainage-dynamique.jpg?v=1"
   }
  }
 }
