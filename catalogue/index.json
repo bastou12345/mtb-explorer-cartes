@@ -73,10 +73,10 @@
   },
   "Focus": {
    "file": "focus.json",
-   "models": 3,
+   "models": 7,
    "withGeo": 3,
-   "withBuilds": 0,
-   "builds": 0
+   "withBuilds": 6,
+   "builds": 27
   },
   "Frey": {
    "file": "frey.json",
@@ -94,24 +94,24 @@
   },
   "Ghost": {
    "file": "ghost.json",
-   "models": 2,
-   "withGeo": 2,
-   "withBuilds": 0,
-   "builds": 0
+   "models": 10,
+   "withGeo": 10,
+   "withBuilds": 9,
+   "builds": 52
   },
   "Giant": {
    "file": "giant.json",
-   "models": 9,
+   "models": 13,
    "withGeo": 9,
-   "withBuilds": 0,
-   "builds": 0
+   "withBuilds": 11,
+   "builds": 50
   },
   "Haibike": {
    "file": "haibike.json",
-   "models": 2,
-   "withGeo": 2,
-   "withBuilds": 0,
-   "builds": 0
+   "models": 8,
+   "withGeo": 8,
+   "withBuilds": 6,
+   "builds": 78
   },
   "Ibis": {
    "file": "ibis.json",
@@ -150,10 +150,10 @@
   },
   "Lapierre": {
    "file": "lapierre.json",
-   "models": 1,
-   "withGeo": 1,
-   "withBuilds": 0,
-   "builds": 0
+   "models": 9,
+   "withGeo": 9,
+   "withBuilds": 9,
+   "builds": 44
   },
   "Last": {
    "file": "last.json",
