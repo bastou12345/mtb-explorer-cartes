@@ -650,6 +650,22 @@
    "loop": true,
    "desc": "Le geste en boucle, avec les consignes.",
    "poster": "coach/sommeil.jpg?v=1"
+  },
+  "bmx-depart-grille": {
+   "title": "Départs de grille",
+   "video": "coach/bmx-depart-grille.mp4?v=1",
+   "sec": 21,
+   "loop": true,
+   "desc": "Le geste en boucle, avec les consignes.",
+   "poster": "coach/bmx-depart-grille.jpg?v=1"
+  },
+  "bmx-manual-bosses": {
+   "title": "Manual sur les bosses",
+   "video": "coach/bmx-manual-bosses.mp4?v=1",
+   "sec": 15,
+   "loop": true,
+   "desc": "Le geste en boucle, avec les consignes.",
+   "poster": "coach/bmx-manual-bosses.jpg?v=1"
   }
  }
 }
