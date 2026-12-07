@@ -10,15 +10,23 @@
   },
   {
    "id": "carte",
-   "video": "carte.mp4?v=2",
-   "poster": "carte.jpg?v=2",
-   "sec": 83
+   "video": "carte.mp4?v=3",
+   "poster": "carte.jpg?v=3",
+   "sec": 69
   },
   {
    "id": "sortie",
    "video": "sortie.mp4?v=3",
    "poster": "sortie.jpg?v=3",
-   "sec": 54
+   "sec": 60
+  },
+  {
+   "id": "itineraires",
+   "title": "Créer et suivre un itinéraire",
+   "desc": "Poser tes points sur la carte, enregistrer l’itinéraire, le retrouver dans « Mes itinéraires » et le rouler.",
+   "video": "itineraires.mp4?v=1",
+   "poster": "itineraires.jpg?v=1",
+   "sec": 48
   },
   {
    "id": "import",
