@@ -38,10 +38,10 @@
   },
   "Cannondale": {
    "file": "cannondale.json",
-   "models": 8,
+   "models": 12,
    "withGeo": 8,
-   "withBuilds": 0,
-   "builds": 0
+   "withBuilds": 8,
+   "builds": 15
   },
   "Canyon": {
    "file": "canyon.json",
@@ -171,10 +171,10 @@
   },
   "Merida": {
    "file": "merida.json",
-   "models": 8,
+   "models": 12,
    "withGeo": 8,
-   "withBuilds": 0,
-   "builds": 0
+   "withBuilds": 6,
+   "builds": 16
   },
   "Mondraker": {
    "file": "mondraker.json",
@@ -304,10 +304,10 @@
   },
   "Santa Cruz": {
    "file": "santa-cruz.json",
-   "models": 11,
+   "models": 13,
    "withGeo": 11,
-   "withBuilds": 0,
-   "builds": 0
+   "withBuilds": 13,
+   "builds": 188
   },
   "Saracen": {
    "file": "saracen.json",
