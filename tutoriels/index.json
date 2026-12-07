@@ -250,6 +250,14 @@
    "loop": true,
    "desc": "Le mouvement en boucle, muscles travaillés en orange.",
    "poster": "coach/gainage-dynamique.jpg?v=1"
+  },
+  "tirage": {
+   "title": "Tirage élastique",
+   "video": "coach/tirage.mp4?v=1",
+   "sec": 12,
+   "loop": true,
+   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
+   "poster": "coach/tirage.jpg?v=1"
   }
  }
 }
