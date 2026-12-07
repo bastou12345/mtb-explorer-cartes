@@ -66,10 +66,10 @@
   },
   "Evil": {
    "file": "evil.json",
-   "models": 4,
+   "models": 6,
    "withGeo": 4,
-   "withBuilds": 0,
-   "builds": 0
+   "withBuilds": 3,
+   "builds": 3
   },
   "Focus": {
    "file": "focus.json",
@@ -178,10 +178,10 @@
   },
   "Mondraker": {
    "file": "mondraker.json",
-   "models": 6,
-   "withGeo": 6,
-   "withBuilds": 0,
-   "builds": 0
+   "models": 14,
+   "withGeo": 8,
+   "withBuilds": 12,
+   "builds": 32
   },
   "Nicolai": {
    "file": "nicolai.json",
@@ -290,10 +290,10 @@
   },
   "Rocky Mountain": {
    "file": "rocky-mountain.json",
-   "models": 7,
-   "withGeo": 7,
-   "withBuilds": 0,
-   "builds": 0
+   "models": 12,
+   "withGeo": 10,
+   "withBuilds": 11,
+   "builds": 70
   },
   "Rose": {
    "file": "rose.json",
@@ -332,10 +332,10 @@
   },
   "Transition": {
    "file": "transition.json",
-   "models": 8,
+   "models": 12,
    "withGeo": 8,
-   "withBuilds": 0,
-   "builds": 0
+   "withBuilds": 10,
+   "builds": 46
   },
   "Trek": {
    "file": "trek.json",
