@@ -138,6 +138,46 @@
    "loop": true,
    "desc": "Le mouvement en boucle, muscles travaillés en orange.",
    "poster": "coach/pompes.jpg?v=1"
+  },
+  "mollets": {
+   "title": "Mollets",
+   "video": "coach/mollets.mp4?v=1",
+   "sec": 12,
+   "loop": true,
+   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
+   "poster": "coach/mollets.jpg?v=1"
+  },
+  "quadriceps": {
+   "title": "Quadriceps",
+   "video": "coach/quadriceps.mp4?v=1",
+   "sec": 12,
+   "loop": true,
+   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
+   "poster": "coach/quadriceps.jpg?v=1"
+  },
+  "ischios": {
+   "title": "Ischio-jambiers",
+   "video": "coach/ischios.mp4?v=1",
+   "sec": 12,
+   "loop": true,
+   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
+   "poster": "coach/ischios.jpg?v=1"
+  },
+  "fessiers": {
+   "title": "Fessiers",
+   "video": "coach/fessiers.mp4?v=1",
+   "sec": 12,
+   "loop": true,
+   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
+   "poster": "coach/fessiers.jpg?v=1"
+  },
+  "stretch": {
+   "title": "Quadriceps",
+   "video": "coach/quadriceps.mp4?v=1",
+   "sec": 12,
+   "loop": true,
+   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
+   "poster": "coach/quadriceps.jpg?v=1"
   }
  }
 }
