@@ -290,6 +290,14 @@
    "loop": true,
    "desc": "Le mouvement en boucle, muscles travaillés en orange.",
    "poster": "coach/pont-fessier.jpg?v=1"
+  },
+  "respiration-3-expirations": {
+   "title": "3 expirations longues",
+   "video": "coach/respiration-3-expirations.mp4?v=1",
+   "sec": 32,
+   "loop": true,
+   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
+   "poster": "coach/respiration-3-expirations.jpg?v=1"
   }
  }
 }
