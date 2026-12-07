@@ -1,735 +1,741 @@
 {
- "version": 1,
- "updated": "2026-12-07",
- "tutorials": [
-  {
-   "id": "premiers-pas",
-   "video": "premiers-pas.mp4?v=3",
-   "poster": "premiers-pas.jpg?v=3",
-   "sec": 85
-  },
-  {
-   "id": "carte",
-   "video": "carte.mp4?v=3",
-   "poster": "carte.jpg?v=3",
-   "sec": 69
-  },
-  {
-   "id": "sortie",
-   "video": "sortie.mp4?v=4",
-   "poster": "sortie.jpg?v=4",
-   "sec": 60
-  },
-  {
-   "id": "itineraires",
-   "title": "Créer et suivre un itinéraire",
-   "desc": "Poser tes points sur la carte, enregistrer l’itinéraire, le retrouver dans « Mes itinéraires » et le rouler.",
-   "video": "itineraires.mp4?v=1",
-   "poster": "itineraires.jpg?v=1",
-   "sec": 48
-  },
-  {
-   "id": "import",
-   "video": "import.mp4?v=4",
-   "poster": "import.jpg?v=4",
-   "sec": 62
-  },
-  {
-   "id": "pisteur",
-   "video": "pisteur.mp4?v=2",
-   "poster": "pisteur.jpg?v=2",
-   "sec": 59
-  },
-  {
-   "id": "garage",
-   "video": "garage.mp4?v=2",
-   "poster": "garage.jpg?v=2",
-   "sec": 65
-  },
-  {
-   "id": "coach",
-   "video": "coach.mp4?v=3",
-   "poster": "coach.jpg?v=3",
-   "sec": 95
-  },
-  {
-   "id": "amis",
-   "video": "amis.mp4?v=4",
-   "poster": "amis.jpg?v=4",
-   "sec": 122,
-   "title": "Amis et profil"
-  },
-  {
-   "id": "reglages",
-   "title": "Réglages des suspensions",
-   "video": "reglages.mp4?v=3",
-   "poster": "reglages.jpg?v=3",
-   "sec": 161
-  },
-  {
-   "id": "calendrier",
-   "title": "Le calendrier des courses et des sorties",
-   "video": "calendrier.mp4?v=3",
-   "poster": "calendrier.jpg?v=3",
-   "sec": 80
+  "version": 1,
+  "updated": "2026-12-07",
+  "tutorials": [
+    {
+      "id": "premiers-pas",
+      "video": "premiers-pas.mp4?v=3",
+      "poster": "premiers-pas.jpg?v=3",
+      "sec": 85
+    },
+    {
+      "id": "carte",
+      "video": "carte.mp4?v=3",
+      "poster": "carte.jpg?v=3",
+      "sec": 69
+    },
+    {
+      "id": "sortie",
+      "video": "sortie.mp4?v=4",
+      "poster": "sortie.jpg?v=4",
+      "sec": 60
+    },
+    {
+      "id": "itineraires",
+      "title": "Créer et suivre un itinéraire",
+      "desc": "Poser tes points sur la carte, enregistrer l’itinéraire, le retrouver dans « Mes itinéraires » et le rouler.",
+      "video": "itineraires.mp4?v=1",
+      "poster": "itineraires.jpg?v=1",
+      "sec": 48
+    },
+    {
+      "id": "import",
+      "video": "import.mp4?v=4",
+      "poster": "import.jpg?v=4",
+      "sec": 62
+    },
+    {
+      "id": "pisteur",
+      "video": "pisteur.mp4?v=2",
+      "poster": "pisteur.jpg?v=2",
+      "sec": 59
+    },
+    {
+      "id": "garage",
+      "video": "garage.mp4?v=2",
+      "poster": "garage.jpg?v=2",
+      "sec": 65
+    },
+    {
+      "id": "coach",
+      "video": "coach.mp4?v=3",
+      "poster": "coach.jpg?v=3",
+      "sec": 95
+    },
+    {
+      "id": "amis",
+      "video": "amis.mp4?v=4",
+      "poster": "amis.jpg?v=4",
+      "sec": 122,
+      "title": "Amis et profil"
+    },
+    {
+      "id": "reglages",
+      "title": "Réglages des suspensions",
+      "video": "reglages.mp4?v=3",
+      "poster": "reglages.jpg?v=3",
+      "sec": 161
+    },
+    {
+      "id": "calendrier",
+      "title": "Le calendrier des courses et des sorties",
+      "video": "calendrier.mp4?v=3",
+      "poster": "calendrier.jpg?v=3",
+      "sec": 80
+    }
+  ],
+  "exercises": {
+    "Squats et fentes": {
+      "title": "Squat",
+      "video": "coach/squat.mp4?v=2",
+      "sec": 13,
+      "loop": true,
+      "desc": "Le mouvement en boucle, muscles travaillés en orange.",
+      "poster": "coach/squat.jpg?v=2"
+    },
+    "breath": {
+      "title": "Cohérence cardiaque",
+      "video": "coach/respiration.mp4?v=2",
+      "sec": 25,
+      "loop": true,
+      "desc": "Le mouvement en boucle, muscles travaillés en orange.",
+      "poster": "coach/respiration.jpg?v=2"
+    },
+    "squat": {
+      "title": "Squat",
+      "video": "coach/squat.mp4?v=2",
+      "sec": 13,
+      "loop": true,
+      "desc": "Le mouvement en boucle, muscles travaillés en orange.",
+      "poster": "coach/squat.jpg?v=2"
+    },
+    "respiration": {
+      "title": "Cohérence cardiaque",
+      "video": "coach/respiration.mp4?v=2",
+      "sec": 25,
+      "loop": true,
+      "desc": "Le mouvement en boucle, muscles travaillés en orange.",
+      "poster": "coach/respiration.jpg?v=2"
+    },
+    "planche": {
+      "title": "Planche",
+      "video": "coach/planche.mp4?v=2",
+      "sec": 12,
+      "loop": true,
+      "desc": "Le mouvement en boucle, muscles travaillés en orange.",
+      "poster": "coach/planche.jpg?v=2"
+    },
+    "gainage-lateral": {
+      "title": "Gainage latéral",
+      "video": "coach/gainage-lateral.mp4?v=2",
+      "sec": 12,
+      "loop": true,
+      "desc": "Le mouvement en boucle, muscles travaillés en orange.",
+      "poster": "coach/gainage-lateral.jpg?v=2"
+    },
+    "pompes": {
+      "title": "Pompes",
+      "video": "coach/pompes-f.mp4?v=3",
+      "sec": 38,
+      "loop": false,
+      "desc": "Le coach explique et te motive, muscles travaillés en orange.",
+      "poster": "coach/pompes.jpg?v=3",
+      "videoH": "coach/pompes-h.mp4?v=3"
+    },
+    "Gainage (planche, latéral)": {
+      "title": "Planche",
+      "video": "coach/planche.mp4?v=2",
+      "sec": 12,
+      "loop": true,
+      "desc": "Le mouvement en boucle, muscles travaillés en orange.",
+      "poster": "coach/planche.jpg?v=2"
+    },
+    "Renforcement spécifique VTT": {
+      "title": "Pompes",
+      "video": "coach/pompes-f.mp4?v=3",
+      "sec": 38,
+      "loop": false,
+      "desc": "Le coach explique et te motive, muscles travaillés en orange.",
+      "poster": "coach/pompes.jpg?v=3",
+      "videoH": "coach/pompes-h.mp4?v=3"
+    },
+    "mollets": {
+      "title": "Mollets",
+      "video": "coach/mollets.mp4?v=2",
+      "sec": 12,
+      "loop": true,
+      "desc": "Le mouvement en boucle, muscles travaillés en orange.",
+      "poster": "coach/mollets.jpg?v=2"
+    },
+    "quadriceps": {
+      "title": "Quadriceps",
+      "video": "coach/quadriceps.mp4?v=2",
+      "sec": 12,
+      "loop": true,
+      "desc": "Le mouvement en boucle, muscles travaillés en orange.",
+      "poster": "coach/quadriceps.jpg?v=2"
+    },
+    "ischios": {
+      "title": "Ischio-jambiers",
+      "video": "coach/ischios.mp4?v=2",
+      "sec": 12,
+      "loop": true,
+      "desc": "Le mouvement en boucle, muscles travaillés en orange.",
+      "poster": "coach/ischios.jpg?v=2"
+    },
+    "fessiers": {
+      "title": "Fessiers",
+      "video": "coach/fessiers.mp4?v=2",
+      "sec": 12,
+      "loop": true,
+      "desc": "Le mouvement en boucle, muscles travaillés en orange.",
+      "poster": "coach/fessiers.jpg?v=2"
+    },
+    "stretch": {
+      "title": "Quadriceps",
+      "video": "coach/quadriceps.mp4?v=2",
+      "sec": 12,
+      "loop": true,
+      "desc": "Le mouvement en boucle, muscles travaillés en orange.",
+      "poster": "coach/quadriceps.jpg?v=2"
+    },
+    "chat-vache": {
+      "title": "Chat-vache",
+      "video": "coach/chat-vache-f.mp4?v=3",
+      "sec": 36,
+      "loop": false,
+      "desc": "Le coach explique et te motive, muscles travaillés en orange.",
+      "poster": "coach/chat-vache.jpg?v=3",
+      "videoH": "coach/chat-vache-h.mp4?v=3"
+    },
+    "rotations-thoraciques": {
+      "title": "Rotations thoraciques",
+      "video": "coach/rotations-thoraciques.mp4?v=2",
+      "sec": 13,
+      "loop": true,
+      "desc": "Le mouvement en boucle, muscles travaillés en orange.",
+      "poster": "coach/rotations-thoraciques.jpg?v=2"
+    },
+    "pigeon": {
+      "title": "Pigeon",
+      "video": "coach/pigeon.mp4?v=2",
+      "sec": 12,
+      "loop": true,
+      "desc": "Le mouvement en boucle, muscles travaillés en orange.",
+      "poster": "coach/pigeon.jpg?v=2"
+    },
+    "mobility": {
+      "title": "Chat-vache",
+      "video": "coach/chat-vache-f.mp4?v=3",
+      "sec": 36,
+      "loop": false,
+      "desc": "Le coach explique et te motive, muscles travaillés en orange.",
+      "poster": "coach/chat-vache.jpg?v=3",
+      "videoH": "coach/chat-vache-h.mp4?v=3"
+    },
+    "squat-saute": {
+      "title": "Squat sauté",
+      "video": "coach/squat-saute.mp4?v=2",
+      "sec": 11,
+      "loop": true,
+      "desc": "Le mouvement en boucle, muscles travaillés en orange.",
+      "poster": "coach/squat-saute.jpg?v=2"
+    },
+    "fentes-sautees": {
+      "title": "Fentes sautées",
+      "video": "coach/fentes-sautees.mp4?v=2",
+      "sec": 10,
+      "loop": true,
+      "desc": "Le mouvement en boucle, muscles travaillés en orange.",
+      "poster": "coach/fentes-sautees.jpg?v=2"
+    },
+    "pompes-explosives": {
+      "title": "Pompes explosives",
+      "video": "coach/pompes-explosives.mp4?v=2",
+      "sec": 11,
+      "loop": true,
+      "desc": "Le mouvement en boucle, muscles travaillés en orange.",
+      "poster": "coach/pompes-explosives.jpg?v=2"
+    },
+    "gainage-dynamique": {
+      "title": "Gainage dynamique",
+      "video": "coach/gainage-dynamique.mp4?v=2",
+      "sec": 12,
+      "loop": true,
+      "desc": "Le mouvement en boucle, muscles travaillés en orange.",
+      "poster": "coach/gainage-dynamique.jpg?v=2"
+    },
+    "tirage": {
+      "title": "Tirage élastique",
+      "video": "coach/tirage.mp4?v=2",
+      "sec": 12,
+      "loop": true,
+      "desc": "Le mouvement en boucle, muscles travaillés en orange.",
+      "poster": "coach/tirage.jpg?v=2"
+    },
+    "pont-fessier": {
+      "title": "Pont fessier",
+      "video": "coach/pont-fessier.mp4?v=2",
+      "sec": 13,
+      "loop": true,
+      "desc": "Le mouvement en boucle, muscles travaillés en orange.",
+      "poster": "coach/pont-fessier.jpg?v=2"
+    },
+    "fentes": {
+      "title": "Fentes",
+      "video": "coach/fentes.mp4?v=2",
+      "sec": 13,
+      "loop": true,
+      "desc": "Le mouvement en boucle, muscles travaillés en orange.",
+      "poster": "coach/fentes.jpg?v=2"
+    },
+    "fente-basse": {
+      "title": "Fente basse (psoas)",
+      "video": "coach/fente-basse.mp4?v=2",
+      "sec": 12,
+      "loop": true,
+      "desc": "Le mouvement en boucle, muscles travaillés en orange.",
+      "poster": "coach/fente-basse.jpg?v=2"
+    },
+    "back": {
+      "title": "Pont fessier",
+      "video": "coach/pont-fessier.mp4?v=2",
+      "sec": 13,
+      "loop": true,
+      "desc": "Le mouvement en boucle, muscles travaillés en orange.",
+      "poster": "coach/pont-fessier.jpg?v=2"
+    },
+    "respiration-3-expirations": {
+      "title": "3 expirations longues",
+      "video": "coach/respiration-3-expirations.mp4?v=2",
+      "sec": 32,
+      "loop": true,
+      "desc": "Le mouvement en boucle, muscles travaillés en orange.",
+      "poster": "coach/respiration-3-expirations.jpg?v=2"
+    },
+    "bunny-hop": {
+      "title": "Bunny hop",
+      "video": "coach/bunny-hop.mp4?v=1",
+      "sec": 15,
+      "loop": true,
+      "desc": "Le geste en boucle, avec les consignes.",
+      "poster": "coach/bunny-hop.jpg?v=1"
+    },
+    "Bunny hop": {
+      "title": "Bunny hop",
+      "video": "coach/bunny-hop.mp4?v=1",
+      "sec": 15,
+      "loop": true,
+      "desc": "Le geste en boucle, avec les consignes.",
+      "poster": "coach/bunny-hop.jpg?v=1"
+    },
+    "epingles": {
+      "title": "Épingles serrées",
+      "video": "coach/epingles.mp4?v=1",
+      "sec": 18,
+      "loop": true,
+      "desc": "Le geste en boucle, avec les consignes.",
+      "poster": "coach/epingles.jpg?v=1"
+    },
+    "Épingles serrées": {
+      "title": "Épingles serrées",
+      "video": "coach/epingles.mp4?v=1",
+      "sec": 18,
+      "loop": true,
+      "desc": "Le geste en boucle, avec les consignes.",
+      "poster": "coach/epingles.jpg?v=1"
+    },
+    "frein-avant-pente": {
+      "title": "Doser le frein avant en pente",
+      "video": "coach/frein-avant-pente.mp4?v=1",
+      "sec": 14,
+      "loop": true,
+      "desc": "Le geste en boucle, avec les consignes.",
+      "poster": "coach/frein-avant-pente.jpg?v=1"
+    },
+    "Doser le frein avant en pente": {
+      "title": "Doser le frein avant en pente",
+      "video": "coach/frein-avant-pente.mp4?v=1",
+      "sec": 14,
+      "loop": true,
+      "desc": "Le geste en boucle, avec les consignes.",
+      "poster": "coach/frein-avant-pente.jpg?v=1"
+    },
+    "freinage-urgence": {
+      "title": "Freinage d’urgence",
+      "video": "coach/freinage-urgence.mp4?v=1",
+      "sec": 14,
+      "loop": true,
+      "desc": "Le geste en boucle, avec les consignes.",
+      "poster": "coach/freinage-urgence.jpg?v=1"
+    },
+    "Freinage d’urgence": {
+      "title": "Freinage d’urgence",
+      "video": "coach/freinage-urgence.mp4?v=1",
+      "sec": 14,
+      "loop": true,
+      "desc": "Le geste en boucle, avec les consignes.",
+      "poster": "coach/freinage-urgence.jpg?v=1"
+    },
+    "marches": {
+      "title": "Descendre une marche",
+      "video": "coach/marches.mp4?v=1",
+      "sec": 15,
+      "loop": true,
+      "desc": "Le geste en boucle, avec les consignes.",
+      "poster": "coach/marches.jpg?v=1"
+    },
+    "Descendre des marches": {
+      "title": "Descendre une marche",
+      "video": "coach/marches.mp4?v=1",
+      "sec": 15,
+      "loop": true,
+      "desc": "Le geste en boucle, avec les consignes.",
+      "poster": "coach/marches.jpg?v=1"
+    },
+    "pedalage-rond": {
+      "title": "Pédalage rond",
+      "video": "coach/pedalage-rond-f.mp4?v=3",
+      "sec": 38,
+      "loop": false,
+      "desc": "Le coach explique et te motive, muscles travaillés en orange.",
+      "poster": "coach/pedalage-rond.jpg?v=3",
+      "videoH": "coach/pedalage-rond-h.mp4?v=3"
+    },
+    "Pédalage rond / cadence": {
+      "title": "Pédalage rond",
+      "video": "coach/pedalage-rond-f.mp4?v=3",
+      "sec": 38,
+      "loop": false,
+      "desc": "Le coach explique et te motive, muscles travaillés en orange.",
+      "poster": "coach/pedalage-rond.jpg?v=3",
+      "videoH": "coach/pedalage-rond-h.mp4?v=3"
+    },
+    "position-attaque": {
+      "title": "Position d’attaque",
+      "video": "coach/position-attaque.mp4?v=1",
+      "sec": 14,
+      "loop": true,
+      "desc": "Le geste en boucle, avec les consignes.",
+      "poster": "coach/position-attaque.jpg?v=1"
+    },
+    "Position d’attaque": {
+      "title": "Position d’attaque",
+      "video": "coach/position-attaque.mp4?v=1",
+      "sec": 14,
+      "loop": true,
+      "desc": "Le geste en boucle, avec les consignes.",
+      "poster": "coach/position-attaque.jpg?v=1"
+    },
+    "pumper": {
+      "title": "Pumper",
+      "video": "coach/pumper.mp4?v=1",
+      "sec": 15,
+      "loop": true,
+      "desc": "Le geste en boucle, avec les consignes.",
+      "poster": "coach/pumper.jpg?v=1"
+    },
+    "Pumper": {
+      "title": "Pumper",
+      "video": "coach/pumper.mp4?v=1",
+      "sec": 15,
+      "loop": true,
+      "desc": "Le geste en boucle, avec les consignes.",
+      "poster": "coach/pumper.jpg?v=1"
+    },
+    "racines-pierriers": {
+      "title": "Racines et pierriers",
+      "video": "coach/racines-pierriers.mp4?v=1",
+      "sec": 14,
+      "loop": true,
+      "desc": "Le geste en boucle, avec les consignes.",
+      "poster": "coach/racines-pierriers.jpg?v=1"
+    },
+    "Passer des racines et pierriers": {
+      "title": "Racines et pierriers",
+      "video": "coach/racines-pierriers.mp4?v=1",
+      "sec": 14,
+      "loop": true,
+      "desc": "Le geste en boucle, avec les consignes.",
+      "poster": "coach/racines-pierriers.jpg?v=1"
+    },
+    "repetitions-cote": {
+      "title": "Répétitions en côte",
+      "video": "coach/repetitions-cote.mp4?v=2",
+      "sec": 14,
+      "loop": true,
+      "desc": "Le geste en boucle, avec les consignes.",
+      "poster": "coach/repetitions-cote.jpg?v=2"
+    },
+    "Répétitions en côte": {
+      "title": "Répétitions en côte",
+      "video": "coach/repetitions-cote.mp4?v=2",
+      "sec": 14,
+      "loop": true,
+      "desc": "Le geste en boucle, avec les consignes.",
+      "poster": "coach/repetitions-cote.jpg?v=2"
+    },
+    "slalom": {
+      "title": "Slalom entre plots",
+      "video": "coach/slalom.mp4?v=1",
+      "sec": 14,
+      "loop": true,
+      "desc": "Le geste en boucle, avec les consignes.",
+      "poster": "coach/slalom.jpg?v=1"
+    },
+    "Slalom entre plots": {
+      "title": "Slalom entre plots",
+      "video": "coach/slalom.mp4?v=1",
+      "sec": 14,
+      "loop": true,
+      "desc": "Le geste en boucle, avec les consignes.",
+      "poster": "coach/slalom.jpg?v=1"
+    },
+    "sortie-longue": {
+      "title": "Sortie longue",
+      "video": "coach/sortie-longue.mp4?v=1",
+      "sec": 14,
+      "loop": true,
+      "desc": "Le geste en boucle, avec les consignes.",
+      "poster": "coach/sortie-longue.jpg?v=1"
+    },
+    "Sortie longue à allure facile": {
+      "title": "Sortie longue",
+      "video": "coach/sortie-longue.mp4?v=1",
+      "sec": 14,
+      "loop": true,
+      "desc": "Le geste en boucle, avec les consignes.",
+      "poster": "coach/sortie-longue.jpg?v=1"
+    },
+    "technique-montee": {
+      "title": "Technique de montée",
+      "video": "coach/technique-montee.mp4?v=2",
+      "sec": 14,
+      "loop": true,
+      "desc": "Le geste en boucle, avec les consignes.",
+      "poster": "coach/technique-montee.jpg?v=2"
+    },
+    "Technique de montée VTT": {
+      "title": "Technique de montée",
+      "video": "coach/technique-montee.mp4?v=2",
+      "sec": 14,
+      "loop": true,
+      "desc": "Le geste en boucle, avec les consignes.",
+      "poster": "coach/technique-montee.jpg?v=2"
+    },
+    "virages": {
+      "title": "Virages à plat et relevés",
+      "video": "coach/virages.mp4?v=1",
+      "sec": 16,
+      "loop": true,
+      "desc": "Le geste en boucle, avec les consignes.",
+      "poster": "coach/virages.jpg?v=1"
+    },
+    "Virages relevés et à plat": {
+      "title": "Virages à plat et relevés",
+      "video": "coach/virages.mp4?v=1",
+      "sec": 16,
+      "loop": true,
+      "desc": "Le geste en boucle, avec les consignes.",
+      "poster": "coach/virages.jpg?v=1"
+    },
+    "zone2": {
+      "title": "Zone 2 (endurance fondamentale)",
+      "video": "coach/zone2.mp4?v=1",
+      "sec": 14,
+      "loop": true,
+      "desc": "Le geste en boucle, avec les consignes.",
+      "poster": "coach/zone2.jpg?v=1"
+    },
+    "Endurance fondamentale (zones cardio)": {
+      "title": "Zone 2 (endurance fondamentale)",
+      "video": "coach/zone2.mp4?v=1",
+      "sec": 14,
+      "loop": true,
+      "desc": "Le geste en boucle, avec les consignes.",
+      "poster": "coach/zone2.jpg?v=1"
+    },
+    "echauffement": {
+      "title": "Échauffement",
+      "video": "coach/echauffement.mp4?v=1",
+      "sec": 14,
+      "loop": true,
+      "desc": "Le geste en boucle, avec les consignes.",
+      "poster": "coach/echauffement.jpg?v=1"
+    },
+    "warmup": {
+      "title": "Échauffement",
+      "video": "coach/echauffement.mp4?v=1",
+      "sec": 14,
+      "loop": true,
+      "desc": "Le geste en boucle, avec les consignes.",
+      "poster": "coach/echauffement.jpg?v=1"
+    },
+    "manual": {
+      "title": "Manual (roue arrière)",
+      "video": "coach/manual.mp4?v=1",
+      "sec": 15,
+      "loop": true,
+      "desc": "Le geste en boucle, avec les consignes.",
+      "poster": "coach/manual.jpg?v=1"
+    },
+    "Wheeling / manual": {
+      "title": "Manual (roue arrière)",
+      "video": "coach/manual.mp4?v=1",
+      "sec": 15,
+      "loop": true,
+      "desc": "Le geste en boucle, avec les consignes.",
+      "poster": "coach/manual.jpg?v=1"
+    },
+    "premier-drop": {
+      "title": "Premier drop",
+      "video": "coach/premier-drop.mp4?v=1",
+      "sec": 16,
+      "loop": true,
+      "desc": "Le geste en boucle, avec les consignes.",
+      "poster": "coach/premier-drop.jpg?v=1"
+    },
+    "Premier drop": {
+      "title": "Premier drop",
+      "video": "coach/premier-drop.mp4?v=1",
+      "sec": 16,
+      "loop": true,
+      "desc": "Le geste en boucle, avec les consignes.",
+      "poster": "coach/premier-drop.jpg?v=1"
+    },
+    "surplace": {
+      "title": "Surplace",
+      "video": "coach/surplace.mp4?v=1",
+      "sec": 16,
+      "loop": true,
+      "desc": "Le geste en boucle, avec les consignes.",
+      "poster": "coach/surplace.jpg?v=1"
+    },
+    "Surplace (track stand)": {
+      "title": "Surplace",
+      "video": "coach/surplace.mp4?v=1",
+      "sec": 16,
+      "loop": true,
+      "desc": "Le geste en boucle, avec les consignes.",
+      "poster": "coach/surplace.jpg?v=1"
+    },
+    "alimentation": {
+      "title": "Alimentation",
+      "video": "coach/alimentation.mp4?v=1",
+      "sec": 14,
+      "loop": true,
+      "desc": "Le geste en boucle, avec les consignes.",
+      "poster": "coach/alimentation.jpg?v=1"
+    },
+    "nutrition": {
+      "title": "Alimentation",
+      "video": "coach/alimentation.mp4?v=1",
+      "sec": 14,
+      "loop": true,
+      "desc": "Le geste en boucle, avec les consignes.",
+      "poster": "coach/alimentation.jpg?v=1"
+    },
+    "hydratation": {
+      "title": "Hydratation",
+      "video": "coach/hydratation.mp4?v=1",
+      "sec": 14,
+      "loop": true,
+      "desc": "Le geste en boucle, avec les consignes.",
+      "poster": "coach/hydratation.jpg?v=1"
+    },
+    "hydration": {
+      "title": "Hydratation",
+      "video": "coach/hydratation.mp4?v=1",
+      "sec": 14,
+      "loop": true,
+      "desc": "Le geste en boucle, avec les consignes.",
+      "poster": "coach/hydratation.jpg?v=1"
+    },
+    "sommeil": {
+      "title": "Sommeil et récupération",
+      "video": "coach/sommeil.mp4?v=1",
+      "sec": 14,
+      "loop": true,
+      "desc": "Le geste en boucle, avec les consignes.",
+      "poster": "coach/sommeil.jpg?v=1"
+    },
+    "sleep": {
+      "title": "Sommeil et récupération",
+      "video": "coach/sommeil.mp4?v=1",
+      "sec": 14,
+      "loop": true,
+      "desc": "Le geste en boucle, avec les consignes.",
+      "poster": "coach/sommeil.jpg?v=1"
+    },
+    "bmx-depart-grille": {
+      "title": "Départs de grille",
+      "video": "coach/bmx-depart-grille.mp4?v=1",
+      "sec": 21,
+      "loop": true,
+      "desc": "Le geste en boucle, avec les consignes.",
+      "poster": "coach/bmx-depart-grille.jpg?v=1"
+    },
+    "bmx-manual-bosses": {
+      "title": "Manual sur les bosses",
+      "video": "coach/bmx-manual-bosses.mp4?v=1",
+      "sec": 15,
+      "loop": true,
+      "desc": "Le geste en boucle, avec les consignes.",
+      "poster": "coach/bmx-manual-bosses.jpg?v=1"
+    },
+    "bmx-position-depart": {
+      "title": "Position de départ",
+      "video": "coach/bmx-position-depart.mp4?v=1",
+      "sec": 18,
+      "loop": true,
+      "desc": "Le geste en boucle, avec les consignes.",
+      "poster": "coach/bmx-position-depart.jpg?v=1"
+    },
+    "bmx-pump-bosses": {
+      "title": "Pumper la section rythmique",
+      "video": "coach/bmx-pump-bosses.mp4?v=1",
+      "sec": 15,
+      "loop": true,
+      "desc": "Le geste en boucle, avec les consignes.",
+      "poster": "coach/bmx-pump-bosses.jpg?v=1"
+    },
+    "bmx-sauter-double": {
+      "title": "Sauter un double",
+      "video": "coach/bmx-sauter-double.mp4?v=1",
+      "sec": 16,
+      "loop": true,
+      "desc": "Le geste en boucle, avec les consignes.",
+      "poster": "coach/bmx-sauter-double.jpg?v=1"
+    },
+    "bmx-sprint-ligne": {
+      "title": "Sprint de la première ligne droite",
+      "video": "coach/bmx-sprint-ligne.mp4?v=1",
+      "sec": 18,
+      "loop": true,
+      "desc": "Le geste en boucle, avec les consignes.",
+      "poster": "coach/bmx-sprint-ligne.jpg?v=1"
+    },
+    "bmx-tour-chrono": {
+      "title": "Tour complet chronométré",
+      "video": "coach/bmx-tour-chrono.mp4?v=1",
+      "sec": 15,
+      "loop": true,
+      "desc": "Le geste en boucle, avec les consignes.",
+      "poster": "coach/bmx-tour-chrono.jpg?v=1"
+    },
+    "bmx-virage-releve": {
+      "title": "Virages relevés",
+      "video": "coach/bmx-virage-releve.mp4?v=1",
+      "sec": 16,
+      "loop": true,
+      "desc": "Le geste en boucle, avec les consignes.",
+      "poster": "coach/bmx-virage-releve.jpg?v=1"
+    },
+    "xc-relances": {
+      "title": "Relances",
+      "video": "coach/xc-relances.mp4?v=1",
+      "sec": 16,
+      "loop": true,
+      "desc": "Le geste en boucle, avec les consignes.",
+      "poster": "coach/xc-relances.jpg?v=1"
+    },
+    "xc-seuil": {
+      "title": "Seuil en côte",
+      "video": "coach/xc-seuil.mp4?v=1",
+      "sec": 14,
+      "loop": true,
+      "desc": "Le geste en boucle, avec les consignes.",
+      "poster": "coach/xc-seuil.jpg?v=1"
+    }
   }
- ],
- "exercises": {
-  "Squats et fentes": {
-   "title": "Squat",
-   "video": "coach/squat.mp4?v=2",
-   "sec": 13,
-   "loop": true,
-   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/squat.jpg?v=2"
-  },
-  "breath": {
-   "title": "Cohérence cardiaque",
-   "video": "coach/respiration.mp4?v=2",
-   "sec": 25,
-   "loop": true,
-   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/respiration.jpg?v=2"
-  },
-  "squat": {
-   "title": "Squat",
-   "video": "coach/squat.mp4?v=2",
-   "sec": 13,
-   "loop": true,
-   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/squat.jpg?v=2"
-  },
-  "respiration": {
-   "title": "Cohérence cardiaque",
-   "video": "coach/respiration.mp4?v=2",
-   "sec": 25,
-   "loop": true,
-   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/respiration.jpg?v=2"
-  },
-  "planche": {
-   "title": "Planche",
-   "video": "coach/planche.mp4?v=2",
-   "sec": 12,
-   "loop": true,
-   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/planche.jpg?v=2"
-  },
-  "gainage-lateral": {
-   "title": "Gainage latéral",
-   "video": "coach/gainage-lateral.mp4?v=2",
-   "sec": 12,
-   "loop": true,
-   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/gainage-lateral.jpg?v=2"
-  },
-  "pompes": {
-   "title": "Pompes",
-   "video": "coach/pompes.mp4?v=2",
-   "sec": 11,
-   "loop": true,
-   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/pompes.jpg?v=2"
-  },
-  "Gainage (planche, latéral)": {
-   "title": "Planche",
-   "video": "coach/planche.mp4?v=2",
-   "sec": 12,
-   "loop": true,
-   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/planche.jpg?v=2"
-  },
-  "Renforcement spécifique VTT": {
-   "title": "Pompes",
-   "video": "coach/pompes.mp4?v=2",
-   "sec": 11,
-   "loop": true,
-   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/pompes.jpg?v=2"
-  },
-  "mollets": {
-   "title": "Mollets",
-   "video": "coach/mollets.mp4?v=2",
-   "sec": 12,
-   "loop": true,
-   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/mollets.jpg?v=2"
-  },
-  "quadriceps": {
-   "title": "Quadriceps",
-   "video": "coach/quadriceps.mp4?v=2",
-   "sec": 12,
-   "loop": true,
-   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/quadriceps.jpg?v=2"
-  },
-  "ischios": {
-   "title": "Ischio-jambiers",
-   "video": "coach/ischios.mp4?v=2",
-   "sec": 12,
-   "loop": true,
-   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/ischios.jpg?v=2"
-  },
-  "fessiers": {
-   "title": "Fessiers",
-   "video": "coach/fessiers.mp4?v=2",
-   "sec": 12,
-   "loop": true,
-   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/fessiers.jpg?v=2"
-  },
-  "stretch": {
-   "title": "Quadriceps",
-   "video": "coach/quadriceps.mp4?v=2",
-   "sec": 12,
-   "loop": true,
-   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/quadriceps.jpg?v=2"
-  },
-  "chat-vache": {
-   "title": "Chat-vache",
-   "video": "coach/chat-vache.mp4?v=2",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/chat-vache.jpg?v=2"
-  },
-  "rotations-thoraciques": {
-   "title": "Rotations thoraciques",
-   "video": "coach/rotations-thoraciques.mp4?v=2",
-   "sec": 13,
-   "loop": true,
-   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/rotations-thoraciques.jpg?v=2"
-  },
-  "pigeon": {
-   "title": "Pigeon",
-   "video": "coach/pigeon.mp4?v=2",
-   "sec": 12,
-   "loop": true,
-   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/pigeon.jpg?v=2"
-  },
-  "mobility": {
-   "title": "Chat-vache",
-   "video": "coach/chat-vache.mp4?v=2",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/chat-vache.jpg?v=2"
-  },
-  "squat-saute": {
-   "title": "Squat sauté",
-   "video": "coach/squat-saute.mp4?v=2",
-   "sec": 11,
-   "loop": true,
-   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/squat-saute.jpg?v=2"
-  },
-  "fentes-sautees": {
-   "title": "Fentes sautées",
-   "video": "coach/fentes-sautees.mp4?v=2",
-   "sec": 10,
-   "loop": true,
-   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/fentes-sautees.jpg?v=2"
-  },
-  "pompes-explosives": {
-   "title": "Pompes explosives",
-   "video": "coach/pompes-explosives.mp4?v=2",
-   "sec": 11,
-   "loop": true,
-   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/pompes-explosives.jpg?v=2"
-  },
-  "gainage-dynamique": {
-   "title": "Gainage dynamique",
-   "video": "coach/gainage-dynamique.mp4?v=2",
-   "sec": 12,
-   "loop": true,
-   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/gainage-dynamique.jpg?v=2"
-  },
-  "tirage": {
-   "title": "Tirage élastique",
-   "video": "coach/tirage.mp4?v=2",
-   "sec": 12,
-   "loop": true,
-   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/tirage.jpg?v=2"
-  },
-  "pont-fessier": {
-   "title": "Pont fessier",
-   "video": "coach/pont-fessier.mp4?v=2",
-   "sec": 13,
-   "loop": true,
-   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/pont-fessier.jpg?v=2"
-  },
-  "fentes": {
-   "title": "Fentes",
-   "video": "coach/fentes.mp4?v=2",
-   "sec": 13,
-   "loop": true,
-   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/fentes.jpg?v=2"
-  },
-  "fente-basse": {
-   "title": "Fente basse (psoas)",
-   "video": "coach/fente-basse.mp4?v=2",
-   "sec": 12,
-   "loop": true,
-   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/fente-basse.jpg?v=2"
-  },
-  "back": {
-   "title": "Pont fessier",
-   "video": "coach/pont-fessier.mp4?v=2",
-   "sec": 13,
-   "loop": true,
-   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/pont-fessier.jpg?v=2"
-  },
-  "respiration-3-expirations": {
-   "title": "3 expirations longues",
-   "video": "coach/respiration-3-expirations.mp4?v=2",
-   "sec": 32,
-   "loop": true,
-   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/respiration-3-expirations.jpg?v=2"
-  },
-  "bunny-hop": {
-   "title": "Bunny hop",
-   "video": "coach/bunny-hop.mp4?v=1",
-   "sec": 15,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/bunny-hop.jpg?v=1"
-  },
-  "Bunny hop": {
-   "title": "Bunny hop",
-   "video": "coach/bunny-hop.mp4?v=1",
-   "sec": 15,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/bunny-hop.jpg?v=1"
-  },
-  "epingles": {
-   "title": "Épingles serrées",
-   "video": "coach/epingles.mp4?v=1",
-   "sec": 18,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/epingles.jpg?v=1"
-  },
-  "Épingles serrées": {
-   "title": "Épingles serrées",
-   "video": "coach/epingles.mp4?v=1",
-   "sec": 18,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/epingles.jpg?v=1"
-  },
-  "frein-avant-pente": {
-   "title": "Doser le frein avant en pente",
-   "video": "coach/frein-avant-pente.mp4?v=1",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/frein-avant-pente.jpg?v=1"
-  },
-  "Doser le frein avant en pente": {
-   "title": "Doser le frein avant en pente",
-   "video": "coach/frein-avant-pente.mp4?v=1",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/frein-avant-pente.jpg?v=1"
-  },
-  "freinage-urgence": {
-   "title": "Freinage d’urgence",
-   "video": "coach/freinage-urgence.mp4?v=1",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/freinage-urgence.jpg?v=1"
-  },
-  "Freinage d’urgence": {
-   "title": "Freinage d’urgence",
-   "video": "coach/freinage-urgence.mp4?v=1",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/freinage-urgence.jpg?v=1"
-  },
-  "marches": {
-   "title": "Descendre une marche",
-   "video": "coach/marches.mp4?v=1",
-   "sec": 15,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/marches.jpg?v=1"
-  },
-  "Descendre des marches": {
-   "title": "Descendre une marche",
-   "video": "coach/marches.mp4?v=1",
-   "sec": 15,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/marches.jpg?v=1"
-  },
-  "pedalage-rond": {
-   "title": "Pédalage rond",
-   "video": "coach/pedalage-rond.mp4?v=1",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/pedalage-rond.jpg?v=1"
-  },
-  "Pédalage rond / cadence": {
-   "title": "Pédalage rond",
-   "video": "coach/pedalage-rond.mp4?v=1",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/pedalage-rond.jpg?v=1"
-  },
-  "position-attaque": {
-   "title": "Position d’attaque",
-   "video": "coach/position-attaque.mp4?v=1",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/position-attaque.jpg?v=1"
-  },
-  "Position d’attaque": {
-   "title": "Position d’attaque",
-   "video": "coach/position-attaque.mp4?v=1",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/position-attaque.jpg?v=1"
-  },
-  "pumper": {
-   "title": "Pumper",
-   "video": "coach/pumper.mp4?v=1",
-   "sec": 15,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/pumper.jpg?v=1"
-  },
-  "Pumper": {
-   "title": "Pumper",
-   "video": "coach/pumper.mp4?v=1",
-   "sec": 15,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/pumper.jpg?v=1"
-  },
-  "racines-pierriers": {
-   "title": "Racines et pierriers",
-   "video": "coach/racines-pierriers.mp4?v=1",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/racines-pierriers.jpg?v=1"
-  },
-  "Passer des racines et pierriers": {
-   "title": "Racines et pierriers",
-   "video": "coach/racines-pierriers.mp4?v=1",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/racines-pierriers.jpg?v=1"
-  },
-  "repetitions-cote": {
-   "title": "Répétitions en côte",
-   "video": "coach/repetitions-cote.mp4?v=2",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/repetitions-cote.jpg?v=2"
-  },
-  "Répétitions en côte": {
-   "title": "Répétitions en côte",
-   "video": "coach/repetitions-cote.mp4?v=2",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/repetitions-cote.jpg?v=2"
-  },
-  "slalom": {
-   "title": "Slalom entre plots",
-   "video": "coach/slalom.mp4?v=1",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/slalom.jpg?v=1"
-  },
-  "Slalom entre plots": {
-   "title": "Slalom entre plots",
-   "video": "coach/slalom.mp4?v=1",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/slalom.jpg?v=1"
-  },
-  "sortie-longue": {
-   "title": "Sortie longue",
-   "video": "coach/sortie-longue.mp4?v=1",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/sortie-longue.jpg?v=1"
-  },
-  "Sortie longue à allure facile": {
-   "title": "Sortie longue",
-   "video": "coach/sortie-longue.mp4?v=1",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/sortie-longue.jpg?v=1"
-  },
-  "technique-montee": {
-   "title": "Technique de montée",
-   "video": "coach/technique-montee.mp4?v=2",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/technique-montee.jpg?v=2"
-  },
-  "Technique de montée VTT": {
-   "title": "Technique de montée",
-   "video": "coach/technique-montee.mp4?v=2",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/technique-montee.jpg?v=2"
-  },
-  "virages": {
-   "title": "Virages à plat et relevés",
-   "video": "coach/virages.mp4?v=1",
-   "sec": 16,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/virages.jpg?v=1"
-  },
-  "Virages relevés et à plat": {
-   "title": "Virages à plat et relevés",
-   "video": "coach/virages.mp4?v=1",
-   "sec": 16,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/virages.jpg?v=1"
-  },
-  "zone2": {
-   "title": "Zone 2 (endurance fondamentale)",
-   "video": "coach/zone2.mp4?v=1",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/zone2.jpg?v=1"
-  },
-  "Endurance fondamentale (zones cardio)": {
-   "title": "Zone 2 (endurance fondamentale)",
-   "video": "coach/zone2.mp4?v=1",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/zone2.jpg?v=1"
-  },
-  "echauffement": {
-   "title": "Échauffement",
-   "video": "coach/echauffement.mp4?v=1",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/echauffement.jpg?v=1"
-  },
-  "warmup": {
-   "title": "Échauffement",
-   "video": "coach/echauffement.mp4?v=1",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/echauffement.jpg?v=1"
-  },
-  "manual": {
-   "title": "Manual (roue arrière)",
-   "video": "coach/manual.mp4?v=1",
-   "sec": 15,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/manual.jpg?v=1"
-  },
-  "Wheeling / manual": {
-   "title": "Manual (roue arrière)",
-   "video": "coach/manual.mp4?v=1",
-   "sec": 15,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/manual.jpg?v=1"
-  },
-  "premier-drop": {
-   "title": "Premier drop",
-   "video": "coach/premier-drop.mp4?v=1",
-   "sec": 16,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/premier-drop.jpg?v=1"
-  },
-  "Premier drop": {
-   "title": "Premier drop",
-   "video": "coach/premier-drop.mp4?v=1",
-   "sec": 16,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/premier-drop.jpg?v=1"
-  },
-  "surplace": {
-   "title": "Surplace",
-   "video": "coach/surplace.mp4?v=1",
-   "sec": 16,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/surplace.jpg?v=1"
-  },
-  "Surplace (track stand)": {
-   "title": "Surplace",
-   "video": "coach/surplace.mp4?v=1",
-   "sec": 16,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/surplace.jpg?v=1"
-  },
-  "alimentation": {
-   "title": "Alimentation",
-   "video": "coach/alimentation.mp4?v=1",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/alimentation.jpg?v=1"
-  },
-  "nutrition": {
-   "title": "Alimentation",
-   "video": "coach/alimentation.mp4?v=1",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/alimentation.jpg?v=1"
-  },
-  "hydratation": {
-   "title": "Hydratation",
-   "video": "coach/hydratation.mp4?v=1",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/hydratation.jpg?v=1"
-  },
-  "hydration": {
-   "title": "Hydratation",
-   "video": "coach/hydratation.mp4?v=1",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/hydratation.jpg?v=1"
-  },
-  "sommeil": {
-   "title": "Sommeil et récupération",
-   "video": "coach/sommeil.mp4?v=1",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/sommeil.jpg?v=1"
-  },
-  "sleep": {
-   "title": "Sommeil et récupération",
-   "video": "coach/sommeil.mp4?v=1",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/sommeil.jpg?v=1"
-  },
-  "bmx-depart-grille": {
-   "title": "Départs de grille",
-   "video": "coach/bmx-depart-grille.mp4?v=1",
-   "sec": 21,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/bmx-depart-grille.jpg?v=1"
-  },
-  "bmx-manual-bosses": {
-   "title": "Manual sur les bosses",
-   "video": "coach/bmx-manual-bosses.mp4?v=1",
-   "sec": 15,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/bmx-manual-bosses.jpg?v=1"
-  },
-  "bmx-position-depart": {
-   "title": "Position de départ",
-   "video": "coach/bmx-position-depart.mp4?v=1",
-   "sec": 18,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/bmx-position-depart.jpg?v=1"
-  },
-  "bmx-pump-bosses": {
-   "title": "Pumper la section rythmique",
-   "video": "coach/bmx-pump-bosses.mp4?v=1",
-   "sec": 15,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/bmx-pump-bosses.jpg?v=1"
-  },
-  "bmx-sauter-double": {
-   "title": "Sauter un double",
-   "video": "coach/bmx-sauter-double.mp4?v=1",
-   "sec": 16,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/bmx-sauter-double.jpg?v=1"
-  },
-  "bmx-sprint-ligne": {
-   "title": "Sprint de la première ligne droite",
-   "video": "coach/bmx-sprint-ligne.mp4?v=1",
-   "sec": 18,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/bmx-sprint-ligne.jpg?v=1"
-  },
-  "bmx-tour-chrono": {
-   "title": "Tour complet chronométré",
-   "video": "coach/bmx-tour-chrono.mp4?v=1",
-   "sec": 15,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/bmx-tour-chrono.jpg?v=1"
-  },
-  "bmx-virage-releve": {
-   "title": "Virages relevés",
-   "video": "coach/bmx-virage-releve.mp4?v=1",
-   "sec": 16,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/bmx-virage-releve.jpg?v=1"
-  },
-  "xc-relances": {
-   "title": "Relances",
-   "video": "coach/xc-relances.mp4?v=1",
-   "sec": 16,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/xc-relances.jpg?v=1"
-  },
-  "xc-seuil": {
-   "title": "Seuil en côte",
-   "video": "coach/xc-seuil.mp4?v=1",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/xc-seuil.jpg?v=1"
-  }
- }
 }
