@@ -178,6 +178,38 @@
    "loop": true,
    "desc": "Le mouvement en boucle, muscles travaillés en orange.",
    "poster": "coach/quadriceps.jpg?v=1"
+  },
+  "chat-vache": {
+   "title": "Chat-vache",
+   "video": "coach/chat-vache.mp4?v=1",
+   "sec": 14,
+   "loop": true,
+   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
+   "poster": "coach/chat-vache.jpg?v=1"
+  },
+  "rotations-thoraciques": {
+   "title": "Rotations thoraciques",
+   "video": "coach/rotations-thoraciques.mp4?v=1",
+   "sec": 13,
+   "loop": true,
+   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
+   "poster": "coach/rotations-thoraciques.jpg?v=1"
+  },
+  "pigeon": {
+   "title": "Pigeon",
+   "video": "coach/pigeon.mp4?v=1",
+   "sec": 12,
+   "loop": true,
+   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
+   "poster": "coach/pigeon.jpg?v=1"
+  },
+  "mobility": {
+   "title": "Chat-vache",
+   "video": "coach/chat-vache.mp4?v=1",
+   "sec": 14,
+   "loop": true,
+   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
+   "poster": "coach/chat-vache.jpg?v=1"
   }
  }
 }
