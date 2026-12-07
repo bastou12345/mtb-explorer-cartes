@@ -77,227 +77,227 @@
  "exercises": {
   "Squats et fentes": {
    "title": "Squat",
-   "video": "coach/squat.mp4?v=1",
+   "video": "coach/squat.mp4?v=2",
    "sec": 13,
    "loop": true,
    "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/squat.jpg?v=1"
+   "poster": "coach/squat.jpg?v=2"
   },
   "breath": {
    "title": "Cohérence cardiaque",
-   "video": "coach/respiration.mp4?v=1",
+   "video": "coach/respiration.mp4?v=2",
    "sec": 25,
    "loop": true,
    "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/respiration.jpg?v=1"
+   "poster": "coach/respiration.jpg?v=2"
   },
   "squat": {
    "title": "Squat",
-   "video": "coach/squat.mp4?v=1",
+   "video": "coach/squat.mp4?v=2",
    "sec": 13,
    "loop": true,
    "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/squat.jpg?v=1"
+   "poster": "coach/squat.jpg?v=2"
   },
   "respiration": {
    "title": "Cohérence cardiaque",
-   "video": "coach/respiration.mp4?v=1",
+   "video": "coach/respiration.mp4?v=2",
    "sec": 25,
    "loop": true,
    "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/respiration.jpg?v=1"
+   "poster": "coach/respiration.jpg?v=2"
   },
   "planche": {
    "title": "Planche",
-   "video": "coach/planche.mp4?v=1",
+   "video": "coach/planche.mp4?v=2",
    "sec": 12,
    "loop": true,
    "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/planche.jpg?v=1"
+   "poster": "coach/planche.jpg?v=2"
   },
   "gainage-lateral": {
    "title": "Gainage latéral",
-   "video": "coach/gainage-lateral.mp4?v=1",
+   "video": "coach/gainage-lateral.mp4?v=2",
    "sec": 12,
    "loop": true,
    "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/gainage-lateral.jpg?v=1"
+   "poster": "coach/gainage-lateral.jpg?v=2"
   },
   "pompes": {
    "title": "Pompes",
-   "video": "coach/pompes.mp4?v=1",
+   "video": "coach/pompes.mp4?v=2",
    "sec": 11,
    "loop": true,
    "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/pompes.jpg?v=1"
+   "poster": "coach/pompes.jpg?v=2"
   },
   "Gainage (planche, latéral)": {
    "title": "Planche",
-   "video": "coach/planche.mp4?v=1",
+   "video": "coach/planche.mp4?v=2",
    "sec": 12,
    "loop": true,
    "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/planche.jpg?v=1"
+   "poster": "coach/planche.jpg?v=2"
   },
   "Renforcement spécifique VTT": {
    "title": "Pompes",
-   "video": "coach/pompes.mp4?v=1",
+   "video": "coach/pompes.mp4?v=2",
    "sec": 11,
    "loop": true,
    "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/pompes.jpg?v=1"
+   "poster": "coach/pompes.jpg?v=2"
   },
   "mollets": {
    "title": "Mollets",
-   "video": "coach/mollets.mp4?v=1",
+   "video": "coach/mollets.mp4?v=2",
    "sec": 12,
    "loop": true,
    "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/mollets.jpg?v=1"
+   "poster": "coach/mollets.jpg?v=2"
   },
   "quadriceps": {
    "title": "Quadriceps",
-   "video": "coach/quadriceps.mp4?v=1",
+   "video": "coach/quadriceps.mp4?v=2",
    "sec": 12,
    "loop": true,
    "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/quadriceps.jpg?v=1"
+   "poster": "coach/quadriceps.jpg?v=2"
   },
   "ischios": {
    "title": "Ischio-jambiers",
-   "video": "coach/ischios.mp4?v=1",
+   "video": "coach/ischios.mp4?v=2",
    "sec": 12,
    "loop": true,
    "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/ischios.jpg?v=1"
+   "poster": "coach/ischios.jpg?v=2"
   },
   "fessiers": {
    "title": "Fessiers",
-   "video": "coach/fessiers.mp4?v=1",
+   "video": "coach/fessiers.mp4?v=2",
    "sec": 12,
    "loop": true,
    "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/fessiers.jpg?v=1"
+   "poster": "coach/fessiers.jpg?v=2"
   },
   "stretch": {
    "title": "Quadriceps",
-   "video": "coach/quadriceps.mp4?v=1",
+   "video": "coach/quadriceps.mp4?v=2",
    "sec": 12,
    "loop": true,
    "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/quadriceps.jpg?v=1"
+   "poster": "coach/quadriceps.jpg?v=2"
   },
   "chat-vache": {
    "title": "Chat-vache",
-   "video": "coach/chat-vache.mp4?v=1",
+   "video": "coach/chat-vache.mp4?v=2",
    "sec": 14,
    "loop": true,
    "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/chat-vache.jpg?v=1"
+   "poster": "coach/chat-vache.jpg?v=2"
   },
   "rotations-thoraciques": {
    "title": "Rotations thoraciques",
-   "video": "coach/rotations-thoraciques.mp4?v=1",
+   "video": "coach/rotations-thoraciques.mp4?v=2",
    "sec": 13,
    "loop": true,
    "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/rotations-thoraciques.jpg?v=1"
+   "poster": "coach/rotations-thoraciques.jpg?v=2"
   },
   "pigeon": {
    "title": "Pigeon",
-   "video": "coach/pigeon.mp4?v=1",
+   "video": "coach/pigeon.mp4?v=2",
    "sec": 12,
    "loop": true,
    "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/pigeon.jpg?v=1"
+   "poster": "coach/pigeon.jpg?v=2"
   },
   "mobility": {
    "title": "Chat-vache",
-   "video": "coach/chat-vache.mp4?v=1",
+   "video": "coach/chat-vache.mp4?v=2",
    "sec": 14,
    "loop": true,
    "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/chat-vache.jpg?v=1"
+   "poster": "coach/chat-vache.jpg?v=2"
   },
   "squat-saute": {
    "title": "Squat sauté",
-   "video": "coach/squat-saute.mp4?v=1",
+   "video": "coach/squat-saute.mp4?v=2",
    "sec": 11,
    "loop": true,
    "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/squat-saute.jpg?v=1"
+   "poster": "coach/squat-saute.jpg?v=2"
   },
   "fentes-sautees": {
    "title": "Fentes sautées",
-   "video": "coach/fentes-sautees.mp4?v=1",
+   "video": "coach/fentes-sautees.mp4?v=2",
    "sec": 10,
    "loop": true,
    "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/fentes-sautees.jpg?v=1"
+   "poster": "coach/fentes-sautees.jpg?v=2"
   },
   "pompes-explosives": {
    "title": "Pompes explosives",
-   "video": "coach/pompes-explosives.mp4?v=1",
+   "video": "coach/pompes-explosives.mp4?v=2",
    "sec": 11,
    "loop": true,
    "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/pompes-explosives.jpg?v=1"
+   "poster": "coach/pompes-explosives.jpg?v=2"
   },
   "gainage-dynamique": {
    "title": "Gainage dynamique",
-   "video": "coach/gainage-dynamique.mp4?v=1",
+   "video": "coach/gainage-dynamique.mp4?v=2",
    "sec": 12,
    "loop": true,
    "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/gainage-dynamique.jpg?v=1"
+   "poster": "coach/gainage-dynamique.jpg?v=2"
   },
   "tirage": {
    "title": "Tirage élastique",
-   "video": "coach/tirage.mp4?v=1",
+   "video": "coach/tirage.mp4?v=2",
    "sec": 12,
    "loop": true,
    "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/tirage.jpg?v=1"
+   "poster": "coach/tirage.jpg?v=2"
   },
   "pont-fessier": {
    "title": "Pont fessier",
-   "video": "coach/pont-fessier.mp4?v=1",
+   "video": "coach/pont-fessier.mp4?v=2",
    "sec": 13,
    "loop": true,
    "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/pont-fessier.jpg?v=1"
+   "poster": "coach/pont-fessier.jpg?v=2"
   },
   "fentes": {
    "title": "Fentes",
-   "video": "coach/fentes.mp4?v=1",
+   "video": "coach/fentes.mp4?v=2",
    "sec": 13,
    "loop": true,
    "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/fentes.jpg?v=1"
+   "poster": "coach/fentes.jpg?v=2"
   },
   "fente-basse": {
    "title": "Fente basse (psoas)",
-   "video": "coach/fente-basse.mp4?v=1",
+   "video": "coach/fente-basse.mp4?v=2",
    "sec": 12,
    "loop": true,
    "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/fente-basse.jpg?v=1"
+   "poster": "coach/fente-basse.jpg?v=2"
   },
   "back": {
    "title": "Pont fessier",
-   "video": "coach/pont-fessier.mp4?v=1",
+   "video": "coach/pont-fessier.mp4?v=2",
    "sec": 13,
    "loop": true,
    "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/pont-fessier.jpg?v=1"
+   "poster": "coach/pont-fessier.jpg?v=2"
   },
   "respiration-3-expirations": {
    "title": "3 expirations longues",
-   "video": "coach/respiration-3-expirations.mp4?v=1",
+   "video": "coach/respiration-3-expirations.mp4?v=2",
    "sec": 32,
    "loop": true,
    "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/respiration-3-expirations.jpg?v=1"
+   "poster": "coach/respiration-3-expirations.jpg?v=2"
   }
  }
 }
