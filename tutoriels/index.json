@@ -538,6 +538,70 @@
    "loop": true,
    "desc": "Le geste en boucle, avec les consignes.",
    "poster": "coach/zone2.jpg?v=1"
+  },
+  "echauffement": {
+   "title": "Échauffement",
+   "video": "coach/echauffement.mp4?v=1",
+   "sec": 14,
+   "loop": true,
+   "desc": "Le geste en boucle, avec les consignes.",
+   "poster": "coach/echauffement.jpg?v=1"
+  },
+  "warmup": {
+   "title": "Échauffement",
+   "video": "coach/echauffement.mp4?v=1",
+   "sec": 14,
+   "loop": true,
+   "desc": "Le geste en boucle, avec les consignes.",
+   "poster": "coach/echauffement.jpg?v=1"
+  },
+  "manual": {
+   "title": "Manual (roue arrière)",
+   "video": "coach/manual.mp4?v=1",
+   "sec": 15,
+   "loop": true,
+   "desc": "Le geste en boucle, avec les consignes.",
+   "poster": "coach/manual.jpg?v=1"
+  },
+  "Wheeling / manual": {
+   "title": "Manual (roue arrière)",
+   "video": "coach/manual.mp4?v=1",
+   "sec": 15,
+   "loop": true,
+   "desc": "Le geste en boucle, avec les consignes.",
+   "poster": "coach/manual.jpg?v=1"
+  },
+  "premier-drop": {
+   "title": "Premier drop",
+   "video": "coach/premier-drop.mp4?v=1",
+   "sec": 16,
+   "loop": true,
+   "desc": "Le geste en boucle, avec les consignes.",
+   "poster": "coach/premier-drop.jpg?v=1"
+  },
+  "Premier drop": {
+   "title": "Premier drop",
+   "video": "coach/premier-drop.mp4?v=1",
+   "sec": 16,
+   "loop": true,
+   "desc": "Le geste en boucle, avec les consignes.",
+   "poster": "coach/premier-drop.jpg?v=1"
+  },
+  "surplace": {
+   "title": "Surplace",
+   "video": "coach/surplace.mp4?v=1",
+   "sec": 16,
+   "loop": true,
+   "desc": "Le geste en boucle, avec les consignes.",
+   "poster": "coach/surplace.jpg?v=1"
+  },
+  "Surplace (track stand)": {
+   "title": "Surplace",
+   "video": "coach/surplace.mp4?v=1",
+   "sec": 16,
+   "loop": true,
+   "desc": "Le geste en boucle, avec les consignes.",
+   "poster": "coach/surplace.jpg?v=1"
   }
  }
 }
