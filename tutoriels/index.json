@@ -445,19 +445,19 @@
   },
   "repetitions-cote": {
    "title": "Répétitions en côte",
-   "video": "coach/repetitions-cote.mp4?v=1",
+   "video": "coach/repetitions-cote.mp4?v=2",
    "sec": 14,
    "loop": true,
    "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/repetitions-cote.jpg?v=1"
+   "poster": "coach/repetitions-cote.jpg?v=2"
   },
   "Répétitions en côte": {
    "title": "Répétitions en côte",
-   "video": "coach/repetitions-cote.mp4?v=1",
+   "video": "coach/repetitions-cote.mp4?v=2",
    "sec": 14,
    "loop": true,
    "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/repetitions-cote.jpg?v=1"
+   "poster": "coach/repetitions-cote.jpg?v=2"
   },
   "slalom": {
    "title": "Slalom entre plots",
@@ -493,19 +493,19 @@
   },
   "technique-montee": {
    "title": "Technique de montée",
-   "video": "coach/technique-montee.mp4?v=1",
+   "video": "coach/technique-montee.mp4?v=2",
    "sec": 14,
    "loop": true,
    "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/technique-montee.jpg?v=1"
+   "poster": "coach/technique-montee.jpg?v=2"
   },
   "Technique de montée VTT": {
    "title": "Technique de montée",
-   "video": "coach/technique-montee.mp4?v=1",
+   "video": "coach/technique-montee.mp4?v=2",
    "sec": 14,
    "loop": true,
    "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/technique-montee.jpg?v=1"
+   "poster": "coach/technique-montee.jpg?v=2"
   },
   "virages": {
    "title": "Virages à plat et relevés",
