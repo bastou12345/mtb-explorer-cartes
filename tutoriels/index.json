@@ -602,6 +602,54 @@
    "loop": true,
    "desc": "Le geste en boucle, avec les consignes.",
    "poster": "coach/surplace.jpg?v=1"
+  },
+  "alimentation": {
+   "title": "Alimentation",
+   "video": "coach/alimentation.mp4?v=1",
+   "sec": 14,
+   "loop": true,
+   "desc": "Le geste en boucle, avec les consignes.",
+   "poster": "coach/alimentation.jpg?v=1"
+  },
+  "nutrition": {
+   "title": "Alimentation",
+   "video": "coach/alimentation.mp4?v=1",
+   "sec": 14,
+   "loop": true,
+   "desc": "Le geste en boucle, avec les consignes.",
+   "poster": "coach/alimentation.jpg?v=1"
+  },
+  "hydratation": {
+   "title": "Hydratation",
+   "video": "coach/hydratation.mp4?v=1",
+   "sec": 14,
+   "loop": true,
+   "desc": "Le geste en boucle, avec les consignes.",
+   "poster": "coach/hydratation.jpg?v=1"
+  },
+  "hydration": {
+   "title": "Hydratation",
+   "video": "coach/hydratation.mp4?v=1",
+   "sec": 14,
+   "loop": true,
+   "desc": "Le geste en boucle, avec les consignes.",
+   "poster": "coach/hydratation.jpg?v=1"
+  },
+  "sommeil": {
+   "title": "Sommeil et récupération",
+   "video": "coach/sommeil.mp4?v=1",
+   "sec": 14,
+   "loop": true,
+   "desc": "Le geste en boucle, avec les consignes.",
+   "poster": "coach/sommeil.jpg?v=1"
+  },
+  "sleep": {
+   "title": "Sommeil et récupération",
+   "video": "coach/sommeil.mp4?v=1",
+   "sec": 14,
+   "loop": true,
+   "desc": "Le geste en boucle, avec les consignes.",
+   "poster": "coach/sommeil.jpg?v=1"
   }
  }
 }
