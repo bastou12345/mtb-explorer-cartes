@@ -71,13 +71,73 @@
    "title": "Squat",
    "video": "coach/squat.mp4?v=1",
    "sec": 13,
-   "desc": "Mannequin MTB Explorer : la bonne exécution en boucle."
+   "loop": true,
+   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
+   "poster": "coach/squat.jpg?v=1"
   },
   "breath": {
    "title": "Cohérence cardiaque",
    "video": "coach/respiration.mp4?v=1",
    "sec": 25,
-   "desc": "Inspire 5 s, expire 5 s, en suivant la bulle."
+   "loop": true,
+   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
+   "poster": "coach/respiration.jpg?v=1"
+  },
+  "squat": {
+   "title": "Squat",
+   "video": "coach/squat.mp4?v=1",
+   "sec": 13,
+   "loop": true,
+   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
+   "poster": "coach/squat.jpg?v=1"
+  },
+  "respiration": {
+   "title": "Cohérence cardiaque",
+   "video": "coach/respiration.mp4?v=1",
+   "sec": 25,
+   "loop": true,
+   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
+   "poster": "coach/respiration.jpg?v=1"
+  },
+  "planche": {
+   "title": "Planche",
+   "video": "coach/planche.mp4?v=1",
+   "sec": 12,
+   "loop": true,
+   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
+   "poster": "coach/planche.jpg?v=1"
+  },
+  "gainage-lateral": {
+   "title": "Gainage latéral",
+   "video": "coach/gainage-lateral.mp4?v=1",
+   "sec": 12,
+   "loop": true,
+   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
+   "poster": "coach/gainage-lateral.jpg?v=1"
+  },
+  "pompes": {
+   "title": "Pompes",
+   "video": "coach/pompes.mp4?v=1",
+   "sec": 11,
+   "loop": true,
+   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
+   "poster": "coach/pompes.jpg?v=1"
+  },
+  "Gainage (planche, latéral)": {
+   "title": "Planche",
+   "video": "coach/planche.mp4?v=1",
+   "sec": 12,
+   "loop": true,
+   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
+   "poster": "coach/planche.jpg?v=1"
+  },
+  "Renforcement spécifique VTT": {
+   "title": "Pompes",
+   "video": "coach/pompes.mp4?v=1",
+   "sec": 11,
+   "loop": true,
+   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
+   "poster": "coach/pompes.jpg?v=1"
   }
  }
 }
