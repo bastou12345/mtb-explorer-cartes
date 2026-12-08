@@ -101,10 +101,10 @@
   },
   "Giant": {
    "file": "giant.json",
-   "models": 13,
-   "withGeo": 9,
-   "withBuilds": 11,
-   "builds": 50
+   "models": 14,
+   "withGeo": 14,
+   "withBuilds": 12,
+   "builds": 55
   },
   "Haibike": {
    "file": "haibike.json",
@@ -143,10 +143,10 @@
   },
   "Kona": {
    "file": "kona.json",
-   "models": 25,
-   "withGeo": 18,
-   "withBuilds": 21,
-   "builds": 80
+   "models": 27,
+   "withGeo": 27,
+   "withBuilds": 23,
+   "builds": 87
   },
   "Lapierre": {
    "file": "lapierre.json",
@@ -192,10 +192,10 @@
   },
   "Norco": {
    "file": "norco.json",
-   "models": 11,
-   "withGeo": 11,
-   "withBuilds": 0,
-   "builds": 0
+   "models": 13,
+   "withGeo": 13,
+   "withBuilds": 2,
+   "builds": 5
   },
   "Nukeproof": {
    "file": "nukeproof.json",
@@ -222,8 +222,8 @@
    "file": "pivot.json",
    "models": 9,
    "withGeo": 9,
-   "withBuilds": 0,
-   "builds": 0
+   "withBuilds": 1,
+   "builds": 4
   },
   "Pole": {
    "file": "pole.json",
@@ -234,10 +234,10 @@
   },
   "Polygon": {
    "file": "polygon.json",
-   "models": 5,
-   "withGeo": 5,
-   "withBuilds": 0,
-   "builds": 0
+   "models": 6,
+   "withGeo": 6,
+   "withBuilds": 1,
+   "builds": 2
   },
   "Privateer": {
    "file": "privateer.json",
