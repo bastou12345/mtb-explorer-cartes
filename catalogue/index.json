@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "brands": {
   "Amflow": {
    "file": "amflow.json",
@@ -136,10 +136,10 @@
   },
   "Knolly": {
    "file": "knolly.json",
-   "models": 2,
+   "models": 4,
    "withGeo": 2,
-   "withBuilds": 0,
-   "builds": 0
+   "withBuilds": 4,
+   "builds": 32
   },
   "Kona": {
    "file": "kona.json",
