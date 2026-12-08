@@ -1,0 +1,23 @@
+{
+ "name": "MTB Explorer",
+ "short_name": "MTB Explorer",
+ "lang": "fr",
+ "start_url": "/mtb-explorer-cartes/app/",
+ "scope": "/mtb-explorer-cartes/app/",
+ "display": "standalone",
+ "background_color": "#0E0F11",
+ "theme_color": "#0E0F11",
+ "orientation": "portrait",
+ "icons": [
+  {
+   "src": "/mtb-explorer-cartes/app/icone-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/mtb-explorer-cartes/app/icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
