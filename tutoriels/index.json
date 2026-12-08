@@ -4,73 +4,73 @@
   "tutorials": [
     {
       "id": "premiers-pas",
-      "video": "premiers-pas.mp4?v=4",
-      "poster": "premiers-pas.jpg?v=4",
+      "video": "premiers-pas.mp4?v=5",
+      "poster": "premiers-pas.jpg?v=5",
       "sec": 85
     },
     {
       "id": "carte",
-      "video": "carte.mp4?v=3",
-      "poster": "carte.jpg?v=3",
+      "video": "carte.mp4?v=4",
+      "poster": "carte.jpg?v=4",
       "sec": 69
     },
     {
       "id": "sortie",
-      "video": "sortie.mp4?v=4",
-      "poster": "sortie.jpg?v=4",
+      "video": "sortie.mp4?v=5",
+      "poster": "sortie.jpg?v=5",
       "sec": 60
     },
     {
       "id": "itineraires",
       "title": "Créer et suivre un itinéraire",
       "desc": "Poser tes points sur la carte, enregistrer l’itinéraire, le retrouver dans « Mes itinéraires » et le rouler.",
-      "video": "itineraires.mp4?v=1",
-      "poster": "itineraires.jpg?v=1",
+      "video": "itineraires.mp4?v=2",
+      "poster": "itineraires.jpg?v=2",
       "sec": 48
     },
     {
       "id": "import",
-      "video": "import.mp4?v=5",
-      "poster": "import.jpg?v=5",
+      "video": "import.mp4?v=6",
+      "poster": "import.jpg?v=6",
       "sec": 62
     },
     {
       "id": "pisteur",
-      "video": "pisteur.mp4?v=3",
-      "poster": "pisteur.jpg?v=3",
+      "video": "pisteur.mp4?v=4",
+      "poster": "pisteur.jpg?v=4",
       "sec": 59
     },
     {
       "id": "garage",
-      "video": "garage.mp4?v=3",
-      "poster": "garage.jpg?v=3",
+      "video": "garage.mp4?v=4",
+      "poster": "garage.jpg?v=4",
       "sec": 65
     },
     {
       "id": "coach",
-      "video": "coach.mp4?v=3",
-      "poster": "coach.jpg?v=3",
+      "video": "coach.mp4?v=4",
+      "poster": "coach.jpg?v=4",
       "sec": 95
     },
     {
       "id": "amis",
-      "video": "amis.mp4?v=5",
-      "poster": "amis.jpg?v=5",
+      "video": "amis.mp4?v=6",
+      "poster": "amis.jpg?v=6",
       "sec": 122,
       "title": "Amis et profil"
     },
     {
       "id": "reglages",
       "title": "Réglages des suspensions",
-      "video": "reglages.mp4?v=4",
-      "poster": "reglages.jpg?v=4",
+      "video": "reglages.mp4?v=5",
+      "poster": "reglages.jpg?v=5",
       "sec": 161
     },
     {
       "id": "calendrier",
       "title": "Le calendrier des courses et des sorties",
-      "video": "calendrier.mp4?v=4",
-      "poster": "calendrier.jpg?v=4",
+      "video": "calendrier.mp4?v=5",
+      "poster": "calendrier.jpg?v=5",
       "sec": 80
     }
   ],
