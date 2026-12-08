@@ -59,10 +59,10 @@
   },
   "Cube": {
    "file": "cube.json",
-   "models": 13,
-   "withGeo": 13,
-   "withBuilds": 0,
-   "builds": 0
+   "models": 14,
+   "withGeo": 14,
+   "withBuilds": 1,
+   "builds": 16
   },
   "Evil": {
    "file": "evil.json",
@@ -122,10 +122,10 @@
   },
   "Intense": {
    "file": "intense.json",
-   "models": 4,
-   "withGeo": 4,
-   "withBuilds": 0,
-   "builds": 0
+   "models": 7,
+   "withGeo": 7,
+   "withBuilds": 3,
+   "builds": 22
   },
   "Kellys": {
    "file": "kellys.json",
@@ -150,10 +150,10 @@
   },
   "Lapierre": {
    "file": "lapierre.json",
-   "models": 9,
-   "withGeo": 9,
-   "withBuilds": 9,
-   "builds": 44
+   "models": 10,
+   "withGeo": 10,
+   "withBuilds": 10,
+   "builds": 46
   },
   "Last": {
    "file": "last.json",
@@ -199,17 +199,17 @@
   },
   "Nukeproof": {
    "file": "nukeproof.json",
-   "models": 6,
-   "withGeo": 6,
-   "withBuilds": 0,
-   "builds": 0
+   "models": 7,
+   "withGeo": 7,
+   "withBuilds": 1,
+   "builds": 16
   },
   "Orange": {
    "file": "orange.json",
-   "models": 8,
-   "withGeo": 3,
-   "withBuilds": 6,
-   "builds": 19
+   "models": 10,
+   "withGeo": 10,
+   "withBuilds": 8,
+   "builds": 23
   },
   "Orbea": {
    "file": "orbea.json",
@@ -248,10 +248,10 @@
   },
   "Propain": {
    "file": "propain.json",
-   "models": 4,
-   "withGeo": 4,
-   "withBuilds": 0,
-   "builds": 0
+   "models": 5,
+   "withGeo": 5,
+   "withBuilds": 1,
+   "builds": 16
   },
   "RAAW": {
    "file": "raaw.json",
@@ -311,17 +311,17 @@
   },
   "Saracen": {
    "file": "saracen.json",
-   "models": 1,
-   "withGeo": 1,
-   "withBuilds": 0,
-   "builds": 0
+   "models": 2,
+   "withGeo": 2,
+   "withBuilds": 1,
+   "builds": 16
   },
   "Scott": {
    "file": "scott.json",
-   "models": 6,
-   "withGeo": 6,
-   "withBuilds": 0,
-   "builds": 0
+   "models": 7,
+   "withGeo": 7,
+   "withBuilds": 1,
+   "builds": 16
   },
   "Specialized": {
    "file": "specialized.json",
@@ -339,10 +339,10 @@
   },
   "Trek": {
    "file": "trek.json",
-   "models": 16,
-   "withGeo": 16,
-   "withBuilds": 0,
-   "builds": 0
+   "models": 17,
+   "withGeo": 17,
+   "withBuilds": 1,
+   "builds": 16
   },
   "Vitus": {
    "file": "vitus.json",
