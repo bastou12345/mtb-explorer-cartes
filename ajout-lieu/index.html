@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Faire ajouter un club ou un lieu – MTB Explorer</title>
+<link rel="icon" href="../legal/logo.png">
+<meta name="description" content="Demander l'ajout d'un club BMX, d'une piste BMX, d'un pumptrack ou d'un bike park sur la carte MTB Explorer.">
+<link rel="stylesheet" href="../legal/style.css">
+<script src="../legal/editeur.js"></script>
+<style>
+label{display:block;font-weight:700;font-size:15px;margin:16px 0 6px}
+input,textarea,select{width:100%;background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:11px 12px;font:inherit}
+textarea{min-height:80px}
+button{margin-top:22px;width:100%;background:var(--or);color:#121212;border:0;border-radius:12px;padding:14px;font:inherit;font-weight:800;cursor:pointer}
+button[disabled]{opacity:.5;cursor:not-allowed}
+.err{color:#ff8a65;font-size:14px;margin-top:10px}
+.req{color:var(--or)}
+</style>
+</head>
+<body>
+<main>
+<header><img src="../legal/logo.png" alt=""><div class="brand">MTB <span>EXPLORER</span></div></header>
+<h1>Faire ajouter un club ou un lieu</h1>
+<p>Un nouveau club, une piste BMX (race ou jump), un pumptrack ou un bike park manque sur la carte ? Remplis ces quelques lignes : ta messagerie s'ouvre avec l'e-mail prêt à partir.</p>
+<div class="card">Avant toute publication, on visite le site officiel et on vérifie que le lieu est bien <strong>réel et actif</strong>. Le lieu apparaît ensuite sur la carte de l'appli, et dans la recherche (la loupe en haut à droite).</div>
+
+<form id="f" novalidate>
+<label for="name">Nom du lieu ou du club <span class="req">*</span></label>
+<input id="name" required placeholder="ex. BMX Club de Fuveau">
+<label for="kind">Type <span class="req">*</span></label>
+<select id="kind" required>
+<option value="">Choisir…</option>
+<option>BMX race (piste de course)</option>
+<option>BMX jump / dirt</option>
+<option>Pumptrack</option>
+<option>Bike park</option>
+<option>Club BMX ou VTT</option>
+<option>Autre lieu VTT</option>
+</select>
+<label for="city">Ville <span class="req">*</span></label>
+<input id="city" required placeholder="ex. Fuveau (13)">
+<label for="site">Site officiel (ou page Facebook / Instagram) <span class="req">*</span></label>
+<input id="site" type="url" required placeholder="https://…" autocapitalize="off" autocorrect="off">
+<label for="note">Précisions (facultatif)</label>
+<textarea id="note" placeholder="Adresse, horaires, type de piste…"></textarea>
+<div id="err" class="err"></div>
+<button id="go" type="submit">Envoyer la demande par e-mail</button>
+</form>
+<p class="muted">L'e-mail part de ta propre messagerie, vers <span data-ed="email"></span>. Rien n'est enregistré sur ce site.</p>
+
+<nav class="links"><a href="../assistance/">Assistance</a><a href="../confidentialite/">Politique de confidentialité</a></nav>
+</main>
+<script>
+(function () {
+  var to = ((window.EDITEUR || {}).email || '').trim();
+  var $ = function (id) { return document.getElementById(id); };
+  if (!to) { $('go').disabled = true; $('err').textContent = "L'adresse de contact n'est pas encore en ligne : l'envoi sera possible très bientôt."; }
+  var isUrl = function (s) { return /^(https?:\/\/)?[^\s.]+\.[^\s]{2,}$/i.test(s); };
+  $('f').addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!to) return;
+    var v = function (id) { return $(id).value.trim(); };
+    var miss = [];
+    if (!v('name')) miss.push('le nom'); if (!v('kind')) miss.push('le type'); if (!v('city')) miss.push('la ville');
+    if (!isUrl(v('site'))) miss.push('le site officiel');
+    if (miss.length) { $('err').textContent = 'À compléter : ' + miss.join(', ') + '.'; return; }
+    $('err').textContent = '';
+    var subject = "Demande d'ajout d'un lieu : " + v('name') + ' (' + v('city') + ')';
+    var body = ['Bonjour,', '', 'Je voudrais faire ajouter ce lieu sur la carte de MTB Explorer :', '',
+      'Nom : ' + v('name'), 'Type : ' + v('kind'), 'Ville : ' + v('city'), 'Site officiel : ' + v('site')];
+    if (v('note')) body.push('', 'Précisions : ' + v('note'));
+    body.push('', 'Merci !');
+    location.href = 'mailto:' + to + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body.join('\n'));
+  });
+})();
+</script>
+</body>
+</html>
