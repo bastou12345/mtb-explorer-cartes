@@ -18,7 +18,9 @@
 "nom",
 "site",
 "organisateur"
-]
+],
+"siteOk": true,
+"siteFinal": "https://beynostbmxcotiere.fr/"
 },
 {
 "cod": "4702125",
@@ -35,7 +37,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"mairie": "https://www.saint-quentin.fr/"
 },
 {
 "cod": "4103005",
@@ -52,7 +55,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"mairie": null
 },
 {
 "cod": "4103108",
@@ -68,7 +72,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=4103108",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": null
 },
 {
 "cod": "5306053",
@@ -84,7 +89,9 @@
 "fiche": "https://velo.ffc.fr/contact/?id=5306053",
 "pourquoi": [
 "nom"
-]
+],
+"siteOk": true,
+"siteFinal": "https://www.bikeparkcollerider.fr/"
 },
 {
 "cod": "5306046",
@@ -101,7 +108,9 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true,
+"siteFinal": "https://www.bmxcagnes.fr/"
 },
 {
 "cod": "4107004",
@@ -118,7 +127,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true
 },
 {
 "cod": "4107008",
@@ -134,7 +144,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=4107008",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": null
 },
 {
 "cod": "5109326",
@@ -152,7 +163,8 @@
 "nom",
 "site",
 "organisateur"
-]
+],
+"mairie": null
 },
 {
 "cod": "4610032",
@@ -169,7 +181,9 @@
 "pourquoi": [
 "nom",
 "organisateur"
-]
+],
+"siteOk": true,
+"siteFinal": "https://brst.info/"
 },
 {
 "cod": "4610008",
@@ -185,7 +199,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=4610008",
 "pourquoi": [
 "organisateur"
-]
+],
+"mairie": "https://www.ville-troyes.fr/"
 },
 {
 "cod": "5112186",
@@ -201,7 +216,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=5112186",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": null
 },
 {
 "cod": "5313212",
@@ -218,7 +234,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"mairie": "https://www.vitrolles13.fr/"
 },
 {
 "cod": "5313013",
@@ -234,7 +251,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=5313013",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": "https://www.tarascon.fr/"
 },
 {
 "cod": "5313221",
@@ -251,7 +269,9 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": false,
+"mairie": "https://www.pennes-mirabeau.org/"
 },
 {
 "cod": "5313215",
@@ -268,7 +288,9 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true,
+"mairie": "https://www.cornillonconfoux.fr/"
 },
 {
 "cod": "5313222",
@@ -285,7 +307,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true
 },
 {
 "cod": "4914300",
@@ -303,7 +326,8 @@
 "nom",
 "site",
 "organisateur"
-]
+],
+"siteOk": true
 },
 {
 "cod": "4914324",
@@ -319,7 +343,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=4914324",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": null
 },
 {
 "cod": "4914575",
@@ -335,7 +360,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=4914575",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": "https://www.pont-douilly.fr/"
 },
 {
 "cod": "4914306",
@@ -351,7 +377,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=4914306",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": "https://www.moulins-en-bessin.fr/"
 },
 {
 "cod": "5016230",
@@ -367,7 +394,12 @@
 "fiche": "https://velo.ffc.fr/contact/?id=5016230",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": "https://www.ville-cognac.fr/",
+"pageMairie": {
+"url": "https://www.ville-cognac.fr/annuaire/cognac-bmx/",
+"titre": "Cognac BMX – Ville de Cognac"
+}
 },
 {
 "cod": "5017126",
@@ -384,7 +416,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"mairie": "https://www.ville-saintes.fr/"
 },
 {
 "cod": "5017190",
@@ -401,7 +434,9 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": false,
+"mairie": null
 },
 {
 "cod": "5017205",
@@ -418,7 +453,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"mairie": "https://www.breuillet-17.fr/"
 },
 {
 "cod": "4418319",
@@ -434,7 +470,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=4418319",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": "https://www.ville-bourges.fr/"
 },
 {
 "cod": "4418353",
@@ -451,7 +488,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true
 },
 {
 "cod": "4418236",
@@ -468,7 +506,9 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true,
+"siteFinal": "https://bmx-germinois.clubeo.com/"
 },
 {
 "cod": "4520025",
@@ -485,7 +525,9 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true,
+"siteFinal": "https://bmx-race.corsica/"
 },
 {
 "cod": "4221024",
@@ -502,7 +544,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"mairie": "https://www.beaune.fr/"
 },
 {
 "cod": "4221080",
@@ -518,7 +561,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=4221080",
 "pourquoi": [
 "nom"
-]
+],
+"siteOk": true
 },
 {
 "cod": "4221099",
@@ -534,7 +578,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=4221099",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": null
 },
 {
 "cod": "4322502",
@@ -551,7 +596,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"mairie": "https://www.ville-quevert.fr/"
 },
 {
 "cod": "4322540",
@@ -568,7 +614,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"mairie": "https://www.ploufragan.fr/"
 },
 {
 "cod": "4322504",
@@ -585,7 +632,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true
 },
 {
 "cod": "5024276",
@@ -601,7 +649,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=5024276",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": "https://www.ville-terrasson.fr/"
 },
 {
 "cod": "4225013",
@@ -619,7 +668,8 @@
 "nom",
 "site",
 "organisateur"
-]
+],
+"mairie": null
 },
 {
 "cod": "4225051",
@@ -635,7 +685,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=4225051",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": "https://www.baume-les-dames.org/"
 },
 {
 "cod": "4126290",
@@ -652,7 +703,9 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": false,
+"mairie": "https://www.mairie-chabeuil.com/"
 },
 {
 "cod": "4126315",
@@ -669,7 +722,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true
 },
 {
 "cod": "4126302",
@@ -686,7 +740,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"mairie": "https://www.montelimar.fr/"
 },
 {
 "cod": "4126304",
@@ -703,7 +758,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true
 },
 {
 "cod": "4126305",
@@ -721,7 +777,8 @@
 "nom",
 "site",
 "organisateur"
-]
+],
+"mairie": "https://www.mourssainteusebe.fr/"
 },
 {
 "cod": "4126320",
@@ -739,7 +796,8 @@
 "nom",
 "site",
 "organisateur"
-]
+],
+"mairie": null
 },
 {
 "cod": "4126303",
@@ -757,7 +815,8 @@
 "nom",
 "site",
 "organisateur"
-]
+],
+"siteOk": true
 },
 {
 "cod": "4927303",
@@ -774,7 +833,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true
 },
 {
 "cod": "4927304",
@@ -790,7 +850,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=4927304",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": null
 },
 {
 "cod": "4428176",
@@ -807,7 +868,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true
 },
 {
 "cod": "4428326",
@@ -823,7 +885,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=4428326",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": null
 },
 {
 "cod": "4428291",
@@ -840,7 +903,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"mairie": null
 },
 {
 "cod": "4428252",
@@ -856,7 +920,12 @@
 "fiche": "https://velo.ffc.fr/contact/?id=4428252",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": "https://nogentleroi.fr/",
+"pageMairie": {
+"url": "https://nogentleroi.fr/sports/bmx/",
+"titre": "BMX – Nogent le roi"
+}
 },
 {
 "cod": "4329541",
@@ -872,7 +941,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=4329541",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": "https://www.plogonnec.fr/"
 },
 {
 "cod": "4329547",
@@ -889,7 +959,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true
 },
 {
 "cod": "4329511",
@@ -906,7 +977,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"mairie": "https://locmaria-plouzane.fr/"
 },
 {
 "cod": "4329543",
@@ -923,7 +995,9 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true,
+"mairie": "https://ville-plougastel.bzh/"
 },
 {
 "cod": "4329013",
@@ -940,7 +1014,9 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true,
+"siteFinal": "https://guipavasbmx.fr/"
 },
 {
 "cod": "5131170",
@@ -957,7 +1033,9 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": false,
+"mairie": null
 },
 {
 "cod": "5033064",
@@ -974,7 +1052,9 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true,
+"siteFinal": "https://www.stadebordelais-bmx.com/page/454954-accueil"
 },
 {
 "cod": "5033045",
@@ -991,7 +1071,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true
 },
 {
 "cod": "5033066",
@@ -1007,7 +1088,10 @@
 "fiche": "https://velo.ffc.fr/contact/?id=5033066",
 "pourquoi": [
 "site"
-]
+],
+"siteOk": true,
+"mairie": null,
+"siteFinal": "https://www.artiguesbmx.com/page/1648928-accueil"
 },
 {
 "cod": "5033078",
@@ -1023,7 +1107,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=5033078",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": null
 },
 {
 "cod": "5033049",
@@ -1039,7 +1124,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=5033049",
 "pourquoi": [
 "organisateur"
-]
+],
+"mairie": "http://www.mairie-avensan.fr/"
 },
 {
 "cod": "5033074",
@@ -1056,7 +1142,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true
 },
 {
 "cod": "5033079",
@@ -1073,7 +1160,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true
 },
 {
 "cod": "5033080",
@@ -1089,7 +1177,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=5033080",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": null
 },
 {
 "cod": "5134100",
@@ -1106,7 +1195,9 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true,
+"siteFinal": "https://www.bmx-frontignan.com/"
 },
 {
 "cod": "5134057",
@@ -1122,7 +1213,12 @@
 "fiche": "https://velo.ffc.fr/contact/?id=5134057",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": "https://www.ville-serignan.fr/",
+"pageMairie": {
+"url": "https://www.ville-serignan.fr/annuaire-des-associa/passion-bmx/",
+"titre": "Passion BMX - Mairie de Sérignan"
+}
 },
 {
 "cod": "4335516",
@@ -1139,7 +1235,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true
 },
 {
 "cod": "4335533",
@@ -1157,7 +1254,8 @@
 "nom",
 "site",
 "organisateur"
-]
+],
+"mairie": "https://www.vitre.bzh/"
 },
 {
 "cod": "4335515",
@@ -1173,7 +1271,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=4335515",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": "https://www.ville-acigne.fr/"
 },
 {
 "cod": "4436309",
@@ -1189,7 +1288,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=4436309",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": "https://www.chateauroux-metropole.fr/"
 },
 {
 "cod": "4437273",
@@ -1207,7 +1307,8 @@
 "nom",
 "site",
 "organisateur"
-]
+],
+"siteOk": true
 },
 {
 "cod": "4437311",
@@ -1224,7 +1325,12 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"mairie": "https://www.azaysurcher.fr/",
+"pageMairie": {
+"url": "https://www.azaysurcher.fr/azay-bmx/",
+"titre": "Azay BMX Club – Azay-sur-Cher"
+}
 },
 {
 "cod": "4437189",
@@ -1241,7 +1347,9 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true,
+"siteFinal": "https://bmxclub-jouelestours.fr/"
 },
 {
 "cod": "4437385",
@@ -1257,7 +1365,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=4437385",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": null
 },
 {
 "cod": "4437196",
@@ -1275,7 +1384,13 @@
 "nom",
 "site",
 "organisateur"
-]
+],
+"siteOk": false,
+"mairie": "https://www.ville-saint-avertin.fr/",
+"pageMairie": {
+"url": "https://www.ville-saint-avertin.fr/VIE-QUOTIDIENNE/Annuaires/Annuaire-des-associations/BMX",
+"titre": "BMX"
+}
 },
 {
 "cod": "4138008",
@@ -1292,7 +1407,9 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true,
+"siteFinal": "https://voironvoreppebmx.fr/"
 },
 {
 "cod": "4138306",
@@ -1309,7 +1426,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true
 },
 {
 "cod": "4138301",
@@ -1326,7 +1444,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true
 },
 {
 "cod": "4239029",
@@ -1342,7 +1461,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=4239029",
 "pourquoi": [
 "site"
-]
+],
+"siteOk": true
 },
 {
 "cod": "5040173",
@@ -1359,7 +1479,12 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"mairie": "http://www.montdemarsan.fr/",
+"pageMairie": {
+"url": "https://www.montdemarsan.fr/annuaire-assos/stade-montois-bmx/",
+"titre": "Stade Montois BMX - Mont de Marsan"
+}
 },
 {
 "cod": "4441247",
@@ -1375,7 +1500,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=4441247",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": "https://www.mairie-theillay.fr/fr.html/"
 },
 {
 "cod": "4441210",
@@ -1391,7 +1517,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=4441210",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": "https://saintclaudedediray.fr/"
 },
 {
 "cod": "4441381",
@@ -1407,7 +1534,12 @@
 "fiche": "https://velo.ffc.fr/contact/?id=4441381",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": "https://www.mer41.fr/",
+"pageMairie": {
+"url": "https://www.mer41.fr/fiche-annuaire/bicross-club-merois/",
+"titre": "Bicross Club Mérois - Mer"
+}
 },
 {
 "cod": "4142103",
@@ -1425,7 +1557,9 @@
 "nom",
 "site",
 "organisateur"
-]
+],
+"siteOk": true,
+"siteFinal": "https://www.st-etienne-bmx.com/"
 },
 {
 "cod": "4142026",
@@ -1441,7 +1575,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=4142026",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": null
 },
 {
 "cod": "4142106",
@@ -1458,7 +1593,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"mairie": "http://www.lafouillouse.fr/"
 },
 {
 "cod": "4142107",
@@ -1476,7 +1612,8 @@
 "nom",
 "site",
 "organisateur"
-]
+],
+"mairie": null
 },
 {
 "cod": "4142110",
@@ -1493,7 +1630,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"mairie": "http://www.saintmarcellinenforez.fr/"
 },
 {
 "cod": "4142109",
@@ -1510,7 +1648,9 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true,
+"siteFinal": "https://www.bmx-vdg.com/"
 },
 {
 "cod": "5244007",
@@ -1526,7 +1666,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=5244007",
 "pourquoi": [
 "organisateur"
-]
+],
+"siteOk": true
 },
 {
 "cod": "5244634",
@@ -1543,7 +1684,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true
 },
 {
 "cod": "5244603",
@@ -1559,7 +1701,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=5244603",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": "https://www.nozay44.fr/"
 },
 {
 "cod": "5244612",
@@ -1575,7 +1718,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=5244612",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": "https://www.ville-savenay.fr/"
 },
 {
 "cod": "5244607",
@@ -1592,7 +1736,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"mairie": null
 },
 {
 "cod": "5244623",
@@ -1608,7 +1753,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=5244623",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": "https://www.vallet.fr/"
 },
 {
 "cod": "5244635",
@@ -1624,7 +1770,12 @@
 "fiche": "https://velo.ffc.fr/contact/?id=5244635",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": "https://www.laturballe.fr/",
+"pageMairie": {
+"url": "https://www.laturballe.fr/association/presquile-bmx/",
+"titre": "Presqu'île BMX - Mairie de La Turballe"
+}
 },
 {
 "cod": "5244633",
@@ -1640,7 +1791,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=5244633",
 "pourquoi": [
 "nom"
-]
+],
+"siteOk": true
 },
 {
 "cod": "5244609",
@@ -1656,7 +1808,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=5244609",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": "https://www.saintnazaire.fr/"
 },
 {
 "cod": "4445327",
@@ -1673,7 +1826,9 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true,
+"siteFinal": "https://www.olivetbicross.fr/page/1529165-presentation"
 },
 {
 "cod": "4445317",
@@ -1689,7 +1844,9 @@
 "fiche": "https://velo.ffc.fr/contact/?id=4445317",
 "pourquoi": [
 "site"
-]
+],
+"siteOk": true,
+"siteFinal": "https://www.bccqb-bmx.com/"
 },
 {
 "cod": "5249608",
@@ -1706,7 +1863,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"mairie": "https://www.cholet.fr/welcome/"
 },
 {
 "cod": "5249629",
@@ -1722,7 +1880,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=5249629",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": "http://www.turquant.fr/"
 },
 {
 "cod": "4950560",
@@ -1738,7 +1897,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=4950560",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": null
 },
 {
 "cod": "4950363",
@@ -1755,7 +1915,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true
 },
 {
 "cod": "4651009",
@@ -1772,7 +1933,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true
 },
 {
 "cod": "5253636",
@@ -1789,7 +1951,9 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true,
+"siteFinal": "https://www.bmxchateaugontier.fr/"
 },
 {
 "cod": "5253626",
@@ -1806,7 +1970,12 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"mairie": "http://www.argentre.fr/",
+"pageMairie": {
+"url": "https://www.argentre.fr/lieu/terrain-de-bmx/",
+"titre": "Terrain de Bmx – Mairie d'Argentré"
+}
 },
 {
 "cod": "5253638",
@@ -1823,7 +1992,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true
 },
 {
 "cod": "5253606",
@@ -1839,7 +2009,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=5253606",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": "https://www.change53.fr/"
 },
 {
 "cod": "4655188",
@@ -1855,7 +2026,12 @@
 "fiche": "https://velo.ffc.fr/contact/?id=4655188",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": "https://www.contrisson.fr/",
+"pageMairie": {
+"url": "https://www.contrisson.fr/bmx-contrisson/",
+"titre": "BMX Contrisson - Commune de Contrisson"
+}
 },
 {
 "cod": "4356525",
@@ -1871,7 +2047,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=4356525",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": null
 },
 {
 "cod": "4356245",
@@ -1887,7 +2064,12 @@
 "fiche": "https://velo.ffc.fr/contact/?id=4356245",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": "https://www.plouay.fr/",
+"pageMairie": {
+"url": "https://www.plouay.fr/association/plouay-bmx/",
+"titre": "Plouay BMX - Mairie de Plouay"
+}
 },
 {
 "cod": "4335545",
@@ -1904,7 +2086,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"mairie": "http://www.saintjeanlapoterie.fr/"
 },
 {
 "cod": "4356496",
@@ -1920,7 +2103,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=4356496",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": "https://www.sarzeau.fr/"
 },
 {
 "cod": "4356523",
@@ -1937,7 +2121,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true
 },
 {
 "cod": "4356538",
@@ -1954,7 +2139,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"mairie": "https://www.hennebont.bzh/"
 },
 {
 "cod": "4258062",
@@ -1971,7 +2157,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"mairie": "https://www.urzy.fr/"
 },
 {
 "cod": "4759258",
@@ -1988,7 +2175,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"mairie": "https://www.lille.fr/"
 },
 {
 "cod": "4759275",
@@ -2005,7 +2193,9 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true,
+"siteFinal": "https://bmx-arleux.assoconnect.com/page/1311106-presentation"
 },
 {
 "cod": "4759267",
@@ -2022,7 +2212,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"mairie": "https://www.roncq.fr/"
 },
 {
 "cod": "4759270",
@@ -2038,7 +2229,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=4759270",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": "https://www.ville-lagorgue.fr/home/"
 },
 {
 "cod": "4759261",
@@ -2055,7 +2247,9 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true,
+"siteFinal": "https://www.nordbmxclub.fr/"
 },
 {
 "cod": "4759259",
@@ -2072,7 +2266,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"mairie": "https://marchiennes.fr/fr/"
 },
 {
 "cod": "4760011",
@@ -2089,7 +2284,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true
 },
 {
 "cod": "4760170",
@@ -2106,7 +2302,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true
 },
 {
 "cod": "4760020",
@@ -2123,7 +2320,12 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"mairie": "https://crepyenvalois.fr/",
+"pageMairie": {
+"url": "https://crepyenvalois.fr/bouger-sortir-decouvrir/portail-de-la-vie-associative-2/annuaire-des-associations/crepy-bmx/",
+"titre": "Crépy BMX (USC) - Crépy-en-Valois"
+}
 },
 {
 "cod": "4760007",
@@ -2140,7 +2342,9 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true,
+"siteFinal": "https://bstbmx.fr/"
 },
 {
 "cod": "4961412",
@@ -2157,7 +2361,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true
 },
 {
 "cod": "4961515",
@@ -2174,7 +2379,9 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true,
+"siteFinal": "https://www.argentanbmx.fr/"
 },
 {
 "cod": "4961323",
@@ -2190,7 +2397,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=4961323",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": "https://www.messei.fr/"
 },
 {
 "cod": "4762254",
@@ -2206,7 +2414,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=4762254",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": "https://www.calais.fr/fr/"
 },
 {
 "cod": "4762257",
@@ -2223,7 +2432,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"mairie": null
 },
 {
 "cod": "4762253",
@@ -2239,7 +2449,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=4762253",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": "https://www.mairieecurie.fr/"
 },
 {
 "cod": "4762256",
@@ -2256,7 +2467,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"mairie": "http://www.fleurbaix.fr/"
 },
 {
 "cod": "4163103",
@@ -2273,7 +2485,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true
 },
 {
 "cod": "4163121",
@@ -2290,7 +2503,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"mairie": "https://www.ville-gerzat.fr/"
 },
 {
 "cod": "4163104",
@@ -2308,7 +2522,8 @@
 "nom",
 "site",
 "organisateur"
-]
+],
+"siteOk": true
 },
 {
 "cod": "4163102",
@@ -2325,7 +2540,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true
 },
 {
 "cod": "4163097",
@@ -2343,7 +2559,8 @@
 "nom",
 "site",
 "organisateur"
-]
+],
+"siteOk": true
 },
 {
 "cod": "4163146",
@@ -2360,7 +2577,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true
 },
 {
 "cod": "5064351",
@@ -2376,7 +2594,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=5064351",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": "https://www.pau.fr/demarches-et-inscriptions-0/"
 },
 {
 "cod": "5064335",
@@ -2393,7 +2612,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"mairie": "https://www.denguin.fr/"
 },
 {
 "cod": "5165174",
@@ -2409,7 +2629,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=5165174",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": "https://www.tarbes.fr/"
 },
 {
 "cod": "5165169",
@@ -2425,7 +2646,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=5165169",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": "https://www.soues.com/"
 },
 {
 "cod": "4667054",
@@ -2442,7 +2664,9 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true,
+"siteFinal": "http://bmxstrasbourg.fr/"
 },
 {
 "cod": "4667032",
@@ -2458,7 +2682,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=4667032",
 "pourquoi": [
 "organisateur"
-]
+],
+"mairie": "https://schwenheim.fr/"
 },
 {
 "cod": "4668202",
@@ -2475,7 +2700,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"mairie": null
 },
 {
 "cod": "4169119",
@@ -2492,7 +2718,9 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true,
+"siteFinal": "https://bmxneuville.com/"
 },
 {
 "cod": "4169111",
@@ -2509,7 +2737,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"mairie": null
 },
 {
 "cod": "4169118",
@@ -2527,7 +2756,8 @@
 "nom",
 "site",
 "organisateur"
-]
+],
+"mairie": null
 },
 {
 "cod": "4169063",
@@ -2543,7 +2773,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=4169063",
 "pourquoi": [
 "organisateur"
-]
+],
+"mairie": "http://www.amplepuis.fr/"
 },
 {
 "cod": "4169112",
@@ -2559,7 +2790,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=4169112",
 "pourquoi": [
 "site"
-]
+],
+"siteOk": true
 },
 {
 "cod": "4169116",
@@ -2575,7 +2807,9 @@
 "fiche": "https://velo.ffc.fr/contact/?id=4169116",
 "pourquoi": [
 "site"
-]
+],
+"siteOk": true,
+"siteFinal": "https://bmxvttlimonest.com/"
 },
 {
 "cod": "4270078",
@@ -2593,7 +2827,8 @@
 "nom",
 "site",
 "organisateur"
-]
+],
+"siteOk": true
 },
 {
 "cod": "4173310",
@@ -2610,7 +2845,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true
 },
 {
 "cod": "4174312",
@@ -2627,7 +2863,10 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true,
+"mairie": "https://www.annecy.fr/",
+"siteFinal": "https://bicrosscrangevrier.weebly.com/"
 },
 {
 "cod": "4976314",
@@ -2644,7 +2883,12 @@
 "pourquoi": [
 "nom",
 "organisateur"
-]
+],
+"mairie": "http://www.bolbec.fr/",
+"pageMairie": {
+"url": "https://www.bolbec.fr/association/club-omnisports-de-bolbec-nointot-section-bmx/",
+"titre": "Club Omnisports de Bolbec-Nointot Section BMX - Ville de Bolbec"
+}
 },
 {
 "cod": "4976520",
@@ -2661,7 +2905,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"mairie": null
 },
 {
 "cod": "4976570",
@@ -2677,7 +2922,12 @@
 "fiche": "https://velo.ffc.fr/contact/?id=4976570",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": "https://www.ville-montivilliers.fr/",
+"pageMairie": {
+"url": "https://www.ville-montivilliers.fr/lieu/piste-de-bmx/",
+"titre": "Montivilliers - Piste de BMX"
+}
 },
 {
 "cod": "4976319",
@@ -2694,7 +2944,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"mairie": "https://www.mairie-sotteville-les-rouen.fr/"
 },
 {
 "cod": "4976313",
@@ -2710,7 +2961,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=4976313",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": "http://www.ville-petit-couronne.fr/"
 },
 {
 "cod": "4877118",
@@ -2727,7 +2979,9 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": false,
+"mairie": "https://solers.fr/"
 },
 {
 "cod": "4877137",
@@ -2744,7 +2998,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true
 },
 {
 "cod": "4877125",
@@ -2760,7 +3015,9 @@
 "fiche": "https://velo.ffc.fr/contact/?id=4877125",
 "pourquoi": [
 "nom"
-]
+],
+"siteOk": true,
+"siteFinal": "http://bc2000-villeparisis.blogspot.com/"
 },
 {
 "cod": "4877147",
@@ -2777,7 +3034,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"mairie": "https://www.boutigny77.fr/"
 },
 {
 "cod": "4877148",
@@ -2794,7 +3052,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true
 },
 {
 "cod": "4878219",
@@ -2811,7 +3070,9 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true,
+"siteFinal": "https://bmxlesclayes.fr/"
 },
 {
 "cod": "4878244",
@@ -2828,7 +3089,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"mairie": null
 },
 {
 "cod": "4878205",
@@ -2845,7 +3107,9 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true,
+"siteFinal": "https://www.bmxstnomlabreteche.org/"
 },
 {
 "cod": "4878208",
@@ -2862,7 +3126,9 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true,
+"siteFinal": "https://voisinsbmx.fr/"
 },
 {
 "cod": "5079130",
@@ -2878,7 +3144,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=5079130",
 "pourquoi": [
 "nom"
-]
+],
+"siteOk": true
 },
 {
 "cod": "5079175",
@@ -2895,7 +3162,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"mairie": "https://mairie-melle.fr/"
 },
 {
 "cod": "5383033",
@@ -2912,7 +3180,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"mairie": "https://www.sainte-maxime.fr/"
 },
 {
 "cod": "5383016",
@@ -2928,7 +3197,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=5383016",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": null
 },
 {
 "cod": "5383048",
@@ -2946,7 +3216,8 @@
 "nom",
 "site",
 "organisateur"
-]
+],
+"mairie": null
 },
 {
 "cod": "5383062",
@@ -2962,7 +3233,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=5383062",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": null
 },
 {
 "cod": "5383089",
@@ -2979,7 +3251,9 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true,
+"mairie": "http://www.puget-ville.fr/"
 },
 {
 "cod": "5383014",
@@ -2996,7 +3270,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true
 },
 {
 "cod": "5384210",
@@ -3013,7 +3288,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"mairie": "https://www.avignon.fr/"
 },
 {
 "cod": "5384245",
@@ -3029,7 +3305,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=5384245",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": null
 },
 {
 "cod": "5384211",
@@ -3046,7 +3323,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true
 },
 {
 "cod": "5384155",
@@ -3062,7 +3340,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=5384155",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": "https://www.perneslesfontaines.fr/"
 },
 {
 "cod": "5384170",
@@ -3079,7 +3358,9 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true,
+"siteFinal": "https://www.bmxpernois.com/page/1922213-presentation"
 },
 {
 "cod": "5384236",
@@ -3097,7 +3378,9 @@
 "nom",
 "site",
 "organisateur"
-]
+],
+"siteOk": true,
+"mairie": "https://www.ville-sarrians.fr/accueil.html/"
 },
 {
 "cod": "5384203",
@@ -3114,7 +3397,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"mairie": null
 },
 {
 "cod": "5384047",
@@ -3130,7 +3414,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=5384047",
 "pourquoi": [
 "organisateur"
-]
+],
+"mairie": "https://ville-bollene.fr/fr/"
 },
 {
 "cod": "5285604",
@@ -3147,7 +3432,12 @@
 "pourquoi": [
 "nom",
 "organisateur"
-]
+],
+"mairie": "https://www.larochesuryon.fr/",
+"pageMairie": {
+"url": "https://larochesuryon.fr/annuaires/bmx-club-la-roche-sur-yon/",
+"titre": "BMX Club La Roche-sur-Yon | La Roche-sur-Yon – Ville et Agglomération"
+}
 },
 {
 "cod": "5285614",
@@ -3163,7 +3453,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=5285614",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": "https://notredamederiez.fr/"
 },
 {
 "cod": "5285605",
@@ -3179,7 +3470,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=5285605",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": "https://champagne-les-marais.com/"
 },
 {
 "cod": "5087042",
@@ -3195,7 +3487,9 @@
 "fiche": "https://velo.ffc.fr/contact/?id=5087042",
 "pourquoi": [
 "nom"
-]
+],
+"siteOk": false,
+"mairie": "https://www.saint-junien.fr/"
 },
 {
 "cod": "5087044",
@@ -3212,7 +3506,9 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true,
+"siteFinal": "https://bmxclubdelimoges.fr/"
 },
 {
 "cod": "5087054",
@@ -3230,7 +3526,8 @@
 "nom",
 "site",
 "organisateur"
-]
+],
+"mairie": "https://saintpriesttaurion.fr/"
 },
 {
 "cod": "5087029",
@@ -3247,7 +3544,9 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": false,
+"mairie": null
 },
 {
 "cod": "4688077",
@@ -3263,7 +3562,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=4688077",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": "https://www.saulxures-sur-moselotte.fr/"
 },
 {
 "cod": "4289015",
@@ -3279,7 +3579,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=4289015",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": "https://www.auxerre.fr/"
 },
 {
 "cod": "4289076",
@@ -3295,7 +3596,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=4289076",
 "pourquoi": [
 "site"
-]
+],
+"mairie": null
 },
 {
 "cod": "4891315",
@@ -3312,7 +3614,12 @@
 "pourquoi": [
 "nom",
 "organisateur"
-]
+],
+"mairie": "https://www.montgeron.fr/",
+"pageMairie": {
+"url": "https://www.montgeron.fr/fiche-annuaire-association/montgeron-bicrossing/",
+"titre": "Montgeron Bicrossing - Montgeron"
+}
 },
 {
 "cod": "4891310",
@@ -3329,7 +3636,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true
 },
 {
 "cod": "4893507",
@@ -3345,7 +3653,9 @@
 "fiche": "https://velo.ffc.fr/contact/?id=4893507",
 "pourquoi": [
 "nom"
-]
+],
+"siteOk": true,
+"mairie": "https://www.noisylegrand.fr/"
 },
 {
 "cod": "4894612",
@@ -3362,7 +3672,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true
 },
 {
 "cod": "4895701",
@@ -3378,7 +3689,13 @@
 "fiche": "https://velo.ffc.fr/contact/?id=4895701",
 "pourquoi": [
 "site"
-]
+],
+"siteOk": false,
+"mairie": "https://www.ville-franconville.fr/",
+"pageMairie": {
+"url": "https://www.ville-franconville.fr/fiche-annuaire/bicross-club-du-val-doise-franconville/",
+"titre": "Bicross Club du Val-d'Oise Franconville - Franconville"
+}
 },
 {
 "cod": "4895726",
@@ -3395,7 +3712,9 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true,
+"siteFinal": "https://www.osnybmxclub.com/"
 },
 {
 "cod": "4895727",
@@ -3412,7 +3731,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true
 },
 {
 "cod": "6297007",
@@ -3429,7 +3749,8 @@
 "pourquoi": [
 "nom",
 "site"
-]
+],
+"siteOk": true
 },
 {
 "cod": "6297002",
@@ -3445,7 +3766,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=6297002",
 "pourquoi": [
 "nom"
-]
+],
+"siteOk": true
 },
 {
 "cod": "6297079",
@@ -3461,7 +3783,8 @@
 "fiche": "https://velo.ffc.fr/contact/?id=6297079",
 "pourquoi": [
 "nom"
-]
+],
+"mairie": "https://www.lapossession.re/"
 }
 ]
 }
