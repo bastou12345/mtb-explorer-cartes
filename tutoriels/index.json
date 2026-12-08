@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "tutorials": [
     {
       "id": "premiers-pas",
@@ -10,9 +10,11 @@
     },
     {
       "id": "carte",
-      "video": "carte.mp4?v=3",
-      "poster": "carte.jpg?v=3",
-      "sec": 69
+      "video": "carte.mp4?v=4",
+      "poster": "carte.jpg?v=4",
+      "sec": 131,
+      "title": "La carte : fonds, lieux, couleurs et liseré bronze",
+      "desc": "Le menu ☰ (Fond, Lieux, Couleurs, Affichage), les lieux cliquables qui mènent aux vrais sites, la couleur des pistes, le retour automatique en vue large et le liseré de lumière bronze du dernier point touché."
     },
     {
       "id": "sortie",
