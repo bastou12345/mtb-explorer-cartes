@@ -8,6 +8,20 @@
    "withBuilds": 4,
    "builds": 9
   },
+  "BH": {
+   "file": "bh.json",
+   "models": 1,
+   "withGeo": 1,
+   "withBuilds": 0,
+   "builds": 0
+  },
+  "BMC": {
+   "file": "bmc.json",
+   "models": 3,
+   "withGeo": 3,
+   "withBuilds": 2,
+   "builds": 3
+  },
   "Banshee": {
    "file": "banshee.json",
    "models": 4,
@@ -22,13 +36,6 @@
    "withBuilds": 0,
    "builds": 0
   },
-  "BH": {
-   "file": "bh.json",
-   "models": 1,
-   "withGeo": 1,
-   "withBuilds": 0,
-   "builds": 0
-  },
   "Black Ops": {
    "file": "black-ops.json",
    "models": 1,
@@ -36,13 +43,6 @@
    "withBuilds": 0,
    "builds": 0,
    "bmx": 1
-  },
-  "BMC": {
-   "file": "bmc.json",
-   "models": 3,
-   "withGeo": 3,
-   "withBuilds": 2,
-   "builds": 3
   },
   "Bombtrack": {
    "file": "bombtrack.json",
@@ -68,6 +68,14 @@
    "builds": 3,
    "bmx": 1
   },
+  "CTM": {
+   "file": "ctm.json",
+   "models": 2,
+   "withGeo": 2,
+   "withBuilds": 2,
+   "builds": 4,
+   "bmx": 2
+  },
   "Cannondale": {
    "file": "cannondale.json",
    "models": 12,
@@ -84,11 +92,10 @@
   },
   "Chase": {
    "file": "chase.json",
-   "models": 2,
-   "withGeo": 0,
-   "withBuilds": 2,
-   "builds": 16,
-   "bmx": 2
+   "models": 7,
+   "withGeo": 7,
+   "withBuilds": 7,
+   "builds": 21
   },
   "Collective": {
    "file": "collective.json",
@@ -120,14 +127,6 @@
    "withBuilds": 10,
    "builds": 43
   },
-  "CTM": {
-   "file": "ctm.json",
-   "models": 2,
-   "withGeo": 2,
-   "withBuilds": 2,
-   "builds": 4,
-   "bmx": 2
-  },
   "Cube": {
    "file": "cube.json",
    "models": 14,
@@ -142,6 +141,20 @@
    "withBuilds": 13,
    "builds": 17,
    "bmx": 15
+  },
+  "DK": {
+   "file": "dk.json",
+   "models": 21,
+   "withGeo": 20,
+   "withBuilds": 20,
+   "builds": 33
+  },
+  "DMR": {
+   "file": "dmr.json",
+   "models": 5,
+   "withGeo": 5,
+   "withBuilds": 5,
+   "builds": 5
   },
   "Dallingridge": {
    "file": "dallingridge.json",
@@ -166,21 +179,6 @@
    "withBuilds": 1,
    "builds": 1,
    "bmx": 1
-  },
-  "DK": {
-   "file": "dk.json",
-   "models": 21,
-   "withGeo": 20,
-   "withBuilds": 20,
-   "builds": 33,
-   "bmx": 20
-  },
-  "DMR": {
-   "file": "dmr.json",
-   "models": 5,
-   "withGeo": 5,
-   "withBuilds": 5,
-   "builds": 5
   },
   "Early Rider": {
    "file": "early-rider.json",
@@ -291,6 +289,13 @@
    "withBuilds": 0,
    "builds": 0
   },
+  "GT": {
+   "file": "gt.json",
+   "models": 94,
+   "withGeo": 94,
+   "withBuilds": 91,
+   "builds": 193
+  },
   "Ghost": {
    "file": "ghost.json",
    "models": 10,
@@ -306,14 +311,6 @@
    "builds": 77,
    "bmx": 11
   },
-  "GT": {
-   "file": "gt.json",
-   "models": 94,
-   "withGeo": 56,
-   "withBuilds": 91,
-   "builds": 193,
-   "bmx": 77
-  },
   "Haibike": {
    "file": "haibike.json",
    "models": 8,
@@ -323,11 +320,10 @@
   },
   "Haro": {
    "file": "haro.json",
-   "models": 100,
-   "withGeo": 75,
-   "withBuilds": 81,
-   "builds": 157,
-   "bmx": 100
+   "models": 102,
+   "withGeo": 92,
+   "withBuilds": 83,
+   "builds": 159
   },
   "Huffy": {
    "file": "huffy.json",
@@ -351,6 +347,13 @@
    "withGeo": 7,
    "withBuilds": 0,
    "builds": 0
+  },
+  "Inspyre": {
+   "file": "inspyre.json",
+   "models": 6,
+   "withGeo": 6,
+   "withBuilds": 6,
+   "builds": 22
   },
   "Intense": {
    "file": "intense.json",
@@ -442,11 +445,10 @@
   },
   "Meybo": {
    "file": "meybo.json",
-   "models": 22,
-   "withGeo": 11,
-   "withBuilds": 22,
-   "builds": 66,
-   "bmx": 22
+   "models": 23,
+   "withGeo": 23,
+   "withBuilds": 23,
+   "builds": 66
   },
   "Mondraker": {
    "file": "mondraker.json",
@@ -458,10 +460,9 @@
   "Mongoose": {
    "file": "mongoose.json",
    "models": 40,
-   "withGeo": 13,
+   "withGeo": 39,
    "withBuilds": 23,
-   "builds": 46,
-   "bmx": 40
+   "builds": 46
   },
   "Nicolai": {
    "file": "nicolai.json",
@@ -561,10 +562,9 @@
   "Radio": {
    "file": "radio.json",
    "models": 47,
-   "withGeo": 45,
+   "withGeo": 47,
    "withBuilds": 45,
-   "builds": 95,
-   "bmx": 41
+   "builds": 95
   },
   "Radon": {
    "file": "radon.json",
@@ -583,10 +583,9 @@
   "Redline": {
    "file": "redline.json",
    "models": 33,
-   "withGeo": 28,
+   "withGeo": 31,
    "withBuilds": 31,
-   "builds": 109,
-   "bmx": 33
+   "builds": 109
   },
   "Revel": {
    "file": "revel.json",
@@ -624,6 +623,14 @@
    "withBuilds": 0,
    "builds": 0
   },
+  "SE Bikes": {
+   "file": "se-bikes.json",
+   "models": 22,
+   "withGeo": 5,
+   "withBuilds": 18,
+   "builds": 23,
+   "bmx": 22
+  },
   "Santa Cruz": {
    "file": "santa-cruz.json",
    "models": 13,
@@ -644,14 +651,6 @@
    "withGeo": 7,
    "withBuilds": 1,
    "builds": 16
-  },
-  "SE Bikes": {
-   "file": "se-bikes.json",
-   "models": 22,
-   "withGeo": 5,
-   "withBuilds": 18,
-   "builds": 23,
-   "bmx": 22
   },
   "Skyway": {
    "file": "skyway.json",
@@ -785,8 +784,7 @@
    "models": 17,
    "withGeo": 17,
    "withBuilds": 17,
-   "builds": 44,
-   "bmx": 16
+   "builds": 44
   },
   "Vitus": {
    "file": "vitus.json",
@@ -834,19 +832,19 @@
    "builds": 3,
    "bmx": 3
   },
-  "Yeti": {
-   "file": "yeti.json",
-   "models": 6,
-   "withGeo": 6,
-   "withBuilds": 0,
-   "builds": 0
-  },
   "YT Industries": {
    "file": "yt-industries.json",
    "models": 5,
    "withGeo": 4,
    "withBuilds": 4,
    "builds": 12
+  },
+  "Yeti": {
+   "file": "yeti.json",
+   "models": 6,
+   "withGeo": 6,
+   "withBuilds": 0,
+   "builds": 0
   }
  }
 }
