@@ -6,7 +6,8 @@
       "id": "premiers-pas",
       "video": "premiers-pas-voix-f.mp4?v=1",
       "poster": "premiers-pas.jpg?v=5",
-      "sec": 85
+      "sec": 85,
+      "videoH": "premiers-pas-voix-h.mp4?v=1"
     },
     {
       "id": "carte",
@@ -21,7 +22,8 @@
       "id": "sortie",
       "video": "sortie-voix-f.mp4?v=1",
       "poster": "sortie.jpg?v=5",
-      "sec": 60
+      "sec": 60,
+      "videoH": "sortie-voix-h.mp4?v=1"
     },
     {
       "id": "itineraires",
@@ -29,58 +31,67 @@
       "desc": "Poser tes points sur la carte, enregistrer l’itinéraire, le retrouver dans « Mes itinéraires » et le rouler.",
       "video": "itineraires-voix-f.mp4?v=1",
       "poster": "itineraires.jpg?v=2",
-      "sec": 48
+      "sec": 48,
+      "videoH": "itineraires-voix-h.mp4?v=1"
     },
     {
       "id": "import",
       "video": "import-voix-f.mp4?v=1",
       "poster": "import.jpg?v=7",
-      "sec": 66
+      "sec": 66,
+      "videoH": "import-voix-h.mp4?v=1"
     },
     {
       "id": "pisteur",
       "video": "pisteur-voix-f.mp4?v=1",
       "poster": "pisteur.jpg?v=4",
-      "sec": 59
+      "sec": 59,
+      "videoH": "pisteur-voix-h.mp4?v=1"
     },
     {
       "id": "garage",
       "video": "garage-voix-f.mp4?v=1",
       "poster": "garage.jpg?v=4",
-      "sec": 65
+      "sec": 65,
+      "videoH": "garage-voix-h.mp4?v=1"
     },
     {
       "id": "coach",
       "video": "coach-voix-f.mp4?v=1",
       "poster": "coach.jpg?v=4",
-      "sec": 95
+      "sec": 95,
+      "videoH": "coach-voix-h.mp4?v=1"
     },
     {
       "id": "amis",
       "video": "amis-voix-f.mp4?v=1",
       "poster": "amis.jpg?v=6",
       "sec": 122,
-      "title": "Amis et profil"
+      "title": "Amis et profil",
+      "videoH": "amis-voix-h.mp4?v=1"
     },
     {
       "id": "reglages",
       "title": "Réglages des suspensions",
       "video": "reglages-voix-f.mp4?v=1",
       "poster": "reglages.jpg?v=5",
-      "sec": 161
+      "sec": 161,
+      "videoH": "reglages-voix-h.mp4?v=1"
     },
     {
       "id": "calendrier",
       "title": "Le calendrier des courses et des sorties",
       "video": "calendrier-voix-f.mp4?v=1",
       "poster": "calendrier.jpg?v=5",
-      "sec": 80
+      "sec": 80,
+      "videoH": "calendrier-voix-h.mp4?v=1"
     },
     {
       "id": "param-aide",
       "video": "param-aide-voix-f.mp4?v=1",
       "poster": "param-aide.jpg?v=1",
-      "sec": 50
+      "sec": 50,
+      "videoH": "param-aide-voix-h.mp4?v=1"
     },
     {
       "id": "param-apparence",
@@ -93,7 +104,8 @@
       "id": "param-appli",
       "video": "param-appli-voix-f.mp4?v=1",
       "poster": "param-appli.jpg?v=2",
-      "sec": 71
+      "sec": 71,
+      "videoH": "param-appli-voix-h.mp4?v=1"
     },
     {
       "id": "param-carte",
@@ -106,25 +118,29 @@
       "id": "param-compte",
       "video": "param-compte-voix-f.mp4?v=1",
       "poster": "param-compte.jpg?v=1",
-      "sec": 43
+      "sec": 43,
+      "videoH": "param-compte-voix-h.mp4?v=1"
     },
     {
       "id": "param-confidentialite",
       "video": "param-confidentialite-voix-f.mp4?v=1",
       "poster": "param-confidentialite.jpg?v=1",
-      "sec": 36
+      "sec": 36,
+      "videoH": "param-confidentialite-voix-h.mp4?v=1"
     },
     {
       "id": "param-donnees",
       "video": "param-donnees-voix-f.mp4?v=1",
       "poster": "param-donnees.jpg?v=1",
-      "sec": 34
+      "sec": 34,
+      "videoH": "param-donnees-voix-h.mp4?v=1"
     },
     {
       "id": "param-parcours",
       "video": "param-parcours-voix-f.mp4?v=1",
       "poster": "param-parcours.jpg?v=1",
-      "sec": 43
+      "sec": 43,
+      "videoH": "param-parcours-voix-h.mp4?v=1"
     }
   ],
   "exercises": {
