@@ -493,10 +493,10 @@
   },
   "Meybo": {
    "file": "meybo.json",
-   "models": 23,
-   "withGeo": 23,
-   "withBuilds": 23,
-   "builds": 66
+   "models": 11,
+   "withGeo": 11,
+   "withBuilds": 11,
+   "builds": 36
   },
   "Mondraker": {
    "file": "mondraker.json",
