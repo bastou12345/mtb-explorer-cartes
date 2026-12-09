@@ -1,0 +1,975 @@
+{
+ "brand": "Stay Strong",
+ "models": [
+  {
+   "model": "Inceptor",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Race",
+   "category": "Race",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "Junior",
+      "20\""
+     ],
+     "geometry": {
+      "headAngle": [
+       71,
+       71
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/stay-strong-inceptor-18-5-jr-bmx-bike",
+      "https://www.sourcebmx.com/products/stay-strong-inceptor-20-jr-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-stay-strong-inceptor-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "Inceptor",
+     "title": "Stay Strong Inceptor BMX Bike",
+     "gen": "Inceptor",
+     "price": "459,99 GBP (prix public, sourcebmx.com)",
+     "weight": "25.35lbs",
+     "source": "https://www.sourcebmx.com/products/stay-strong-inceptor-20-jr-bmx-bike",
+     "specs": {
+      "frame": "Full Hi-Ten Frame",
+      "fork": "20\" All Hi-Ten",
+      "brakes": "Alloy lever & U-Brake",
+      "crank": "MATERIAL:",
+      "chainring": "Steel 25T",
+      "bb": "Sealed Mid",
+      "rims": "36h Single Wall, Pinned Joint",
+      "hubs": "Alloy 36h, Sealed Bearings, 10mm",
+      "hubsR": "Alloy 36h 9t Sealed Cassette Hub, 14mm Male Axle",
+      "tires": "Innova 2.4\" Front & Rear",
+      "headset": "Sealed Intergrated",
+      "bar": "MATERIAL:",
+      "saddle": "Mid seat/post combo",
+      "pedals": "Slim nylon"
+     },
+     "id": "ce0cd94768",
+     "geoId": "bmx-stay-strong-inceptor-1"
+    },
+    {
+     "build": "Junior",
+     "title": "Stay Strong Inceptor Junior BMX Bike",
+     "gen": "Inceptor",
+     "price": "459,99 GBP (prix public, sourcebmx.com)",
+     "weight": "25.35lbs",
+     "source": "https://www.sourcebmx.com/products/stay-strong-inceptor-18-5-jr-bmx-bike",
+     "specs": {
+      "frame": "Full Hi-Ten Frame",
+      "fork": "20\" All Hi-Ten",
+      "brakes": "Alloy lever & U-Brake",
+      "crank": "BB : Sealed Mid",
+      "chainring": "Steel 25T",
+      "rims": "36h Single Wall, Pinned Joint",
+      "hubs": "Alloy 36h, Sealed Bearings, 10mm",
+      "hubsR": "Alloy 36h 9t Sealed Cassette Hub, 14mm Male Axle",
+      "tires": "Innova 2.4\" Front & Rear",
+      "headset": "Sealed Intergrated",
+      "stem": "Forged Alloy Top Load, 40mm",
+      "bar": "Hi-Ten 2pc 8\"",
+      "saddle": "Mid seat/post combo",
+      "pedals": "Slim nylon"
+     },
+     "id": "003a2268f1",
+     "geoId": "bmx-stay-strong-inceptor-1"
+    }
+   ]
+  },
+  {
+   "model": "Inceptor Alloy 16\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "16\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75.3
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/stay-strong-inceptor-alloy-16-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "16\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-stay-strong-inceptor-alloy-16-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "Inceptor Alloy 16\"",
+     "title": "Stay Strong Inceptor Alloy 16\" BMX Bike",
+     "gen": "Inceptor Alloy 16\"",
+     "price": "459,99 GBP (prix public, sourcebmx.com)",
+     "weight": "20lbs (9.1kg)",
+     "source": "https://www.sourcebmx.com/products/stay-strong-inceptor-alloy-16-bmx-bike",
+     "specs": {
+      "frame": "Alloy",
+      "fork": "100% Hi-Ten Steel",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL:",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Single Wall",
+      "hubs": "10mm Sealed",
+      "hubsR": "14mm Sealed Cassette",
+      "tires": "2.4\"",
+      "headset": "Integrated",
+      "bar": "MATERIAL:",
+      "saddle": "Railed Seat with 22.2mm post",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "7944143dea",
+     "geoId": "bmx-stay-strong-inceptor-alloy-16-1"
+    }
+   ]
+  },
+  {
+   "model": "Inceptor Alloy 18\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "18\""
+     ],
+     "geometry": {
+      "headAngle": [
+       71
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/stay-strong-inceptor-18-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "18\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-stay-strong-inceptor-alloy-18-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "Inceptor Alloy 18\"",
+     "title": "Stay Strong Inceptor Alloy 18\" BMX Bike",
+     "gen": "Inceptor Alloy 18\"",
+     "price": "459,99 GBP (prix public, sourcebmx.com)",
+     "weight": "20.94lbs (9.5kg)",
+     "source": "https://www.sourcebmx.com/products/stay-strong-inceptor-18-bmx-bike",
+     "specs": {
+      "frame": "Alloy",
+      "fork": "100% Hi-Ten Steel",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL:",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Single Wall",
+      "hubs": "10mm Sealed",
+      "hubsR": "14mm Sealed Cassette",
+      "tires": "2.4\"",
+      "headset": "Integrated",
+      "bar": "MATERIAL:",
+      "saddle": "Combo Seat with 25.4mm Post",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "14fbce3a98",
+     "geoId": "bmx-stay-strong-inceptor-alloy-18-1"
+    }
+   ]
+  },
+  {
+   "model": "Major 24\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 21.75\""
+     ],
+     "geometry": {
+      "headAngle": [
+       74.5
+      ],
+      "seatAngle": [
+       70
+      ],
+      "topTube": [
+       552
+      ],
+      "chainstay": [
+       375
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/stay-strong-major-24-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "24\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-stay-strong-major-24-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 21.75\"",
+     "title": "Stay Strong Major 24\" BMX Bike",
+     "gen": "Major 24\"",
+     "price": "499,99 GBP (prix public, sourcebmx.com)",
+     "weight": "27.5lbs",
+     "source": "https://www.sourcebmx.com/products/stay-strong-major-24-bmx-bike",
+     "specs": {
+      "frame": "Chromoly Top Tube & Down Tube",
+      "fork": "Chromoly Steerer Tube and Tapered Hi-Ten Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "28t",
+      "bb": "19mm Mid",
+      "rims": "Double Wall",
+      "hubs": "10mm Sealed",
+      "hubsR": "14mm Sealed Cassette",
+      "tires": "2.3\"",
+      "headset": "Integrated",
+      "bar": "MATERIAL: Hi-Ten",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "445304a104",
+     "geoId": "bmx-stay-strong-major-24-1"
+    }
+   ]
+  },
+  {
+   "model": "Major 26\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 22\""
+     ],
+     "geometry": {
+      "headAngle": [
+       70.5
+      ],
+      "seatAngle": [
+       70
+      ],
+      "topTube": [
+       559
+      ],
+      "chainstay": [
+       425
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/stay-strong-major-26-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "26\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-stay-strong-major-26-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 22\"",
+     "title": "Stay Strong Major 26\" BMX Bike",
+     "gen": "Major 26\"",
+     "price": "499,99 GBP (prix public, sourcebmx.com)",
+     "weight": "28.6lbs",
+     "source": "https://www.sourcebmx.com/products/stay-strong-major-26-bmx-bike",
+     "specs": {
+      "frame": "Chromoly top and down tube",
+      "fork": "Chromoly steerer tube with Hi-ten tapered legs",
+      "brakes": "Alloy lever and U-brake",
+      "crank": "3-piece Chromoly 170mm tubular with pinch bolt",
+      "chainring": "Alloy 28t",
+      "bb": "Sealed mid",
+      "rims": "36h double wall, pinned joint",
+      "hubs": "Alloy 36h, Sealed bearings, 10mm",
+      "hubsR": "Alloy 14mm fully sealed 10t cassette",
+      "tires": "Kenda K-Rad 24 x 2.30\", front and rear",
+      "headset": "Sealed integrated",
+      "stem": "Forged Alloy top load, 50mm",
+      "bar": "Hi-ten 2-piece 6.75\"",
+      "saddle": "Fat seat/post combo",
+      "pedals": "Slim nylon"
+     },
+     "id": "e21826df0c",
+     "geoId": "bmx-stay-strong-major-26-1"
+    }
+   ]
+  },
+  {
+   "model": "Optimum PRK",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20.75\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       527
+      ],
+      "chainstay": [
+       349
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/stay-strong-optimum-prk-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-stay-strong-optimum-prk-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.75\"",
+     "title": "Stay Strong Optimum PRK BMX Bike",
+     "gen": "Optimum PRK",
+     "price": "499,99 GBP (prix public, sourcebmx.com)",
+     "weight": "24.91lbs",
+     "source": "https://www.sourcebmx.com/products/stay-strong-optimum-prk-bmx-bike",
+     "specs": {
+      "frame": "Chromoly Top tube & Down tube",
+      "fork": "Chromoly Steerer Tube and Tapered Hi-Ten Legs",
+      "brakes": "U-Brake",
+      "crank": "3-piece chromoly 170mm tubular with pinch bolt",
+      "bb": "19mm Mid",
+      "rims": "Double Wall",
+      "hubs": "Sealed",
+      "hubsR": "14mm Sealed Cassette",
+      "tires": "SPROCKET : 25t",
+      "headset": "Integrated",
+      "stem": "Alloy Top Load",
+      "bar": "2-piece steel (9 x 29)",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Nylon/Fiberglass",
+      "chainring": "Braquet 25/9"
+     },
+     "id": "771a58161e",
+     "geoId": "bmx-stay-strong-optimum-prk-1"
+    }
+   ]
+  },
+  {
+   "model": "Optimum STR",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20.75\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       527
+      ],
+      "chainstay": [
+       337
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/stay-strong-optimum-str-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-stay-strong-optimum-str-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.75\"",
+     "title": "Stay Strong Optimum STR BMX Bike",
+     "gen": "Optimum STR",
+     "price": "469,99 GBP (prix public, sourcebmx.com)",
+     "weight": "24.69lbs (11.2kg)",
+     "source": "https://www.sourcebmx.com/products/stay-strong-optimum-str-bmx-bike",
+     "specs": {
+      "frame": "Chromoly Top tube & Down tube",
+      "fork": "Chromoly Steerer Tube and Tapered Hi-Ten Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Single Wall",
+      "hubs": "10mm Sealed",
+      "hubsR": "14mm Sealed Cassette",
+      "tires": "2.3\"",
+      "headset": "Integrated",
+      "stem": "Alloy Top Load",
+      "bar": "MATERIAL: Hi-Ten",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "3d81fceab1",
+     "geoId": "bmx-stay-strong-optimum-str-1"
+    }
+   ]
+  },
+  {
+   "model": "Optimum STR Freecoaster",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20.75\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       527
+      ],
+      "chainstay": [
+       337
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/stay-strong-optimum-str-freecoaster-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-stay-strong-optimum-str-freecoaster-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.75\"",
+     "title": "Stay Strong Optimum STR Freecoaster BMX Bike",
+     "gen": "Optimum STR Freecoaster",
+     "price": "599,99 GBP (prix public, sourcebmx.com)",
+     "weight": "25.13lbs (11kg)",
+     "source": "https://www.sourcebmx.com/products/stay-strong-optimum-str-freecoaster-bmx-bike",
+     "specs": {
+      "frame": "Chromoly Top tube & Down tube",
+      "fork": "Chromoly Steerer Tube and Tapered Hi-Ten Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Single Wall",
+      "hubs": "10mm Sealed",
+      "hubsR": "Sealed Freecoaster",
+      "tires": "2.3\"",
+      "headset": "Integrated",
+      "stem": "Alloy Top Load",
+      "bar": "MATERIAL: Hi-Ten",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "bee7b0f262",
+     "geoId": "bmx-stay-strong-optimum-str-freecoaster-1"
+    }
+   ]
+  },
+  {
+   "model": "Optimum TRL",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 21\""
+     ],
+     "geometry": {
+      "headAngle": [
+       74.5
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       533
+      ],
+      "chainstay": [
+       349
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/stay-strong-optimum-trl-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-stay-strong-optimum-trl-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 21\"",
+     "title": "Stay Strong Optimum TRL BMX Bike",
+     "gen": "Optimum TRL",
+     "price": "499,99 GBP (prix public, sourcebmx.com)",
+     "weight": "24.91lbs (11.3kg)",
+     "source": "https://www.sourcebmx.com/products/stay-strong-optimum-trl-bmx-bike",
+     "specs": {
+      "frame": "Chromoly Top tube & Down tube",
+      "fork": "Chromoly Steerer Tube and Tapered Hi-Ten Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "30t",
+      "bb": "19mm Mid",
+      "rims": "Avant : Single Wall / Arrière : Double Wall",
+      "hubs": "10mm Sealed",
+      "hubsR": "14mm Sealed Cassette",
+      "tires": "2.25\"",
+      "headset": "Integrated",
+      "bar": "MATERIAL:",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "6b86b0df64",
+     "geoId": "bmx-stay-strong-optimum-trl-1"
+    }
+   ]
+  },
+  {
+   "model": "PWR",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Race",
+   "category": "Race",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "Mini",
+      "Expert",
+      "Pro",
+      "Pro XL",
+      "Pro XXL"
+     ],
+     "geometry": {
+      "headAngle": [
+       72,
+       73,
+       74,
+       74,
+       74
+      ],
+      "seatAngle": [
+       69,
+       70,
+       72,
+       72,
+       72
+      ],
+      "topTube": [
+       444,
+       495,
+       527,
+       540,
+       552
+      ],
+      "chainstay": [
+       312,
+       338,
+       358,
+       376,
+       376
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/stay-strong-pwr-expert-race-bmx-bike",
+      "https://www.sourcebmx.com/products/stay-strong-pwr-mini-race-bmx-bike",
+      "https://www.sourcebmx.com/products/stay-strong-pwr-pro-race-bmx-bike",
+      "https://www.sourcebmx.com/products/stay-strong-pwr-pro-xl-race-bmx-bike",
+      "https://www.sourcebmx.com/products/stay-strong-pwr-pro-xxl-race-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-stay-strong-pwr-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "Pro XL",
+     "title": "Stay Strong PWR Pro XL Race BMX Bike",
+     "gen": "PWR",
+     "price": "719,99 GBP (prix public, sourcebmx.com)",
+     "weight": "23.3lbs / 10.6Kgs",
+     "source": "https://www.sourcebmx.com/products/stay-strong-pwr-pro-xl-race-bmx-bike",
+     "specs": {
+      "frame": "6061 Alloy",
+      "fork": "Full 4130 Chromoly",
+      "brakes": "Mechanical Disc brake with Alloy Lever",
+      "crank": "Alloy 2pc 180mm",
+      "chainring": "Steel 44t",
+      "bb": "ISIS Drive",
+      "rims": "32h Alloy Double Wall",
+      "hubs": "32h Alloy Hub wih fully sealed bearing",
+      "hubsR": "32h Alloy Cassette Hub with Disc - 16T Cog",
+      "tires": "Front: Tioga Powerblock 20 x 1.75\", Rear: Tioga Powerblock 20 x 1.6\"",
+      "headset": "Sealed Intergrated",
+      "stem": "Forged Alloy Top Load, 50mm",
+      "bar": "Chromoly 8.5\"",
+      "saddle": "Stay Strong Slim Combo Seat/Post",
+      "pedals": "Slim Nylon"
+     },
+     "id": "a4af7b46de",
+     "geoId": "bmx-stay-strong-pwr-1"
+    },
+    {
+     "build": "Expert",
+     "title": "Stay Strong PWR Expert Race BMX Bike",
+     "gen": "PWR",
+     "price": "599,99 GBP (prix public, sourcebmx.com)",
+     "weight": "20.7lbs / 9.4Kgs",
+     "source": "https://www.sourcebmx.com/products/stay-strong-pwr-expert-race-bmx-bike",
+     "specs": {
+      "frame": "6061 Alloy",
+      "fork": "Full 4130 Chromoly",
+      "brakes": "Mechanical Disc brake with Alloy Lever",
+      "crank": "Alloy 3pc 165mm",
+      "chainring": "Steel 42t",
+      "bb": "JIS",
+      "rims": "28h Alloy Double Wall",
+      "hubs": "28h Alloy Hub wih fully sealed bearing",
+      "hubsR": "28h Alloy Cassette Hub with Disc - 16T Cog",
+      "tires": "Front: Tioga Powerblock 20 x 1-3/8\", Rear: Tioga Powerblock 20 x 1-3/8\"",
+      "headset": "Sealed Intergrated",
+      "stem": "Forged Alloy Front Load, 50mm",
+      "bar": "Alloy 5.5\"",
+      "saddle": "Stay Strong Slim Combo Seat/Post",
+      "pedals": "Slim Nylon"
+     },
+     "id": "68db28f5e0",
+     "geoId": "bmx-stay-strong-pwr-1"
+    },
+    {
+     "build": "Pro",
+     "title": "Stay Strong PWR Pro Race BMX Bike",
+     "gen": "PWR",
+     "price": "719,99 GBP (prix public, sourcebmx.com)",
+     "weight": "23.3lbs / 10.6Kgs",
+     "source": "https://www.sourcebmx.com/products/stay-strong-pwr-pro-race-bmx-bike",
+     "specs": {
+      "frame": "6061 Alloy",
+      "fork": "Full 4130 Chromoly",
+      "brakes": "Mechanical Disc brake with Alloy Lever",
+      "crank": "Alloy 2pc 175mm",
+      "chainring": "Steel 44t",
+      "bb": "ISIS Drive",
+      "rims": "32h Alloy Double Wall",
+      "hubs": "32h Alloy Hub wih fully sealed bearing",
+      "hubsR": "32h Alloy Cassette Hub with Disc - 16T Cog",
+      "tires": "Front: Tioga Powerblock 20 x 1.75\", Rear: Tioga Powerblock 20 x 1.6\"",
+      "headset": "Sealed Intergrated",
+      "stem": "Forged Alloy Top Load, 50mm",
+      "bar": "Chromoly 8\"",
+      "saddle": "Stay Strong Slim Combo Seat/Post",
+      "pedals": "Slim Nylon"
+     },
+     "id": "ea77000061",
+     "geoId": "bmx-stay-strong-pwr-1"
+    },
+    {
+     "build": "Pro XXL",
+     "title": "Stay Strong PWR Pro XXL Race BMX Bike",
+     "gen": "PWR",
+     "price": "719,99 GBP (prix public, sourcebmx.com)",
+     "weight": "23.8lbs / 10.8Kgs",
+     "source": "https://www.sourcebmx.com/products/stay-strong-pwr-pro-xxl-race-bmx-bike",
+     "specs": {
+      "frame": "6061 Alloy",
+      "fork": "Full 4130 Chromoly",
+      "brakes": "Mechanical Disc brake with Alloy Lever",
+      "crank": "Alloy 2pc 180mm",
+      "chainring": "Steel 44t",
+      "bb": "ISIS Drive",
+      "rims": "32h Alloy Double Wall",
+      "hubs": "32h Alloy Hub wih fully sealed bearing",
+      "hubsR": "32h Alloy Cassette Hub with Disc - 16T Cog",
+      "tires": "Front: Tioga Powerblock 20 x 1.75\", Rear: Tioga Powerblock 20 x 1.6\"",
+      "headset": "Sealed Intergrated",
+      "stem": "Forged Alloy Top Load, 50mm",
+      "bar": "Chromoly 8.5\"",
+      "saddle": "Stay Strong Slim Combo Seat/Post",
+      "pedals": "Slim Nylon"
+     },
+     "id": "99ab2a5be2",
+     "geoId": "bmx-stay-strong-pwr-1"
+    },
+    {
+     "build": "Mini",
+     "title": "Stay Strong PWR Mini Race BMX Bike",
+     "gen": "PWR",
+     "price": "599,99 GBP (prix public, sourcebmx.com)",
+     "weight": "20.1lbs / 9.1Kgs",
+     "source": "https://www.sourcebmx.com/products/stay-strong-pwr-mini-race-bmx-bike",
+     "specs": {
+      "frame": "6061 Alloy",
+      "fork": "Full 4130 Chromoly",
+      "brakes": "Mechanical Disc brake with Alloy Lever",
+      "crank": "Alloy 3pc 140mm",
+      "chainring": "Steel 39t",
+      "bb": "JIS",
+      "rims": "28h Alloy Double Wall",
+      "hubs": "28h Alloy Hub wih fully sealed bearing",
+      "hubsR": "28h Alloy Cassette Hub with Disc - 16T Cog",
+      "tires": "Front: Tioga Powerblock 20 x 1-1/8\", Rear: Tioga Powerblock 20 x 1-1/8\"",
+      "headset": "Sealed Intergrated",
+      "stem": "Forged Alloy Front Load, 40mm",
+      "bar": "Alloy 2.5\"",
+      "saddle": "Stay Strong Slim Combo Seat/Post",
+      "pedals": "Mini Slim Nylon"
+     },
+     "id": "46a9e97080",
+     "geoId": "bmx-stay-strong-pwr-1"
+    }
+   ]
+  },
+  {
+   "model": "PWR Cruiser 24\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Race",
+   "category": "Cruiser",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "Cruiser"
+     ],
+     "geometry": {
+      "headAngle": [
+       73
+      ],
+      "seatAngle": [
+       70
+      ],
+      "topTube": [
+       552
+      ],
+      "chainstay": [
+       386
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/stay-strong-pwr-pro-24-cruiser-race-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "24\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-stay-strong-pwr-24-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "Cruiser",
+     "title": "Stay Strong PWR Pro 24\" Cruiser Race BMX Bike",
+     "gen": "PWR 24\"",
+     "price": "749,99 GBP (prix public, sourcebmx.com)",
+     "weight": "25.5lbs / 11.6Kgs",
+     "source": "https://www.sourcebmx.com/products/stay-strong-pwr-pro-24-cruiser-race-bmx-bike",
+     "specs": {
+      "frame": "6061 Alloy",
+      "fork": "Full 4130 Chromoly",
+      "brakes": "Mechanical Disc brake with Alloy Lever",
+      "crank": "Alloy 2pc 180mm",
+      "chainring": "Steel 42t",
+      "bb": "ISIS Drive",
+      "rims": "32h Alloy Double Wall",
+      "hubs": "32h Alloy Hub wih fully sealed bearing",
+      "hubsR": "32h Alloy Cassette Hub with Disc - 18T Cog",
+      "tires": "Front: Tioga Powerblock 24 x 1.75\", Rear: Tioga Powerblock 24 x 1.6\"",
+      "headset": "Sealed Intergrated",
+      "stem": "Forged Alloy Top Load, 50mm",
+      "bar": "Chromoly 5.75\"",
+      "saddle": "Stay Strong Slim Combo Seat/Post",
+      "pedals": "Slim Nylon"
+     },
+     "id": "1cabf1a5c7",
+     "geoId": "bmx-stay-strong-pwr-24-1"
+    }
+   ]
+  },
+  {
+   "model": "PWR Jr",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Race",
+   "category": "Race",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 18.5\""
+     ],
+     "geometry": {
+      "headAngle": [
+       72.5
+      ],
+      "seatAngle": [
+       70
+      ],
+      "topTube": [
+       470
+      ],
+      "chainstay": [
+       323
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/stay-strong-pwr-jr-race-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-stay-strong-pwr-jr-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 18.5\"",
+     "title": "Stay Strong PWR Jr Race BMX Bike",
+     "gen": "PWR Jr",
+     "price": "599,99 GBP (prix public, sourcebmx.com)",
+     "weight": "20.5lbs / 9.3Kgs",
+     "source": "https://www.sourcebmx.com/products/stay-strong-pwr-jr-race-bmx-bike",
+     "specs": {
+      "frame": "6061 Alloy",
+      "fork": "Full 4130 Chromoly",
+      "brakes": "Mechanical Disc brake with Alloy Lever",
+      "crank": "Alloy 3pc 155mm",
+      "chainring": "Steel 40t",
+      "bb": "JIS",
+      "rims": "28h Alloy Double Wall",
+      "hubs": "28h Alloy Hub wih fully sealed bearing",
+      "hubsR": "28h Alloy Cassette Hub with Disc - 16T Cog",
+      "tires": "Front: Tioga Powerblock 20 x 1-1/8\", Rear: Tioga Powerblock 20 x 1-1/8\"",
+      "headset": "Sealed Intergrated",
+      "stem": "Forged Alloy Front Load, 40mm",
+      "bar": "Alloy 4.5\"",
+      "saddle": "Stay Strong Slim Combo Seat/Post",
+      "pedals": "Mini Slim Nylon"
+     },
+     "id": "cf6737cb04",
+     "geoId": "bmx-stay-strong-pwr-jr-1"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-09"
+}

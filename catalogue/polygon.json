@@ -1,1 +1,2313 @@
-{"brand":"Polygon","updated":"2026-12-06","models":[{"model":"2021 Polygon Xtrada 5 - Limited Edition","type":"Semi-rigide","geo":[{"years":[2021],"sizes":["Medium (27.5\")"],"geometry":{"reach":[398.5],"stack":[610],"headAngle":[69],"seatAngle":[73],"topTube":[607],"seatTube":[456],"headTube":[100],"chainstay":[430],"wheelbase":[1109],"bbHeight":[299]},"frame":{"travelF":120,"wheel":"27,5\"","frame":"Aluminium","offset":40},"sources":["Bike Insights — 5fced09330f9340017c6eea2-polygon-bikes-2021-polygon-xtrada-5-limited-edition 2021","https://www.bikesonline.com/2021-polygon-xtrada-5-limited-edition-27.5-inch-me~22643"],"id":"cat-polygon-2021-polygon-xtrada-5-limited-edition-2021"}],"builds":[],"years":[2021],"rearSuspension":false},{"model":"Collosus DH","type":"DH","geo":[{"id":"vp-polygon-collosus-dh-e253c0","years":[2025],"sizes":["S","M","L","XL"],"geometry":{"seatTube":[390,390,390,390],"topTube":[557,580,600,622],"headTube":[105,105,105,105],"headAngle":[63,63,63,63],"seatAngle":[78.5,78.5,78.5,78.5],"chainstay":[445,445,445,445],"wheelbase":[1250,1273,1293,1315],"bbHeight":[356,356,356,356],"reach":[437,460,480,502],"stack":[632,632,632,632]},"frame":{"shockSize":"250 × 75 mm","travelR":200,"rearAxle":"157 × 12 mm","seatpostDia":"34,9","frame":"Aluminium","bb":"Fileté BSA 83 mm","wheel":"29\" avant / 27,5\" arrière (mulet)","travelF":200},"sources":["https://velopedia.com/bikes/polygon/2025/collosus-dh7-900001515/","https://velopedia.com/bikes/polygon/2025/collosus-dh9-900001516/","Cadre : valeurs relevées dans l’équipement d’origine (unanimes sur les versions de ce cadre)","https://www.pinkbike.com/news/review-polygon-collosus-dh-r-smooth-sensibly-priced.html"],"note":"Fourche 200 mm (DH7, RockShox Boxxer) ou 203 mm (DH9, FOX 40). Amortisseur 250 × 75 mm confirmé par l’essai Pinkbike (la base Lost Co indique 225 × 75)."}],"builds":[{"id":"vp48f1666b","year":"2025","build":"Collosus DH7","title":"Collosus DH7","gen":"Collosus DH","source":"https://velopedia.com/bikes/polygon/2025/collosus-dh7-900001515/","specs":{"frame":"ALX Downhill 200mm Travel (Aluminum)","fork":"RockShox Boxxer Base, Air Spring, Travel:200mm, Charger 3, Compression, Rebound","shock":"RockShox Vivid Base, E2E: Metric 250x75mm","shifter":"SRAM GX DH, 1X7-Speed Trigger","derailleur":"SRAM GX DH","crank":"SRAM Descendant DH, 34T","bb":"SRAM DUB BSA 83mm","cassette":"SRAM PG720, 11-25T","chain":"KMC X11","pedals":"Alloy W/ Replaceable PIN","brakes":"TRP DH-R EVO HYDRAULIC DISC; Levers: TRP DH-R EVO; Rotors: TRP RS01E 203mm, 6BOLT","headset":"FSA no.55/57-1, ZS 56/28.6 | ZS 56/30","bar":"RACEFACE ATLAS 35, W: 820mm, BB: 35mm, R/D: 35mm, B: 8degree","stem":"Raceface Atlas 35 Direct Mount, EXT: 50mm, BB: 35mm, R/D: 0DEGREE","saddle":"Linc Xtent","post":"Polygon Expert, DXL: 34,9 X 320mm","hubs":"F: Novatec 32H TA 20x110 6B / R: Novatec 32H TA 12x157 6B for Cassette Sprocket","wheels":"Alloy RIM","rims":"F: Alloy RIM 622-29 32H / R: Alloy RIM 584-29 32H","tireF":"Schwalbe Tacky Chan Addix Soft Front: 29\"X2.4\" (622-62) ; Rear: 27.5\"X2.4\" (584-62)","tireR":"Schwalbe Tacky Chan Addix Soft Front: 29\"X2.4\" (622-62) ; Rear: 27.5\"X2.4\" (584-62)"},"geoId":"vp-polygon-collosus-dh-e253c0","price":"3499 USD (prix public d’origine, archive Velopedia)"},{"id":"vpb16637db","year":"2025","build":"Collosus DH9","title":"Collosus DH9","gen":"Collosus DH","source":"https://velopedia.com/bikes/polygon/2025/collosus-dh9-900001516/","specs":{"frame":"ALX Downhill 200mm Travel (Aluminum)","fork":"FOX 40 Factory Series Kashima Coat, Air Spring, Travel:203mm, Grip 2, HSC, LSC, HSR, LSR","shock":"FOX Float X2 Factory Series Kashima Coat, E2E: Metric 250x75mm","shifter":"SRAM X01 DH, 1X7-Speed Trigger","derailleur":"SRAM X01 DH","crank":"SRAM Descendant DH, 34T","bb":"SRAM DUB BSA 83mm","cassette":"SRAM PG720, 11-25T","chain":"KMC X11","pedals":"Alloy W/ Replaceable PIN","brakes":"TRP DH-R EVO HYDRAULIC DISC; Levers: TRP DH-R EVO; Rotors: TRP RS01E 203mm, 6BOLT","headset":"FSA no.55/57-1, ZS 56/28.6 | ZS 56/30","bar":"RACEFACE ATLAS 35, W: 820mm, BB: 35mm, R/D: 35mm, B: 8degree","stem":"Raceface Atlas 35 Direct Mount, EXT: 50mm, BB: 35mm, R/D: 0DEGREE","saddle":"Linc Xtent","post":"Polygon Expert, DXL: 34,9 X 320mm","hubs":"F: DT-Swiss 240 Thru Axle 20x110mm 32H 6BOLT / R: DT-Swiss 240 Thru Axle 12x157mm 32H 6BOLT","wheels":"DT-Swiss","rims":"F: DT-Swiss FR-541 622mm(29), 32H / R: DT-Swiss FR-541 584mm(27.5), 32H","tireF":"Schwalbe Tacky Chan Addix Soft Front: 29\"X2.4\" (622-62) ; Rear: 27.5\"X2.4\" (584-62)","tireR":"Schwalbe Tacky Chan Addix Soft Front: 29\"X2.4\" (622-62) ; Rear: 27.5\"X2.4\" (584-62)"},"geoId":"vp-polygon-collosus-dh-e253c0","price":"4999 USD (prix public d’origine, archive Velopedia)"}],"years":[2025]},{"model":"Siskiu","type":"XC","geo":[{"years":[2021],"sizes":["S","M","L"],"geometry":{"reach":[425,445,465],"stack":[571.2,580.4,589.6],"headAngle":[67,67,67],"seatAngle":[75.5,75.5,75.5],"topTube":[572.7,595.1,617.5],"seatTube":[395,435,485],"headTube":[102,105,122],"chainstay":[432,432,432],"wheelbase":[1133,1157,1181],"bbHeight":[326,326,326]},"frame":{"wheel":"27,5\""},"sources":["Bike Insights — 5f5d4f0f7fbbda001719204b-polygon-bikes-siskiu 2021","https://www.polygonbikes.com/product/mountain/siskiu-d5-3/"],"id":"cat-polygon-siskiu-2021"},{"years":[2022],"sizes":["S","M","L","XL"],"geometry":{"reach":[425,445,465,485],"stack":[597.4,606.7,615.9,625.2],"headAngle":[67.5,67.5,67.5,67.5],"seatAngle":[75.5,76,76,76],"topTube":[579.5,603.9,624.3,646.7],"seatTube":[395,435,487,522],"headTube":[90,102,112,122],"chainstay":[435,436,436,436],"wheelbase":[1141.2,1165,1189,1213],"bbHeight":[330,326,326,326]},"frame":{"travelF":120,"travelR":120,"wheel":"29\"","frame":"Aluminium","shockSize":"190 × 45 mm","rearAxle":"148 × 12 mm","bb":"BSA 73 mm fileté (Boost)","headset":"ZS44/28,6 | ZS56/40"},"sources":["Bike Insights — 5f5d4f0f7fbbda001719204b-polygon-bikes-siskiu 2022","https://www.polygonbikes.com/id/siskiu-dse/","https://bikesonline.com/products/polygon-siskiu-d7-mountain-bike-new"],"id":"cat-polygon-siskiu-2022","note":"Fiche Siskiu D (D5, D6, D7) : cadre aluminium 120 mm. Valeurs du revendeur Bikes Online (Australie, États-Unis)."},{"years":[2023],"sizes":["N/A","S","M","L","XL"],"geometry":{"reach":[null,425,445,465,485],"stack":[null,579.4,606.7,615.9,625.2],"headAngle":[null,67.5,67.5,67,67],"seatAngle":[null,75.5,76,76,76],"topTube":[null,579.5,603.9,624.3,646.7],"seatTube":[null,null,null,487,522],"headTube":[null,90,102,112,122],"chainstay":[null,435,436,436,436],"wheelbase":[null,1141.2,1165,1189,1213],"bbHeight":[null,330,326,326,326]},"frame":{"wheel":"29\"","travelR":120,"travelF":120,"shockSize":"190 × 45 mm","rearAxle":"148 × 12 mm","bb":"BSA 73 mm fileté (Boost)","headset":"ZS44/28,6 | ZS56/40"},"sources":["Bike Insights — 5f5d4f0f7fbbda001719204b-polygon-bikes-siskiu 2023","https://www.bikesonline.com/2023-siskiu-d7-se-dual-suspension-mountain-bike","https://bikesonline.com/products/polygon-siskiu-d7-mountain-bike-new"],"id":"cat-polygon-siskiu-2023","note":"Fiche Siskiu D (D5, D6, D7) : cadre aluminium 120 mm. Valeurs du revendeur Bikes Online (Australie, États-Unis)."},{"years":[2024],"sizes":["S (27.5″)","M (27.5″)","M (29″)","L (29″)","XL (29″)"],"geometry":{"reach":[440,460,460,480,500],"stack":[593.5,607.1,607.6,621.2,634.9],"headAngle":[65,65,65.5,65.5,65.5],"seatAngle":[71,71,70.5,70.5,70.5],"topTube":[582.5,605.7,605.9,629.1,652.4],"seatTube":[385,400,400,415,430],"headTube":[105,120,90,105,120],"chainstay":[425,425,430,430,430],"wheelbase":[1172.8,1199.1,1193.5,1219.7,1245.9],"bbHeight":[335,335,335,335,335]},"frame":{"wheel":"27,5\"","travelR":135,"shockSize":"210 × 55 mm","rearAxle":"148 × 12 mm","bb":"BSA fileté, ISCG 05"},"sources":["Bike Insights — 5f5d4f0f7fbbda001719204b-polygon-bikes-siskiu 2024","https://www.polygonbikes.com/pl/siskiu-t7/","https://bikesonline.com/products/2023-siskiu-t8-frameset","https://www.polysbikes.com/product/polygon-siskiu-t7-29-size-l/"],"id":"cat-polygon-siskiu-2024","note":"Fiche Siskiu T7 : 135 mm en 29\", 140 mm en 27,5\". Fourche de 140 mm (29\")."},{"years":[2025],"sizes":["N/A","S","M","L","XL"],"geometry":{"reach":[null,425,445,465,485],"stack":[null,579.4,606.7,615.9,625.2],"headAngle":[null,67.5,67.5,67,67],"seatAngle":[null,75.5,76,76,76],"topTube":[null,579.5,603.9,624.3,646.7],"seatTube":[null,null,null,487,522],"headTube":[null,90,102,112,122],"chainstay":[null,435,436,436,436],"wheelbase":[null,1141.2,1165,1189,1213],"bbHeight":[null,330,326,326,326]},"frame":{"wheel":"29\"","travelR":120,"travelF":120,"shockSize":"190 × 45 mm","rearAxle":"148 × 12 mm","bb":"BSA 73 mm fileté (Boost)","headset":"ZS44/28,6 | ZS56/40"},"sources":["Bike Insights — 5f5d4f0f7fbbda001719204b-polygon-bikes-siskiu 2025","https://bikesonline.com/products/2024-polygon-siskiu-d6-se-dual-suspension-mountain-bike?variant=50279447888164","https://bikesonline.com/products/polygon-siskiu-d7-mountain-bike-new"],"id":"cat-polygon-siskiu-2025","note":"Fiche Siskiu D (D5, D6, D7) : cadre aluminium 120 mm. Valeurs du revendeur Bikes Online (Australie, États-Unis)."},{"years":[2026],"sizes":["S","M","L","XL"],"geometry":{"reach":[440,465,485,505],"stack":[604,609,622,636],"headAngle":[64.5,64.5,64.5,64.5],"seatAngle":[77,77,77,77],"topTube":[568,595,619,644],"seatTube":[390,400,415,430],"headTube":[90,95,110,125],"chainstay":[430,430,430,430],"wheelbase":[1186,1214,1240,1267],"bbHeight":[337.5,337.5,337.5,337.5]},"frame":{"travelF":140,"travelR":135,"wheel":"29\"","frame":"Aluminium","shockSize":"210 × 55 mm","seatpostDia":"30,9","rearAxle":"148 × 12 mm (UDH)","bb":"BSA fileté, ISCG 05","headset":"ZS44/28,6 | ZS56/40","brakeMount":"Post mount"},"sources":["Bike Insights — 5f5d4f0f7fbbda001719204b-polygon-bikes-siskiu 2026","https://www.polygonbikes.com/siskiu-t8-with-udh-2026/","https://bikesonline.com/products/polygon-siskiu-t8-mountain-bike-udh"],"id":"cat-polygon-siskiu-2026","note":"Fiche Siskiu T8 UDH : fourche Fox 34 de 140 mm, 135 mm à l’arrière (revendeur Bikes Online)."}],"builds":[],"years":[2021,2022,2023,2024,2025,2026]},{"model":"Syncline C","type":"XC","geo":[{"years":[2021,2024],"sizes":["S","M","M","L","XL"],"geometry":{"reach":[410,430,430,450,470],"stack":[596,615,633,651,670],"headAngle":[67,67,67,67,67],"seatAngle":[73,73,73,73,73],"topTube":[569,594,597,621,649],"seatTube":[380,420,420,460,500],"headTube":[100,120,100,120,140],"chainstay":[425,425,435,435,435],"wheelbase":[1106,1134,1149,1176,1204],"bbHeight":[308,308,307,307,307]},"frame":{"wheel":"27,5\""},"sources":["Bike Insights — 5fbc46bee4508e0017d2c327-polygon-bikes-syncline-c 2021","https://www.polygonbikes.com/shop/bikes/mountain/syncline-c5/"],"id":"cat-polygon-syncline-c-2021"},{"years":[2026],"sizes":["S","M","L","XL"],"geometry":{"reach":[425,450,470,495],"stack":[587,601,606,615],"headAngle":[67.5,67.5,67.5,67.5],"seatAngle":[74.7,74.7,74.7,74.7],"topTube":[571,595,625,653],"seatTube":[384,432,470,510],"headTube":[95,105,115,125],"chainstay":[440,440,440,440],"wheelbase":[1174,1189,1206,1231],"bbHeight":[334.5,334.5,334.5,334.5]},"frame":{"travelF":120,"travelR":110,"wheel":"29\"","offset":44,"shockSize":"165 × 40 mm (trunnion)","seatpostDia":"31,6","rearAxle":"148 × 12 mm (UDH)","bb":"BSA 73 mm fileté","headset":"IS52/28,6 | IS52/40","brakeMount":"Post mount 160 mm"},"sources":["Bike Insights — 5fbc46bee4508e0017d2c327-polygon-bikes-syncline-c 2026","https://bikesonline.com/products/polygon-syncline-dr8-carbon-xc-mountain-bike?srsltid=AfmBOooKEg6-N6XeJElaY-XwbOBPdwYFkT1Chv8mqouIRjE-k8MnkVzL&variant=51038855987492","https://bikesonline.com/products/polygon-syncline-dr8-carbon-xc-mountain-bike"],"id":"cat-polygon-syncline-c-2026","note":"Fiche Syncline DR8 carbone (revendeur Bikes Online)."}],"builds":[],"years":[2021,2024,2026]},{"model":"Xtrada","type":"Semi-rigide","geo":[{"years":[2020],"sizes":["SM 27.5\"","MD 27.5\"","MD 29\"","LG 27.5\"","LG 29\"","XL 29\""],"geometry":{"reach":[410,430,430,450,450,470],"stack":[594,599,629,603,633,638],"headAngle":[67,67,67,67,67,67],"seatAngle":[75,75,75,75,75,75],"topTube":[569,590,598,612,619,640],"seatTube":[385,425,425,460,460,500],"headTube":[95,100,95,105,100,105],"chainstay":[425,425,435,425,435,435],"wheelbase":[1106,1128,1147,1150,1169,1191],"bbHeight":[310,310,309,310,309,309]},"frame":{"travelF":100,"wheel":"27,5\"","frame":"Aluminium","offset":42},"sources":["Bike Insights — 610767fbee9820001f492b27-polygon-bikes-xtrada 2020","https://99spokes.com/en/bikes/polygon/2020/xtrada-7"],"id":"cat-polygon-xtrada-2020"},{"years":[2021],"sizes":["S 27.5\"","M 27.5\"","M 29\"","L 29\"","XL 29\""],"geometry":{"reach":[410,430,430,450,470],"stack":[593,599,629,633,637],"headAngle":[67,67,67,67,67],"seatAngle":[75,75,75,75,75],"topTube":[569,590,598,619,640],"seatTube":[385,425,425,460,500],"headTube":[95,100,95,100,105],"chainstay":[425,425,435,435,435],"wheelbase":[1106,1128,1147,1169,1191],"bbHeight":[310,310,309,309,309]},"frame":{"wheel":"27,5\""},"sources":["Bike Insights — 610767fbee9820001f492b27-polygon-bikes-xtrada 2021","https://www.bicyclesonline.com.au/2021-polygon-xtrada-7-1x12-mountain-bike"],"id":"cat-polygon-xtrada-2021"},{"years":[2022],"sizes":["S","S","M","M","M","M","L","L","XL","XL"],"geometry":{"reach":[410,410,430,430,430,430,450,450,470,470],"stack":[593,593,599,599,629,629,633,633,637,637],"headAngle":[67,67,67,67,67,67,67,67,67,67],"seatAngle":[75,75,75,75,75,75,75,75,75,75],"topTube":[569,569,590,590,598,598,619,619,640,640],"seatTube":[385,385,425,425,425,425,460,460,500,500],"headTube":[95,95,100,100,95,95,100,100,105,105],"chainstay":[425,425,425,425,435,435,435,435,435,435],"wheelbase":[1106,1106,1128,1128,1147,1147,1169,1169,1191,1191],"bbHeight":[310,310,310,310,309,309,309,309,309,309]},"frame":{"wheel":"27,5\""},"sources":["Bike Insights — 610767fbee9820001f492b27-polygon-bikes-xtrada 2022","https://www.srsuntour.com/products/fork/XCR32-Boost-7416.html"],"id":"cat-polygon-xtrada-2022"},{"years":[2023],"sizes":["one size"],"geometry":{"reach":[345],"stack":[541],"headAngle":[65],"seatAngle":[70],"topTube":[490],"seatTube":[321],"headTube":[90],"chainstay":[400],"wheelbase":[1028],"bbHeight":[288]},"frame":{"travelF":80,"frame":"Aluminium","forkA2C":432,"offset":42},"sources":["Bike Insights — 610767fbee9820001f492b27-polygon-bikes-xtrada 2023","https://www.polygonbikes.com/xtrada-24/"],"id":"cat-polygon-xtrada-2023"}],"builds":[],"years":[2020,2021,2022,2023],"rearSuspension":false},{"model":"Xtrada 5","type":"Semi-rigide","geo":[{"years":[2024],"sizes":["S (27.5″)","M (27.5″)","M (29″)","L (27.5″)","L (29”)","XL (29\")"],"geometry":{"reach":[410,430,430,450,450,470],"stack":[593.8,599.3,629.3,603,633.2,637.8],"headAngle":[67,67,67,67,67,67],"seatAngle":[75,75,75,75,75,75],"topTube":[569,590,598,612,619,640],"seatTube":[385,425,425,460,460,500],"headTube":[95,100,95,105,100,105],"chainstay":[425,425,435,425,435,435],"wheelbase":[1106,1128,1147,1150,1169,1191]},"frame":{"travelF":100,"wheel":"27,5\""},"sources":["Bike Insights — 60cc1ee1198a30001d5a71af-polygon-bikes-xtrada-5 2024","https://www.polygonbikes.com/xtrada-5/"],"id":"cat-polygon-xtrada-5-2024"}],"builds":[],"years":[2024],"rearSuspension":false}]}
+{
+ "brand": "Polygon",
+ "updated": "2026-12-09",
+ "models": [
+  {
+   "model": "2021 Polygon Xtrada 5 - Limited Edition",
+   "type": "Semi-rigide",
+   "geo": [
+    {
+     "years": [
+      2021
+     ],
+     "sizes": [
+      "Medium (27.5\")"
+     ],
+     "geometry": {
+      "reach": [
+       398.5
+      ],
+      "stack": [
+       610
+      ],
+      "headAngle": [
+       69
+      ],
+      "seatAngle": [
+       73
+      ],
+      "topTube": [
+       607
+      ],
+      "seatTube": [
+       456
+      ],
+      "headTube": [
+       100
+      ],
+      "chainstay": [
+       430
+      ],
+      "wheelbase": [
+       1109
+      ],
+      "bbHeight": [
+       299
+      ]
+     },
+     "frame": {
+      "travelF": 120,
+      "wheel": "27,5\"",
+      "frame": "Aluminium",
+      "offset": 40
+     },
+     "sources": [
+      "Bike Insights — 5fced09330f9340017c6eea2-polygon-bikes-2021-polygon-xtrada-5-limited-edition 2021",
+      "https://www.bikesonline.com/2021-polygon-xtrada-5-limited-edition-27.5-inch-me~22643"
+     ],
+     "id": "cat-polygon-2021-polygon-xtrada-5-limited-edition-2021"
+    }
+   ],
+   "builds": [],
+   "years": [
+    2021
+   ],
+   "rearSuspension": false
+  },
+  {
+   "model": "Collosus DH",
+   "type": "DH",
+   "geo": [
+    {
+     "id": "vp-polygon-collosus-dh-e253c0",
+     "years": [
+      2025
+     ],
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ],
+     "geometry": {
+      "seatTube": [
+       390,
+       390,
+       390,
+       390
+      ],
+      "topTube": [
+       557,
+       580,
+       600,
+       622
+      ],
+      "headTube": [
+       105,
+       105,
+       105,
+       105
+      ],
+      "headAngle": [
+       63,
+       63,
+       63,
+       63
+      ],
+      "seatAngle": [
+       78.5,
+       78.5,
+       78.5,
+       78.5
+      ],
+      "chainstay": [
+       445,
+       445,
+       445,
+       445
+      ],
+      "wheelbase": [
+       1250,
+       1273,
+       1293,
+       1315
+      ],
+      "bbHeight": [
+       356,
+       356,
+       356,
+       356
+      ],
+      "reach": [
+       437,
+       460,
+       480,
+       502
+      ],
+      "stack": [
+       632,
+       632,
+       632,
+       632
+      ]
+     },
+     "frame": {
+      "shockSize": "250 × 75 mm",
+      "travelR": 200,
+      "rearAxle": "157 × 12 mm",
+      "seatpostDia": "34,9",
+      "frame": "Aluminium",
+      "bb": "Fileté BSA 83 mm",
+      "wheel": "29\" avant / 27,5\" arrière (mulet)",
+      "travelF": 200
+     },
+     "sources": [
+      "https://velopedia.com/bikes/polygon/2025/collosus-dh7-900001515/",
+      "https://velopedia.com/bikes/polygon/2025/collosus-dh9-900001516/",
+      "Cadre : valeurs relevées dans l’équipement d’origine (unanimes sur les versions de ce cadre)",
+      "https://www.pinkbike.com/news/review-polygon-collosus-dh-r-smooth-sensibly-priced.html"
+     ],
+     "note": "Fourche 200 mm (DH7, RockShox Boxxer) ou 203 mm (DH9, FOX 40). Amortisseur 250 × 75 mm confirmé par l’essai Pinkbike (la base Lost Co indique 225 × 75)."
+    }
+   ],
+   "builds": [
+    {
+     "id": "vp48f1666b",
+     "year": "2025",
+     "build": "Collosus DH7",
+     "title": "Collosus DH7",
+     "gen": "Collosus DH",
+     "source": "https://velopedia.com/bikes/polygon/2025/collosus-dh7-900001515/",
+     "specs": {
+      "frame": "ALX Downhill 200mm Travel (Aluminum)",
+      "fork": "RockShox Boxxer Base, Air Spring, Travel:200mm, Charger 3, Compression, Rebound",
+      "shock": "RockShox Vivid Base, E2E: Metric 250x75mm",
+      "shifter": "SRAM GX DH, 1X7-Speed Trigger",
+      "derailleur": "SRAM GX DH",
+      "crank": "SRAM Descendant DH, 34T",
+      "bb": "SRAM DUB BSA 83mm",
+      "cassette": "SRAM PG720, 11-25T",
+      "chain": "KMC X11",
+      "pedals": "Alloy W/ Replaceable PIN",
+      "brakes": "TRP DH-R EVO HYDRAULIC DISC; Levers: TRP DH-R EVO; Rotors: TRP RS01E 203mm, 6BOLT",
+      "headset": "FSA no.55/57-1, ZS 56/28.6 | ZS 56/30",
+      "bar": "RACEFACE ATLAS 35, W: 820mm, BB: 35mm, R/D: 35mm, B: 8degree",
+      "stem": "Raceface Atlas 35 Direct Mount, EXT: 50mm, BB: 35mm, R/D: 0DEGREE",
+      "saddle": "Linc Xtent",
+      "post": "Polygon Expert, DXL: 34,9 X 320mm",
+      "hubs": "F: Novatec 32H TA 20x110 6B / R: Novatec 32H TA 12x157 6B for Cassette Sprocket",
+      "wheels": "Alloy RIM",
+      "rims": "F: Alloy RIM 622-29 32H / R: Alloy RIM 584-29 32H",
+      "tireF": "Schwalbe Tacky Chan Addix Soft Front: 29\"X2.4\" (622-62) ; Rear: 27.5\"X2.4\" (584-62)",
+      "tireR": "Schwalbe Tacky Chan Addix Soft Front: 29\"X2.4\" (622-62) ; Rear: 27.5\"X2.4\" (584-62)"
+     },
+     "geoId": "vp-polygon-collosus-dh-e253c0",
+     "price": "3499 USD (prix public d’origine, archive Velopedia)"
+    },
+    {
+     "id": "vpb16637db",
+     "year": "2025",
+     "build": "Collosus DH9",
+     "title": "Collosus DH9",
+     "gen": "Collosus DH",
+     "source": "https://velopedia.com/bikes/polygon/2025/collosus-dh9-900001516/",
+     "specs": {
+      "frame": "ALX Downhill 200mm Travel (Aluminum)",
+      "fork": "FOX 40 Factory Series Kashima Coat, Air Spring, Travel:203mm, Grip 2, HSC, LSC, HSR, LSR",
+      "shock": "FOX Float X2 Factory Series Kashima Coat, E2E: Metric 250x75mm",
+      "shifter": "SRAM X01 DH, 1X7-Speed Trigger",
+      "derailleur": "SRAM X01 DH",
+      "crank": "SRAM Descendant DH, 34T",
+      "bb": "SRAM DUB BSA 83mm",
+      "cassette": "SRAM PG720, 11-25T",
+      "chain": "KMC X11",
+      "pedals": "Alloy W/ Replaceable PIN",
+      "brakes": "TRP DH-R EVO HYDRAULIC DISC; Levers: TRP DH-R EVO; Rotors: TRP RS01E 203mm, 6BOLT",
+      "headset": "FSA no.55/57-1, ZS 56/28.6 | ZS 56/30",
+      "bar": "RACEFACE ATLAS 35, W: 820mm, BB: 35mm, R/D: 35mm, B: 8degree",
+      "stem": "Raceface Atlas 35 Direct Mount, EXT: 50mm, BB: 35mm, R/D: 0DEGREE",
+      "saddle": "Linc Xtent",
+      "post": "Polygon Expert, DXL: 34,9 X 320mm",
+      "hubs": "F: DT-Swiss 240 Thru Axle 20x110mm 32H 6BOLT / R: DT-Swiss 240 Thru Axle 12x157mm 32H 6BOLT",
+      "wheels": "DT-Swiss",
+      "rims": "F: DT-Swiss FR-541 622mm(29), 32H / R: DT-Swiss FR-541 584mm(27.5), 32H",
+      "tireF": "Schwalbe Tacky Chan Addix Soft Front: 29\"X2.4\" (622-62) ; Rear: 27.5\"X2.4\" (584-62)",
+      "tireR": "Schwalbe Tacky Chan Addix Soft Front: 29\"X2.4\" (622-62) ; Rear: 27.5\"X2.4\" (584-62)"
+     },
+     "geoId": "vp-polygon-collosus-dh-e253c0",
+     "price": "4999 USD (prix public d’origine, archive Velopedia)"
+    }
+   ],
+   "years": [
+    2025
+   ]
+  },
+  {
+   "model": "Siskiu",
+   "type": "XC",
+   "geo": [
+    {
+     "years": [
+      2021
+     ],
+     "sizes": [
+      "S",
+      "M",
+      "L"
+     ],
+     "geometry": {
+      "reach": [
+       425,
+       445,
+       465
+      ],
+      "stack": [
+       571.2,
+       580.4,
+       589.6
+      ],
+      "headAngle": [
+       67,
+       67,
+       67
+      ],
+      "seatAngle": [
+       75.5,
+       75.5,
+       75.5
+      ],
+      "topTube": [
+       572.7,
+       595.1,
+       617.5
+      ],
+      "seatTube": [
+       395,
+       435,
+       485
+      ],
+      "headTube": [
+       102,
+       105,
+       122
+      ],
+      "chainstay": [
+       432,
+       432,
+       432
+      ],
+      "wheelbase": [
+       1133,
+       1157,
+       1181
+      ],
+      "bbHeight": [
+       326,
+       326,
+       326
+      ]
+     },
+     "frame": {
+      "wheel": "27,5\""
+     },
+     "sources": [
+      "Bike Insights — 5f5d4f0f7fbbda001719204b-polygon-bikes-siskiu 2021",
+      "https://www.polygonbikes.com/product/mountain/siskiu-d5-3/"
+     ],
+     "id": "cat-polygon-siskiu-2021"
+    },
+    {
+     "years": [
+      2022
+     ],
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ],
+     "geometry": {
+      "reach": [
+       425,
+       445,
+       465,
+       485
+      ],
+      "stack": [
+       597.4,
+       606.7,
+       615.9,
+       625.2
+      ],
+      "headAngle": [
+       67.5,
+       67.5,
+       67.5,
+       67.5
+      ],
+      "seatAngle": [
+       75.5,
+       76,
+       76,
+       76
+      ],
+      "topTube": [
+       579.5,
+       603.9,
+       624.3,
+       646.7
+      ],
+      "seatTube": [
+       395,
+       435,
+       487,
+       522
+      ],
+      "headTube": [
+       90,
+       102,
+       112,
+       122
+      ],
+      "chainstay": [
+       435,
+       436,
+       436,
+       436
+      ],
+      "wheelbase": [
+       1141.2,
+       1165,
+       1189,
+       1213
+      ],
+      "bbHeight": [
+       330,
+       326,
+       326,
+       326
+      ]
+     },
+     "frame": {
+      "travelF": 120,
+      "travelR": 120,
+      "wheel": "29\"",
+      "frame": "Aluminium",
+      "shockSize": "190 × 45 mm",
+      "rearAxle": "148 × 12 mm",
+      "bb": "BSA 73 mm fileté (Boost)",
+      "headset": "ZS44/28,6 | ZS56/40"
+     },
+     "sources": [
+      "Bike Insights — 5f5d4f0f7fbbda001719204b-polygon-bikes-siskiu 2022",
+      "https://www.polygonbikes.com/id/siskiu-dse/",
+      "https://bikesonline.com/products/polygon-siskiu-d7-mountain-bike-new"
+     ],
+     "id": "cat-polygon-siskiu-2022",
+     "note": "Fiche Siskiu D (D5, D6, D7) : cadre aluminium 120 mm. Valeurs du revendeur Bikes Online (Australie, États-Unis)."
+    },
+    {
+     "years": [
+      2023
+     ],
+     "sizes": [
+      "N/A",
+      "S",
+      "M",
+      "L",
+      "XL"
+     ],
+     "geometry": {
+      "reach": [
+       null,
+       425,
+       445,
+       465,
+       485
+      ],
+      "stack": [
+       null,
+       579.4,
+       606.7,
+       615.9,
+       625.2
+      ],
+      "headAngle": [
+       null,
+       67.5,
+       67.5,
+       67,
+       67
+      ],
+      "seatAngle": [
+       null,
+       75.5,
+       76,
+       76,
+       76
+      ],
+      "topTube": [
+       null,
+       579.5,
+       603.9,
+       624.3,
+       646.7
+      ],
+      "seatTube": [
+       null,
+       null,
+       null,
+       487,
+       522
+      ],
+      "headTube": [
+       null,
+       90,
+       102,
+       112,
+       122
+      ],
+      "chainstay": [
+       null,
+       435,
+       436,
+       436,
+       436
+      ],
+      "wheelbase": [
+       null,
+       1141.2,
+       1165,
+       1189,
+       1213
+      ],
+      "bbHeight": [
+       null,
+       330,
+       326,
+       326,
+       326
+      ]
+     },
+     "frame": {
+      "wheel": "29\"",
+      "travelR": 120,
+      "travelF": 120,
+      "shockSize": "190 × 45 mm",
+      "rearAxle": "148 × 12 mm",
+      "bb": "BSA 73 mm fileté (Boost)",
+      "headset": "ZS44/28,6 | ZS56/40"
+     },
+     "sources": [
+      "Bike Insights — 5f5d4f0f7fbbda001719204b-polygon-bikes-siskiu 2023",
+      "https://www.bikesonline.com/2023-siskiu-d7-se-dual-suspension-mountain-bike",
+      "https://bikesonline.com/products/polygon-siskiu-d7-mountain-bike-new"
+     ],
+     "id": "cat-polygon-siskiu-2023",
+     "note": "Fiche Siskiu D (D5, D6, D7) : cadre aluminium 120 mm. Valeurs du revendeur Bikes Online (Australie, États-Unis)."
+    },
+    {
+     "years": [
+      2024
+     ],
+     "sizes": [
+      "S (27.5″)",
+      "M (27.5″)",
+      "M (29″)",
+      "L (29″)",
+      "XL (29″)"
+     ],
+     "geometry": {
+      "reach": [
+       440,
+       460,
+       460,
+       480,
+       500
+      ],
+      "stack": [
+       593.5,
+       607.1,
+       607.6,
+       621.2,
+       634.9
+      ],
+      "headAngle": [
+       65,
+       65,
+       65.5,
+       65.5,
+       65.5
+      ],
+      "seatAngle": [
+       71,
+       71,
+       70.5,
+       70.5,
+       70.5
+      ],
+      "topTube": [
+       582.5,
+       605.7,
+       605.9,
+       629.1,
+       652.4
+      ],
+      "seatTube": [
+       385,
+       400,
+       400,
+       415,
+       430
+      ],
+      "headTube": [
+       105,
+       120,
+       90,
+       105,
+       120
+      ],
+      "chainstay": [
+       425,
+       425,
+       430,
+       430,
+       430
+      ],
+      "wheelbase": [
+       1172.8,
+       1199.1,
+       1193.5,
+       1219.7,
+       1245.9
+      ],
+      "bbHeight": [
+       335,
+       335,
+       335,
+       335,
+       335
+      ]
+     },
+     "frame": {
+      "wheel": "27,5\"",
+      "travelR": 135,
+      "shockSize": "210 × 55 mm",
+      "rearAxle": "148 × 12 mm",
+      "bb": "BSA fileté, ISCG 05"
+     },
+     "sources": [
+      "Bike Insights — 5f5d4f0f7fbbda001719204b-polygon-bikes-siskiu 2024",
+      "https://www.polygonbikes.com/pl/siskiu-t7/",
+      "https://bikesonline.com/products/2023-siskiu-t8-frameset",
+      "https://www.polysbikes.com/product/polygon-siskiu-t7-29-size-l/"
+     ],
+     "id": "cat-polygon-siskiu-2024",
+     "note": "Fiche Siskiu T7 : 135 mm en 29\", 140 mm en 27,5\". Fourche de 140 mm (29\")."
+    },
+    {
+     "years": [
+      2025
+     ],
+     "sizes": [
+      "N/A",
+      "S",
+      "M",
+      "L",
+      "XL"
+     ],
+     "geometry": {
+      "reach": [
+       null,
+       425,
+       445,
+       465,
+       485
+      ],
+      "stack": [
+       null,
+       579.4,
+       606.7,
+       615.9,
+       625.2
+      ],
+      "headAngle": [
+       null,
+       67.5,
+       67.5,
+       67,
+       67
+      ],
+      "seatAngle": [
+       null,
+       75.5,
+       76,
+       76,
+       76
+      ],
+      "topTube": [
+       null,
+       579.5,
+       603.9,
+       624.3,
+       646.7
+      ],
+      "seatTube": [
+       null,
+       null,
+       null,
+       487,
+       522
+      ],
+      "headTube": [
+       null,
+       90,
+       102,
+       112,
+       122
+      ],
+      "chainstay": [
+       null,
+       435,
+       436,
+       436,
+       436
+      ],
+      "wheelbase": [
+       null,
+       1141.2,
+       1165,
+       1189,
+       1213
+      ],
+      "bbHeight": [
+       null,
+       330,
+       326,
+       326,
+       326
+      ]
+     },
+     "frame": {
+      "wheel": "29\"",
+      "travelR": 120,
+      "travelF": 120,
+      "shockSize": "190 × 45 mm",
+      "rearAxle": "148 × 12 mm",
+      "bb": "BSA 73 mm fileté (Boost)",
+      "headset": "ZS44/28,6 | ZS56/40"
+     },
+     "sources": [
+      "Bike Insights — 5f5d4f0f7fbbda001719204b-polygon-bikes-siskiu 2025",
+      "https://bikesonline.com/products/2024-polygon-siskiu-d6-se-dual-suspension-mountain-bike?variant=50279447888164",
+      "https://bikesonline.com/products/polygon-siskiu-d7-mountain-bike-new"
+     ],
+     "id": "cat-polygon-siskiu-2025",
+     "note": "Fiche Siskiu D (D5, D6, D7) : cadre aluminium 120 mm. Valeurs du revendeur Bikes Online (Australie, États-Unis)."
+    },
+    {
+     "years": [
+      2026
+     ],
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ],
+     "geometry": {
+      "reach": [
+       440,
+       465,
+       485,
+       505
+      ],
+      "stack": [
+       604,
+       609,
+       622,
+       636
+      ],
+      "headAngle": [
+       64.5,
+       64.5,
+       64.5,
+       64.5
+      ],
+      "seatAngle": [
+       77,
+       77,
+       77,
+       77
+      ],
+      "topTube": [
+       568,
+       595,
+       619,
+       644
+      ],
+      "seatTube": [
+       390,
+       400,
+       415,
+       430
+      ],
+      "headTube": [
+       90,
+       95,
+       110,
+       125
+      ],
+      "chainstay": [
+       430,
+       430,
+       430,
+       430
+      ],
+      "wheelbase": [
+       1186,
+       1214,
+       1240,
+       1267
+      ],
+      "bbHeight": [
+       337.5,
+       337.5,
+       337.5,
+       337.5
+      ]
+     },
+     "frame": {
+      "travelF": 140,
+      "travelR": 135,
+      "wheel": "29\"",
+      "frame": "Aluminium",
+      "shockSize": "210 × 55 mm",
+      "seatpostDia": "30,9",
+      "rearAxle": "148 × 12 mm (UDH)",
+      "bb": "BSA fileté, ISCG 05",
+      "headset": "ZS44/28,6 | ZS56/40",
+      "brakeMount": "Post mount"
+     },
+     "sources": [
+      "Bike Insights — 5f5d4f0f7fbbda001719204b-polygon-bikes-siskiu 2026",
+      "https://www.polygonbikes.com/siskiu-t8-with-udh-2026/",
+      "https://bikesonline.com/products/polygon-siskiu-t8-mountain-bike-udh"
+     ],
+     "id": "cat-polygon-siskiu-2026",
+     "note": "Fiche Siskiu T8 UDH : fourche Fox 34 de 140 mm, 135 mm à l’arrière (revendeur Bikes Online)."
+    }
+   ],
+   "builds": [],
+   "years": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ]
+  },
+  {
+   "model": "Syncline C",
+   "type": "XC",
+   "geo": [
+    {
+     "years": [
+      2021,
+      2024
+     ],
+     "sizes": [
+      "S",
+      "M",
+      "M",
+      "L",
+      "XL"
+     ],
+     "geometry": {
+      "reach": [
+       410,
+       430,
+       430,
+       450,
+       470
+      ],
+      "stack": [
+       596,
+       615,
+       633,
+       651,
+       670
+      ],
+      "headAngle": [
+       67,
+       67,
+       67,
+       67,
+       67
+      ],
+      "seatAngle": [
+       73,
+       73,
+       73,
+       73,
+       73
+      ],
+      "topTube": [
+       569,
+       594,
+       597,
+       621,
+       649
+      ],
+      "seatTube": [
+       380,
+       420,
+       420,
+       460,
+       500
+      ],
+      "headTube": [
+       100,
+       120,
+       100,
+       120,
+       140
+      ],
+      "chainstay": [
+       425,
+       425,
+       435,
+       435,
+       435
+      ],
+      "wheelbase": [
+       1106,
+       1134,
+       1149,
+       1176,
+       1204
+      ],
+      "bbHeight": [
+       308,
+       308,
+       307,
+       307,
+       307
+      ]
+     },
+     "frame": {
+      "wheel": "27,5\""
+     },
+     "sources": [
+      "Bike Insights — 5fbc46bee4508e0017d2c327-polygon-bikes-syncline-c 2021",
+      "https://www.polygonbikes.com/shop/bikes/mountain/syncline-c5/"
+     ],
+     "id": "cat-polygon-syncline-c-2021"
+    },
+    {
+     "years": [
+      2026
+     ],
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ],
+     "geometry": {
+      "reach": [
+       425,
+       450,
+       470,
+       495
+      ],
+      "stack": [
+       587,
+       601,
+       606,
+       615
+      ],
+      "headAngle": [
+       67.5,
+       67.5,
+       67.5,
+       67.5
+      ],
+      "seatAngle": [
+       74.7,
+       74.7,
+       74.7,
+       74.7
+      ],
+      "topTube": [
+       571,
+       595,
+       625,
+       653
+      ],
+      "seatTube": [
+       384,
+       432,
+       470,
+       510
+      ],
+      "headTube": [
+       95,
+       105,
+       115,
+       125
+      ],
+      "chainstay": [
+       440,
+       440,
+       440,
+       440
+      ],
+      "wheelbase": [
+       1174,
+       1189,
+       1206,
+       1231
+      ],
+      "bbHeight": [
+       334.5,
+       334.5,
+       334.5,
+       334.5
+      ]
+     },
+     "frame": {
+      "travelF": 120,
+      "travelR": 110,
+      "wheel": "29\"",
+      "offset": 44,
+      "shockSize": "165 × 40 mm (trunnion)",
+      "seatpostDia": "31,6",
+      "rearAxle": "148 × 12 mm (UDH)",
+      "bb": "BSA 73 mm fileté",
+      "headset": "IS52/28,6 | IS52/40",
+      "brakeMount": "Post mount 160 mm"
+     },
+     "sources": [
+      "Bike Insights — 5fbc46bee4508e0017d2c327-polygon-bikes-syncline-c 2026",
+      "https://bikesonline.com/products/polygon-syncline-dr8-carbon-xc-mountain-bike?srsltid=AfmBOooKEg6-N6XeJElaY-XwbOBPdwYFkT1Chv8mqouIRjE-k8MnkVzL&variant=51038855987492",
+      "https://bikesonline.com/products/polygon-syncline-dr8-carbon-xc-mountain-bike"
+     ],
+     "id": "cat-polygon-syncline-c-2026",
+     "note": "Fiche Syncline DR8 carbone (revendeur Bikes Online)."
+    }
+   ],
+   "builds": [],
+   "years": [
+    2021,
+    2024,
+    2026
+   ]
+  },
+  {
+   "model": "Xtrada",
+   "type": "Semi-rigide",
+   "geo": [
+    {
+     "years": [
+      2020
+     ],
+     "sizes": [
+      "SM 27.5\"",
+      "MD 27.5\"",
+      "MD 29\"",
+      "LG 27.5\"",
+      "LG 29\"",
+      "XL 29\""
+     ],
+     "geometry": {
+      "reach": [
+       410,
+       430,
+       430,
+       450,
+       450,
+       470
+      ],
+      "stack": [
+       594,
+       599,
+       629,
+       603,
+       633,
+       638
+      ],
+      "headAngle": [
+       67,
+       67,
+       67,
+       67,
+       67,
+       67
+      ],
+      "seatAngle": [
+       75,
+       75,
+       75,
+       75,
+       75,
+       75
+      ],
+      "topTube": [
+       569,
+       590,
+       598,
+       612,
+       619,
+       640
+      ],
+      "seatTube": [
+       385,
+       425,
+       425,
+       460,
+       460,
+       500
+      ],
+      "headTube": [
+       95,
+       100,
+       95,
+       105,
+       100,
+       105
+      ],
+      "chainstay": [
+       425,
+       425,
+       435,
+       425,
+       435,
+       435
+      ],
+      "wheelbase": [
+       1106,
+       1128,
+       1147,
+       1150,
+       1169,
+       1191
+      ],
+      "bbHeight": [
+       310,
+       310,
+       309,
+       310,
+       309,
+       309
+      ]
+     },
+     "frame": {
+      "travelF": 100,
+      "wheel": "27,5\"",
+      "frame": "Aluminium",
+      "offset": 42
+     },
+     "sources": [
+      "Bike Insights — 610767fbee9820001f492b27-polygon-bikes-xtrada 2020",
+      "https://99spokes.com/en/bikes/polygon/2020/xtrada-7"
+     ],
+     "id": "cat-polygon-xtrada-2020"
+    },
+    {
+     "years": [
+      2021
+     ],
+     "sizes": [
+      "S 27.5\"",
+      "M 27.5\"",
+      "M 29\"",
+      "L 29\"",
+      "XL 29\""
+     ],
+     "geometry": {
+      "reach": [
+       410,
+       430,
+       430,
+       450,
+       470
+      ],
+      "stack": [
+       593,
+       599,
+       629,
+       633,
+       637
+      ],
+      "headAngle": [
+       67,
+       67,
+       67,
+       67,
+       67
+      ],
+      "seatAngle": [
+       75,
+       75,
+       75,
+       75,
+       75
+      ],
+      "topTube": [
+       569,
+       590,
+       598,
+       619,
+       640
+      ],
+      "seatTube": [
+       385,
+       425,
+       425,
+       460,
+       500
+      ],
+      "headTube": [
+       95,
+       100,
+       95,
+       100,
+       105
+      ],
+      "chainstay": [
+       425,
+       425,
+       435,
+       435,
+       435
+      ],
+      "wheelbase": [
+       1106,
+       1128,
+       1147,
+       1169,
+       1191
+      ],
+      "bbHeight": [
+       310,
+       310,
+       309,
+       309,
+       309
+      ]
+     },
+     "frame": {
+      "wheel": "27,5\""
+     },
+     "sources": [
+      "Bike Insights — 610767fbee9820001f492b27-polygon-bikes-xtrada 2021",
+      "https://www.bicyclesonline.com.au/2021-polygon-xtrada-7-1x12-mountain-bike"
+     ],
+     "id": "cat-polygon-xtrada-2021"
+    },
+    {
+     "years": [
+      2022
+     ],
+     "sizes": [
+      "S",
+      "S",
+      "M",
+      "M",
+      "M",
+      "M",
+      "L",
+      "L",
+      "XL",
+      "XL"
+     ],
+     "geometry": {
+      "reach": [
+       410,
+       410,
+       430,
+       430,
+       430,
+       430,
+       450,
+       450,
+       470,
+       470
+      ],
+      "stack": [
+       593,
+       593,
+       599,
+       599,
+       629,
+       629,
+       633,
+       633,
+       637,
+       637
+      ],
+      "headAngle": [
+       67,
+       67,
+       67,
+       67,
+       67,
+       67,
+       67,
+       67,
+       67,
+       67
+      ],
+      "seatAngle": [
+       75,
+       75,
+       75,
+       75,
+       75,
+       75,
+       75,
+       75,
+       75,
+       75
+      ],
+      "topTube": [
+       569,
+       569,
+       590,
+       590,
+       598,
+       598,
+       619,
+       619,
+       640,
+       640
+      ],
+      "seatTube": [
+       385,
+       385,
+       425,
+       425,
+       425,
+       425,
+       460,
+       460,
+       500,
+       500
+      ],
+      "headTube": [
+       95,
+       95,
+       100,
+       100,
+       95,
+       95,
+       100,
+       100,
+       105,
+       105
+      ],
+      "chainstay": [
+       425,
+       425,
+       425,
+       425,
+       435,
+       435,
+       435,
+       435,
+       435,
+       435
+      ],
+      "wheelbase": [
+       1106,
+       1106,
+       1128,
+       1128,
+       1147,
+       1147,
+       1169,
+       1169,
+       1191,
+       1191
+      ],
+      "bbHeight": [
+       310,
+       310,
+       310,
+       310,
+       309,
+       309,
+       309,
+       309,
+       309,
+       309
+      ]
+     },
+     "frame": {
+      "wheel": "27,5\""
+     },
+     "sources": [
+      "Bike Insights — 610767fbee9820001f492b27-polygon-bikes-xtrada 2022",
+      "https://www.srsuntour.com/products/fork/XCR32-Boost-7416.html"
+     ],
+     "id": "cat-polygon-xtrada-2022"
+    },
+    {
+     "years": [
+      2023
+     ],
+     "sizes": [
+      "one size"
+     ],
+     "geometry": {
+      "reach": [
+       345
+      ],
+      "stack": [
+       541
+      ],
+      "headAngle": [
+       65
+      ],
+      "seatAngle": [
+       70
+      ],
+      "topTube": [
+       490
+      ],
+      "seatTube": [
+       321
+      ],
+      "headTube": [
+       90
+      ],
+      "chainstay": [
+       400
+      ],
+      "wheelbase": [
+       1028
+      ],
+      "bbHeight": [
+       288
+      ]
+     },
+     "frame": {
+      "travelF": 80,
+      "frame": "Aluminium",
+      "forkA2C": 432,
+      "offset": 42
+     },
+     "sources": [
+      "Bike Insights — 610767fbee9820001f492b27-polygon-bikes-xtrada 2023",
+      "https://www.polygonbikes.com/xtrada-24/"
+     ],
+     "id": "cat-polygon-xtrada-2023"
+    }
+   ],
+   "builds": [],
+   "years": [
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "rearSuspension": false
+  },
+  {
+   "model": "Xtrada 5",
+   "type": "Semi-rigide",
+   "geo": [
+    {
+     "years": [
+      2024
+     ],
+     "sizes": [
+      "S (27.5″)",
+      "M (27.5″)",
+      "M (29″)",
+      "L (27.5″)",
+      "L (29”)",
+      "XL (29\")"
+     ],
+     "geometry": {
+      "reach": [
+       410,
+       430,
+       430,
+       450,
+       450,
+       470
+      ],
+      "stack": [
+       593.8,
+       599.3,
+       629.3,
+       603,
+       633.2,
+       637.8
+      ],
+      "headAngle": [
+       67,
+       67,
+       67,
+       67,
+       67,
+       67
+      ],
+      "seatAngle": [
+       75,
+       75,
+       75,
+       75,
+       75,
+       75
+      ],
+      "topTube": [
+       569,
+       590,
+       598,
+       612,
+       619,
+       640
+      ],
+      "seatTube": [
+       385,
+       425,
+       425,
+       460,
+       460,
+       500
+      ],
+      "headTube": [
+       95,
+       100,
+       95,
+       105,
+       100,
+       105
+      ],
+      "chainstay": [
+       425,
+       425,
+       435,
+       425,
+       435,
+       435
+      ],
+      "wheelbase": [
+       1106,
+       1128,
+       1147,
+       1150,
+       1169,
+       1191
+      ]
+     },
+     "frame": {
+      "travelF": 100,
+      "wheel": "27,5\""
+     },
+     "sources": [
+      "Bike Insights — 60cc1ee1198a30001d5a71af-polygon-bikes-xtrada-5 2024",
+      "https://www.polygonbikes.com/xtrada-5/"
+     ],
+     "id": "cat-polygon-xtrada-5-2024"
+    }
+   ],
+   "builds": [],
+   "years": [
+    2024
+   ],
+   "rearSuspension": false
+  },
+  {
+   "model": "Blizzard",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2021
+   ],
+   "geo": [
+    {
+     "years": [
+      2021
+     ],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://bikes.fan/polygon-blizzard-2021/"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-polygon-blizzard-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2021",
+     "build": "Blizzard",
+     "title": "Polygon Blizzard 2021",
+     "gen": "Blizzard",
+     "price": "399 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/polygon-blizzard-2021/",
+     "specs": {
+      "frame": "Alloy BMX Frame",
+      "fork": "HI-TEN Steel Fork",
+      "brakes": "Power V brake alloy — levier : Tektro Alloy Lever",
+      "crank": "ProWheel Pro-442, 42T",
+      "bb": "BB Cup CH 63-2",
+      "chain": "KMC C-410",
+      "rims": "Alloy",
+      "hubs": "Formula BR-21",
+      "hubsR": "Formula BR-21",
+      "tires": "Kenda K-Rad 20x1.95 (Front) 20x1.75 (Rear)",
+      "headset": "Strummer Caged Bearing",
+      "stem": "Alloy, 49mm",
+      "bar": "Alloy, 670mm",
+      "saddle": "Polygon Saddle",
+      "pedals": "Wide Platform Plastic Pedals (Not included)"
+     },
+     "id": "e704918a4a",
+     "geoId": "bmx-polygon-blizzard-1"
+    }
+   ]
+  },
+  {
+   "model": "Razor",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2020,
+    2023
+   ],
+   "geo": [
+    {
+     "years": [
+      2020,
+      2023
+     ],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://bikes.fan/polygon-razor-2020/",
+      "https://bikes.fan/polygon-razor-2023/"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-polygon-razor-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2023",
+     "build": "Razor",
+     "title": "Polygon Razor 2023",
+     "gen": "Razor",
+     "price": "449 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/polygon-razor-2023/",
+     "specs": {
+      "frame": "AL6 BMX RACE",
+      "fork": "ALLOY RACE BMX FORK",
+      "brakes": "TEKTRO 985AFS, CALIPER BRAKE — levier : TEKTRO 319A",
+      "crank": "SAMOX AF23-144 44T",
+      "bb": "CARTRIDGE BB",
+      "chain": "KMC K-1W",
+      "cassette": "SINGLE 16T",
+      "tires": "DELI S-199 20X1.95\"",
+      "headset": "POLYGON INTERNAL CUP ID:44MM",
+      "stem": "ALLOY 40MM BARBORE: 22.2MM",
+      "bar": "STEEL BMX 710MM",
+      "post": "SP-C255 STEEL 27.2X300MM",
+      "saddle": "POLYGON SADDLE STEEL RAIL",
+      "pedals": "ONE PIECE PP BODY"
+     },
+     "id": "bc4467776f",
+     "geoId": "bmx-polygon-razor-1"
+    },
+    {
+     "year": "2020",
+     "build": "Razor",
+     "title": "Polygon RAZOR 2020",
+     "gen": "Razor",
+     "price": "429 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/polygon-razor-2020/",
+     "specs": {
+      "frame": "AL6 BMX RACE FRAME",
+      "fork": "ALLOY RACE BMX FORK",
+      "brakes": "ALLOY V-BRAKE",
+      "crank": "ALLOY CRANKSET 170MM, 44T",
+      "bb": "CARTRIDGE BB",
+      "chain": "KMC K1-W",
+      "cassette": "SINGLE 16T",
+      "rims": "ALLOY DOUBLE WALL 36H",
+      "tires": "DELI S-199 20\"X1.95\"",
+      "stem": "ALLOY STEM, E:50 MM B: 22.2 MM",
+      "bar": "STEEL HANDLEBAR, W:710 MM R:230 MM",
+      "post": "ALLOY SEATPOST, 27.2MMX300MM",
+      "saddle": "FOAM SADDLE"
+     },
+     "id": "3fc0a4d00c",
+     "geoId": "bmx-polygon-razor-1"
+    }
+   ]
+  },
+  {
+   "model": "Razor Elite",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2018,
+    2020,
+    2021
+   ],
+   "geo": [
+    {
+     "years": [
+      2018,
+      2020
+     ],
+     "sizes": [
+      "XL"
+     ],
+     "geometry": {
+      "reach": [
+       437
+      ],
+      "stack": [
+       354
+      ],
+      "headAngle": [
+       74
+      ],
+      "seatAngle": [
+       72
+      ],
+      "topTube": [
+       554
+      ],
+      "seatTube": [
+       205
+      ],
+      "headTube": [
+       105
+      ],
+      "chainstay": [
+       356
+      ],
+      "wheelbase": [
+       947
+      ],
+      "bbHeight": [
+       278
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/polygon-razor-elite-2018/",
+      "https://bikes.fan/polygon-razor-elite-2020/"
+     ],
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-polygon-razor-elite-1"
+    },
+    {
+     "years": [
+      2021
+     ],
+     "sizes": [
+      "PRO",
+      "XL"
+     ],
+     "geometry": {
+      "reach": [
+       437,
+       437
+      ],
+      "stack": [
+       354,
+       354
+      ],
+      "headAngle": [
+       74,
+       74
+      ],
+      "seatAngle": [
+       72,
+       72
+      ],
+      "topTube": [
+       554,
+       554
+      ],
+      "seatTube": [
+       205,
+       205
+      ],
+      "headTube": [
+       105,
+       105
+      ],
+      "chainstay": [
+       356,
+       356
+      ],
+      "wheelbase": [
+       934,
+       947
+      ],
+      "bbHeight": [
+       278,
+       278
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/polygon-razor-elite-2021/"
+     ],
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-polygon-razor-elite-2"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2018",
+     "build": "Razor Elite",
+     "title": "Polygon RAZOR ELITE 2018",
+     "gen": "Razor Elite",
+     "price": "999 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/polygon-razor-elite-2018/",
+     "specs": {
+      "frame": "AL6, BMX RACE, 110 O.L.D.",
+      "fork": "BOX XL 20-MIL, CARBON",
+      "brakes": "TEKTRO 985A, CALIPER BRAKE",
+      "crank": "SAMOX TAF15-144A-PI 44T, 175MM",
+      "bb": "INTEGRATED BB",
+      "chain": "KMC K-810",
+      "cassette": "16T",
+      "rims": "SUNRINGLE ENVY LITE RIMS WITH BOX HUB",
+      "tires": "KENDA KOMPACT, 20”X1.95” (F) & 20”X1.75”",
+      "stem": "ALLOY, 53MM",
+      "bar": "CRMO, 710MM",
+      "post": "PIVOTAL, ALLOY, 27.2X330MM",
+      "saddle": "PIVOTAL SADDLE"
+     },
+     "id": "129761e205",
+     "geoId": "bmx-polygon-razor-elite-1"
+    },
+    {
+     "year": "2020",
+     "build": "Razor Elite",
+     "title": "Polygon RAZOR ELITE 2020",
+     "gen": "Razor Elite",
+     "price": "999 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/polygon-razor-elite-2020/",
+     "specs": {
+      "frame": "AL6, BMX RACE, 110 O.L.D.",
+      "fork": "BOX XL 20-MIL, CARBON",
+      "brakes": "TEKTRO 985A, CALIPER BRAKE",
+      "crank": "SAMOX TAF15-144A-PI 44T, 175MM",
+      "bb": "INTEGRATED BB",
+      "chain": "KMC K-810",
+      "cassette": "16T",
+      "rims": "SUNRINGLE ENVY LITE RIMS WITH BOX HUB",
+      "tires": "KENDA KOMPACT, 20”X1.95” (F) & 20”X1.75”",
+      "stem": "ALLOY, 53MM",
+      "bar": "CRMO, 710MM",
+      "post": "PIVOTAL, ALLOY, 27.2X330MM",
+      "saddle": "PIVOTAL SADDLE"
+     },
+     "id": "31917b7b12",
+     "geoId": "bmx-polygon-razor-elite-1"
+    },
+    {
+     "year": "2021",
+     "build": "Razor Elite",
+     "title": "Polygon RAZOR ELITE 2021",
+     "gen": "Razor Elite",
+     "price": "999 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/polygon-razor-elite-2021/",
+     "specs": {
+      "frame": "AL6, BMX RACE, 110 O.L.D.",
+      "fork": "BOX XL 20-MIL, CARBON",
+      "brakes": "TEKTRO 985A, CALIPER BRAKE",
+      "crank": "SAMOX TAF15-144A-PI 44T, 175MM",
+      "bb": "INTEGRATED BB",
+      "chain": "KMC K-810",
+      "cassette": "16T",
+      "rims": "SUNRINGLE ENVY LITE RIMS WITH BOX HUB",
+      "tires": "KENDA KOMPACT, 20”X1.95” (F) & 20”X1.75”",
+      "stem": "ALLOY, 53MM",
+      "bar": "CRMO, 710MM",
+      "post": "PIVOTAL, ALLOY, 27.2X330MM",
+      "saddle": "PIVOTAL SADDLE"
+     },
+     "id": "3840140620",
+     "geoId": "bmx-polygon-razor-elite-2"
+    }
+   ]
+  },
+  {
+   "model": "Rogue",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2021,
+    2024
+   ],
+   "geo": [
+    {
+     "years": [
+      2021,
+      2024
+     ],
+     "sizes": [
+      "8\""
+     ],
+     "geometry": {
+      "reach": [
+       390
+      ],
+      "stack": [
+       367
+      ],
+      "headAngle": [
+       74
+      ],
+      "seatAngle": [
+       72
+      ],
+      "topTube": [
+       512
+      ],
+      "seatTube": [
+       205
+      ],
+      "headTube": [
+       105
+      ],
+      "chainstay": [
+       357
+      ],
+      "wheelbase": [
+       906
+      ],
+      "bbHeight": [
+       285
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/polygon-rogue-2021/",
+      "https://bikes.fan/polygon-rogue-2024/"
+     ],
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-polygon-rogue-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2021",
+     "build": "Rogue",
+     "title": "Polygon Rogue 2021",
+     "gen": "Rogue",
+     "price": "399 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/polygon-rogue-2021/",
+     "specs": {
+      "frame": "AL6 BMX RACE FRAME",
+      "fork": "HI-TEN BMX FORK",
+      "brakes": "TWO FINGER ALLOY LEVER — levier : Tektro Alloy Lever",
+      "crank": "ALLOY CRANKSET 170MM, 42T",
+      "bb": "Steel BB",
+      "chain": "KMC C-410",
+      "cassette": "Single 18T",
+      "rims": "ALLOY SINGLE WALL 36H",
+      "hubs": "Formula BR-21",
+      "hubsR": "Formula BR-21",
+      "tires": "DELI S-199 20\"X1.95\"",
+      "headset": "SEMI-INTEGRATED HEADSET",
+      "stem": "ALLOY STEM, E:50MM B: 22.2MM",
+      "bar": "STEEL HANDLEBAR, W:670MM R:170MM",
+      "post": "ALLOY SEATPOST, 27.2MMX250MM",
+      "saddle": "FOAM SADDLE",
+      "pedals": "PP Pedals"
+     },
+     "id": "1c515d7acf",
+     "geoId": "bmx-polygon-rogue-1"
+    },
+    {
+     "year": "2024",
+     "build": "Rogue",
+     "title": "Polygon Rogue 2024",
+     "gen": "Rogue",
+     "price": "296 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/polygon-rogue-2024/",
+     "specs": {
+      "frame": "ALX Race Frame",
+      "fork": "Rigid Fork",
+      "brakes": "Tektro 319A Alloy 2-Fingers, Alloy V-Brake Calipers (F/R)",
+      "crank": "Alloy 42T",
+      "rims": "Alloy Single Wall AV 406x20, 16.5mm Depth, 36H For Tyre 406-28/62",
+      "hubs": "Alloy 3/8x100x140mm 36H With Flange Nut",
+      "hubsR": "Alloy 3/8x110x160mm 36H With Washer and Flange Nut",
+      "tires": "DELI S-199 20”x1.75” AV",
+      "headset": "Feimin FP-H863B Semi Integrated Threadless, ZS 44/28.6 | ZS 44/30",
+      "post": "Alloy, 27.2x250mm"
+     },
+     "id": "70db3bd67b",
+     "geoId": "bmx-polygon-rogue-1"
+    }
+   ]
+  },
+  {
+   "model": "Rudge",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2021,
+    2024
+   ],
+   "geo": [
+    {
+     "years": [
+      2021
+     ],
+     "sizes": [
+      "One Size"
+     ],
+     "geometry": {
+      "reach": [
+       397
+      ],
+      "stack": [
+       357
+      ],
+      "headAngle": [
+       74
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       521
+      ],
+      "seatTube": [
+       209
+      ],
+      "headTube": [
+       100
+      ],
+      "chainstay": [
+       336
+      ],
+      "wheelbase": [
+       881
+      ],
+      "bbHeight": [
+       300
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/polygon-rudge-2021/",
+      "https://bikes.fan/polygon-rudge-bmx-bike-2021/"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-polygon-rudge-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2021",
+     "build": "Rudge",
+     "title": "Polygon Rudge 2021",
+     "gen": "Rudge",
+     "price": "399 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/polygon-rudge-2021/",
+     "specs": {
+      "frame": "HI-TEN Steel Frame",
+      "fork": "HI-TEN Steel Fork",
+      "brakes": "Tektro 907AR — levier : Alloy Lever",
+      "crank": "Samox Crmo Crank, 170mm, 25T",
+      "bb": "Samox Sealed Bearing",
+      "chain": "KMC C-410",
+      "rims": "Alloy, Single Wall",
+      "hubs": "Cr.Mo, 36 Spokes",
+      "hubsR": "Cr.Mo, 36 Spokes",
+      "tires": "Kenda Kiniption 20”x2.10”",
+      "headset": "External Caged Bearing",
+      "stem": "Alloy, 49mm",
+      "bar": "Steel, 710mm",
+      "saddle": "Polygon Saddle",
+      "pedals": "Wide Platform Plastic Pedals"
+     },
+     "id": "43201b8389",
+     "geoId": "bmx-polygon-rudge-1"
+    },
+    {
+     "year": "2024",
+     "build": "Rudge",
+     "title": "Polygon Rudge 2024",
+     "gen": "Rudge",
+     "price": "449 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/polygon-rudge-2024/",
+     "specs": {
+      "frame": "HI-TEN Steel Frame",
+      "fork": "HI-TEN Steel Fork",
+      "brakes": "Front: Tektro 907AR, Rear: Tektro 907AR — levier : Alloy Lever",
+      "crank": "Samox Crmo Crank, 170mm, 25T",
+      "bb": "Samox Sealed Bearing",
+      "chain": "KMC C-410",
+      "rims": "Alloy, Single Wall",
+      "hubs": "Cr.Mo, 36 Spokes",
+      "hubsR": "Cr.Mo, 36 Spokes",
+      "tires": "Kenda Kiniption 20\"x2.10\"",
+      "headset": "External Caged Bearing",
+      "stem": "Alloy, 49mm",
+      "bar": "Steel, 710mm",
+      "saddle": "Polygon Saddle",
+      "pedals": "Wide Platform Plastic Pedals"
+     },
+     "id": "221e185e74",
+     "geoId": "bmx-polygon-rudge-1"
+    }
+   ]
+  },
+  {
+   "model": "Rudge 3",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+   ],
+   "geo": [
+    {
+     "years": [
+      2018,
+      2020,
+      2021,
+      2022
+     ],
+     "sizes": [
+      "All Size"
+     ],
+     "geometry": {
+      "reach": [
+       397
+      ],
+      "stack": [
+       357
+      ],
+      "headAngle": [
+       74.5
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       521
+      ],
+      "seatTube": [
+       209
+      ],
+      "headTube": [
+       100
+      ],
+      "chainstay": [
+       336
+      ],
+      "wheelbase": [
+       881
+      ],
+      "bbHeight": [
+       300
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/polygon-rudge-3-2018/",
+      "https://bikes.fan/polygon-rudge-3-2020/",
+      "https://bikes.fan/polygon-rudge-3-2021/",
+      "https://bikes.fan/polygon-rudge-3-2022/"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-polygon-rudge-3-1"
+    },
+    {
+     "years": [
+      2019
+     ],
+     "sizes": [
+      "8?"
+     ],
+     "geometry": {
+      "reach": [
+       397
+      ],
+      "stack": [
+       357
+      ],
+      "headAngle": [
+       74.5
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       521
+      ],
+      "seatTube": [
+       209
+      ],
+      "headTube": [
+       100
+      ],
+      "chainstay": [
+       336
+      ],
+      "wheelbase": [
+       881
+      ],
+      "bbHeight": [
+       300
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/polygon-rudge-3-2019/"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-polygon-rudge-3-2"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2019",
+     "build": "Rudge 3",
+     "title": "Polygon RUDGE 3 2019",
+     "gen": "Rudge 3",
+     "price": "349 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/polygon-rudge-3-2019/",
+     "specs": {
+      "frame": "HI-TEN STEEL, FREESTYLE BMX",
+      "fork": "HI-TEN STEEL RIGID FORK",
+      "brakes": "TEKTRO 907A, U-BRAKE",
+      "crank": "SAMOX CR-MO CRANK 25T, 170MM",
+      "bb": "SAMOX, SEALED BEARING",
+      "chain": "KMC C-410",
+      "cassette": "14T",
+      "rims": "ALLOY RIMS WITH STEEL HUB",
+      "tires": "PERFORMANCE TIRE, 20”X1.95”",
+      "stem": "ALLOY, 50MM",
+      "bar": "STEEL, 710MM",
+      "post": "STEEL, 25.4X200MM",
+      "saddle": "POLYGON SADDLE, STEEL RAIL"
+     },
+     "id": "0a53d333eb",
+     "geoId": "bmx-polygon-rudge-3-2"
+    },
+    {
+     "year": "2020",
+     "build": "Rudge 3",
+     "title": "Polygon RUDGE 3 2020",
+     "gen": "Rudge 3",
+     "price": "369 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/polygon-rudge-3-2020/",
+     "specs": {
+      "frame": "HI-TEN STEEL, FREESTYLE BMX",
+      "fork": "HI-TEN STEEL RIGID FORK",
+      "brakes": "TEKTRO 907A, U-BRAKE",
+      "crank": "ALLOY CRANKSET 170MM, 25T",
+      "bb": "SEALED BEARING BB",
+      "chain": "KMC C-410",
+      "cassette": "SINGLE 14T",
+      "rims": "ALLOY SINGLE WALL 36H",
+      "tires": "KENDA 20\"x2.25\"",
+      "stem": "ALLOY STEM, E:50MM B:22.2MM",
+      "bar": "STEEL HANDLEBAR, W:670MM",
+      "post": "STEEL SEATPOST, 25.4MMx200MM",
+      "saddle": "POLYGON SADDLE"
+     },
+     "id": "89607b20ca",
+     "geoId": "bmx-polygon-rudge-3-1"
+    },
+    {
+     "year": "2021",
+     "build": "Rudge 3",
+     "title": "Polygon RUDGE 3 2021",
+     "gen": "Rudge 3",
+     "price": "399 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/polygon-rudge-3-2021/",
+     "specs": {
+      "frame": "HI-TEN STEEL, FREESTYLE BMX",
+      "fork": "HI-TEN STEEL RIGID FORK",
+      "brakes": "TEKTRO 907A, U-BRAKE",
+      "crank": "ALLOY CRANKSET 170MM, 25T",
+      "bb": "SEALED BEARING BB",
+      "chain": "KMC C-410",
+      "cassette": "SINGLE 14T",
+      "rims": "ALLOY SINGLE WALL 36H",
+      "tires": "KENDA 20\"x2.25\"",
+      "stem": "ALLOY STEM, E:50MM B:22.2MM",
+      "bar": "STEEL HANDLEBAR, W:670MM",
+      "post": "STEEL SEATPOST, 25.4MMx200MM",
+      "saddle": "POLYGON SADDLE"
+     },
+     "id": "f673816b6c",
+     "geoId": "bmx-polygon-rudge-3-1"
+    },
+    {
+     "year": "2022",
+     "build": "Rudge 3",
+     "title": "Polygon RUDGE 3 2022",
+     "gen": "Rudge 3",
+     "price": "399 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/polygon-rudge-3-2022/",
+     "specs": {
+      "frame": "HI-TEN STEEL, FREESTYLE BMX",
+      "fork": "HI-TEN STEEL RIGID FORK",
+      "brakes": "TEKTRO 907A, U-BRAKE",
+      "crank": "ALLOY CRANKSET 170MM, 25T",
+      "bb": "SEALED BEARING BB",
+      "chain": "KMC C-410",
+      "cassette": "SINGLE 14T",
+      "rims": "ALLOY SINGLE WALL 36H",
+      "tires": "KENDA 20\"x2.25\"",
+      "stem": "ALLOY STEM, E:50MM B:22.2MM",
+      "bar": "STEEL HANDLEBAR, W:670MM",
+      "post": "STEEL SEATPOST, 25.4MMx200MM",
+      "saddle": "POLYGON SADDLE"
+     },
+     "id": "9b3e59fdc4",
+     "geoId": "bmx-polygon-rudge-3-1"
+    }
+   ]
+  }
+ ]
+}

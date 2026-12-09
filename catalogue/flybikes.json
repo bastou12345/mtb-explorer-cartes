@@ -1,0 +1,811 @@
+{
+ "brand": "Flybikes",
+ "models": [
+  {
+   "model": "Electron",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20.5\"",
+      "TT 21\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75,
+       75
+      ],
+      "seatAngle": [
+       71,
+       71
+      ],
+      "topTube": [
+       521,
+       533
+      ],
+      "chainstay": [
+       335,
+       335
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/fly-electron-20-5-bmx-bike",
+      "https://www.sourcebmx.com/products/fly-electron-21-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier (chromoly + hi-ten)"
+     },
+     "id": "bmx-flybikes-electron-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 21\"",
+     "title": "Fly Electron 21\" BMX Bike",
+     "gen": "Electron",
+     "price": "499,99 GBP (prix public, sourcebmx.com)",
+     "weight": "24.9lbs",
+     "source": "https://www.sourcebmx.com/products/fly-electron-21-bmx-bike",
+     "specs": {
+      "frame": "4131 CRMO DT / 1020 HI-TEN",
+      "fork": "4130 CRMO 1 PIECE STEER TUBE / 1020 HITEN LEGS",
+      "brakes": "TREBOL SPRINGHANGER / FORGED / 6061 T-6 ALUMINUM",
+      "crank": "3PC / 4130 CRMO / 170 MM ARM LENGTH",
+      "chainring": "TREBOL / HI-TEN STEEL / 25T",
+      "bb": "MID / SEALED BEARING",
+      "rims": "TREBOL / DOUBLE SIDE WALLED / 6061-T6 ALUMINUM / 36H",
+      "hubs": "ALLOY SHELL / LOOSE BALL / 3/8” MALE AXLE / 36H",
+      "hubsR": "TREBOL / SEALED BEARING / 14MM MALE AXLE / 36H / 9T",
+      "tires": "TREBOL 2.35 FRONT & REAR / 60 TPI / 65 PSI",
+      "headset": "TREBOL / INTERNAL SEALED BEARING",
+      "stem": "TREBOL TOP LOAD / FORGED / 6061-T6 ALUMINUM / 50MM",
+      "bar": "1020 HITEN",
+      "saddle": "ELECTRON COMBO SEAT / 100% SYNTHETIC LEATHER / 25 MM THICKNESS.",
+      "pedals": "FLYBIKES RUBEN GRAPHITE / NYLON - FIBERGLASS COMPOUND"
+     },
+     "id": "e0a0de18e1",
+     "geoId": "bmx-flybikes-electron-1"
+    },
+    {
+     "build": "TT 20.5\"",
+     "title": "Fly Electron 20.5\" BMX Bike",
+     "gen": "Electron",
+     "price": "499,99 GBP (prix public, sourcebmx.com)",
+     "weight": "24.9lbs",
+     "source": "https://www.sourcebmx.com/products/fly-electron-20-5-bmx-bike",
+     "specs": {
+      "frame": "4130 CRMO DT / 1020 HI-TEN",
+      "fork": "4130 CRMO 1 PIECE STEER TUBE / 1020 HITEN LEGS",
+      "brakes": "TREBOL SPRINGHANGER / FORGED / 6061 T-6 ALUMINUM",
+      "crank": "3PC / 4130 CRMO / 170 MM ARM LENGTH",
+      "chainring": "TREBOL / HI-TEN STEEL / 25T",
+      "bb": "MID / SEALED BEARING",
+      "rims": "TREBOL / DOUBLE SIDE WALLED / 6061-T6 ALUMINUM / 36H",
+      "hubs": "ALLOY SHELL / LOOSE BALL / 3/8” MALE AXLE / 36H",
+      "hubsR": "TREBOL / SEALED BEARING / 14MM MALE AXLE / 36H / 9T",
+      "tires": "TREBOL 2.35 FRONT & REAR / 60 TPI / 65 PSI",
+      "headset": "TREBOL / INTERNAL SEALED BEARING",
+      "stem": "TREBOL TOP LOAD / FORGED / 6061-T6 ALUMINUM / 50MM",
+      "bar": "1020 HITEN",
+      "saddle": "ELECTRON COMBO SEAT / 100% SYNTHETIC LEATHER / 25 MM THICKNESS.",
+      "pedals": "FLYBIKES RUBEN GRAPHITE / NYLON - FIBERGLASS COMPOUND"
+     },
+     "id": "59865656de",
+     "geoId": "bmx-flybikes-electron-1"
+    }
+   ]
+  },
+  {
+   "model": "Neo 16\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 16\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       406
+      ],
+      "chainstay": [
+       269
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/fly-neo-16-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "16\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-flybikes-neo-16-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 16\"",
+     "title": "Fly Neo 16\" BMX Bike",
+     "gen": "Neo 16\"",
+     "price": "529,99 GBP (prix public, sourcebmx.com)",
+     "weight": "19.8lbs",
+     "source": "https://www.sourcebmx.com/products/fly-neo-16-bmx-bike",
+     "specs": {
+      "frame": "FULL 1020 HITEN",
+      "fork": "INTEGRATED CONE SHAPE DESIGN / 4130 CRMO STEERER / 1020 HITEN LEGS",
+      "brakes": "TREBOL SPRINGHANGER / FORGED / 6061 T-6 ALUMINUM",
+      "crank": "TREBOL 3PC / 4130 CRMO / 140 MM ARM LENGTH",
+      "chainring": "CNC MACHINED / 6061-T6 ALUMINUM / 23T",
+      "bb": "SPANISH / SEALED BEARING",
+      "rims": "Single Wall, AlloyTREBOL / DOUBLE SIDE WALLED / 6061-T6 ALUMINUM / 28H",
+      "hubs": "ALLOY SHELL / LOOSE BALL / 3/8” MALE AXLE / 28H",
+      "hubsR": "TREBOL / SEALED BEARING / 4MM MALE AXLE / 28H / 9T",
+      "tires": "FLY RUBEN 2.0 FRONT & REAR / 60 TPI / 65 PSI",
+      "headset": "TREBOL INTERNAL SEALED BEARING",
+      "stem": "TREBOL MINI TOP LOADER / 40MM REACH / FORGED / 6061 T-6 ALUMINUM",
+      "bar": "1020 HITEN",
+      "saddle": "NEO COMBO / 6061 T-6 ALUMINUM SEATPOST",
+      "pedals": "MINI NYLON - FIBERGLASS COMPOUND"
+     },
+     "id": "63c7013941",
+     "geoId": "bmx-flybikes-neo-16-1"
+    }
+   ]
+  },
+  {
+   "model": "Neutron",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20.75\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       527
+      ],
+      "chainstay": [
+       335
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/fly-neutron-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier (chromoly + hi-ten)"
+     },
+     "id": "bmx-flybikes-neutron-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.75\"",
+     "title": "Fly Neutron BMX Bike",
+     "gen": "Neutron",
+     "price": "599,99 GBP (prix public, sourcebmx.com)",
+     "weight": "25lbs",
+     "source": "https://www.sourcebmx.com/products/fly-neutron-bmx-bike",
+     "specs": {
+      "frame": "4130 CRMO DT, TT & CS / 1020 HI-TEN / REMOVABLE BRAKE MOUNTS",
+      "fork": "INTEGRATED CONE SHAPE DESIGN / FULL 4130 CRMO / 1 PIECE STEER TUBE",
+      "brakes": "TREBOL SPRINGHANGER / FORGED / 6061 T-6 ALUMINUM",
+      "crank": "TREBOL 3PC / 4130 CRMO / 170MM ARM LENGTH",
+      "chainring": "TREBOL / 6061 T-6 ALUMINUM CNC MACHINED / 25T",
+      "bb": "MID / SEALED BEARING",
+      "rims": "TREBOL / DOUBLE SIDE WALLED / 6061-T6 ALUMINUM / 36H",
+      "hubs": "TREBOL BUENO / SEALED BEARING / 3/8” MALE AXLE / 36H",
+      "hubsR": "TREBOL / SEALED BEARING / 14MM MALE AXLE / 36H / 9T",
+      "tires": "FLY RUBEN 2.35 FRONT & REAR / 60 TPI / 110 PSI",
+      "headset": "TREBOL INTERNAL SEALED BEARING",
+      "stem": "TREBOL TOP LOAD / FORGED / 6061-T6 ALUMINUM / 50MM",
+      "bar": "FULL 4130 CRMO",
+      "saddle": "FLY NEUTRON TRIPOD/ 100% SYNTHETIC LEATHER / 7 MM THICKNESS",
+      "pedals": "FLY RUBEN GRAPHITE / NYLON - FIBERGLASS COMPOUND"
+     },
+     "id": "563a9c0811",
+     "geoId": "bmx-flybikes-neutron-1"
+    }
+   ]
+  },
+  {
+   "model": "Nova 18\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 17.5\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       444
+      ],
+      "chainstay": [
+       295
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/fly-nova-18-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "18\"",
+      "frame": "Acier (chromoly + hi-ten)"
+     },
+     "id": "bmx-flybikes-nova-18-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 17.5\"",
+     "title": "Fly Nova 18\" BMX Bike",
+     "gen": "Nova 18\"",
+     "price": "539,99 GBP (prix public, sourcebmx.com)",
+     "weight": "21.1lbs",
+     "source": "https://www.sourcebmx.com/products/fly-nova-18-bmx-bike",
+     "specs": {
+      "frame": "4130 CRMO DT / 1020 HITEN",
+      "fork": "4130 CRMO STEERER / 1020 HITEN LEGS",
+      "brakes": "TREBOL SPRINGHANGER / FORGED / 6061 T-6 ALUMINUM",
+      "crank": "3PC / 4130 CRMO / 152MM ARM LENGTH",
+      "chainring": "TREBOL / STEEL / 25T",
+      "bb": "SPANISH / SEALED BEARING",
+      "rims": "TREBOL / DOUBLE SIDE WALLED / 6061-T6 ALUMINUM / 36H",
+      "hubs": "ALLOY SHELL / LOOSE BALL / 3/8” MALE AXLE / 36H",
+      "hubsR": "TREBOL / SEALED BEARING / 14MM MALE AXLE / 36H / 9T",
+      "tires": "FLYBIKES FUEGO 18\" X 2.2 FRONT & REAR / 60 TPI / 65 PSI",
+      "headset": "TREBOL BAJA INTERNAL SEALED BEARING",
+      "stem": "TREBOL MINI TOP LOAD / 40MM REACH/ FORGED / 6061 T-6 ALUMINUM",
+      "bar": "1020 HITEN",
+      "saddle": "NOVA COMBO ONE PIECE / 100% SYNTHETIC LEATHER / 7 MM THICKNESS",
+      "pedals": "FLYBIKES RUBEN GRAPHITE / NYLON - FIBERGLASS COMPOUND"
+     },
+     "id": "63bdda259a",
+     "geoId": "bmx-flybikes-nova-18-1"
+    }
+   ]
+  },
+  {
+   "model": "Omega CST",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 21\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75.5
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       533
+      ],
+      "chainstay": [
+       330
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/fly-omega-cst-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-flybikes-omega-cst-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 21\"",
+     "title": "Fly Omega CST BMX Bike",
+     "gen": "Omega CST",
+     "price": "849,99 GBP (prix public, sourcebmx.com)",
+     "weight": "25.3lbs",
+     "source": "https://www.sourcebmx.com/products/fly-omega-cst-bmx-bike",
+     "specs": {
+      "frame": "FULL 4130 CRMO",
+      "fork": "INTEGRATED CONE SHAPE DESIGN / FULL 4130 CRMO / 1 PIECE STEERER TUBE CNC",
+      "brakes": "TREBOL SPRINGHANGER / FORGED / 6061 T-6 ALUMINUM",
+      "crank": "TREBOL 3PC / 4130 CRMO / 165 MM ARM LENGTH",
+      "chainring": "FLY TRACTOR XL / 7075-T6 ALUMINUM CNC MACHINED / 25T",
+      "bb": "MID / SEALED BEARING",
+      "rims": "FLY PIRAMIDE / DOUBLE WALL / 6061 T-6 ALUMINUM",
+      "hubs": "TREBOL FEMALE / SEALED BEARING / 3/8” FEMALE AXLE / 36H",
+      "hubsR": "TREBOL MALE CASSETTE / SEALED BEARING / 14MM AXLE / 36H / 9T",
+      "tires": "FLY FUEGO 2.30 FRONT & REAR / 60 TPI / 120 PSI",
+      "headset": "TREBOL / SEALED BEARING / CNC MACHINED / 6061-T6 ALUMINUM",
+      "stem": "FLY VOLCANO 35MM RISE / 48MM REACH / 6061-T6 ALUMINUM CNC MACHINED",
+      "bar": "FULL 4130 CRMO",
+      "saddle": "FLY SAVANNA TRIPOD / 100% SYNTHETIC LEATHER / 25 MM THICKNESS",
+      "pedals": "FLY RUBEN GRAPHITE / NYLON - FIBERGLASS COMPOUND"
+     },
+     "id": "774410d0ff",
+     "geoId": "bmx-flybikes-omega-cst-1"
+    }
+   ]
+  },
+  {
+   "model": "Omega FC",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 21\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75.5
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       533
+      ],
+      "chainstay": [
+       330
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/fly-omega-fc-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-flybikes-omega-fc-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 21\"",
+     "title": "Fly Omega FC BMX Bike",
+     "gen": "Omega FC",
+     "price": "899,99 GBP (prix public, sourcebmx.com)",
+     "weight": "25.3lbs",
+     "source": "https://www.sourcebmx.com/products/fly-omega-fc-bmx-bike",
+     "specs": {
+      "frame": "FULL 4130 CRMO",
+      "fork": "INTEGRATED CONE SHAPE DESIGN / FULL 4130 CRMO / 1 PIECE STEERER TUBE CNC",
+      "brakes": "TREBOL SPRINGHANGER / FORGED / 6061 T-6 ALUMINUM",
+      "crank": "TREBOL 3PC / 4130 CRMO / 165 MM ARM LENGTH",
+      "chainring": "FLY TRACTOR XL / 7075-T6 ALUMINUM CNC MACHINED / 25T",
+      "bb": "MID / SEALED BEARING",
+      "rims": "FLY PIRAMIDE / DOUBLE WALL / 6061 T-6 ALUMINUM",
+      "hubs": "TREBOL FEMALE / SEALED BEARING / 3/8” FEMALE AXLE / 36H",
+      "hubsR": "TREBOL FREECOASTER / SEALED BEARING / 14MM AXLE / 36H / 9T",
+      "tires": "FLY FUEGO 2.30 FRONT & REAR / 60 TPI / 120 PSI",
+      "headset": "TREBOL / SEALED BEARING / CNC MACHINED / 6061-T6 ALUMINUM",
+      "stem": "FLY VOLCANO 35MM RISE / 48MM REACH / 6061-T6 ALUMINUM CNC MACHINED",
+      "bar": "FULL 4130 CRMO",
+      "saddle": "FLY SAVANNA TRIPOD / 100% SYNTHETIC LEATHER / 25 MM THICKNESS",
+      "pedals": "FLY RUBEN GRAPHITE / NYLON - FIBERGLASS COMPOUND"
+     },
+     "id": "1ad490e058",
+     "geoId": "bmx-flybikes-omega-fc-1"
+    }
+   ]
+  },
+  {
+   "model": "Orion",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 21\""
+     ],
+     "geometry": {
+      "headAngle": [
+       74.5
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       533
+      ],
+      "chainstay": [
+       348
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/fly-orion-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-flybikes-orion-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 21\"",
+     "title": "Fly Orion BMX Bike",
+     "gen": "Orion",
+     "price": "799,99 GBP (prix public, sourcebmx.com)",
+     "weight": "25.1lbs",
+     "source": "https://www.sourcebmx.com/products/fly-orion-bmx-bike",
+     "specs": {
+      "frame": "FULL 4130 CRMO",
+      "fork": "INTEGRATED CONE SHAPE DESIGN / FULL 4130 CRMO / 1 PIECE STEER TUBE",
+      "brakes": "TREBOL SPRINGHANGER / FORGED / 6061 T-6 ALUMINUM",
+      "crank": "TREBOL 3PC / 4130 CRMO / 175 MM ARM LENGTH",
+      "chainring": "FLY TRACTOR TT / CNC MACHINED / 7075-T6 ALUMINUM / 29T",
+      "bb": "MID / SEALED BEARING",
+      "chain": "Tensioners To Help Keep Your Wheel In Place",
+      "rims": "FLY PIRAMIDE / DOUBLE WALL / 6061-T6 ALUMINUM",
+      "hubs": "TREBOL BUENO / SEALED BEARING / 3/8” FEMALE AXLE / 36H",
+      "hubsR": "TREBOL BUENO / SEALED BEARING / 14MM FEMALE AXLE / 36H / 9T",
+      "tires": "FLY RUBEN LIGERA 2.40 FRONT / FLY RUBEN 2.25 REAR / 60 TPI / 120 PSI",
+      "headset": "TREBOL / SEALED BEARING / CNC MACHINED / 6061-T6 ALUMINUM",
+      "stem": "FLY VOLCANO 25MM RISE / 50MM REACH / CNC MACHINED / 6061-T6 ALUMINUM",
+      "bar": "FULL 4130 CRMO",
+      "saddle": "FLY SIERRA 3 SEAT / 100% SYNTHETIC LEATHER / 7 MM THICKNESS",
+      "pedals": "FLY RUBEN GRAPHITE / NYLON - FIBERGLASS COMPOUND"
+     },
+     "id": "67d9516ac4",
+     "geoId": "bmx-flybikes-orion-1"
+    }
+   ]
+  },
+  {
+   "model": "Proton CST",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 21\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       533
+      ],
+      "chainstay": [
+       335
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/fly-proton-cst-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-flybikes-proton-cst-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 21\"",
+     "title": "Fly Proton CST BMX Bike",
+     "gen": "Proton CST",
+     "price": "649,99 GBP (prix public, sourcebmx.com)",
+     "weight": "24.6lbs",
+     "source": "https://www.sourcebmx.com/products/fly-proton-cst-bmx-bike",
+     "specs": {
+      "frame": "FULL 4130 CRMO",
+      "fork": "INTEGRATED CONE SHAPE DESIGN / FULL 4130 CRMO / 1 PIECE STEER TUBE",
+      "brakes": "TREBOL SPRINGHANGER / FORGED / 6061 T-6 ALUMINUM",
+      "crank": "TREBOL 3PC / 4130 CRMO / 170 MM ARM LENGTH",
+      "chainring": "TREBOL / CNC MACHINED / 6061-T6 ALUMINUM / 25T",
+      "bb": "MID / SEALED BEARING",
+      "rims": "TREBOL / DOBLE SIDE WALLED / 6061-T6 ALUMINUM / 36H",
+      "hubs": "TREBOL MALE / SEALED BEARING / 10MM MALE AXLE / 36H",
+      "hubsR": "TREBOL MALE CASSETTE / SEALED BEARING / 14MM MALE AXLE / 36H / 9T",
+      "tires": "FLY FUEGO 2.30 FRONT & REAR / 60 TPI / 120 PSI",
+      "headset": "INTERNAL SEALED BEARING",
+      "stem": "TREBOL TOP LOAD / FORGED / 6061-T6 ALUMINUM / 50MM",
+      "bar": "FULL 4130 CRMO",
+      "saddle": "FLY PROTON TRIPOD / 100% SYNTHETIC LEATHER / 25 MM THICKNESS",
+      "pedals": "FLY RUBEN GRAPHITE / NYLON - FIBERGLASS COMPOUND"
+     },
+     "id": "05d33b0c5b",
+     "geoId": "bmx-flybikes-proton-cst-1"
+    }
+   ]
+  },
+  {
+   "model": "Proton FC",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 21\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       533
+      ],
+      "chainstay": [
+       335
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/fly-proton-fc-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-flybikes-proton-fc-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 21\"",
+     "title": "Fly Proton FC BMX Bike",
+     "gen": "Proton FC",
+     "price": "659,99 GBP (prix public, sourcebmx.com)",
+     "weight": "24.9lbs",
+     "source": "https://www.sourcebmx.com/products/fly-proton-fc-bmx-bike",
+     "specs": {
+      "frame": "FULL 4130 CRMO",
+      "fork": "INTEGRATED CONE SHAPE DESIGN / FULL 4130 CRMO / 1 PIECE STEER TUBE",
+      "brakes": "TREBOL SPRINGHANGER / FORGED / 6061 T-6 ALUMINUM",
+      "crank": "TREBOL 3PC / 4130 CRMO / 170 MM ARM LENGTH",
+      "chainring": "TREBOL / CNC MACHINED / 6061-T6 ALUMINUM / 25T",
+      "bb": "MID / SEALED BEARING",
+      "rims": "TREBOL / DOBLE SIDE WALLED / 6061-T6 ALUMINUM / 36H",
+      "hubs": "TREBOL MALE / SEALED BEARING / 10MM MALE AXLE / 36H",
+      "hubsR": "TREBOL BUENO FC / SEALED BEARING / 14MM MALE AXLE / 36H / 9T",
+      "tires": "FLY FUEGO 2.30 FRONT & REAR / 60 TPI / 120 PSI",
+      "headset": "INTERNAL SEALED BEARING",
+      "stem": "TREBOL TOP LOAD / FORGED / 6061-T6 ALUMINUM / 50MM",
+      "bar": "FULL 4130 CRMO",
+      "saddle": "FLY PROTON TRIPOD / 100% SYNTHETIC LEATHER / 25 MM THICKNESS",
+      "pedals": "FLY RUBEN GRAPHITE / NYLON - FIBERGLASS COMPOUND"
+     },
+     "id": "2770aeb5e0",
+     "geoId": "bmx-flybikes-proton-fc-1"
+    }
+   ]
+  },
+  {
+   "model": "Sion",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 21\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       533
+      ],
+      "chainstay": [
+       340
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/fly-sion-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-flybikes-sion-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 21\"",
+     "title": "Fly Sion BMX Bike",
+     "gen": "Sion",
+     "price": "799,99 GBP (prix public, sourcebmx.com)",
+     "weight": "24.91lbs",
+     "source": "https://www.sourcebmx.com/products/fly-sion-bmx-bike",
+     "specs": {
+      "frame": "100% Chromoly",
+      "fork": "100% Chromoly with 1-Piece Steerer Tube",
+      "brakes": "Trebol Springhammer",
+      "crank": "Trebol 3-Piece, 175mm Arm Length",
+      "chainring": "Fly Tractor, 7075 Aluminium, 28T",
+      "bb": "Mid Sealed Bearing",
+      "chain": "tensioners to help keep your wheel in place",
+      "rims": "Fly Piramide, Double Wall",
+      "hubs": "Trebol Bueno, Sealed Bearingm 10mm Female Axle",
+      "hubsR": "Trebol, Sealed Bearing, 14mm Male Axle, 9T",
+      "tires": "Fly Fuego 2.30\" (Front and Rear)",
+      "headset": "Trebol, Sealed Bearing, 6061-T6 Aluminium",
+      "stem": "Fly Volcano Front Load, 6mm Rise, 50mm Reach",
+      "bar": "100% Chromoly",
+      "saddle": "Fly Aire Tripod",
+      "pedals": "Fly Ruben Graphite, Nylon/Fibreglass compound"
+     },
+     "id": "9bc6d328fa",
+     "geoId": "bmx-flybikes-sion-1"
+    }
+   ]
+  },
+  {
+   "model": "Supernova 18\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 18\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       457
+      ],
+      "chainstay": [
+       295
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/fly-supernova-18-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "18\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-flybikes-supernova-18-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 18\"",
+     "title": "Fly Supernova 18\" BMX Bike",
+     "gen": "Supernova 18\"",
+     "price": "619,99 GBP (prix public, sourcebmx.com)",
+     "weight": "21.1lbs",
+     "source": "https://www.sourcebmx.com/products/fly-supernova-18-bmx-bike",
+     "specs": {
+      "frame": "FULL 4130 CRMO",
+      "fork": "FULL 4130 CRMO WITH INTEGRATED CONE SHAPE DESIGN",
+      "brakes": "TREBOL SPRINGHANGER / FORGED / 6061 T-6 ALUMINUM",
+      "crank": "TREBOL 3PC / 4130 CRMO / 152MM ARM LENGTH",
+      "chainring": "TREBOL / CNC MACHINED / 6061-T6 ALUMINUM / 25T",
+      "bb": "SPANISH / SEALED BEARING",
+      "rims": "TREBOL / DOUBLE SIDE WALLED / 6061-T6 ALUMINUM / 36H",
+      "hubs": "TREBOL CASSETTE 14MM. MALE AXLE / SEALED BEARING / 36H / 9T.",
+      "hubsR": "TREBOL CASSETTE 14MM. MALE AXLE / SEALED BEARING / 36H / 9T.",
+      "tires": "FLYBIKES FUEGO 18\" X 2.2 FRONT & REAR / 60 TPI / 65 PSI",
+      "headset": "TREBOL BAJA INTERNAL SEALED BEARING",
+      "stem": "TREBOL MINI TOP LOAD / 40MM REACH/ FORGED / 6061 T-6 ALUMINUM",
+      "bar": "FULL 4130 CRMO",
+      "saddle": "FLYBIKES SUPERNOVA TRIPOD / 100% SYNTHETIC LEATHER / 7 MM THICKNESS",
+      "pedals": "FLYBIKES RUBEN GRAPHITE / NYLON - FIBERGLASS COMPOUND"
+     },
+     "id": "84d176568d",
+     "geoId": "bmx-flybikes-supernova-18-1"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-09"
+}

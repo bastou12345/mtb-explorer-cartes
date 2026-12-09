@@ -1,0 +1,54 @@
+{
+ "brand": "State Bicycle Co.",
+ "models": [
+  {
+   "model": ". 26\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [
+    2021
+   ],
+   "geo": [
+    {
+     "years": [
+      2021
+     ],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://bikes.fan/statebicycleco-26-bmx-bike-2021/"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "26\""
+     },
+     "id": "bmx-state-bicycle-co-26-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2021",
+     "build": ". 26\"",
+     "title": "State Bicycle Co. 26″ BMX Bike 2021",
+     "gen": ". 26\"",
+     "price": "599 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/statebicycleco-26-bmx-bike-2021/",
+     "specs": {
+      "fork": "4130 Chromoly Steel",
+      "brakes": "Rear U-Brake",
+      "crank": "175mm 3-piece crank w/ 32t chainring",
+      "rims": "26? 32 spoke wheels w/ Flip-Flob Hub (Fixed / Freewheel)",
+      "bar": "BMX 26? wide with 6? rise",
+      "saddle": "Custom Printed “Bird Poop” saddle"
+     },
+     "id": "2749ee80ec",
+     "geoId": "bmx-state-bicycle-co-26-1"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-09"
+}

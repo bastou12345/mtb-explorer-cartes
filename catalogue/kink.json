@@ -1,0 +1,2453 @@
+{
+ "brand": "Kink",
+ "models": [
+  {
+   "model": "Carve 16\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [
+    2025,
+    2026,
+    2027
+   ],
+   "geo": [
+    {
+     "years": [
+      2027
+     ],
+     "sizes": [
+      "TT 16.5\""
+     ],
+     "geometry": {
+      "headAngle": [
+       74.5
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       419
+      ],
+      "chainstay": [
+       286
+      ],
+      "bbHeight": [
+       248
+      ]
+     },
+     "sources": [
+      "https://www.kinkbmx.com/products/carve-16-2027",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "16\"",
+      "frame": "Acier hi-ten",
+      "offset": 30
+     },
+     "id": "bmx-kink-carve-16-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 171 mm."
+    }
+   ],
+   "builds": [
+    {
+     "year": "2027",
+     "build": "TT 16.5\"",
+     "title": "Carve 16\" 2027",
+     "gen": "Carve 16\"",
+     "price": "449,99 USD (prix public, kinkbmx.com)",
+     "weight": "22lb 4oz",
+     "source": "https://www.kinkbmx.com/products/carve-16-2027",
+     "specs": {
+      "frame": "Kink Carve 100% Hi-Ten Steel",
+      "fork": "Kink Circuit 4130 Chromoly Steerer Tapered Fork Legs",
+      "brakes": "Mission Cease V2 — levier : Mission Mini",
+      "crank": "Mission Triumph 3pc Tubular Chromoly 140mm – 8 Spline",
+      "chainring": "Mission Rank 25T",
+      "bb": "Sealed Mid 19mm",
+      "chain": "Mission 410",
+      "cassette": "9T",
+      "rims": "Mission X7 28H",
+      "hubs": "Mission Covert Unsealed 3/8″ Axle",
+      "hubsR": "Mission Function Semi-Sealed Cassette 14mm",
+      "tires": "Mission Tracker 16x2.4\"",
+      "headset": "Mission Sealed Integrated (41.8 x 45)",
+      "stem": "Mission Topload 40mm",
+      "bar": "Kink T700 7” 100% Hi-Ten Steel",
+      "grips": "Mission Helix Mini",
+      "post": "Mission Combo Steel Post",
+      "saddle": "Mission Cypress Mini Combo",
+      "pedals": "Kink Hemlock",
+      "accessories": "Collier de selle : Mission Slim Clamp"
+     },
+     "id": "fb15ba32b8",
+     "geoId": "bmx-kink-carve-16-1"
+    },
+    {
+     "year": "2026",
+     "build": "TT 16.5\"",
+     "title": "Kink Carve 16\" BMX Bike 2026",
+     "gen": "Carve 16\"",
+     "price": "489,99 GBP (prix public, sourcebmx.com)",
+     "weight": "22.1lbs (10kg)",
+     "source": "https://www.sourcebmx.com/products/kink-carve-16-bmx-bike-2026",
+     "specs": {
+      "frame": "100% Hi-Ten Steel",
+      "fork": "Chromoly Steerer Tube and Tapered Hi-Ten Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Single Wall",
+      "hubs": "10mm Loose Ball",
+      "hubsR": "14mm Semi-Sealed Cassette",
+      "tires": "2.4\"",
+      "headset": "Integrated",
+      "bar": "MATERIAL: Hi-Ten",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "30ced3b726",
+     "geoId": "bmx-kink-carve-16-1"
+    },
+    {
+     "year": "2025",
+     "build": "TT 16.5\"",
+     "title": "Kink Carve 16\" BMX Bike 2025 - Digital Black",
+     "gen": "Carve 16\"",
+     "price": "449,99 GBP (prix public, sourcebmx.com)",
+     "weight": "22.1lbs (10kg)",
+     "source": "https://www.sourcebmx.com/products/kink-carve-16-bmx-bike-2025-digital-black",
+     "specs": {
+      "frame": "100% Hi-Ten Steel",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Single Wall",
+      "hubs": "Loose Ball",
+      "hubsR": "14mm Sealed Cassette",
+      "tires": "2.4\"",
+      "headset": "Integrated",
+      "bar": "MATERIAL: Hi-Ten",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Plastic"
+     },
+     "id": "9aa912a8e8",
+     "geoId": "bmx-kink-carve-16-1"
+    }
+   ]
+  },
+  {
+   "model": "Coast 12\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [
+    2025,
+    2026,
+    2027
+   ],
+   "geo": [
+    {
+     "years": [
+      2027
+     ],
+     "sizes": [
+      "TT 12\""
+     ],
+     "geometry": {
+      "seatAngle": [
+       70
+      ],
+      "topTube": [
+       305
+      ]
+     },
+     "sources": [
+      "https://www.kinkbmx.com/products/coast-12-2027",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "12\"",
+      "frame": "Acier hi-ten",
+      "offset": 30
+     },
+     "id": "bmx-kink-coast-12-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "year": "2027",
+     "build": "TT 12\"",
+     "title": "Coast 12\" 2027",
+     "gen": "Coast 12\"",
+     "price": "199,99 USD (prix public, kinkbmx.com)",
+     "weight": "11lb 14oz",
+     "source": "https://www.kinkbmx.com/products/coast-12-2027",
+     "specs": {
+      "frame": "Kink Coast 100% Hi-Ten Steel",
+      "fork": "Kink Conduit Fork 100% Hi-Ten Steel Tapered Fork Legs",
+      "rims": "Mission X7 16H",
+      "hubs": "Mission Unsealed 3/8\" Axle",
+      "hubsR": "Mission Unsealed 3/8\" Axle",
+      "tires": "Mission Tracker 12x2.25\"",
+      "headset": "Standard 1 1/8\" Threadless",
+      "stem": "Mission Frontload 30mm",
+      "bar": "Kink T500 5\" 100% Hi-Ten Steel",
+      "grips": "Mission Micro",
+      "post": "Mission Combo Steel Post",
+      "saddle": "Mission Weider Combo",
+      "brakes": "Levier : N/A",
+      "accessories": "Collier de selle : Mission Slim Clamp"
+     },
+     "id": "d775f61d88",
+     "geoId": "bmx-kink-coast-12-1"
+    },
+    {
+     "year": "2026",
+     "build": "TT 12\"",
+     "title": "Kink Coast 12\" BMX Bike 2026",
+     "gen": "Coast 12\"",
+     "price": "249,99 GBP (prix public, sourcebmx.com)",
+     "source": "https://www.sourcebmx.com/products/kink-coast-12-bmx-bike-2026",
+     "specs": {
+      "frame": "100% Hi-Ten Steel",
+      "fork": "100% Hi-Ten Steel with Tapered Fork Legs",
+      "crank": "MATERIAL: N/A",
+      "rims": "Single Wall",
+      "hubs": "10mm Loose Ball",
+      "hubsR": "10mm Loose Ball",
+      "tires": "2.25\"",
+      "headset": "1 1/8\" Threadless",
+      "bar": "MATERIAL: Hi-Ten",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Nylon/Fiberglass",
+      "chainring": "Braquet WEIGHT: 12.2lbs (5.5kg)"
+     },
+     "id": "c9d88c52c0",
+     "geoId": "bmx-kink-coast-12-1"
+    },
+    {
+     "year": "2025",
+     "build": "TT 12\"",
+     "title": "Kink Coast 12\" BMX Bike 2025 - Digital Silver",
+     "gen": "Coast 12\"",
+     "price": "239,99 GBP (prix public, sourcebmx.com)",
+     "weight": "12.2lbs (5.5kg)",
+     "source": "https://www.sourcebmx.com/products/kink-coast-12-bmx-bike-2025-digital-silver",
+     "specs": {
+      "frame": "100% Hi-Ten Steel",
+      "crank": "MATERIAL: N/A",
+      "rims": "Single Wall",
+      "hubs": "Loose Ball",
+      "hubsR": "Loose Ball",
+      "tires": "2.25\"",
+      "headset": "Threadless",
+      "bar": "MATERIAL: Hi-Ten",
+      "saddle": "Combo Seat/Post",
+      "chainring": "Braquet N/A"
+     },
+     "id": "caea98d9d3",
+     "geoId": "bmx-kink-coast-12-1"
+    }
+   ]
+  },
+  {
+   "model": "Coast Balance 12\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [
+    2027
+   ],
+   "geo": [
+    {
+     "years": [
+      2027
+     ],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.albes.com/products/kink-coast-12-balance-bike-2027"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "12\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-kink-coast-balance-12-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2027",
+     "build": "Coast Balance 12\"",
+     "title": "Kink Coast 12\" Balance Bike 2027",
+     "gen": "Coast Balance 12\"",
+     "price": "199,95 USD (prix public, albes.com)",
+     "weight": "11lb 14oz",
+     "source": "https://www.albes.com/products/kink-coast-12-balance-bike-2027",
+     "specs": {
+      "frame": "Kink Coast 100% Hi-Ten Steel",
+      "fork": "Kink Conduit Fork 100% Hi-Ten Steel Tapered Fork Legs",
+      "rims": "Mission X7 16H",
+      "hubs": "Mission Unsealed 3/8\" Axle",
+      "hubsR": "Mission Unsealed 3/8\" Axle",
+      "tires": "Mission Tracker 12x2.25\"",
+      "headset": "Standard 1 1/8\" Threadless",
+      "stem": "Mission Frontload 30mm",
+      "bar": "Kink T500 5\" 100% Hi-Ten Steel",
+      "grips": "Mission Micro",
+      "post": "Mission Combo Steel Post",
+      "saddle": "Mission Weider Combo",
+      "brakes": "Levier : N/A",
+      "accessories": "Collier de selle : Mission Slim Clamp"
+     },
+     "id": "457cde99f0",
+     "geoId": "bmx-kink-coast-balance-12-1"
+    }
+   ]
+  },
+  {
+   "model": "Curb",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2025,
+    2026,
+    2027
+   ],
+   "geo": [
+    {
+     "years": [
+      2027
+     ],
+     "sizes": [
+      "TT 20\""
+     ],
+     "geometry": {
+      "headAngle": [
+       74.5
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       508
+      ],
+      "chainstay": [
+       337
+      ],
+      "bbHeight": [
+       295
+      ]
+     },
+     "sources": [
+      "https://www.kinkbmx.com/products/curb-2027",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier hi-ten",
+      "offset": 30
+     },
+     "id": "bmx-kink-curb-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 216 mm."
+    }
+   ],
+   "builds": [
+    {
+     "year": "2027",
+     "build": "TT 20\"",
+     "title": "Curb 2027",
+     "gen": "Curb",
+     "price": "399,99 USD (prix public, kinkbmx.com)",
+     "weight": "27lb 2oz",
+     "source": "https://www.kinkbmx.com/products/curb-2027",
+     "specs": {
+      "frame": "Kink Curb 100% Hi-Ten Steel",
+      "fork": "Kink Conduit 100% Hi-Ten Steel Tapered Fork Legs",
+      "brakes": "Mission Cease V2 — levier : Mission Token",
+      "crank": "Mission Triumph 3pc Tubular Chromoly 170mm - 8 Spline",
+      "chainring": "Mission Breach 25T",
+      "bb": "Unsealed American 19mm",
+      "chain": "Mission 410",
+      "cassette": "9T",
+      "rims": "Mission X7",
+      "hubs": "Mission Reserve Unsealed 3/8\" Axle",
+      "hubsR": "Mission Function Semi-Sealed Cassette 14mm",
+      "tires": "Mission Tracker 2.4\"",
+      "headset": "Standard 1 1/8\" Threadless",
+      "stem": "Mission Control TL 50mm",
+      "bar": "Kink T875 8.75\" 100% Hi-Ten Steel",
+      "grips": "Kink Ace, Thrust Barends",
+      "post": "Mission Combo Steel Post",
+      "saddle": "Mission Warsaw Combo",
+      "pedals": "Kink Hemlock",
+      "accessories": "Collier de selle : Mission Slim Clamp"
+     },
+     "id": "8bdc775354",
+     "geoId": "bmx-kink-curb-1"
+    },
+    {
+     "year": "2026",
+     "build": "TT 20\"",
+     "title": "Kink Curb BMX Bike 2026",
+     "gen": "Curb",
+     "price": "439,99 GBP (prix public, sourcebmx.com)",
+     "weight": "27.2lbs (12.3kg)",
+     "source": "https://www.sourcebmx.com/products/kink-curb-bmx-bike-2026",
+     "specs": {
+      "frame": "100% Hi-Ten Steel",
+      "fork": "100% Hi-Ten Steel with Tapered Fork Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "USA Loose Ball",
+      "rims": "Single Wall",
+      "hubs": "10mm Loose Ball",
+      "hubsR": "14mm Semi-Sealed Cassette",
+      "tires": "2.4\"",
+      "headset": "1 1/8\" Threadless",
+      "bar": "MATERIAL: Hi-Ten",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Nylon/Fiberglass",
+      "color": "options on this year's Curb include Spotlight Black, Midnight Teal, and Sunkist Orange."
+     },
+     "id": "2f88d42ca8",
+     "geoId": "bmx-kink-curb-1"
+    },
+    {
+     "year": "2025",
+     "build": "TT 20\"",
+     "title": "Kink Curb BMX Bike 2025",
+     "gen": "Curb",
+     "price": "419,99 GBP (prix public, sourcebmx.com)",
+     "weight": "27.2lbs (12.3kg)",
+     "source": "https://www.sourcebmx.com/products/kink-curb-bmx-bike-2025",
+     "specs": {
+      "frame": "100% Hi-Ten Steel",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "USA Loose Ball",
+      "rims": "Single Wall",
+      "hubs": "Loose Ball",
+      "hubsR": "14mm Sealed Cassette",
+      "tires": "2.4\"",
+      "headset": "Threadless",
+      "bar": "MATERIAL: Hi-Ten",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "4ef3208686",
+     "geoId": "bmx-kink-curb-1"
+    }
+   ]
+  },
+  {
+   "model": "Downside",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2025,
+    2026,
+    2027
+   ],
+   "geo": [
+    {
+     "years": [
+      2027
+     ],
+     "sizes": [
+      "TT 20.75\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       527
+      ],
+      "chainstay": [
+       324
+      ],
+      "bbHeight": [
+       298
+      ]
+     },
+     "sources": [
+      "https://www.kinkbmx.com/products/downside-2027",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly",
+      "offset": 25
+     },
+     "id": "bmx-kink-downside-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 235 mm."
+    }
+   ],
+   "builds": [
+    {
+     "year": "2027",
+     "build": "TT 20.75\"",
+     "title": "Downside 2027",
+     "gen": "Downside",
+     "price": "799,99 USD (prix public, kinkbmx.com)",
+     "weight": "27lb 15oz",
+     "source": "https://www.kinkbmx.com/products/downside-2027",
+     "specs": {
+      "frame": "Kink Downside 100% 4130 Chromoly",
+      "fork": "Kink Relay 100% 4130 Chromoly 1pc Steerer Tube Tapered Fork Legs",
+      "brakes": "Mission Cease V2 (Removable Mounts) — levier : Mission Captive",
+      "crank": "Kink Ridge 3pc Tubular Chromoly 165mm – 8 Spline",
+      "chainring": "Kink Imprint 25T CNC 7075-T6",
+      "bb": "Sealed Mid 19mm",
+      "chain": "Mission 510H",
+      "cassette": "9T",
+      "rims": "Mission Mylar",
+      "hubs": "Mission Bond Sealed Bolt-In w/ Guards",
+      "hubsR": "Mission Pace Sealed Freecoaster 14mm w/ Guards",
+      "tires": "Kink Wake 2.45\"",
+      "headset": "Mission Sealed Integrated (41.8 x 45)",
+      "stem": "Kink Brute 48mm",
+      "bar": "Kink Foundry 9.5\" 100% 4130 Chromoly TruTherm",
+      "grips": "Kink Form, Thrust Barends",
+      "post": "Mission Aluminum Stealth",
+      "saddle": "Kink Impression Stealth",
+      "pedals": "Kink Hemlock",
+      "accessories": "Pegs : 4 x Mission Nylon Pegs · Collier de selle : Integrated"
+     },
+     "id": "12c195ef69",
+     "geoId": "bmx-kink-downside-1"
+    },
+    {
+     "year": "2026",
+     "build": "TT 20.75\"",
+     "title": "Kink Downside BMX Bike 2026",
+     "gen": "Downside",
+     "price": "699,99 GBP (prix public, sourcebmx.com)",
+     "weight": "27.1lbs (12.3kg)",
+     "source": "https://www.sourcebmx.com/products/kink-downside-bmx-bike-2026",
+     "specs": {
+      "frame": "100% Chromoly",
+      "fork": "100% Chromoly With Tapered Fork Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Double Wall",
+      "hubs": "10mm Sealed",
+      "hubsR": "14mm Sealed Freecoaster",
+      "tires": "2.45\"",
+      "headset": "Integrated",
+      "bar": "MATERIAL: Chromoly",
+      "saddle": "Stealth Seat",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "874daa888b",
+     "geoId": "bmx-kink-downside-1"
+    },
+    {
+     "year": "2025",
+     "build": "TT 20.75\"",
+     "title": "Kink Downside BMX Bike 2025 - Hazy Purple",
+     "gen": "Downside",
+     "price": "949,99 GBP (prix public, sourcebmx.com)",
+     "weight": "27.1lbs (12.3kg)",
+     "source": "https://www.sourcebmx.com/products/kink-downside-bmx-bike-2025-hazy-purple",
+     "specs": {
+      "frame": "100% Chromoly",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Double Wall",
+      "hubs": "Sealed",
+      "hubsR": "14mm Sealed Freecoaster",
+      "tires": "2.45\"",
+      "headset": "Integrated",
+      "bar": "MATERIAL: Chromoly",
+      "saddle": "Stealth Seat",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "1f99996d17",
+     "geoId": "bmx-kink-downside-1"
+    }
+   ]
+  },
+  {
+   "model": "Drifter 26\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [
+    2025,
+    2027
+   ],
+   "geo": [
+    {
+     "years": [
+      2027
+     ],
+     "sizes": [
+      "TT 22.25\""
+     ],
+     "geometry": {
+      "headAngle": [
+       71
+      ],
+      "seatAngle": [
+       73
+      ],
+      "topTube": [
+       565
+      ],
+      "chainstay": [
+       406
+      ],
+      "bbHeight": [
+       311
+      ]
+     },
+     "sources": [
+      "https://www.kinkbmx.com/products/drifter-2027",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "26\"",
+      "frame": "Acier chromoly",
+      "offset": 25
+     },
+     "id": "bmx-kink-drifter-26-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 330 mm."
+    }
+   ],
+   "builds": [
+    {
+     "year": "2027",
+     "build": "TT 22.25\"",
+     "title": "Drifter 26\" 2027",
+     "gen": "Drifter 26\"",
+     "price": "599,99 USD (prix public, kinkbmx.com)",
+     "weight": "31lb 9oz",
+     "source": "https://www.kinkbmx.com/products/drifter-2027",
+     "specs": {
+      "frame": "Kink Drifter 100% 4130 Chromoly",
+      "fork": "Kink Drifter 100% 4130 Chromoly Tapered Fork Legs",
+      "brakes": "Mission Cease V2 — levier : Mission Token",
+      "crank": "Kink Ridge 3pc Tubular Chromoly 175mm – 8 Spline",
+      "chainring": "Mission Breach 25T",
+      "bb": "Sealed Mid 19mm",
+      "chain": "Mission 410",
+      "cassette": "10T",
+      "rims": "Mission Mylar",
+      "hubs": "Mission Foxtrot Sealed 3/8\"",
+      "hubsR": "Mission Engage Sealed Cassette 14mm",
+      "tires": "Mission Tracker 26x2.3\"",
+      "headset": "Mission Sealed Integrated (41.8 x 45)",
+      "stem": "Kink Bold HRD 50mm",
+      "bar": "Kink Drifter 7\" 100% 4130 Chromoly",
+      "grips": "Kink Form, Thrust Barends",
+      "post": "Mission Stealth",
+      "saddle": "Kink Bomber Stealth",
+      "pedals": "Kink Hemlock",
+      "accessories": "Collier de selle : Integrated"
+     },
+     "id": "0629032970",
+     "geoId": "bmx-kink-drifter-26-1"
+    },
+    {
+     "year": "2025",
+     "build": "TT 22.25\"",
+     "title": "Kink Drifter 26\" BMX Bike 2025 - Iridescent Black",
+     "gen": "Drifter 26\"",
+     "price": "699,99 GBP (prix public, sourcebmx.com)",
+     "weight": "31.7lbs (14.4kg)",
+     "source": "https://www.sourcebmx.com/products/kink-drifter-26-bmx-bike-2025-iridescent-black",
+     "specs": {
+      "frame": "100% Chromoly",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Double Wall",
+      "hubs": "10mm Sealed",
+      "hubsR": "14mm Sealed Cassette",
+      "tires": "2.3\"",
+      "headset": "Integrated",
+      "bar": "MATERIAL: Chromoly",
+      "saddle": "Stealth Seat",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "38f09f593d",
+     "geoId": "bmx-kink-drifter-26-1"
+    }
+   ]
+  },
+  {
+   "model": "Gap",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2025,
+    2026
+   ],
+   "geo": [
+    {
+     "years": [
+      2025
+     ],
+     "sizes": [
+      "TT 20.5\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "topTube": [
+       521
+      ],
+      "chainstay": [
+       337
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/kink-gap-bmx-bike-2025",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-kink-gap-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "year": "2026",
+     "build": "TT 20.5\"",
+     "title": "Kink Gap BMX Bike 2026",
+     "gen": "Gap",
+     "price": "433,99 GBP (prix public, sourcebmx.com)",
+     "weight": "27.1lbs (12.3kg)",
+     "source": "https://www.sourcebmx.com/products/kink-gap-bmx-bike-2026",
+     "specs": {
+      "frame": "Chromoly Top Tube & Down Tube",
+      "fork": "Chromoly Steerer Tube and Tapered Hi-Ten Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Single Wall",
+      "hubs": "10mm Loose Ball",
+      "hubsR": "14mm Sealed Cassette",
+      "tires": "2.4\"",
+      "headset": "Integrated",
+      "bar": "MATERIAL: Chromoly",
+      "saddle": "Stealth Seat",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "9a4d96f0eb",
+     "geoId": "bmx-kink-gap-1"
+    },
+    {
+     "year": "2025",
+     "build": "TT 20.5\"",
+     "title": "Kink Gap BMX Bike 2025",
+     "gen": "Gap",
+     "price": "589,99 GBP (prix public, sourcebmx.com)",
+     "weight": "27.1lbs (12.3kg)",
+     "source": "https://www.sourcebmx.com/products/kink-gap-bmx-bike-2025",
+     "specs": {
+      "frame": "Chromoly Front Triangle",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Single Wall",
+      "hubs": "Loose Ball",
+      "hubsR": "14mm Sealed Cassette",
+      "tires": "2.4\"",
+      "headset": "Integrated",
+      "bar": "MATERIAL: Chromoly",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "7d04b925e3",
+     "geoId": "bmx-kink-gap-1"
+    }
+   ]
+  },
+  {
+   "model": "Gap FC",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20.5\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       521
+      ],
+      "chainstay": [
+       337
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/kink-gap-fc-bmx-bike-matte-midnight-black",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-kink-gap-fc-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.5\"",
+     "title": "Kink Gap FC BMX Bike - Matte Midnight Black",
+     "gen": "Gap FC",
+     "price": "609,99 GBP (prix public, sourcebmx.com)",
+     "weight": "27.2lbs (12.3kg)",
+     "source": "https://www.sourcebmx.com/products/kink-gap-fc-bmx-bike-matte-midnight-black",
+     "specs": {
+      "frame": "Chromoly front end",
+      "fork": "Chromoly Steerer Tube and Hi-Ten Legs",
+      "brakes": "V-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Single Wall",
+      "hubs": "10mm Loose Ball",
+      "hubsR": "14mm Sealed Freecoaster",
+      "tires": "2.4\"",
+      "headset": "Integrated",
+      "bar": "MATERIAL: Chromoly",
+      "saddle": "Stealth Seat",
+      "pedals": "Plastic"
+     },
+     "id": "6acf0f5e88",
+     "geoId": "bmx-kink-gap-fc-1"
+    }
+   ]
+  },
+  {
+   "model": "Gap XL",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2025,
+    2026
+   ],
+   "geo": [
+    {
+     "years": [
+      2025
+     ],
+     "sizes": [
+      "TT 21\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "topTube": [
+       533
+      ],
+      "chainstay": [
+       337
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/kink-gap-xl-bmx-bike-2025",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-kink-gap-xl-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "year": "2026",
+     "build": "TT 21\"",
+     "title": "Kink Gap XL BMX Bike 2026",
+     "gen": "Gap XL",
+     "price": "619,99 GBP (prix public, sourcebmx.com)",
+     "weight": "27.3lbs (12.4kg)",
+     "source": "https://www.sourcebmx.com/products/kink-gap-xl-bmx-bike-2026",
+     "specs": {
+      "frame": "Chromoly Top Tube & Down Tube",
+      "fork": "Chromoly Steerer Tube and Tapered Hi-Ten Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Single Wall",
+      "hubs": "10mm Sealed",
+      "hubsR": "14mm Sealed Cassette",
+      "tires": "2.4\"",
+      "headset": "Integrated",
+      "bar": "MATERIAL: Chromoly",
+      "saddle": "Stealth Seat",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "07229dfcdd",
+     "geoId": "bmx-kink-gap-xl-1"
+    },
+    {
+     "year": "2025",
+     "build": "TT 21\"",
+     "title": "Kink Gap XL BMX Bike 2025",
+     "gen": "Gap XL",
+     "price": "589,99 GBP (prix public, sourcebmx.com)",
+     "weight": "27.3lbs (12.4kg)",
+     "source": "https://www.sourcebmx.com/products/kink-gap-xl-bmx-bike-2025",
+     "specs": {
+      "frame": "Chromoly Front Triangle",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Single Wall",
+      "hubs": "Loose Ball",
+      "hubsR": "14mm Sealed Cassette",
+      "tires": "2.4\"",
+      "headset": "Integrated",
+      "bar": "MATERIAL: Chromoly",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "d18014b20f",
+     "geoId": "bmx-kink-gap-xl-1"
+    }
+   ]
+  },
+  {
+   "model": "Kicker 18\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [
+    2025,
+    2026,
+    2027
+   ],
+   "geo": [
+    {
+     "years": [
+      2027
+     ],
+     "sizes": [
+      "TT 18\""
+     ],
+     "geometry": {
+      "headAngle": [
+       74.5
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       457
+      ],
+      "chainstay": [
+       311
+      ],
+      "bbHeight": [
+       273
+      ]
+     },
+     "sources": [
+      "https://www.kinkbmx.com/products/kicker-18-2027",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "18\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-kink-kicker-18-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 190 mm."
+    }
+   ],
+   "builds": [
+    {
+     "year": "2027",
+     "build": "TT 18\"",
+     "title": "Kicker 18\" 2027",
+     "gen": "Kicker 18\"",
+     "price": "449,99 USD (prix public, kinkbmx.com)",
+     "weight": "24lb 10oz",
+     "source": "https://www.kinkbmx.com/products/kicker-18-2027",
+     "specs": {
+      "frame": "Kink Kicker 100% Hi-Ten Steel",
+      "fork": "Kink Circuit 4130 Chromoly Steerer Tapered Fork Legs",
+      "brakes": "Mission Cease V2 — levier : Mission Token",
+      "crank": "Mission Triumph 3pc Tubular Chromoly 152mm – 8 Spline",
+      "chainring": "Mission Rank 25T",
+      "bb": "Sealed Mid 19mm",
+      "chain": "Mission 410",
+      "cassette": "9T",
+      "rims": "Mission X7",
+      "hubs": "Mission Covert Unsealed 3/8″ Axle",
+      "hubsR": "Mission Function Semi-Sealed Cassette 14mm",
+      "tires": "Mission Tracker 18x2.4\"",
+      "headset": "Mission Sealed Integrated (41.8 x 45)",
+      "stem": "Kink Bold HRD 50mm",
+      "bar": "Kink T800 8\" 100% Hi-Ten Steel",
+      "grips": "Kink Ace Grips",
+      "post": "Mission Combo Steel Post",
+      "saddle": "Mission Cypress Slim Combo",
+      "pedals": "Kink Hemlock",
+      "accessories": "Collier de selle : Mission Slim Clamp"
+     },
+     "id": "16319d4373",
+     "geoId": "bmx-kink-kicker-18-1"
+    },
+    {
+     "year": "2026",
+     "build": "TT 18\"",
+     "title": "Kink Kicker 18\" BMX Bike 2026",
+     "gen": "Kicker 18\"",
+     "price": "489,99 GBP (prix public, sourcebmx.com)",
+     "weight": "24.8lbs (11.2kg)",
+     "source": "https://www.sourcebmx.com/products/kink-kicker-18-bmx-bike-2026",
+     "specs": {
+      "frame": "100% Hi-Ten Steel",
+      "fork": "Chromoly Steerer Tube and Tapered Hi-Ten Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Single Wall",
+      "hubs": "10mm Loose Ball",
+      "hubsR": "14mm Semi-Sealed Cassette",
+      "tires": "2.4\"",
+      "headset": "Integrated",
+      "bar": "MATERIAL: Hi-Ten",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "b37527c66e",
+     "geoId": "bmx-kink-kicker-18-1"
+    },
+    {
+     "year": "2025",
+     "build": "TT 18\"",
+     "title": "Kink Kicker 18\" BMX Bike 2025 - Digital Chameleon",
+     "gen": "Kicker 18\"",
+     "price": "449,99 GBP (prix public, sourcebmx.com)",
+     "weight": "24.8lbs (11.2kg)",
+     "source": "https://www.sourcebmx.com/products/kink-kicker-18-bmx-bike-2025-digital-chameleon",
+     "specs": {
+      "frame": "100% Hi-Ten Steel",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Single Wall",
+      "hubs": "Loose Ball",
+      "hubsR": "14mm Sealed Cassette",
+      "tires": "2.4\"",
+      "headset": "Integrated",
+      "bar": "MATERIAL: Hi-Ten",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Plastic"
+     },
+     "id": "fdc3281e07",
+     "geoId": "bmx-kink-kicker-18-1"
+    }
+   ]
+  },
+  {
+   "model": "Launch",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2025,
+    2026,
+    2027
+   ],
+   "geo": [
+    {
+     "years": [
+      2027
+     ],
+     "sizes": [
+      "TT 20.25\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       514
+      ],
+      "chainstay": [
+       337
+      ],
+      "bbHeight": [
+       295
+      ]
+     },
+     "sources": [
+      "https://www.kinkbmx.com/products/launch-2027",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-kink-launch-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 222 mm."
+    }
+   ],
+   "builds": [
+    {
+     "year": "2027",
+     "build": "TT 20.25\"",
+     "title": "Launch 2027",
+     "gen": "Launch",
+     "price": "449,99 USD (prix public, kinkbmx.com)",
+     "weight": "26lb 6oz",
+     "source": "https://www.kinkbmx.com/products/launch-2027",
+     "specs": {
+      "frame": "Kink Launch 100% Hi-Ten Steel",
+      "fork": "Kink Circuit 4130 Chromoly Steerer Tapered Fork Legs",
+      "brakes": "Mission Cease V2 — levier : Mission Token",
+      "crank": "Mission Triumph 3pc Tubular Chromoly 170mm - 8 Spline",
+      "chainring": "Mission Breach 25T",
+      "bb": "Sealed Mid 19mm",
+      "chain": "Mission 410",
+      "cassette": "9T",
+      "rims": "Mission X7",
+      "hubs": "Mission Covert Unsealed 3/8\" Axle",
+      "hubsR": "Mission Function Semi-Sealed Cassette 14mm",
+      "tires": "Kink Sever 2.4\"",
+      "headset": "Mission Sealed Integrated (41.8 x 45)",
+      "stem": "Kink Bold HRD 50mm",
+      "bar": "Kink T875 8.75\" 100% Hi-Ten Steel",
+      "grips": "Kink Ace, Thrust Barends",
+      "post": "Mission Combo Steel Post",
+      "saddle": "Mission Warsaw Combo",
+      "pedals": "Kink Hemlock",
+      "accessories": "Collier de selle : Mission Slim Clamp"
+     },
+     "id": "14644c9e42",
+     "geoId": "bmx-kink-launch-1"
+    },
+    {
+     "year": "2026",
+     "build": "TT 20.25\"",
+     "title": "Kink Launch Bike 2026",
+     "gen": "Launch",
+     "price": "419,95 USD (prix public, albes.com)",
+     "weight": "26lb 12oz",
+     "source": "https://www.albes.com/products/kink-launch-bike-2026",
+     "specs": {
+      "frame": "Kink Launch 100% Hi-Ten Steel",
+      "fork": "Kink Stryker 4130 Chromoly Steerer Tapered Fork Legs",
+      "brakes": "Mission Cease V2 — levier : Mission Token",
+      "crank": "Mission Triumph 3pc Tubular Chromoly 170mm - 8 Spline",
+      "chainring": "Mission Breach 25T",
+      "bb": "Sealed Mid 19mm",
+      "chain": "Mission 410",
+      "cassette": "9T",
+      "rims": "Mission X7",
+      "hubs": "Mission Covert Unsealed 3/8\" Axle",
+      "hubsR": "Mission Function Semi-Sealed Cassette 14mm",
+      "tires": "Kink Sever 2.4\"",
+      "headset": "Mission Sealed Integrated (41.8 x 45)",
+      "stem": "Kink Bold HRD 50mm",
+      "bar": "Kink T875 8.75\" 100% Hi-Ten Steel",
+      "grips": "Kink Ace, Thrust Barends",
+      "post": "Mission Combo Steel Post",
+      "saddle": "Mission Warsaw Combo",
+      "pedals": "Kink Hemlock",
+      "accessories": "Collier de selle : Mission Slim Clamp"
+     },
+     "id": "f6462254ff",
+     "geoId": "bmx-kink-launch-1"
+    },
+    {
+     "year": "2025",
+     "build": "TT 20.25\"",
+     "title": "Kink Launch BMX Bike 2025",
+     "gen": "Launch",
+     "price": "469,99 GBP (prix public, sourcebmx.com)",
+     "weight": "26.12lbs (11.8kg)",
+     "source": "https://www.sourcebmx.com/products/kink-launch-bmx-bike-2025",
+     "specs": {
+      "frame": "100% Hi-Ten Steel",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Single Wall",
+      "hubs": "Loose Ball",
+      "hubsR": "14mm Sealed Cassette",
+      "tires": "2.4\"",
+      "headset": "Integrated",
+      "bar": "MATERIAL: Hi-Ten",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "9dbb10c4d6",
+     "geoId": "bmx-kink-launch-1"
+    }
+   ]
+  },
+  {
+   "model": "Launch Limited",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2026
+   ],
+   "geo": [
+    {
+     "years": [
+      2026
+     ],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.sourcebmx.com/products/kink-launch-limited-bmx-bike-2026-concrete-camo"
+     ],
+     "frameOnly": true,
+     "frame": {},
+     "id": "bmx-kink-launch-limited-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2026",
+     "build": "Launch Limited",
+     "title": "Kink Launch Limited BMX Bike 2026 - Concrete Camo",
+     "gen": "Launch Limited",
+     "price": "519,99 GBP (prix public, sourcebmx.com)",
+     "weight": "###section###",
+     "source": "https://www.sourcebmx.com/products/kink-launch-limited-bmx-bike-2026-concrete-camo",
+     "specs": {
+      "frame": "MATERIAL:",
+      "brakes": "MOUNTS:",
+      "crank": "MATERIAL:",
+      "bar": "MATERIAL:"
+     },
+     "id": "cc2b2f5354",
+     "geoId": "bmx-kink-launch-limited-1"
+    }
+   ]
+  },
+  {
+   "model": "Launch Ltd",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2027
+   ],
+   "geo": [
+    {
+     "years": [
+      2027
+     ],
+     "sizes": [
+      "TT 20.25\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       514
+      ],
+      "chainstay": [
+       337
+      ],
+      "bbHeight": [
+       295
+      ]
+     },
+     "sources": [
+      "https://www.kinkbmx.com/products/launch-ltd-2027",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier hi-ten",
+      "offset": 30
+     },
+     "id": "bmx-kink-launch-ltd-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 222 mm."
+    }
+   ],
+   "builds": [
+    {
+     "year": "2027",
+     "build": "TT 20.25\"",
+     "title": "Launch LTD 2027",
+     "gen": "Launch Ltd",
+     "price": "479,99 USD (prix public, kinkbmx.com)",
+     "weight": "26lb 6oz",
+     "source": "https://www.kinkbmx.com/products/launch-ltd-2027",
+     "specs": {
+      "frame": "Kink Launch 100% Hi-Ten Steel",
+      "fork": "Kink Circuit 4130 Chromoly Steerer Tapered Fork Legs",
+      "brakes": "Mission Cease V2 — levier : Mission Token",
+      "crank": "Mission Triumph 3pc Tubular Chromoly 170mm - 8 Spline",
+      "chainring": "Mission Breach 25T",
+      "bb": "Sealed Mid 19mm",
+      "chain": "Mission 410",
+      "cassette": "9T",
+      "rims": "Mission X7",
+      "hubs": "Mission Covert Unsealed 3/8\" Axle",
+      "hubsR": "Mission Function Semi-Sealed Cassette 14mm",
+      "tires": "Kink Sever 2.4\"",
+      "headset": "Mission Sealed Integrated (41.8 x 45)",
+      "stem": "Kink Bold HRD 50mm",
+      "bar": "Kink T875 8.75\" 100% Hi-Ten Steel",
+      "grips": "Kink Ace, Thrust Barends",
+      "post": "Mission Combo Steel Post",
+      "saddle": "Mission Warsaw Combo",
+      "pedals": "Kink Hemlock",
+      "accessories": "Collier de selle : Mission Slim Clamp"
+     },
+     "id": "9bdd96b846",
+     "geoId": "bmx-kink-launch-ltd-1"
+    }
+   ]
+  },
+  {
+   "model": "Pump 14\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [
+    2025,
+    2026,
+    2027
+   ],
+   "geo": [
+    {
+     "years": [
+      2027
+     ],
+     "sizes": [
+      "TT 14.5\""
+     ],
+     "geometry": {
+      "headAngle": [
+       74
+      ],
+      "seatAngle": [
+       70
+      ],
+      "topTube": [
+       368
+      ],
+      "chainstay": [
+       260
+      ],
+      "bbHeight": [
+       222
+      ]
+     },
+     "sources": [
+      "https://www.kinkbmx.com/products/pump-14-2027",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "14\"",
+      "frame": "Acier hi-ten",
+      "offset": 30
+     },
+     "id": "bmx-kink-pump-14-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 165 mm."
+    }
+   ],
+   "builds": [
+    {
+     "year": "2027",
+     "build": "TT 14.5\"",
+     "title": "Pump 14\" 2027",
+     "gen": "Pump 14\"",
+     "price": "349,99 USD (prix public, kinkbmx.com)",
+     "weight": "20lb 3oz",
+     "source": "https://www.kinkbmx.com/products/pump-14-2027",
+     "specs": {
+      "frame": "Kink Pump 100% Hi-Ten Steel",
+      "fork": "Kink Conduit Fork 100% Hi-Ten Steel Tapered Fork Legs",
+      "brakes": "Mission Cease V2 — levier : Mission Micro",
+      "crank": "Forged 1pc 114mm",
+      "chainring": "Mission Rank 25T",
+      "bb": "Unsealed American",
+      "chain": "Mission 410",
+      "cassette": "9T",
+      "rims": "Mission X7 20H",
+      "hubsR": "Mission Function Semi-Sealed Cassette 14mm",
+      "tires": "Mission Tracker 14x2.25\"",
+      "headset": "Standard 1 1/8\" Threadless",
+      "stem": "Mission Topload 40mm",
+      "bar": "Kink T600 6\" 100% Hi-Ten Steel",
+      "grips": "Mission Micro",
+      "post": "Mission Combo Steel Post",
+      "saddle": "Mission Weider Combo",
+      "pedals": "Mission Junior Pedals",
+      "accessories": "Collier de selle : Mission Slim Clamp"
+     },
+     "id": "585970b79a",
+     "geoId": "bmx-kink-pump-14-1"
+    },
+    {
+     "year": "2026",
+     "build": "TT 14.5\"",
+     "title": "Kink Pump 14\" BMX Bike 2026",
+     "gen": "Pump 14\"",
+     "price": "399,99 GBP (prix public, sourcebmx.com)",
+     "weight": "20.1lbs (9.1kg)",
+     "source": "https://www.sourcebmx.com/products/kink-pump-14-bmx-bike-2026",
+     "specs": {
+      "frame": "100% Hi-Ten Steel",
+      "fork": "100% Hi-Ten Steel with Tapered Fork Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Alloy",
+      "chainring": "25t",
+      "bb": "USA Loose Ball",
+      "rims": "Single Wall",
+      "hubs": "10mm Loose Ball",
+      "hubsR": "14mm Semi-Sealed Cassette",
+      "tires": "2.25\"",
+      "headset": "1 1/8\" Threadless",
+      "bar": "MATERIAL: Hi-Ten",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Plastic"
+     },
+     "id": "fdb0d72c01",
+     "geoId": "bmx-kink-pump-14-1"
+    },
+    {
+     "year": "2025",
+     "build": "TT 14.5\"",
+     "title": "Kink Pump 14\" BMX Bike 2025 - Digital Green",
+     "gen": "Pump 14\"",
+     "price": "374,99 GBP (prix public, sourcebmx.com)",
+     "weight": "20.1lbs (9.1kg)",
+     "source": "https://www.sourcebmx.com/products/kink-pump-14-bmx-bike-2025-digital-green",
+     "specs": {
+      "frame": "100% Hi-Ten Steel",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Alloy",
+      "chainring": "25t",
+      "bb": "USA Sealed",
+      "rims": "Single Wall",
+      "hubs": "Loose Ball",
+      "hubsR": "14mm Sealed Cassette",
+      "tires": "2.25\"",
+      "headset": "Threadless",
+      "bar": "MATERIAL: Hi-Ten",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Plastic"
+     },
+     "id": "759cbfba31",
+     "geoId": "bmx-kink-pump-14-1"
+    },
+    {
+     "year": "2027",
+     "build": "Pump 14\"",
+     "title": "Kink 2027 Pump 14 Inch Bike Galaxy Black",
+     "gen": "Pump 14\"",
+     "price": "379,99 GBP (prix public, alansbmx.com)",
+     "weight": "20lb 10oz",
+     "source": "https://alansbmx.com/products/kink-2027-pump-14-inch-bike-galaxy-black",
+     "specs": {
+      "frame": "Kink Pump 100% Hi-Ten Steel",
+      "fork": "Kink Conduit 100% Hi-Ten Steel, Tapered Fork Legs 30mm Offset",
+      "brakes": "Mission Cease V2 — levier : Mission Micro",
+      "crank": "Forged 1pc 114mm",
+      "chainring": "Mission Rank 25T",
+      "bb": "Unsealed American",
+      "chain": "Mission 410",
+      "cassette": "9T",
+      "rims": "Mission X7 20H",
+      "hubsR": "Mission Function Semi-Sealed Cassette 14mm",
+      "tires": "Mission Tracker 14x2.25\"",
+      "headset": "Standard 1 1/8\" Threadless",
+      "stem": "Mission Topload 40mm",
+      "bar": "Kink T600 6\" 100% Hi-Ten Steel",
+      "grips": "Mission Micro",
+      "post": "Mission Combo Steel Post",
+      "saddle": "Mission Weider Combo",
+      "pedals": "Mission Junior Pedals",
+      "accessories": "Collier de selle : Mission Slim Clamp"
+     },
+     "id": "5923b76131",
+     "geoId": "bmx-kink-pump-14-1"
+    }
+   ]
+  },
+  {
+   "model": "Roaster 12\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [
+    2025,
+    2026,
+    2027
+   ],
+   "geo": [
+    {
+     "years": [
+      2027
+     ],
+     "sizes": [
+      "TT 12.5\""
+     ],
+     "geometry": {
+      "headAngle": [
+       74
+      ],
+      "seatAngle": [
+       70
+      ],
+      "topTube": [
+       318
+      ],
+      "chainstay": [
+       235
+      ],
+      "bbHeight": [
+       178
+      ]
+     },
+     "sources": [
+      "https://www.kinkbmx.com/products/roaster-12-2027",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "12\"",
+      "frame": "Acier hi-ten",
+      "offset": 30
+     },
+     "id": "bmx-kink-roaster-12-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 140 mm."
+    }
+   ],
+   "builds": [
+    {
+     "year": "2027",
+     "build": "TT 12.5\"",
+     "title": "Roaster 12\" 2027",
+     "gen": "Roaster 12\"",
+     "price": "299,99 USD (prix public, kinkbmx.com)",
+     "weight": "16lb 12oz",
+     "source": "https://www.kinkbmx.com/products/roaster-12-2027",
+     "specs": {
+      "frame": "Kink Roaster 100% Hi-Ten Steel",
+      "fork": "Kink Conduit 100% Hi-Ten Steel Tapered Fork Legs",
+      "brakes": "Coaster Brake — levier : N/A",
+      "crank": "Forged 1pc 92mm",
+      "chainring": "Mission Coil 24T",
+      "bb": "Unsealed American",
+      "chain": "Mission 410",
+      "cassette": "9T",
+      "rims": "Mission X7 16H",
+      "hubs": "Mission Unsealed 3/8\" Axle",
+      "hubsR": "Mission Breaker Unsealed 3/8″ Coaster Brake",
+      "tires": "Mission Tracker 12x2.25\"",
+      "headset": "Standard 1 1/8\" Threadless",
+      "stem": "Mission Frontload 30mm",
+      "bar": "Kink T500 Bar 5” 100% Hi-Ten Steel",
+      "grips": "Mission Micro",
+      "post": "Mission Combo Steel Post",
+      "saddle": "Mission Weider Combo",
+      "pedals": "Mission Plastic Junior",
+      "accessories": "Collier de selle : Mission Slim Clamp"
+     },
+     "id": "55f140d2eb",
+     "geoId": "bmx-kink-roaster-12-1"
+    },
+    {
+     "year": "2026",
+     "build": "TT 12.5\"",
+     "title": "Kink Roaster 12\" BMX Bike 2026",
+     "gen": "Roaster 12\"",
+     "price": "319,99 GBP (prix public, sourcebmx.com)",
+     "weight": "16.14lbs (7.3kg)",
+     "source": "https://www.sourcebmx.com/products/kink-roaster-12-bmx-bike-2026",
+     "specs": {
+      "frame": "100% Hi-Ten Steel",
+      "fork": "100% Hi-Ten Steel with Tapered Fork Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Alloy",
+      "chainring": "24t",
+      "bb": "USA Loose Ball",
+      "rims": "Single Wall",
+      "hubs": "10mm Loose Ball",
+      "hubsR": "10mm Loose Ball",
+      "tires": "2.25\"",
+      "headset": "1 1/8\" Threadless",
+      "bar": "MATERIAL: Hi-Ten",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Plastic"
+     },
+     "id": "093a644c3a",
+     "geoId": "bmx-kink-roaster-12-1"
+    },
+    {
+     "year": "2027",
+     "build": "Roaster 12\"",
+     "title": "Kink Roaster 12\" Bike 2027",
+     "gen": "Roaster 12\"",
+     "price": "299,95 USD (prix public, albes.com)",
+     "weight": "16lb 12oz",
+     "source": "https://www.albes.com/products/kink-roaster-12-bike-2027",
+     "specs": {
+      "frame": "Kink Roaster 100% Hi-Ten Steel",
+      "fork": "Kink Conduit 100% Hi-Ten Steel Tapered Fork Legs",
+      "brakes": "Coaster Brake — levier : N/A",
+      "crank": "Forged 1pc 92mm",
+      "chainring": "Mission Coil 24T",
+      "bb": "Unsealed American",
+      "chain": "Mission 410",
+      "cassette": "9T",
+      "rims": "Mission X7 16H",
+      "hubs": "Mission Unsealed 3/8\" Axle",
+      "hubsR": "Mission Breaker Unsealed 3/8″ Coaster Brake",
+      "tires": "Mission Tracker 12x2.25\"",
+      "headset": "Standard 1 1/8\" Threadless",
+      "stem": "Mission Frontload 30mm",
+      "bar": "Kink T500 Bar 5” 100% Hi-Ten Steel",
+      "grips": "Mission Micro",
+      "post": "Mission Combo Steel Post",
+      "saddle": "Mission Weider Combo",
+      "pedals": "Mission Plastic Junior",
+      "accessories": "Collier de selle : Mission Slim Clamp"
+     },
+     "id": "b9d9d69009",
+     "geoId": "bmx-kink-roaster-12-1"
+    },
+    {
+     "year": "2025",
+     "build": "TT 12.5\"",
+     "title": "Kink Roaster 12\" BMX Bike 2025 - Digital Orange",
+     "gen": "Roaster 12\"",
+     "price": "279,99 GBP (prix public, sourcebmx.com)",
+     "weight": "16.14lbs (7.3kg)",
+     "source": "https://www.sourcebmx.com/products/kink-roaster-12-bmx-bike-2025-digital-orange",
+     "specs": {
+      "frame": "100% Hi-Ten Steel",
+      "brakes": "Coaster Brake",
+      "crank": "MATERIAL: Alloy",
+      "chainring": "25t",
+      "bb": "USA Loose Ball",
+      "rims": "Single Wall",
+      "hubs": "Loose Ball",
+      "hubsR": "Loose Ball",
+      "tires": "2.25\"",
+      "headset": "Threadless",
+      "bar": "MATERIAL: Hi-Ten",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Plastic"
+     },
+     "id": "eacb0cb151",
+     "geoId": "bmx-kink-roaster-12-1"
+    }
+   ]
+  },
+  {
+   "model": "Setup",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2027
+   ],
+   "geo": [
+    {
+     "years": [
+      2027
+     ],
+     "sizes": [
+      "TT 20.5\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       521
+      ],
+      "chainstay": [
+       337
+      ],
+      "bbHeight": [
+       295
+      ]
+     },
+     "sources": [
+      "https://www.kinkbmx.com/products/setup-2027",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly",
+      "offset": 30
+     },
+     "id": "bmx-kink-setup-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 229 mm."
+    }
+   ],
+   "builds": [
+    {
+     "year": "2027",
+     "build": "TT 20.5\"",
+     "title": "Setup 2027",
+     "gen": "Setup",
+     "price": "499,99 USD (prix public, kinkbmx.com)",
+     "weight": "26lb 14oz",
+     "source": "https://www.kinkbmx.com/products/setup-2027",
+     "specs": {
+      "frame": "Kink Setup 4130 Chromoly Front Triangle",
+      "fork": "Kink Circuit 4130 Chromoly Steerer, Tapered Fork Legs",
+      "brakes": "Mission Cease V2 — levier : Mission Token",
+      "crank": "Kink Ridge 3pc Tubular Chromoly 170mm – 8 Spline",
+      "chainring": "Mission Breach 25T",
+      "bb": "Sealed Mid 19mm",
+      "chain": "Mission 410",
+      "cassette": "9T",
+      "rims": "Mission X7",
+      "hubs": "Mission Covert Unsealed 3/8″ Axle",
+      "hubsR": "Mission Engage Sealed Cassette 14mm",
+      "tires": "Kink Sever 2.4\"",
+      "headset": "Mission Sealed Integrated (41.8 x 45)",
+      "stem": "Kink Bold HRD 50mm",
+      "bar": "Kink T900 9\" 100% 4130 Chromoly",
+      "grips": "Kink Ace Flangeless",
+      "post": "Mission Stealth",
+      "saddle": "Kink Plymouth Stealth",
+      "pedals": "Kink Hemlock",
+      "accessories": "Collier de selle : Mission Slim Clamp"
+     },
+     "id": "51b3a5e59a",
+     "geoId": "bmx-kink-setup-1"
+    }
+   ]
+  },
+  {
+   "model": "Setup XL",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2027
+   ],
+   "geo": [
+    {
+     "years": [
+      2027
+     ],
+     "sizes": [
+      "TT 21\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       533
+      ],
+      "chainstay": [
+       337
+      ],
+      "bbHeight": [
+       295
+      ]
+     },
+     "sources": [
+      "https://www.kinkbmx.com/products/setup-xl-2027",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly",
+      "offset": 30
+     },
+     "id": "bmx-kink-setup-xl-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 229 mm."
+    }
+   ],
+   "builds": [
+    {
+     "year": "2027",
+     "build": "TT 21\"",
+     "title": "Setup XL 2027",
+     "gen": "Setup XL",
+     "price": "499,99 USD (prix public, kinkbmx.com)",
+     "weight": "27lb 0oz",
+     "source": "https://www.kinkbmx.com/products/setup-xl-2027",
+     "specs": {
+      "frame": "Kink Setup XL 4130 Chromoly Front Triangle",
+      "fork": "Kink Circuit 4130 Chromoly Steerer, Tapered Fork Legs",
+      "brakes": "Mission Cease V2 — levier : Mission Token",
+      "crank": "Kink Ridge 3pc Tubular Chromoly 170mm - 8 Spline",
+      "chainring": "Mission Breach 25T",
+      "bb": "Sealed Mid 19mm",
+      "chain": "Mission 410",
+      "cassette": "9T",
+      "rims": "Mission X7",
+      "hubs": "Mission Covert Unsealed 3/8″ Axle",
+      "hubsR": "Mission Engage Sealed Cassette 14mm",
+      "tires": "Kink Sever 2.4\"",
+      "headset": "Mission Sealed Integrated (41.8 x 45)",
+      "stem": "Kink Bold HRD 50mm",
+      "bar": "Kink T925 9.25\" 100% 4130 Chromoly",
+      "grips": "Kink Ace Flangeless",
+      "post": "Mission Stealth",
+      "saddle": "Kink Plymouth Stealth",
+      "pedals": "Kink Hemlock",
+      "accessories": "Collier de selle : Mission Slim Clamp"
+     },
+     "id": "00b1fef50a",
+     "geoId": "bmx-kink-setup-xl-1"
+    }
+   ]
+  },
+  {
+   "model": "Switch",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2025,
+    2026,
+    2027
+   ],
+   "geo": [
+    {
+     "years": [
+      2027
+     ],
+     "sizes": [
+      "TT 20.75\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75.5
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       527
+      ],
+      "chainstay": [
+       324
+      ],
+      "bbHeight": [
+       295
+      ]
+     },
+     "sources": [
+      "https://www.kinkbmx.com/products/switch-2027",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly",
+      "offset": 25
+     },
+     "id": "bmx-kink-switch-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 229 mm."
+    }
+   ],
+   "builds": [
+    {
+     "year": "2027",
+     "build": "TT 20.75\"",
+     "title": "Switch 2027",
+     "gen": "Switch",
+     "price": "599,99 USD (prix public, kinkbmx.com)",
+     "weight": "27lb 9oz",
+     "source": "https://www.kinkbmx.com/products/switch-2027",
+     "specs": {
+      "frame": "Kink Switch 100% 4130 Chromoly",
+      "fork": "Kink Relay 100% 4130 Chromoly 1pc Steerer Tube Tapered Fork Legs",
+      "brakes": "Mission Cease V2 (Removable Mounts) — levier : Mission Captive",
+      "crank": "Kink Ridge 3pc Tubular Chromoly 165mm – 8 Spline",
+      "chainring": "Mission Locator 25T 6061 Aluminum",
+      "bb": "Sealed Mid 19mm",
+      "chain": "Mission 510H",
+      "cassette": "9T",
+      "rims": "Mission Mylar",
+      "hubs": "Mission Bond Sealed Bolt-In",
+      "hubsR": "Mission Engage Sealed Cassette 14mm",
+      "tires": "Kink Wake 2.45\"",
+      "headset": "Mission Sealed Integrated (41.8 x 45)",
+      "stem": "Kink Brute 48mm",
+      "bar": "Kink F900 9\" 4pc 100% 4130 Chromoly",
+      "grips": "Kink Form, Thrust Barends",
+      "post": "Mission Aluminum Stealth",
+      "saddle": "Kink Perception Stealth",
+      "pedals": "Kink Hemlock",
+      "accessories": "Pegs : 2 x Mission Nylon Pegs · Collier de selle : Integrated"
+     },
+     "id": "e852c6f86d",
+     "geoId": "bmx-kink-switch-1"
+    },
+    {
+     "year": "2026",
+     "build": "TT 20.75\"",
+     "title": "Kink Switch BMX Bike 2026",
+     "gen": "Switch",
+     "price": "799,99 GBP (prix public, sourcebmx.com)",
+     "weight": "28lbs (12.7kg)",
+     "source": "https://www.sourcebmx.com/products/kink-switch-bmx-bike-2026",
+     "specs": {
+      "frame": "100% Chromoly",
+      "fork": "100% Chromoly With Tapered Fork Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Double Wall",
+      "hubs": "10mm Sealed",
+      "hubsR": "14mm Sealed Cassette",
+      "tires": "2.45\"",
+      "headset": "Integrated",
+      "bar": "MATERIAL: Chromoly",
+      "saddle": "Stealth Seat",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "04a0896159",
+     "geoId": "bmx-kink-switch-1"
+    },
+    {
+     "year": "2025",
+     "build": "TT 20.75\"",
+     "title": "Kink Switch BMX Bike 2025 - Astro Red",
+     "gen": "Switch",
+     "price": "769,99 GBP (prix public, sourcebmx.com)",
+     "weight": "28lbs (12.7kg)",
+     "source": "https://www.sourcebmx.com/products/kink-switch-bmx-bike-2025-astro-red",
+     "specs": {
+      "frame": "100% Chromoly",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Double Wall",
+      "hubs": "Sealed",
+      "hubsR": "14mm Sealed Freecoaster",
+      "tires": "2.45\"",
+      "headset": "Integrated",
+      "bar": "MATERIAL: Chromoly",
+      "saddle": "Stealth Seat",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "15a4ad7583",
+     "geoId": "bmx-kink-switch-1"
+    }
+   ]
+  },
+  {
+   "model": "Whip",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2025,
+    2026,
+    2027
+   ],
+   "geo": [
+    {
+     "years": [
+      2027
+     ],
+     "sizes": [
+      "TT 20.5\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       521
+      ],
+      "chainstay": [
+       337
+      ],
+      "bbHeight": [
+       295
+      ]
+     },
+     "sources": [
+      "https://www.kinkbmx.com/products/whip-2027",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly",
+      "offset": 30
+     },
+     "id": "bmx-kink-whip-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 229 mm."
+    }
+   ],
+   "builds": [
+    {
+     "year": "2027",
+     "build": "TT 20.5\"",
+     "title": "Whip 2027",
+     "gen": "Whip",
+     "price": "549,99 USD (prix public, kinkbmx.com)",
+     "weight": "27lb 13oz",
+     "source": "https://www.kinkbmx.com/products/whip-2027",
+     "specs": {
+      "frame": "Kink Whip 100% 4130 Chromoly",
+      "fork": "Kink Circuit 100% 4130 Chromoly Tapered Fork Legs",
+      "brakes": "Mission Cease V2 — levier : Mission Token",
+      "crank": "Kink Ridge 3pc Tubular Chromoly 170mm – 8 Spline",
+      "chainring": "Mission Charge 25T 6061 Aluminum",
+      "bb": "Sealed Mid 19mm",
+      "chain": "Mission 410",
+      "cassette": "9T",
+      "rims": "Mission Mylar",
+      "hubs": "Mission Foxtrot Sealed 3/8″ Axle",
+      "hubsR": "Mission Engage Sealed Cassette 14mm",
+      "tires": "Kink Sever 2.4\"",
+      "headset": "Mission Sealed Integrated (41.8 x 45)",
+      "stem": "Kink Bold HRD 50mm",
+      "bar": "Kink T900 9\" 100% 4130 Chromoly",
+      "grips": "Kink Form, Thrust Barends",
+      "post": "Mission Stealth",
+      "saddle": "Kink Duran Stealth",
+      "pedals": "Kink Hemlock",
+      "accessories": "Collier de selle : Integrated"
+     },
+     "id": "11d2f322b1",
+     "geoId": "bmx-kink-whip-1"
+    },
+    {
+     "year": "2026",
+     "build": "TT 20.5\"",
+     "title": "Kink Whip BMX Bike 2026",
+     "gen": "Whip",
+     "price": "659,99 GBP (prix public, sourcebmx.com)",
+     "weight": "27.11lbs (12.3kg)",
+     "source": "https://www.sourcebmx.com/products/kink-whip-bmx-bike-2026",
+     "specs": {
+      "frame": "100% Chromoly",
+      "fork": "100% Chromoly With Tapered Fork Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Double Wall",
+      "hubs": "10mm Sealed",
+      "hubsR": "14mm Sealed Cassette",
+      "tires": "2.4\"",
+      "headset": "Integrated",
+      "bar": "MATERIAL: Chromoly",
+      "saddle": "Stealth Seat",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "0ed096871b",
+     "geoId": "bmx-kink-whip-1"
+    },
+    {
+     "year": "2025",
+     "build": "TT 20.5\"",
+     "title": "Kink Whip BMX Bike 2025 - Slate Grey",
+     "gen": "Whip",
+     "price": "629,99 GBP (prix public, sourcebmx.com)",
+     "weight": "27.11lbs (12.3kg)",
+     "source": "https://www.sourcebmx.com/products/kink-whip-bmx-bike-2025-slate-grey",
+     "specs": {
+      "frame": "100% Chromoly",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Double Wall",
+      "hubs": "10mm Sealed",
+      "hubsR": "14mm Sealed Cassette",
+      "tires": "2.4\"",
+      "headset": "Integrated",
+      "bar": "MATERIAL: Chromoly",
+      "saddle": "Stealth Seat",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "a7eeee97a9",
+     "geoId": "bmx-kink-whip-1"
+    }
+   ]
+  },
+  {
+   "model": "Whip XL",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2025,
+    2026,
+    2027
+   ],
+   "geo": [
+    {
+     "years": [
+      2027
+     ],
+     "sizes": [
+      "TT 21\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       533
+      ],
+      "chainstay": [
+       337
+      ],
+      "bbHeight": [
+       295
+      ]
+     },
+     "sources": [
+      "https://www.kinkbmx.com/products/whip-xl-2027",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly",
+      "offset": 30
+     },
+     "id": "bmx-kink-whip-xl-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 229 mm."
+    }
+   ],
+   "builds": [
+    {
+     "year": "2027",
+     "build": "TT 21\"",
+     "title": "Whip XL 2027",
+     "gen": "Whip XL",
+     "price": "549,99 USD (prix public, kinkbmx.com)",
+     "weight": "27lb 15oz",
+     "source": "https://www.kinkbmx.com/products/whip-xl-2027",
+     "specs": {
+      "frame": "Kink Whip XL 100% 4130 Chromoly",
+      "fork": "Kink Circuit 100% 4130 Chromoly Tapered Fork Legs",
+      "brakes": "Mission Cease V2 — levier : Mission Token",
+      "crank": "Kink Ridge 3pc Tubular Chromoly 170mm – 8 Spline",
+      "chainring": "Mission Charge 25T 6061 Aluminum",
+      "bb": "Sealed Mid 19mm",
+      "chain": "Mission 410",
+      "cassette": "9T",
+      "rims": "Mission Mylar",
+      "hubs": "Mission Foxtrot Sealed 3/8″ Axle",
+      "hubsR": "Mission Engage Sealed Cassette 14mm",
+      "tires": "Kink Sever 2.4\"",
+      "headset": "Mission Sealed Integrated (41.8 x 45)",
+      "stem": "Kink Bold HRD 50mm",
+      "bar": "Kink T925 9.25\" 100% 4130 Chromoly",
+      "grips": "Kink Form, Thrust Barends",
+      "post": "Mission Stealth",
+      "saddle": "Kink Duran Stealth",
+      "pedals": "Kink Hemlock",
+      "accessories": "Collier de selle : Integrated"
+     },
+     "id": "6e62bb9c43",
+     "geoId": "bmx-kink-whip-xl-1"
+    },
+    {
+     "year": "2026",
+     "build": "TT 21\"",
+     "title": "Kink Whip XL BMX Bike 2026",
+     "gen": "Whip XL",
+     "price": "659,99 GBP (prix public, sourcebmx.com)",
+     "weight": "27.14lbs (12.3kg)",
+     "source": "https://www.sourcebmx.com/products/kink-whip-xl-bmx-bike-2026",
+     "specs": {
+      "frame": "100% Chromoly",
+      "fork": "100% Chromoly With Tapered Fork Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Double Wall",
+      "hubs": "10mm Sealed",
+      "hubsR": "14mm Sealed Cassette",
+      "tires": "2.4\"",
+      "headset": "Integrated",
+      "bar": "MATERIAL: Chromoly",
+      "saddle": "Stealth Seat",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "1a13cd12c3",
+     "geoId": "bmx-kink-whip-xl-1"
+    },
+    {
+     "year": "2025",
+     "build": "TT 21\"",
+     "title": "Kink Whip XL BMX Bike 2025 - Slate Grey",
+     "gen": "Whip XL",
+     "price": "629,99 GBP (prix public, sourcebmx.com)",
+     "weight": "27.14lbs (12.3kg)",
+     "source": "https://www.sourcebmx.com/products/kink-whip-xl-bmx-bike-2025-slate-grey",
+     "specs": {
+      "frame": "100% Chromoly",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Double Wall",
+      "hubs": "10mm Sealed",
+      "hubsR": "14mm Sealed Cassette",
+      "tires": "2.4\"",
+      "headset": "Integrated",
+      "bar": "MATERIAL: Chromoly",
+      "saddle": "Stealth Seat",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "baf29d27bf",
+     "geoId": "bmx-kink-whip-xl-1"
+    }
+   ]
+  },
+  {
+   "model": "Williams",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2025,
+    2026,
+    2027
+   ],
+   "geo": [
+    {
+     "years": [
+      2027
+     ],
+     "sizes": [
+      "TT 21\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75.5
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       533
+      ],
+      "chainstay": [
+       324
+      ],
+      "bbHeight": [
+       297
+      ]
+     },
+     "sources": [
+      "https://www.kinkbmx.com/products/williams-2027",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly",
+      "offset": 20
+     },
+     "id": "bmx-kink-williams-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 229 mm."
+    }
+   ],
+   "builds": [
+    {
+     "year": "2027",
+     "build": "TT 21\"",
+     "title": "Williams 2027",
+     "gen": "Williams",
+     "price": "999,99 USD (prix public, kinkbmx.com)",
+     "weight": "28lb 3oz",
+     "source": "https://www.kinkbmx.com/products/williams-2027",
+     "specs": {
+      "frame": "Kink Williams Stock 100% 4130 Chromoly Double Butted TT/DT",
+      "fork": "Kink Williams 100% 4130 Chromoly 20mm/25mm Adjustable Offset TruTherm",
+      "brakes": "Mission Cease V2 (Removable Mounts) — levier : Mission Captive",
+      "crank": "Kink Ridge 3pc Tubular Chromoly 165mm – 8 Spline",
+      "chainring": "Cinema Beta 25T 6061-T6 Guard Sprocket",
+      "bb": "Sealed Mid 19mm",
+      "chain": "Cinema Sync Half-Link",
+      "cassette": "9T",
+      "rims": "Cinema 444",
+      "hubs": "Cinema Pilot Sealed Bolt-in Hub w/Guards",
+      "hubsR": "Cinema Pilot Sealed Freecoaster 14mm w/Guards",
+      "tires": "Cinema Williams 2.5\"",
+      "headset": "Mission Sealed Integrated (41.8 x 45)",
+      "stem": "Kink Brute 48mm",
+      "bar": "Kink Williams 4pc 9.25\" 100% 4130 Chromoly 13-Butted TruTherm Heat Treated",
+      "grips": "Kink Form, Thrust Barends",
+      "post": "Kink Stealth 3D Forged",
+      "saddle": "Kink Williams Stealth",
+      "pedals": "Cinema CK Pedals",
+      "accessories": "Pegs : 4 x Cinema C4 Pegs · Collier de selle : Integrated"
+     },
+     "id": "d1a55bcc40",
+     "geoId": "bmx-kink-williams-1"
+    },
+    {
+     "year": "2026",
+     "build": "TT 21\"",
+     "title": "Kink Williams BMX Bike 2026",
+     "gen": "Williams",
+     "price": "1149,99 GBP (prix public, sourcebmx.com)",
+     "weight": "28.7lbs (13kg)",
+     "source": "https://www.sourcebmx.com/products/kink-williams-bmx-bike-2026",
+     "specs": {
+      "frame": "100% Chromoly",
+      "fork": "100% Chromoly With Tapered Fork Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Double Wall",
+      "hubs": "10mm Sealed",
+      "hubsR": "14mm Sealed Freecoaster",
+      "tires": "2.5\"",
+      "headset": "Integrated",
+      "bar": "MATERIAL: Chromoly",
+      "saddle": "Stealth Seat",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "9840478914",
+     "geoId": "bmx-kink-williams-1"
+    },
+    {
+     "year": "2025",
+     "build": "TT 21\"",
+     "title": "Kink Williams BMX Bike 2025 - Mojave Bronze",
+     "gen": "Williams",
+     "price": "1099,99 GBP (prix public, sourcebmx.com)",
+     "weight": "28.7lbs (13kg)",
+     "source": "https://www.sourcebmx.com/products/kink-williams-bmx-bike-2025-mojave-bronze",
+     "specs": {
+      "frame": "100% Chromoly",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Double Wall",
+      "hubs": "Sealed",
+      "hubsR": "14mm Sealed Freecoaster",
+      "tires": "2.5\"",
+      "headset": "Integrated",
+      "bar": "MATERIAL: Chromoly",
+      "saddle": "Stealth Seat",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "a2d556940b",
+     "geoId": "bmx-kink-williams-1"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-09"
+}

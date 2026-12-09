@@ -1,0 +1,44 @@
+{
+ "brand": "Tall Order",
+ "models": [
+  {
+   "model": "Custom",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.tallorderbmx.com/products/tall-order-215-complete-bike-gloss-deep-blue-with-black-parts-1"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-tall-order-custom-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Custom",
+     "title": "Tall Order Custom Complete 20\" BMX Bike -",
+     "gen": "Custom",
+     "price": "1234,04 USD (prix public, tallorderbmx.com)",
+     "source": "https://www.tallorderbmx.com/products/tall-order-215-complete-bike-gloss-deep-blue-with-black-parts-1",
+     "specs": {
+      "frame": "Tall Order Custom Complete Bike"
+     },
+     "id": "a8fe4b8a48",
+     "geoId": "bmx-tall-order-custom-1"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-09"
+}

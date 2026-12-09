@@ -1,0 +1,56 @@
+{
+ "brand": "Kuwahara",
+ "models": [
+  {
+   "model": "KW-26 26\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.albes.com/products/kuwahara-kw-26-bike"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "26\""
+     },
+     "id": "bmx-kuwahara-kw-26-26-1"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "model": "KW-29 29\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.albes.com/products/kuwahara-kw-29-bike"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "29\""
+     },
+     "id": "bmx-kuwahara-kw-29-29-1"
+    }
+   ],
+   "builds": []
+  }
+ ],
+ "updated": "2026-12-09"
+}

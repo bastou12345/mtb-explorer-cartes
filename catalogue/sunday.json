@@ -1,0 +1,4692 @@
+{
+ "brand": "Sunday",
+ "models": [
+  {
+   "model": "Aaron Ross Signature",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20.5\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75.5
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       521
+      ],
+      "chainstay": [
+       335
+      ],
+      "bbHeight": [
+       297
+      ]
+     },
+     "sources": [
+      "https://www.albes.com/products/sunday-aaron-ross-signature-bike-1",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-sunday-aaron-ross-signature-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 229 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.5\"",
+     "title": "Sunday Aaron Ross Signature Bike",
+     "gen": "Aaron Ross Signature",
+     "price": "679,95 USD (prix public, albes.com)",
+     "weight": "26.78lbs (with brakes)",
+     "source": "https://www.albes.com/products/sunday-aaron-ross-signature-bike-1",
+     "specs": {
+      "frame": "Sunday Forecaster, 20.5\" TT, 100% chromoly frame with integrated 1-1/8\" head tube, and removable brake hardware",
+      "fork": "Sunday Forecaster, 20\" fork w/ 2-piece chromoly steerer tube and welded pre-load",
+      "brakes": "Odyssey Springfield U-brake — levier : Odyssey Springfield",
+      "crank": "160mm, 3-piece, chromoly",
+      "chainring": "Sunday Sabertooth v2, 25T, steel",
+      "bb": "Sealed, Mid, 19mm",
+      "chain": "KMC Z1 wide",
+      "rims": "Odyssey Stage 1, 20\", 36H",
+      "hubs": "Sunday, 36H, low-flange, sealed, 3/8\" inbound axle bolts",
+      "hubsR": "Odyssey Clutch v2 freecoaster, 36H, 14mm inbound axle bolts w/ 9T driver, RHD, non-drive side plastic guard",
+      "spokes": "14g steel, black",
+      "tires": "Odyssey Path Pro OEM, 20 x 2.4\" (F & R)",
+      "headset": "FSA integrated conical, 1-1/8\"",
+      "stem": "Sunday Freeze top load, 48mm",
+      "bar": "Sunday, 2-piece",
+      "grips": "Odyssey Keyboard v1 Grip",
+      "post": "Sunday Pivotal",
+      "saddle": "Odyssey Slugger Big Stitch, Pivotal",
+      "pedals": "Odyssey Twisted PC Pro",
+      "accessories": "Collier de selle : Sunday"
+     },
+     "id": "c08eb704f4",
+     "geoId": "bmx-sunday-aaron-ross-signature-1"
+    }
+   ]
+  },
+  {
+   "model": "AL Primer 14\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 14.25\""
+     ],
+     "geometry": {
+      "headAngle": [
+       74
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       362
+      ],
+      "chainstay": [
+       259
+      ],
+      "bbHeight": [
+       210
+      ]
+     },
+     "sources": [
+      "https://alansbmx.com/products/sunday-aluminium-primer-14-inch-bike-gloss-marine-blue",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "14\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-sunday-al-primer-14-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 171 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 14.25\"",
+     "title": "Sunday Aluminium Primer 14 Inch Bike Gloss Marine Blue",
+     "gen": "AL Primer 14\"",
+     "price": "439,99 GBP (prix public, alansbmx.com)",
+     "weight": "TBD",
+     "source": "https://alansbmx.com/products/sunday-aluminium-primer-14-inch-bike-gloss-marine-blue",
+     "specs": {
+      "frame": "Sunday Primer Aluminum, 14.25\" TT, integrated 1-1/8\" head tube",
+      "fork": "Sunday Primer, 14\" fork w/ 2-piece steerer tube and welded pre-load",
+      "brakes": "Odyssey Springfield U-brake — levier : Junior Aluminum, U-brake compatible",
+      "crank": "100, 3-piece, chromoly",
+      "chainring": "Sunday Sabertooth v2, 25T, steel",
+      "bb": "Sealed, Mid, 19mm",
+      "chain": "KMC S1",
+      "rims": "P-7X aluminum, 16\", 20H",
+      "hubs": "Sunday, 20H, low-flange, loose-ball, 3/8\" axle",
+      "hubsR": "Sunday, 20H, sealed, 14mm axle w/ 10T Driver",
+      "spokes": "14g steel, black",
+      "tires": "Sunday OEM, 14 x 2.125\" (F & R)",
+      "headset": "FSA integrated, 1-1/8\"",
+      "stem": "Top load, aluminum, 40mm",
+      "bar": "Sunday, 2-piece",
+      "grips": "Velo Junior",
+      "post": "Integrated",
+      "saddle": "Sunday Badge, seat and post combo",
+      "pedals": "FPD platform, plastic",
+      "accessories": "Collier de selle : Sunday"
+     },
+     "id": "1df35c2a01",
+     "geoId": "bmx-sunday-al-primer-14-1"
+    }
+   ]
+  },
+  {
+   "model": "AL Primer 16\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 16.5\""
+     ],
+     "geometry": {
+      "headAngle": [
+       74.5
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       419
+      ],
+      "chainstay": [
+       269
+      ],
+      "bbHeight": [
+       235
+      ]
+     },
+     "sources": [
+      "https://alansbmx.com/products/sunday-aluminium-primer-16-inch-bike-gloss-classic-white",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "16\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-sunday-al-primer-16-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 175 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 16.5\"",
+     "title": "Sunday Aluminium Primer 16 Inch Bike Gloss Classic White",
+     "gen": "AL Primer 16\"",
+     "price": "449,99 GBP (prix public, alansbmx.com)",
+     "weight": "23.3lbs (with brakes)",
+     "source": "https://alansbmx.com/products/sunday-aluminium-primer-16-inch-bike-gloss-classic-white",
+     "specs": {
+      "frame": "Sunday Primer Aluminum, 16.5\" top tube, integrated 1-1/8\" head tube",
+      "fork": "Sunday Primer, 16\" fork w/ 2-piece steerer tube and welded pre-load",
+      "brakes": "Odyssey Springfield U-brake — levier : Junior Aluminum, U-brake compatible",
+      "crank": "127mm, 3-piece, chromoly",
+      "chainring": "Sunday Sabertooth v2, 25T, steel",
+      "bb": "Sealed, Mid, 19mm",
+      "chain": "KMC S1",
+      "rims": "P-7X aluminum, 16\", 20H",
+      "hubs": "Sunday, 20H, low-flange, loose-ball, 3/8\" axle",
+      "hubsR": "Sunday, 20H, sealed, 14mm axle w/ 10T Driver",
+      "spokes": "14g steel, black",
+      "tires": "Sunday OEM, 16 x 2.20\" (F & R)",
+      "headset": "FSA integrated, 1-1/8\"",
+      "stem": "Top load, aluminum, 40mm",
+      "bar": "Sunday, 2-piece",
+      "grips": "Velo Junior",
+      "post": "Integrated",
+      "saddle": "Sunday Badge, seat and post combo",
+      "pedals": "FPD platform, plastic",
+      "accessories": "Collier de selle : Sunday"
+     },
+     "id": "21accb4313",
+     "geoId": "bmx-sunday-al-primer-16-1"
+    }
+   ]
+  },
+  {
+   "model": "AL Primer 18\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 18.5\""
+     ],
+     "geometry": {
+      "headAngle": [
+       74.5
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       470
+      ],
+      "chainstay": [
+       297
+      ],
+      "bbHeight": [
+       263
+      ]
+     },
+     "sources": [
+      "https://alansbmx.com/products/sunday-aluminium-primer-18-inch-bike-gloss-toothpaste",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "18\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-sunday-al-primer-18-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 190 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 18.5\"",
+     "title": "Sunday Aluminium Primer 18 Inch Bike Gloss Toothpaste",
+     "gen": "AL Primer 18\"",
+     "price": "449,99 GBP (prix public, alansbmx.com)",
+     "weight": "23.3lbs (with brakes)",
+     "source": "https://alansbmx.com/products/sunday-aluminium-primer-18-inch-bike-gloss-toothpaste",
+     "specs": {
+      "frame": "Sunday Primer Aluminum, 18.5\" top tube, integrated 1-1/8\" head tube",
+      "fork": "Sunday Primer, 18\" fork w/ 2-piece steerer tube and welded pre-load",
+      "brakes": "Odyssey Springfield U-brake — levier : Aluminum, U-brake compatible",
+      "crank": "140mm, 3-piece, chromoly",
+      "chainring": "Sunday Sabertooth v2, 25T, steel",
+      "bb": "Sealed, Mid, 19mm",
+      "chain": "KMC S1",
+      "rims": "P-7X aluminum, 18\", 28H",
+      "hubs": "Sunday, 28H, low-flange, loose-ball, 3/8\" axle",
+      "hubsR": "Sunday, 28H, sealed, 14mm axle w/ 9T Driver",
+      "spokes": "14g steel, black",
+      "tires": "Odyssey Path Pro, 18 x 2.3\" (F & R)",
+      "headset": "FSA integrated, 1-1/8\"",
+      "stem": "Sunday Freeze front load, 48mm",
+      "bar": "Sunday, 2-piece",
+      "grips": "Sunday Cornerstone",
+      "post": "Integrated",
+      "saddle": "Sunday Badge, seat and post combo",
+      "pedals": "FPD platform, plastic",
+      "accessories": "Collier de selle : Sunday"
+     },
+     "id": "fcdf28e659",
+     "geoId": "bmx-sunday-al-primer-18-1"
+    }
+   ]
+  },
+  {
+   "model": "Blueprint",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2025,
+    2027
+   ],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20\"",
+      "TT 20.5\"",
+      "TT 21\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75,
+       75,
+       75
+      ],
+      "seatAngle": [
+       71,
+       71,
+       71
+      ],
+      "topTube": [
+       508,
+       521,
+       533
+      ],
+      "chainstay": [
+       335,
+       335,
+       335
+      ],
+      "bbHeight": [
+       292,
+       292,
+       292
+      ]
+     },
+     "sources": [
+      "https://alansbmx.com/products/sunday-blueprint-20-5-tt-bike-gloss-surf-pink",
+      "https://alansbmx.com/products/sunday-blueprint-20-tt-bike-gloss-grape-soda",
+      "https://alansbmx.com/products/sunday-blueprint-21-tt-bike-matte-maroon",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-sunday-blueprint-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 222 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 21\"",
+     "title": "Sunday Blueprint 21\" TT Bike Matte Maroon",
+     "gen": "Blueprint",
+     "price": "449,99 GBP (prix public, alansbmx.com)",
+     "weight": "11.8kg / 26lbs (with brakes)",
+     "source": "https://alansbmx.com/products/sunday-blueprint-21-tt-bike-matte-maroon",
+     "specs": {
+      "frame": "Sunday Blueprint, 21\" top tube, integrated 1-1/8\" head tube",
+      "fork": "Sunday Blueprint, 20\" fork w/ 2-piece steerer tube and welded pre-load",
+      "brakes": "Odyssey Springfield U-brake — levier : Aluminum, U-brake compatible",
+      "crank": "170mm, 3-piece, chromoly",
+      "chainring": "Sunday Sabretooth v2, 25T, steel",
+      "bb": "Loose-ball, American, 19mm",
+      "chain": "KMC S1",
+      "rims": "P-7X aluminum, 20\", 36H",
+      "hubs": "Sunday, 36H, low-flange, loose-ball, 3/8\" axle",
+      "hubsR": "Sunday, 36H, 14mm axle w/ 9t Driver",
+      "spokes": "14g steel, black",
+      "tires": "Sunday OEM, 20 x 2.4\" (F & R)",
+      "headset": "FSA integrated, 1-1/8\"",
+      "stem": "Sunday Freeze top load, 48mm",
+      "bar": "Sunday, 2-piece",
+      "grips": "Sunday Cornerstone",
+      "post": "Integrated",
+      "saddle": "Sunday Badge, seat and post combo",
+      "pedals": "FPD platform, plastic",
+      "accessories": "Collier de selle : Integrated"
+     },
+     "id": "aebc2c7273",
+     "geoId": "bmx-sunday-blueprint-1"
+    },
+    {
+     "build": "TT 20\"",
+     "title": "Sunday Blueprint 20\" TT Bike Gloss Grape Soda",
+     "gen": "Blueprint",
+     "price": "449,99 GBP (prix public, alansbmx.com)",
+     "weight": "11.8kg / 26lbs (with brakes)",
+     "source": "https://alansbmx.com/products/sunday-blueprint-20-tt-bike-gloss-grape-soda",
+     "specs": {
+      "frame": "Sunday Blueprint, 20\" top tube, integrated 1-1/8\" head tube",
+      "fork": "Sunday Blueprint, 20\" fork w/ 2-piece steerer tube and welded pre-load",
+      "brakes": "Odyssey Springfield U-brake — levier : Aluminum, U-brake compatible",
+      "crank": "160mm, 3-piece, chromoly",
+      "chainring": "Sunday Sabretooth v2, 25T, steel",
+      "bb": "Loose-ball, American, 19mm",
+      "chain": "KMC S1",
+      "rims": "P-7X aluminum, 20\", 36H",
+      "hubs": "Sunday, 36H, low-flange, loose-ball, 3/8\" axle",
+      "hubsR": "Sunday, 36H,14mm axle w/ 9t Driver",
+      "spokes": "14g steel, black",
+      "tires": "Sunday OEM, 20 x 2.4\" (F & R)",
+      "headset": "FSA integrated, 1-1/8\"",
+      "stem": "Sunday Freeze front load, 48mm",
+      "bar": "Sunday, 2-piece",
+      "grips": "Sunday Cornerstone",
+      "post": "Integrated",
+      "saddle": "Sunday Badge, seat and post combo",
+      "pedals": "FPD platform, plastic",
+      "accessories": "Collier de selle : Integrated"
+     },
+     "id": "50a54bdc00",
+     "geoId": "bmx-sunday-blueprint-1"
+    },
+    {
+     "build": "TT 20.5\"",
+     "title": "Sunday Blueprint 20.5\" TT Bike Gloss Surf Pink",
+     "gen": "Blueprint",
+     "price": "449,99 GBP (prix public, alansbmx.com)",
+     "weight": "11.8kg / 26lbs (with brakes)",
+     "source": "https://alansbmx.com/products/sunday-blueprint-20-5-tt-bike-gloss-surf-pink",
+     "specs": {
+      "frame": "Sunday Blueprint, 20.5\" top tube, integrated 1-1/8\" head tube",
+      "fork": "Sunday Blueprint, 20\" fork w/ 2-piece steerer tube and welded pre-load",
+      "brakes": "Odyssey Springfield U-brake — levier : Aluminum, U-brake compatible",
+      "crank": "160mm, 3-piece, chromoly",
+      "chainring": "Sunday Sabretooth v2, 25T, steel",
+      "bb": "Loose-ball, American, 19mm",
+      "chain": "KMC S1",
+      "rims": "P-7X aluminum, 20\", 36H",
+      "hubs": "Sunday, 36H, low-flange, loose-ball, 3/8\" axle",
+      "hubsR": "Sunday, 36H,14mm axle w/ 9t Driver",
+      "spokes": "14g steel, black",
+      "tires": "Sunday OEM, 20 x 2.4\" (F & R)",
+      "headset": "FSA integrated, 1-1/8\"",
+      "stem": "Sunday Freeze front load, 48mm",
+      "bar": "Sunday, 2-piece",
+      "grips": "Sunday Cornerstone",
+      "post": "Integrated",
+      "saddle": "Sunday Badge, seat and post combo",
+      "pedals": "FPD platform, plastic",
+      "accessories": "Collier de selle : Integrated"
+     },
+     "id": "212a1f132c",
+     "geoId": "bmx-sunday-blueprint-1"
+    },
+    {
+     "year": "2025",
+     "build": "TT 20\"",
+     "title": "Sunday Blueprint (20\") 2025 - gloss fire engine red",
+     "gen": "Blueprint",
+     "price": "459,95 USD (prix public, empirebmx.com)",
+     "weight": "26lbs (with brakes)",
+     "source": "https://www.empirebmx.com/products/sunday-blueprint-20-2025-gloss-fire-engine-red",
+     "specs": {
+      "frame": "Sunday Blueprint, 20\" top tube, integrated 1-1/8\" head tube",
+      "fork": "Sunday Blueprint, 20\" fork w/ 2-piece steerer tube and welded pre-load",
+      "brakes": "Odyssey Springfield U-brake — levier : Aluminum, U-brake compatible",
+      "crank": "160mm, 3-piece, chromoly",
+      "chainring": "Sunday Sabretooth v2, 25T, steel",
+      "bb": "Loose-ball, American, 19mm",
+      "chain": "KMC S1",
+      "rims": "P-7X aluminum, 20\", 36H",
+      "hubs": "Sunday, 36H, low-flange, loose-ball, 3/8\" axle",
+      "hubsR": "Sunday, 36H,14mm axle w/ 9t Driver",
+      "spokes": "14g steel, black",
+      "tires": "Sunday Current v1, 20 x 2.4\" (F & R)",
+      "headset": "FSA integrated, 1-1/8\"",
+      "stem": "Sunday Freeze front load, 48mm",
+      "bar": "Sunday, 2-piece",
+      "grips": "Sunday Cornerstone",
+      "post": "Integrated",
+      "saddle": "Sunday Badge, seat and post combo",
+      "pedals": "Wellgo platform, plastic",
+      "accessories": "Collier de selle : Integrated"
+     },
+     "id": "5d0dc43f02",
+     "geoId": "bmx-sunday-blueprint-1"
+    }
+   ]
+  },
+  {
+   "model": "Blueprint 16\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [
+    2027
+   ],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 15.5\"",
+      "TT 16\""
+     ],
+     "geometry": {
+      "headAngle": [
+       73.5,
+       73.5
+      ],
+      "seatAngle": [
+       71,
+       71
+      ],
+      "topTube": [
+       394,
+       406
+      ],
+      "chainstay": [
+       286,
+       286
+      ]
+     },
+     "sources": [
+      "https://www.albes.com/products/sunday-blueprint-16-bike-2023",
+      "https://www.sourcebmx.com/products/sunday-blueprint-16-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "16\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-sunday-blueprint-16-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 175 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 15.5\"",
+     "title": "Sunday Blueprint 16\" Bike",
+     "gen": "Blueprint 16\"",
+     "price": "389,95 USD (prix public, albes.com)",
+     "weight": "21.73lbs (with brakes)",
+     "source": "https://www.albes.com/products/sunday-blueprint-16-bike-2023",
+     "specs": {
+      "frame": "Sunday Blueprint, 15.5\" top tube",
+      "fork": "Sunday Blueprint 16\" fork w/ 2-piece steerer tube",
+      "brakes": "Odyssey Springfield U-brake — levier : Junior Aluminum, Short Reach, U-brake compatible",
+      "crank": "115mm, 1-piece",
+      "chainring": "Sunday S-Logo, 28-T, steel",
+      "bb": "Loose-ball, American, 19mm",
+      "chain": "KMC S1",
+      "rims": "P-7X aluminum, 16\", 20H",
+      "hubs": "Sunday, 20H, low-flange, loose-ball, 3/8\" axle",
+      "hubsR": "20H, loose-ball, 3/8 axle w/ Odyssey 13T freewheel",
+      "spokes": "14g steel, black",
+      "tires": "Sunday OEM, 16x2.2\" (F&R)",
+      "headset": "Traditional 1-1/8\"",
+      "stem": "Front load, aluminum, 40mm",
+      "bar": "Sunday, 2-piece",
+      "grips": "Velo Junior",
+      "post": "1\" steel",
+      "saddle": "Velo Junior, adjustable (Gloss Sunday Blue) Sunday Badge, seat and post combo (Ocean Blue)",
+      "pedals": "Wellgo Junior platform, plastic",
+      "accessories": "Collier de selle : Integrated"
+     },
+     "id": "ee441489ef",
+     "geoId": "bmx-sunday-blueprint-16-1"
+    },
+    {
+     "build": "TT 16\"",
+     "title": "Sunday Blueprint 16\" BMX Bike",
+     "gen": "Blueprint 16\"",
+     "price": "349,99 GBP (prix public, sourcebmx.com)",
+     "weight": "21.73lbs (9.9kg)",
+     "source": "https://www.sourcebmx.com/products/sunday-blueprint-16-bmx-bike",
+     "specs": {
+      "frame": "100% Hi-Ten Steel",
+      "fork": "100% Hi-Ten Steel",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "28T",
+      "bb": "USA Loose Ball",
+      "rims": "Single Wall",
+      "hubs": "10mm Loose Ball",
+      "hubsR": "10mm Freewheel Hub",
+      "tires": "2.1\"",
+      "headset": "Integrated",
+      "stem": "Alloy Front Load",
+      "bar": "MATERIAL: Hi-Ten",
+      "saddle": "Railed Seat",
+      "pedals": "Plastic"
+     },
+     "id": "c59067a4dd",
+     "geoId": "bmx-sunday-blueprint-16-1"
+    }
+   ]
+  },
+  {
+   "model": "C 24\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [
+    2027
+   ],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 22\""
+     ],
+     "geometry": {
+      "headAngle": [
+       74.5
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       559
+      ],
+      "chainstay": [
+       371
+      ],
+      "bbHeight": [
+       349
+      ]
+     },
+     "sources": [
+      "https://www.albes.com/products/sunday-model-c-24-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "24\""
+     },
+     "id": "bmx-sunday-c-24-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 235 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 22\"",
+     "title": "Sunday Model C 24\" Bike",
+     "gen": "C 24\"",
+     "price": "709,95 USD (prix public, albes.com)",
+     "weight": "29.1lbs (with Brakes)",
+     "source": "https://www.albes.com/products/sunday-model-c-24-bike",
+     "specs": {
+      "frame": "Sunday Model-C, 24\" frame, 100% Chromoly w/ Integrated HT, Cr-Mo DT/CS",
+      "fork": "Sunday Model-C, 24\" fork w/ 2-piece chromoly steerer tube and welded pre-load",
+      "brakes": "Odyssey Springfield U-brake — levier : Odyssey Springfield",
+      "crank": "170mm, 3-piece, chromoly",
+      "chainring": "Sunday Sabertooth v2, 25T, steel",
+      "bb": "Sealed, Mid, 19mm",
+      "chain": "KMC Z1 wide",
+      "rims": "Odyssey Stage 1, 24\", 36H",
+      "hubs": "Sunday, 36H, low-flange, sealed , 3/8\" axle",
+      "hubsR": "Sunday 36H, sealed, 14mm axle w/ 10T Driver",
+      "spokes": "14g steel, black",
+      "tires": "Odyssey Pursuit OEM, 24 x 2.2\" (F & R)",
+      "headset": "FSA integrated conical, 1-1/8\"",
+      "stem": "Sunday Freeze top load, 48mm",
+      "bar": "Sunday 24umph XL OEM, 2-piece",
+      "grips": "Odyssey Broc Raiford",
+      "post": "Sunday Pivotal, 300mm",
+      "saddle": "Sunday Badge, Pivotal",
+      "pedals": "Odyssey Twisted PC Pro",
+      "accessories": "Collier de selle : Sunday, Quick Release"
+     },
+     "id": "cb23834804",
+     "geoId": "bmx-sunday-c-24-1"
+    }
+   ]
+  },
+  {
+   "model": "Darkwave Authentic",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 21\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75.25
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       533
+      ],
+      "chainstay": [
+       337
+      ],
+      "bbHeight": [
+       298
+      ]
+     },
+     "sources": [
+      "https://www.albes.com/products/sunday-darkwave-authentic-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-sunday-darkwave-authentic-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 235 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 21\"",
+     "title": "Sunday Darkwave Authentic Bike",
+     "gen": "Darkwave Authentic",
+     "price": "1429,95 USD (prix public, albes.com)",
+     "weight": "24.97lbs (brakeless)",
+     "source": "https://www.albes.com/products/sunday-darkwave-authentic-bike",
+     "specs": {
+      "frame": "Sunday Darkwave, 21.25\" TT, 100% chromoly, aftermarket frame, w/ wave downtube and removable brake hardware",
+      "fork": "Sunday Darkwave, 100% chromoly, 41-Thermal, aftermarket fork, 28mm offset",
+      "brakes": "Odyssey Springfield U-brake — levier : Odyssey Springfield",
+      "crank": "Odyssey Thunderbolt, 170mm, 100% chromoly, 41-Thermal, LHD",
+      "chainring": "Odyssey La Guardia Sprocket, 28T",
+      "bb": "Odyssey Sealed, Mid, 22mm",
+      "chain": "Odyssey Bluebird Half-Link",
+      "rims": "Odyssey Hazard Lite, 20\", 36H",
+      "hubs": "Odyssey Vandero Pro, 36H, sealed, 3/8\" female axle, 2 plastic guards",
+      "hubsR": "Odyssey Clutch V2 freecoaster, 36H, 14mm female axle w/ 9T driver, RHD or LHD, non-drive side plastic guard",
+      "spokes": "14g steel, black",
+      "tires": "Odyssey Broc Tire, 20 x 2.4\" (F & R)",
+      "headset": "Odyssey Pro Conical, 1-1/8\"",
+      "stem": "Odyssey BROC V2 Stem, 50mm",
+      "bar": "Odyssey BROC Bar, 41-Thermal, aftermarket bar",
+      "grips": "Odyssey Broc Raiford",
+      "post": "Odyssey Pivotal",
+      "saddle": "Odyssey Broc Raiford Signature, Pivotal",
+      "pedals": "Odyssey Twisted PC Pro",
+      "accessories": "Pegs : Sunday Seeley Peg 4.75\" (x4) · Collier de selle : Integrated"
+     },
+     "id": "a03e2340c1",
+     "geoId": "bmx-sunday-darkwave-authentic-1"
+    }
+   ]
+  },
+  {
+   "model": "Darkwave Authentic Broc Raiford FC",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 21.25\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75.25
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       540
+      ],
+      "chainstay": [
+       337
+      ],
+      "bbHeight": [
+       298
+      ]
+     },
+     "sources": [
+      "https://www.empirebmx.com/products/sunday-darkwave-authentic-broc-raiford-21-25-lhd-fc-matte-pine-green",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-sunday-darkwave-authentic-broc-raiford-fc-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 235 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 21.25\"",
+     "title": "Sunday Darkwave Authentic Broc Raiford (21.25\") LHD FC - matte pine green",
+     "gen": "Darkwave Authentic Broc Raiford FC",
+     "price": "1449,95 USD (prix public, empirebmx.com)",
+     "weight": "24.97lbs (brakeless)",
+     "source": "https://www.empirebmx.com/products/sunday-darkwave-authentic-broc-raiford-21-25-lhd-fc-matte-pine-green",
+     "specs": {
+      "frame": "Sunday Darkwave, 21.25\" TT, 100% chromoly, aftermarket frame, w/ wave downtube and removable brake hardware",
+      "fork": "Sunday Darkwave, 100% chromoly, 41-Thermal, aftermarket fork, 28mm offset",
+      "brakes": "Odyssey Springfield U-brake — levier : Odyssey Springfield",
+      "crank": "Odyssey Thunderbolt, 170mm, 100% chromoly, 41-Thermal",
+      "chainring": "Odyssey La Guardia Sprocket, 28T",
+      "bb": "Odyssey Sealed, Mid, 22mm",
+      "chain": "Odyssey Bluebird Half-Link",
+      "rims": "Odyssey Big Boyd, 20\", 36H",
+      "hubs": "Odyssey Vandero Pro, 36H, sealed, 3/8\" inbound axle bolts, plastic guards",
+      "hubsR": "Odyssey Clutch PRO freecoaster, 36H, 14mm inbound axle bolts w/ 9T driver, LHD, plastic guards",
+      "spokes": "14g steel, black",
+      "tires": "Odyssey Broc Tire, 20 x 2.4\" (F & R)",
+      "headset": "Odyssey Pro Conical, 1-1/8\"",
+      "stem": "Odyssey BROC v2 Stem, 50mm",
+      "bar": "Odyssey BROC Bar, 41-Thermal, aftermarket bar",
+      "grips": "Odyssey Broc Raiford",
+      "post": "Odyssey Pivotal",
+      "saddle": "Odyssey Broc Raiford, Pivotal",
+      "pedals": "Odyssey Twisted PC Pro",
+      "accessories": "Pegs : Sunday Seeley Peg 4.75\" (x4) · Collier de selle : Integrated"
+     },
+     "id": "e48905d828",
+     "geoId": "bmx-sunday-darkwave-authentic-broc-raiford-fc-1"
+    }
+   ]
+  },
+  {
+   "model": "Darkwave Authentic Broc Raiford Signature",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 21\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75.25
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       533
+      ],
+      "chainstay": [
+       337
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/sunday-darkwave-authentic-broc-raiford-signature-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-sunday-darkwave-authentic-broc-raiford-signature-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 21\"",
+     "title": "Sunday Darkwave Authentic Broc Raiford Signature BMX Bike",
+     "gen": "Darkwave Authentic Broc Raiford Signature",
+     "price": "1499,99 GBP (prix public, sourcebmx.com)",
+     "weight": "24.97lbs (11.3kg)",
+     "source": "https://www.sourcebmx.com/products/sunday-darkwave-authentic-broc-raiford-signature-bmx-bike",
+     "specs": {
+      "frame": "100% Chromoly",
+      "fork": "100% Chromoly",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "28T",
+      "bb": "22mm Mid",
+      "rims": "Double Wall",
+      "hubs": "10mm Sealed Female",
+      "hubsR": "14mm Sealed Freecoaster",
+      "tires": "2.4\"",
+      "headset": "Integrated",
+      "stem": "Alloy Top Load",
+      "bar": "MATERIAL: Chromoly",
+      "saddle": "Pivotal Seat",
+      "pedals": "Plastic"
+     },
+     "id": "ed80bc458f",
+     "geoId": "bmx-sunday-darkwave-authentic-broc-raiford-signature-1"
+    }
+   ]
+  },
+  {
+   "model": "Darkwave Broc Raiford Authentic",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2027
+   ],
+   "geo": [
+    {
+     "years": [
+      2027
+     ],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.sourcebmx.com/products/sunday-darkwave-broc-raiford-authentic-bmx-bike-2027-lhd"
+     ],
+     "frameOnly": true,
+     "frame": {},
+     "id": "bmx-sunday-darkwave-broc-raiford-authentic-1"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "model": "Darkwave FC 21.25\" Raiford",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 21.25\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75.25
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       540
+      ],
+      "chainstay": [
+       337
+      ],
+      "bbHeight": [
+       298
+      ]
+     },
+     "sources": [
+      "https://alansbmx.com/products/sunday-darkwave-fc-bike-21-25-lhd-raiford-matte-pine-green",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-sunday-darkwave-fc-21-25-raiford-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 235 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 21.25\"",
+     "title": "Sunday Darkwave FC Bike 21.25\" LHD Raiford Matte Pine Green",
+     "gen": "Darkwave FC 21.25\" Raiford",
+     "price": "1599,99 GBP (prix public, alansbmx.com)",
+     "weight": "24.97lbs (brakeless)",
+     "source": "https://alansbmx.com/products/sunday-darkwave-fc-bike-21-25-lhd-raiford-matte-pine-green",
+     "specs": {
+      "frame": "Sunday Darkwave, 21\" (RHD), 100% chromoly, aftermarket frame, w/ wave downtube and removable brake hardware",
+      "fork": "Sunday Darkwave, 100% chromoly, 41-Thermal, aftermarket fork, 28mm offset",
+      "brakes": "Odyssey Springfield U-brake — levier : Odyssey Springfield",
+      "crank": "Odyssey Thunderbolt, 170mm, 100% chromoly, 41-Thermal, LHD",
+      "chainring": "Odyssey La Guardia Sprocket, 28T",
+      "bb": "Odyssey Sealed, Mid, 22mm",
+      "chain": "Odyssey Bluebird Half-Link",
+      "rims": "Odyssey Hazard Lite, 20\", 36H",
+      "hubs": "Odyssey Vandero Pro, 36H, sealed, 3/8\" female axle, 2 plastic guards",
+      "hubsR": "Odyssey Clutch V2 freecoaster, 36H, 14mm female axle w/ 9T driver, LHD, non-drive side plastic guard",
+      "spokes": "14g steel, black",
+      "tires": "Odyssey Broc, 20 x 2.4\" (F & R)",
+      "headset": "Odyssey Pro Conical, 1-1/8\"",
+      "stem": "Odyssey BROC V2 Stem, 50mm",
+      "bar": "Odyssey BROC Bar, 41-Thermal, aftermarket bar",
+      "grips": "Odyssey Broc Raiford",
+      "post": "Odyssey Pivotal",
+      "saddle": "Odyssey Broc Raiford Signature, Pivotal",
+      "pedals": "Odyssey Twisted PC Pro",
+      "accessories": "Pegs : Sunday Seeley Peg 4.75\" (x4) · Collier de selle : Integrated"
+     },
+     "id": "dacc8d3efa",
+     "geoId": "bmx-sunday-darkwave-fc-21-25-raiford-1"
+    }
+   ]
+  },
+  {
+   "model": "Ex",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2027
+   ],
+   "geo": [
+    {
+     "years": [
+      2027
+     ],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.sourcebmx.com/products/sunday-ex-bmx-bike-2027"
+     ],
+     "frameOnly": true,
+     "frame": {},
+     "id": "bmx-sunday-ex-1"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "model": "EX Arteaga Signature",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20.75\""
+     ],
+     "geometry": {
+      "topTube": [
+       527
+      ]
+     },
+     "sources": [
+      "https://alansbmx.com/products/sunday-ex-arteaga-signature-20-75-tt-bike-gloss-iridescent-pearl",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-sunday-ex-arteaga-signature-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.75\"",
+     "title": "Sunday EX Arteaga Signature 20.75\" TT Bike Gloss Iridescent Pearl",
+     "gen": "EX Arteaga Signature",
+     "price": "789,99 GBP (prix public, alansbmx.com)",
+     "weight": "25.75lbs (with brakes)",
+     "source": "https://alansbmx.com/products/sunday-ex-arteaga-signature-20-75-tt-bike-gloss-iridescent-pearl",
+     "specs": {
+      "frame": "20.75\" top tube, 100% chromoly with wave downtube, removable brake hardware",
+      "fork": "Sunday EX, 20\", 100% chromoly, 2-piece steerer tube, welded pre-load, 25mm offset",
+      "brakes": "Odyssey Springfield U-brake w/ lever and Quik-Slic cable",
+      "crank": "Sunday Saker, 165mm (LHD/RHD compatible)",
+      "chainring": "Odyssey Utility Pro, 25T, w/ plastic guard",
+      "chain": "KMC Z1 wide",
+      "rims": "Odyssey Stage 2, 20\", 36H",
+      "hubs": "Sunday, 36H, low-flange, sealed, 3/8\" inbound axle bolts",
+      "hubsR": "Odyssey Clutch PRO freecoaster, 36H, 14mm inbound axle bolts w/ 9T driver, RHD, plastic guards",
+      "tires": "Odyssey Broc, 20 x 2.40\" (F&R)",
+      "headset": "FSA integrated conical, 1-1/8\"",
+      "stem": "Sunday Freeze front load, 48mm",
+      "bar": "Sunday, 100% chromoly, 2-piece, 9\" rise, 29\" width",
+      "grips": "Sunday Jake Seeley Signature",
+      "post": "Sunday Pivotal",
+      "saddle": "Sunday Badge, Pivotal",
+      "pedals": "Odyssey Twisted PC Pro",
+      "color": "Gloss Iridescent Pearl"
+     },
+     "id": "f2f0269574",
+     "geoId": "bmx-sunday-ex-arteaga-signature-1"
+    }
+   ]
+  },
+  {
+   "model": "EX Elstran",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20.75\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       527
+      ],
+      "chainstay": [
+       335
+      ],
+      "bbHeight": [
+       292
+      ]
+     },
+     "sources": [
+      "https://www.albes.com/products/sunday-ex-bike-2023",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-sunday-ex-elstran-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 229 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.75\"",
+     "title": "Sunday EX Elstran Bike",
+     "gen": "EX Elstran",
+     "price": "729,95 USD (prix public, albes.com)",
+     "weight": "25.75lbs (with brakes)",
+     "source": "https://www.albes.com/products/sunday-ex-bike-2023",
+     "specs": {
+      "frame": "Sunday EX, 21\" TT, 100% chromoly frame with wave downtube, w/ removable brake hardware",
+      "fork": "Sunday EX, 20\", 100% chromoly fork w/ 2-piece steerer tube and welded pre-load, 25mm offset",
+      "brakes": "Odyssey Springfield U-brake — levier : Odyssey Springfield",
+      "crank": "Sunday Saker, 165mm",
+      "chainring": "Sunday Sabertooth v2, 25T, 6061 aluminum",
+      "bb": "Sealed, Mid, 19mm",
+      "chain": "KMC Z1 wide",
+      "rims": "Odyssey Stage 2, 20\", 36H",
+      "hubs": "Sunday, 36H, low-flange, sealed , 3/8\" female axle",
+      "hubsR": "Odyssey C5 Cassette Hub, 36H, 14mm male axle, 9T Driver, non-drive side plastic guard",
+      "spokes": "14g steel, black",
+      "tires": "Odyssey Path Pro OEM, 20 x 2.4\" (F & R)",
+      "headset": "FSA integrated conical, 1-1/8\"",
+      "stem": "Sunday Freeze front load, 48mm",
+      "bar": "Sunday, 100% chromoly, 4-piece",
+      "grips": "Sunday Jake Seeley",
+      "post": "Sunday Pivotal",
+      "saddle": "Sunday Badge, Pivotal",
+      "pedals": "Odyssey Twisted PC Pro",
+      "accessories": "Collier de selle : Sunday"
+     },
+     "id": "e56eb5987a",
+     "geoId": "bmx-sunday-ex-elstran-1"
+    }
+   ]
+  },
+  {
+   "model": "EX Erik Elstran CSST",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 21\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       533
+      ],
+      "chainstay": [
+       335
+      ],
+      "bbHeight": [
+       292
+      ]
+     },
+     "sources": [
+      "https://www.empirebmx.com/products/sunday-ex-erik-elstran-21-csst-gloss-toothpaste",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-sunday-ex-erik-elstran-csst-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 229 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 21\"",
+     "title": "Sunday EX Erik Elstran (21\") CSST - gloss toothpaste",
+     "gen": "EX Erik Elstran CSST",
+     "price": "769,95 USD (prix public, empirebmx.com)",
+     "weight": "25.75lbs (with brakes)",
+     "source": "https://www.empirebmx.com/products/sunday-ex-erik-elstran-21-csst-gloss-toothpaste",
+     "specs": {
+      "frame": "Sunday EX, 21\" TT, 100% chromoly frame with wave downtube, w/ removable brake hardware",
+      "fork": "Sunday EX, 20\", 100% chromoly fork w/ 2-piece steerer tube and welded pre-load, 25mm offset",
+      "brakes": "Odyssey Springfield U-brake — levier : Odyssey Springfield",
+      "crank": "Sunday Saker, 165mm (LHD/RHD Compatible)",
+      "chainring": "Odyssey Utility Pro, 25T, w/Plastic Guard",
+      "bb": "Sealed, Mid, 19mm",
+      "chain": "KMC Z1 wide",
+      "rims": "Odyssey Stage 2, 20\", 36H",
+      "hubs": "Sunday, 36H, low-flange, sealed , 3/8\" inbound axle bolts",
+      "hubsR": "Odyssey C5 Cassette Hub, 36H, 14mm axle, 9T Driver, non-drive side plastic guard, RHD/LHD Switchable",
+      "spokes": "14g steel, black",
+      "tires": "Odyssey Broc Tire, 20 x 2.4\" (F & R)",
+      "headset": "FSA integrated conical, 1-1/8\"",
+      "stem": "Sunday Freeze top load, 48mm",
+      "bar": "Sunday, 100% chromoly, 2-piece",
+      "grips": "Odyssey Broc Raiford Signature",
+      "post": "Sunday Pivotal",
+      "saddle": "Sunday Badge, Pivotal",
+      "pedals": "Odyssey Twisted PC Pro",
+      "accessories": "Collier de selle : Sunday"
+     },
+     "id": "8e7e3350fe",
+     "geoId": "bmx-sunday-ex-erik-elstran-csst-1"
+    }
+   ]
+  },
+  {
+   "model": "EX Erik Elstran Signature",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "20\"",
+      "TT 21\""
+     ],
+     "geometry": {
+      "headAngle": [
+       71,
+       75
+      ]
+     },
+     "sources": [
+      "https://alansbmx.com/products/sunday-ex-21-tt-erik-elstran-signature-gloss-toothpaste",
+      "https://www.sourcebmx.com/products/sunday-ex-erik-elstran-signature-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-sunday-ex-erik-elstran-signature-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 229 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 21\"",
+     "title": "Sunday EX 21\" TT Erik Elstran Signature Gloss Toothpaste",
+     "gen": "EX Erik Elstran Signature",
+     "price": "789,99 GBP (prix public, alansbmx.com)",
+     "weight": "25.75lbs (with brakes)",
+     "source": "https://alansbmx.com/products/sunday-ex-21-tt-erik-elstran-signature-gloss-toothpaste",
+     "specs": {
+      "frame": "21\" top tube, 100% chromoly frame with wave downtube, removable brake hardware",
+      "fork": "Sunday EX, 20\", 100% chromoly fork w/ 2-piece steerer tube and welded pre-load, 25mm offset",
+      "brakes": "Odyssey Springfield U-brake — levier : Odyssey Springfield",
+      "crank": "Sunday Saker, 165mm",
+      "chainring": "Sunday Sabertooth v2, 25T, 6061 aluminum",
+      "bb": "Sealed, Mid, 19mm",
+      "chain": "KMC Z1 wide",
+      "rims": "Odyssey Stage 2, 20\", 36H",
+      "hubs": "Sunday, 36H, low-flange, sealed, 3/8\" female axle",
+      "hubsR": "Odyssey C5 Cassette Hub, 36H, 14mm male axle, 9T Driver, non-drive side plastic guard",
+      "spokes": "14g steel, black",
+      "tires": "Odyssey Path Pro OEM, 20 x 2.4\" (F & R)",
+      "headset": "FSA integrated conical, 1-1/8\"",
+      "stem": "Sunday Freeze top load, 48mm",
+      "bar": "Sunday, 100% chromoly, 2-piece",
+      "grips": "Sunday Jake Seeley Signature",
+      "post": "Sunday Pivotal",
+      "saddle": "Sunday Badge, Pivotal",
+      "pedals": "Odyssey Twisted PC Pro",
+      "accessories": "Collier de selle : Sunday"
+     },
+     "id": "1f44841e0e",
+     "geoId": "bmx-sunday-ex-erik-elstran-signature-1"
+    },
+    {
+     "build": "EX Erik Elstran Signature",
+     "title": "Sunday Ex Erik Elstran Signature BMX Bike",
+     "gen": "EX Erik Elstran Signature",
+     "price": "659,99 GBP (prix public, sourcebmx.com)",
+     "weight": "25.75lbs",
+     "source": "https://www.sourcebmx.com/products/sunday-ex-erik-elstran-signature-bmx-bike",
+     "specs": {
+      "frame": "100% Chromoly",
+      "fork": "Sunday EX, 20\", 100% Chromoly fork w/2-piece steerer tube and welded pre-load, 25mm offset",
+      "crank": "BB : Sealed, Mid, 19mm",
+      "chainring": "Sunday Sabretooth V2, 25T, 6061 Aluminium",
+      "rims": "Odyssey Stage 2, 20\", 36H",
+      "hubs": "Sunday, 36H, low-flange, sealed, 3/8\" female axle",
+      "hubsR": "Odyssey C5 Cassette Hub, 36H, 14mm male axle, 9T Driver. Non-drive side plastic guard",
+      "tires": "Odyssey Path Pro OEM, 20\" x 2.4\" (Front & Rear)",
+      "headset": "FSA integrated conical, 1-1/8\"",
+      "stem": "Sunday Freeze front load, 48mm",
+      "bar": "Sunday, 100% chromoly, 4-piece",
+      "saddle": "Sunday Badge, Pivotal",
+      "pedals": "Odyssey Twisted PC Pro"
+     },
+     "id": "ed6dd1affc",
+     "geoId": "bmx-sunday-ex-erik-elstran-signature-1"
+    }
+   ]
+  },
+  {
+   "model": "EX Julian Arteaga \" FC",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20.75\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       527
+      ],
+      "chainstay": [
+       335
+      ],
+      "bbHeight": [
+       292
+      ]
+     },
+     "sources": [
+      "https://www.empirebmx.com/products/sunday-ex-julian-arteaga-20-75-fc-gloss-iridescent-pearl",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-sunday-ex-julian-arteaga-fc-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 229 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.75\"",
+     "title": "Sunday EX Julian Arteaga (20.75)\" FC - gloss iridescent pearl",
+     "gen": "EX Julian Arteaga \" FC",
+     "price": "769,95 USD (prix public, empirebmx.com)",
+     "weight": "25.75lbs (with brakes)",
+     "source": "https://www.empirebmx.com/products/sunday-ex-julian-arteaga-20-75-fc-gloss-iridescent-pearl",
+     "specs": {
+      "frame": "20.75\" top tube, 100% chromoly frame with wave downtube, removable brake hardware",
+      "fork": "Sunday EX, 20\", 100% chromoly fork w/ 2-piece steerer tube and welded pre-load, 25mm offset",
+      "brakes": "Odyssey Springfield U-brake — levier : Odyssey Springfield",
+      "crank": "Sunday Saker, 165mm (LHD/RHD Compatible)",
+      "chainring": "Odyssey Utility Pro, 25T, w/Plastic Guard",
+      "bb": "Sealed, Mid, 19mm",
+      "chain": "KMC Z1 wide",
+      "rims": "Odyssey Stage 2, 20\", 36H",
+      "hubs": "Sunday, 36H, low-flange, sealed , 3/8\" inbound axle bolts",
+      "hubsR": "Odyssey Clutch PRO freecoaster, 36H, 14mm inbound axle bolts w/ 9T driver, RHD, plastic guards",
+      "spokes": "14g steel, black",
+      "tires": "Odyssey BROC Tire, 20 x 2.4\" (F & R)",
+      "headset": "FSA integrated conical, 1-1/8\"",
+      "stem": "Sunday Freeze front load, 48mm",
+      "bar": "Sunday, 100% chromoly, 2-piece",
+      "grips": "Sunday Jake Seeley Signature",
+      "post": "Sunday Pivotal",
+      "saddle": "Sunday Badge, Pivotal",
+      "pedals": "Odyssey Twisted PC Pro",
+      "accessories": "Collier de selle : Sunday"
+     },
+     "id": "d0d094b153",
+     "geoId": "bmx-sunday-ex-julian-arteaga-fc-1"
+    }
+   ]
+  },
+  {
+   "model": "EX Julian Arteaga Signature",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20.75\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       527
+      ],
+      "chainstay": [
+       335
+      ],
+      "bbHeight": [
+       292
+      ]
+     },
+     "sources": [
+      "https://www.albes.com/products/sunday-ex-julian-arteaga-signature-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-sunday-ex-julian-arteaga-signature-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 229 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.75\"",
+     "title": "Sunday EX Julian Arteaga Signature Bike",
+     "gen": "EX Julian Arteaga Signature",
+     "price": "769,95 USD (prix public, albes.com)",
+     "weight": "25.75lbs (with brakes)",
+     "source": "https://www.albes.com/products/sunday-ex-julian-arteaga-signature-bike",
+     "specs": {
+      "frame": "20.75\" top tube, 100% chromoly frame with wave downtube, removable brake hardware",
+      "fork": "Sunday EX, 20\", 100% chromoly fork w/ 2-piece steerer tube and welded pre-load, 25mm offset",
+      "brakes": "Odyssey Springfield U-brake — levier : Odyssey Springfield",
+      "crank": "Sunday Saker, 165mm (LHD/RHD Compatible)",
+      "chainring": "Odyssey Utility Pro, 25T, w/Plastic Guard",
+      "bb": "Sealed, Mid, 19mm",
+      "chain": "KMC Z1 wide",
+      "rims": "Odyssey Stage 2, 20\", 36H",
+      "hubs": "Sunday, 36H, low-flange, sealed , 3/8\" inbound axle bolts",
+      "hubsR": "Odyssey Clutch PRO freecoaster, 36H, 14mm inbound axle bolts w/ 9T driver, RHD, plastic guards",
+      "spokes": "14g steel, black",
+      "tires": "Odyssey BROC Tire, 20 x 2.4\" (F & R)",
+      "headset": "FSA integrated conical, 1-1/8\"",
+      "stem": "Sunday Freeze front load, 48mm",
+      "bar": "Sunday, 100% chromoly, 2-piece",
+      "grips": "Sunday Jake Seeley Signature",
+      "post": "Sunday Pivotal",
+      "saddle": "Sunday Badge, Pivotal",
+      "pedals": "Odyssey Twisted PC Pro",
+      "accessories": "Collier de selle : Sunday"
+     },
+     "id": "074caa2fc6",
+     "geoId": "bmx-sunday-ex-julian-arteaga-signature-1"
+    }
+   ]
+  },
+  {
+   "model": "Ex Julian Artega Signature",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20.75\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       527
+      ],
+      "chainstay": [
+       335
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/sunday-ex-julian-artega-signature-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-sunday-ex-julian-artega-signature-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.75\"",
+     "title": "Sunday Ex Julian Artega Signature BMX Bike",
+     "gen": "Ex Julian Artega Signature",
+     "price": "679,99 GBP (prix public, sourcebmx.com)",
+     "weight": "25.75lbs (11.7kg)",
+     "source": "https://www.sourcebmx.com/products/sunday-ex-julian-artega-signature-bmx-bike",
+     "specs": {
+      "frame": "100% Chromoly",
+      "fork": "100% Chromoly",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25T",
+      "bb": "19mm Mid",
+      "rims": "Double Wall",
+      "hubs": "10mm Sealed Female",
+      "hubsR": "14mm Sealed Freecoaster",
+      "tires": "2.4\"",
+      "headset": "Integrated",
+      "stem": "Alloy Top Load",
+      "bar": "MATERIAL: Chromoly",
+      "saddle": "Pivotal Seat",
+      "pedals": "Plastic"
+     },
+     "id": "435634099f",
+     "geoId": "bmx-sunday-ex-julian-artega-signature-1"
+    }
+   ]
+  },
+  {
+   "model": "Forecaster",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2027
+   ],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20.5\"",
+      "TT 20.75\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75.5,
+       75.5
+      ],
+      "seatAngle": [
+       71,
+       71
+      ],
+      "topTube": [
+       521,
+       527
+      ],
+      "bbHeight": [
+       295,
+       297
+      ]
+     },
+     "sources": [
+      "https://www.albes.com/products/sunday-forecaster-bike-2023",
+      "https://www.albes.com/products/sunday-forecaster-park-bike-2023",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-sunday-forecaster-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 190 / 229 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.75\"",
+     "title": "Sunday Forecaster Bike (Freecoaster)",
+     "gen": "Forecaster",
+     "price": "579,95 USD (prix public, albes.com)",
+     "weight": "26.78lbs (with brakes)",
+     "source": "https://www.albes.com/products/sunday-forecaster-bike-2023",
+     "specs": {
+      "frame": "Sunday Forecaster, 20.75\" TT, 100% chromoly frame with integrated 1-1/8\" head tube, and removable brake hardware",
+      "fork": "Sunday Forecaster, 20\" fork w/ 2-piece chromoly steerer tube and welded pre-load",
+      "brakes": "Odyssey Springfield U-brake — levier : Odyssey Springfield",
+      "crank": "170mm, 3-piece, chromoly",
+      "chainring": "Sunday Sabertooth v2, 25T, steel",
+      "bb": "Sealed, Mid, 19mm",
+      "chain": "KMC Z1 wide",
+      "rims": "Odyssey Stage 1, 20\", 36H",
+      "hubs": "Sunday, 36H, low-flange, sealed , 3/8\" female axle",
+      "hubsR": "Odyssey Clutch v2 freecoaster, 36H, 14mm female axle w/ 9T driver, RHD, non-drive side plastic guard",
+      "spokes": "14g steel, black",
+      "tires": "Odyssey Path Pro OEM, 20 x 2.4\" (F & R)",
+      "headset": "FSA integrated conical, 1-1/8\"",
+      "stem": "Sunday Freeze front load, 48mm",
+      "bar": "Sunday, 4-piece (2-Piece on Black / Gray Fade)",
+      "grips": "Odyssey Broc Raiford",
+      "post": "Sunday Pivotal",
+      "saddle": "Sunday Badge, Pivotal",
+      "pedals": "Odyssey Twisted PC Pro",
+      "accessories": "Collier de selle : Sunday"
+     },
+     "id": "e531aa99f7",
+     "geoId": "bmx-sunday-forecaster-1"
+    },
+    {
+     "build": "TT 20.5\"",
+     "title": "Sunday Forecaster Park Bike",
+     "gen": "Forecaster",
+     "price": "579,95 USD (prix public, albes.com)",
+     "weight": "26.78lbs (with brakes)",
+     "source": "https://www.albes.com/products/sunday-forecaster-park-bike-2023",
+     "specs": {
+      "frame": "Sunday Forecaster, 20.5\" TT, 100% chromoly frame with integrated 1-1/8\" head tube, and removable brake hardware",
+      "fork": "Sunday Forecaster, 20\" fork w/ 2-piece chromoly steerer tube and welded pre-load",
+      "brakes": "Odyssey Springfield U-brake — levier : Odyssey M2 Trigger",
+      "crank": "160mm, 3-piece, chromoly",
+      "chainring": "Sunday Sabertooth v2, 25T, steel",
+      "bb": "Sealed, Mid, 19mm",
+      "chain": "KMC Z1 wide",
+      "rims": "Odyssey Stage 1, 20\", 36H",
+      "hubs": "Sunday, 36H, low-flange, sealed , 3/8\" female axle",
+      "hubsR": "Sunday 36H, sealed, 14mm male axle w/ 9T Driver",
+      "spokes": "14g steel, black",
+      "tires": "Odyssey Path Pro OEM, 20 x 2.4\" (F & R)",
+      "headset": "FSA integrated conical, 1-1/8\"",
+      "stem": "Sunday Freeze front load, 48mm",
+      "bar": "Sunday, 2-piece",
+      "grips": "Sunday Cornerstone",
+      "post": "Sunday Pivotal",
+      "saddle": "Odyssey Badge, Pivotal",
+      "pedals": "Odyssey Twisted PC Pro",
+      "accessories": "Collier de selle : Sunday"
+     },
+     "id": "60345f4165",
+     "geoId": "bmx-sunday-forecaster-1"
+    }
+   ]
+  },
+  {
+   "model": "Forecaster Aaron Ross FC",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20.5\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75.5
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       521
+      ],
+      "chainstay": [
+       335
+      ],
+      "bbHeight": [
+       297
+      ]
+     },
+     "sources": [
+      "https://www.empirebmx.com/products/sunday-forecaster-aaron-ross-20-5-fc-gloss-fluorescent-yellow",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-sunday-forecaster-aaron-ross-fc-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 229 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.5\"",
+     "title": "Sunday Forecaster Aaron Ross (20.5\") FC - gloss fluorescent yellow",
+     "gen": "Forecaster Aaron Ross FC",
+     "price": "679,95 USD (prix public, empirebmx.com)",
+     "weight": "26.78lbs (with brakes)",
+     "source": "https://www.empirebmx.com/products/sunday-forecaster-aaron-ross-20-5-fc-gloss-fluorescent-yellow",
+     "specs": {
+      "frame": "Sunday Forecaster, 20.5\" TT, 100% chromoly frame with integrated 1-1/8\" head tube, and removable brake hardware",
+      "fork": "Sunday Forecaster, 20\" fork w/ 2-piece chromoly steerer tube and welded pre-load",
+      "brakes": "Odyssey Springfield U-brake — levier : Odyssey Springfield",
+      "crank": "160mm, 3-piece, chromoly",
+      "chainring": "Sunday Sabertooth v2, 25T, steel",
+      "bb": "Sealed, Mid, 19mm",
+      "chain": "KMC Z1 wide",
+      "rims": "Odyssey Stage 1, 20\", 36H",
+      "hubs": "Sunday, 36H, low-flange, sealed, 3/8\" inbound axle bolts",
+      "hubsR": "Odyssey Clutch v2 freecoaster, 36H, 14mm inbound axle bolts w/ 9T driver, RHD, non-drive side plastic guard",
+      "spokes": "14g steel, black",
+      "tires": "Odyssey Path Pro OEM, 20 x 2.4\" (F & R)",
+      "headset": "FSA integrated conical, 1-1/8\"",
+      "stem": "Sunday Freeze top load, 48mm",
+      "bar": "Sunday, 2-piece",
+      "grips": "Odyssey Keyboard v1 Grip",
+      "post": "Sunday Pivotal",
+      "saddle": "Odyssey Slugger Big Stitch, Pivotal",
+      "pedals": "Odyssey Twisted PC Pro",
+      "accessories": "Collier de selle : Sunday"
+     },
+     "id": "5aca70a404",
+     "geoId": "bmx-sunday-forecaster-aaron-ross-fc-1"
+    }
+   ]
+  },
+  {
+   "model": "Forecaster Aaron Ross Signature",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20.5\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75.5
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       521
+      ],
+      "chainstay": [
+       335
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/sunday-forecaster-aaron-ross-signature-bmx-bike-1",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-sunday-forecaster-aaron-ross-signature-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.5\"",
+     "title": "Sunday Forecaster Aaron Ross Signature BMX Bike",
+     "gen": "Forecaster Aaron Ross Signature",
+     "price": "639,99 GBP (prix public, sourcebmx.com)",
+     "weight": "26.78lbs (12.1kg)",
+     "source": "https://www.sourcebmx.com/products/sunday-forecaster-aaron-ross-signature-bmx-bike",
+     "specs": {
+      "frame": "100% Chromoly",
+      "fork": "Chromoly Steerer Tube and Hi-Ten Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25T",
+      "bb": "19mm Mid",
+      "rims": "Double Wall",
+      "hubs": "10mm Sealed Female",
+      "hubsR": "14mm Sealed Freecoaster",
+      "tires": "2.4\"",
+      "headset": "Integrated",
+      "stem": "Alloy Front Load",
+      "bar": "MATERIAL: Chromoly",
+      "saddle": "Pivotal Seat",
+      "pedals": "Plastic"
+     },
+     "id": "fcf7749270",
+     "geoId": "bmx-sunday-forecaster-aaron-ross-signature-1"
+    }
+   ]
+  },
+  {
+   "model": "Forecaster Brett Silva",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2025
+   ],
+   "geo": [
+    {
+     "years": [
+      2025
+     ],
+     "sizes": [
+      "TT 20.75\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75.5
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       527
+      ],
+      "chainstay": [
+       335
+      ],
+      "bbHeight": [
+       297
+      ]
+     },
+     "sources": [
+      "https://www.empirebmx.com/products/sunday-forecaster-brett-silva-20-75-2025",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-sunday-forecaster-brett-silva-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 229 mm."
+    }
+   ],
+   "builds": [
+    {
+     "year": "2025",
+     "build": "TT 20.75\"",
+     "title": "Sunday Forecaster Brett Silva (20.75\") 2025",
+     "gen": "Forecaster Brett Silva",
+     "price": "679,95 USD (prix public, empirebmx.com)",
+     "weight": "26.78lbs (with brakes)",
+     "source": "https://www.empirebmx.com/products/sunday-forecaster-brett-silva-20-75-2025",
+     "specs": {
+      "frame": "Sunday Forecaster, 20.75\" TT, 100% chromoly frame with integrated 1-1/8\" head tube, and removable brake hardware",
+      "fork": "Sunday Forecaster, 20\" fork w/ 2-piece chromoly steerer tube and welded pre-load",
+      "brakes": "Odyssey Springfield U-brake — levier : Odyssey Springfield",
+      "crank": "170mm, 3-piece, chromoly",
+      "chainring": "Sunday Sabertooth v2, 25T, steel",
+      "bb": "Sealed, Mid, 19mm",
+      "chain": "KMC Z1 wide",
+      "rims": "Odyssey Stage 1, 20\", 36H",
+      "hubs": "Sunday, 36H, low-flange, sealed , 3/8\" female axle",
+      "hubsR": "Odyssey Clutch v2 freecoaster, 36H, 14mm female axle w/ 9T driver, RHD, non-drive side plastic guard",
+      "spokes": "14g steel, black",
+      "tires": "Odyssey Path Pro OEM, 20 x 2.4\" (F & R)",
+      "headset": "FSA integrated conical, 1-1/8\"",
+      "stem": "Sunday Freeze top load",
+      "bar": "Sunday, 4-piece",
+      "grips": "Odyssey Broc Raiford",
+      "post": "Sunday Pivotal",
+      "saddle": "Sunday Silva, Pivotal",
+      "pedals": "Odyssey Twisted PC Pro",
+      "accessories": "Collier de selle : Sunday"
+     },
+     "id": "f4e7ac82ea",
+     "geoId": "bmx-sunday-forecaster-brett-silva-1"
+    },
+    {
+     "build": "TT 20.75\"",
+     "title": "Sunday Forecaster Brett Silva (20.75\") - gloss seaweed green",
+     "gen": "Forecaster Brett Silva",
+     "price": "679,95 USD (prix public, empirebmx.com)",
+     "weight": "26.78lbs (with brakes)",
+     "source": "https://www.empirebmx.com/products/sunday-forecaster-brett-silva-20-75-gloss-seaweed-green",
+     "specs": {
+      "frame": "Sunday Forecaster, 20.75\" TT, 100% chromoly frame with integrated 1-1/8\" head tube, and removable brake hardware",
+      "fork": "Sunday Forecaster, 20\" fork w/ 2-piece chromoly steerer tube and welded pre-load",
+      "brakes": "Odyssey Springfield U-brake — levier : Odyssey Springfield",
+      "crank": "165mm, 3-piece, chromoly",
+      "chainring": "Sunday Sabertooth v2, 25T, steel",
+      "bb": "Sealed, Mid, 19mm",
+      "chain": "KMC Z1 wide",
+      "rims": "Odyssey Stage 1, 20\", 36H",
+      "hubs": "Sunday, 36H, low-flange, sealed , 3/8\" inbound axle bolts",
+      "hubsR": "Sunday 36H, sealed, 14mm axle w/ 9T Driver",
+      "spokes": "14g steel, black",
+      "tires": "Odyssey Path Pro OEM, 20 x 2.4\" (F & R)",
+      "headset": "FSA integrated conical, 1-1/8\"",
+      "stem": "Sunday Freeze top load",
+      "bar": "Sunday, 2-piece",
+      "grips": "Odyssey Broc Raiford",
+      "post": "Sunday Pivotal",
+      "saddle": "Sunday Silva Brick, Pivotal",
+      "pedals": "Odyssey Twisted PC Pro",
+      "accessories": "Collier de selle : Sunday"
+     },
+     "id": "dbaf39f59d",
+     "geoId": "bmx-sunday-forecaster-brett-silva-1"
+    }
+   ]
+  },
+  {
+   "model": "Forecaster Brett Silva Signature",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20.75\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75.5
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       527
+      ],
+      "chainstay": [
+       335
+      ],
+      "bbHeight": [
+       297
+      ]
+     },
+     "sources": [
+      "https://www.albes.com/products/sunday-forecaster-brett-silva-signature-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-sunday-forecaster-brett-silva-signature-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 229 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.75\"",
+     "title": "Sunday Forecaster Brett Silva Signature Bike",
+     "gen": "Forecaster Brett Silva Signature",
+     "price": "679,95 USD (prix public, albes.com)",
+     "weight": "26.78lbs (with brakes)",
+     "source": "https://www.albes.com/products/sunday-forecaster-brett-silva-signature-bike",
+     "specs": {
+      "frame": "Sunday Forecaster, 20.75\" TT, 100% chromoly frame with integrated 1-1/8\" head tube, and removable brake hardware",
+      "fork": "Sunday Forecaster, 20\" fork w/ 2-piece chromoly steerer tube and welded pre-load",
+      "brakes": "Odyssey Springfield U-brake — levier : Odyssey Springfield",
+      "crank": "165mm, 3-piece, chromoly",
+      "chainring": "Sunday Sabertooth v2, 25T, steel",
+      "bb": "Sealed, Mid, 19mm",
+      "chain": "KMC Z1 wide",
+      "rims": "Odyssey Stage 1, 20\", 36H",
+      "hubs": "Sunday, 36H, low-flange, sealed , 3/8\" inbound axle bolts",
+      "hubsR": "Sunday 36H, sealed, 14mm axle w/ 9T Driver",
+      "spokes": "14g steel, black",
+      "tires": "Odyssey Path Pro OEM, 20 x 2.4\" (F & R)",
+      "headset": "FSA integrated conical, 1-1/8\"",
+      "stem": "Sunday Freeze top load",
+      "bar": "Sunday, 2-piece",
+      "grips": "Odyssey Broc Raiford",
+      "post": "Sunday Pivotal",
+      "saddle": "Sunday Silva Brick, Pivotal",
+      "pedals": "Odyssey Twisted PC Pro",
+      "accessories": "Collier de selle : Sunday"
+     },
+     "id": "0a96ac82b6",
+     "geoId": "bmx-sunday-forecaster-brett-silva-signature-1"
+    }
+   ]
+  },
+  {
+   "model": "Forecaster Broc Raiford",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2025,
+    2027
+   ],
+   "geo": [
+    {
+     "years": [
+      2025
+     ],
+     "sizes": [
+      "TT 21\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75.5
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       533
+      ],
+      "chainstay": [
+       335
+      ],
+      "bbHeight": [
+       297
+      ]
+     },
+     "sources": [
+      "https://www.empirebmx.com/products/sunday-forecaster-broc-raiford-21-2025",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-sunday-forecaster-broc-raiford-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 229 mm."
+    }
+   ],
+   "builds": [
+    {
+     "year": "2025",
+     "build": "TT 21\"",
+     "title": "Sunday Forecaster Broc Raiford (21\") 2025",
+     "gen": "Forecaster Broc Raiford",
+     "price": "679,95 USD (prix public, empirebmx.com)",
+     "weight": "26.78lbs (with brakes)",
+     "source": "https://www.empirebmx.com/products/sunday-forecaster-broc-raiford-21-2025",
+     "specs": {
+      "frame": "Sunday Forecaster, 21\" TT, 100% chromoly frame with integrated 1-1/8\" head tube, and removable brake hardware",
+      "fork": "Sunday Forecaster, 20\" fork w/ 2-piece chromoly steerer tube and welded pre-load",
+      "brakes": "Odyssey Springfield U-brake — levier : Odyssey Springfield",
+      "crank": "170mm, 3-piece, chromoly",
+      "chainring": "Sunday Sabertooth v2, 25T, steel",
+      "bb": "Sealed, Mid, 19mm",
+      "chain": "KMC Z1 wide",
+      "rims": "Odyssey Stage 1, 20\", 36H",
+      "hubs": "Sunday, 36H, low-flange, sealed , 3/8\" female axle",
+      "hubsR": "Odyssey Clutch v2 freecoaster, 36H, 14mm female axle w/ 9T driver, LHD or RHD, non-drive side plastic guard",
+      "spokes": "14g steel, black",
+      "tires": "Odyssey Path Pro OEM, 20 x 2.4\" (F & R)",
+      "headset": "FSA integrated conical, 1-1/8\"",
+      "stem": "Sunday Freeze front load, 48mm",
+      "bar": "Sunday, 2-piece",
+      "grips": "Odyssey Broc Raiford",
+      "post": "Sunday Pivotal",
+      "saddle": "Odyssey Broc Raiford Signature, Pivotal",
+      "pedals": "Odyssey Twisted PC Pro",
+      "accessories": "Collier de selle : Sunday"
+     },
+     "id": "c521dd9504",
+     "geoId": "bmx-sunday-forecaster-broc-raiford-1"
+    }
+   ]
+  },
+  {
+   "model": "Forecaster Broc Raiford FC",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 21\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75.5
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       533
+      ],
+      "chainstay": [
+       335
+      ],
+      "bbHeight": [
+       297
+      ]
+     },
+     "sources": [
+      "https://www.empirebmx.com/products/sunday-forecaster-broc-raiford-21-fc-gloss-sky-blue",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-sunday-forecaster-broc-raiford-fc-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 229 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 21\"",
+     "title": "Sunday Forecaster Broc Raiford (21\") FC -  gloss sky blue",
+     "gen": "Forecaster Broc Raiford FC",
+     "price": "679,95 USD (prix public, empirebmx.com)",
+     "weight": "26.78lbs (with brakes)",
+     "source": "https://www.empirebmx.com/products/sunday-forecaster-broc-raiford-21-fc-gloss-sky-blue",
+     "specs": {
+      "frame": "Sunday Forecaster, 21\" TT, 100% chromoly frame with integrated 1-1/8\" head tube, and removable brake hardware",
+      "fork": "Sunday Forecaster, 20\" fork w/ 2-piece chromoly steerer tube and welded pre-load",
+      "brakes": "Odyssey Springfield U-brake — levier : Odyssey Springfield",
+      "crank": "170mm, 3-piece, chromoly",
+      "chainring": "Sunday Sabertooth v2, 25T, steel",
+      "bb": "Sealed, Mid, 19mm",
+      "chain": "KMC Z1 wide",
+      "rims": "Odyssey Stage 1, 20\", 36H",
+      "hubs": "Sunday, 36H, low-flange, sealed , 3/8\" inbound axle bolts",
+      "hubsR": "Odyssey Clutch v2 freecoaster, 36H, 14mm inbound axle bolts w/ 9T driver, LHD or RHD, non-drive side plastic guard",
+      "spokes": "14g steel, black",
+      "tires": "Odyssey Path Pro OEM, 20 x 2.4\" (F & R)",
+      "headset": "FSA integrated conical, 1-1/8\"",
+      "stem": "Sunday Freeze front load, 48mm",
+      "bar": "Sunday, 2-piece",
+      "grips": "Odyssey Broc Raiford",
+      "post": "Sunday Pivotal",
+      "saddle": "Odyssey Broc Raiford Signature, Pivotal",
+      "pedals": "Odyssey Twisted PC Pro",
+      "accessories": "Collier de selle : Sunday"
+     },
+     "id": "aebadbc023",
+     "geoId": "bmx-sunday-forecaster-broc-raiford-fc-1"
+    }
+   ]
+  },
+  {
+   "model": "Forecaster Broc Raiford Signature",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 21\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75.5
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       533
+      ],
+      "chainstay": [
+       335
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/sunday-forecaster-broc-raiford-signature-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-sunday-forecaster-broc-raiford-signature-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 21\"",
+     "title": "Sunday Forecaster Broc Raiford Signature BMX Bike",
+     "gen": "Forecaster Broc Raiford Signature",
+     "price": "619,99 GBP (prix public, sourcebmx.com)",
+     "weight": "26.78lbs (12.1kg)",
+     "source": "https://www.sourcebmx.com/products/sunday-forecaster-broc-raiford-signature-bmx-bike",
+     "specs": {
+      "frame": "100% Chromoly",
+      "fork": "Chromoly Steerer Tube and Hi-Ten Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25T",
+      "bb": "19mm Mid",
+      "rims": "Double Wall",
+      "hubs": "10mm Sealed Female",
+      "hubsR": "14mm Sealed Freecoaster",
+      "tires": "2.4\"",
+      "headset": "Integrated",
+      "stem": "Alloy Front Load",
+      "bar": "MATERIAL: Chromoly",
+      "saddle": "Pivotal Seat",
+      "pedals": "Plastic"
+     },
+     "id": "1e6286d188",
+     "geoId": "bmx-sunday-forecaster-broc-raiford-signature-1"
+    }
+   ]
+  },
+  {
+   "model": "Forecaster Duncan",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20.75\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75.5
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       527
+      ],
+      "chainstay": [
+       335
+      ],
+      "bbHeight": [
+       297
+      ]
+     },
+     "sources": [
+      "https://alansbmx.com/products/sunday-forecaster-20-75-tt-bike-duncan-gloss-burnt-orange",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-sunday-forecaster-duncan-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 229 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.75\"",
+     "title": "Sunday Forecaster 20.75\" TT Bike Duncan Gloss Burnt Orange",
+     "gen": "Forecaster Duncan",
+     "price": "669,99 GBP (prix public, alansbmx.com)",
+     "weight": "26.78lbs (with brakes)",
+     "source": "https://alansbmx.com/products/sunday-forecaster-20-75-tt-bike-duncan-gloss-burnt-orange",
+     "specs": {
+      "frame": "Sunday Forecaster, 20.75\" TT, 100% chromoly frame with integrated 1-1/8\" head tube, and removable brake hardware",
+      "fork": "Sunday Forecaster, 20\" fork w/ 2-piece chromoly steerer tube and welded pre-load",
+      "brakes": "Odyssey Springfield U-brake — levier : Odyssey Springfield",
+      "crank": "170mm, 3-piece, chromoly",
+      "chainring": "Sunday Sabertooth v2, 25T, steel",
+      "bb": "Sealed, Mid, 19mm",
+      "chain": "KMC Z1 wide",
+      "rims": "Sunday Lightning, 20\", 36H",
+      "hubs": "Sunday, 36H, low-flange, sealed , 3/8\" female axle",
+      "hubsR": "Odyssey Clutch v2 freecoaster, 36H, 14mm female axle w/ 9T driver, RHD, non-drive side plastic guard",
+      "spokes": "14g steel, black",
+      "tires": "Odyssey Path Pro OEM, 20 x 2.4\" (F & R)",
+      "headset": "FSA integrated conical, 1-1/8\"",
+      "stem": "Sunday Freeze front load, 48mm",
+      "bar": "Sunday, 4-piece",
+      "grips": "Odyssey Broc Raiford",
+      "post": "Sunday Pivotal",
+      "saddle": "Sunday Badge, Pivotal",
+      "pedals": "Odyssey Twisted PC Pro",
+      "accessories": "Collier de selle : Sunday"
+     },
+     "id": "0b6c879395",
+     "geoId": "bmx-sunday-forecaster-duncan-1"
+    }
+   ]
+  },
+  {
+   "model": "Forecaster Jared Duncan FC",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20.75\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75.5
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       527
+      ],
+      "chainstay": [
+       335
+      ],
+      "bbHeight": [
+       297
+      ]
+     },
+     "sources": [
+      "https://www.empirebmx.com/products/sunday-forecaster-jared-duncan-20-75-fc-gloss-burnt-orange",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-sunday-forecaster-jared-duncan-fc-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 229 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.75\"",
+     "title": "Sunday Forecaster Jared Duncan (20.75\") FC - gloss burnt orange",
+     "gen": "Forecaster Jared Duncan FC",
+     "price": "679,95 USD (prix public, empirebmx.com)",
+     "weight": "26.78lbs (with brakes)",
+     "source": "https://www.empirebmx.com/products/sunday-forecaster-jared-duncan-20-75-fc-gloss-burnt-orange",
+     "specs": {
+      "frame": "Sunday Forecaster, 20.75\" TT, 100% chromoly frame with integrated 1-1/8\" head tube, and removable brake hardware",
+      "fork": "Sunday Forecaster, 20\" fork w/ 2-piece chromoly steerer tube and welded pre-load",
+      "brakes": "Odyssey Springfield U-brake — levier : Odyssey Springfield",
+      "crank": "165mm, 3-piece, chromoly",
+      "chainring": "Sunday Sabertooth v2, 25T, steel",
+      "bb": "Sealed, Mid, 19mm",
+      "chain": "KMC Z1 wide",
+      "rims": "Odyssey Stage 1, 20\", 36H",
+      "hubs": "Sunday, 36H, low-flange, sealed , 3/8\" inbound axle bolts",
+      "hubsR": "Odyssey Clutch v2 freecoaster, 36H, 14mm inbound axle bolts w/ 9T driver, RHD, non-drive side plastic guard",
+      "spokes": "14g steel, black",
+      "tires": "Odyssey Path Pro OEM, 20 x 2.4\" (F & R)",
+      "headset": "FSA integrated conical, 1-1/8\"",
+      "stem": "Sunday Freeze front load, 48mm",
+      "bar": "Sunday, 4-piece",
+      "grips": "Odyssey Broc Raiford",
+      "post": "Sunday Pivotal",
+      "saddle": "Sunday Badge, Pivotal",
+      "pedals": "Odyssey Twisted PC Pro",
+      "accessories": "Collier de selle : Sunday"
+     },
+     "id": "a1576ef385",
+     "geoId": "bmx-sunday-forecaster-jared-duncan-fc-1"
+    }
+   ]
+  },
+  {
+   "model": "Forecaster Jared Duncan Signature",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20.75\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75.5
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       527
+      ],
+      "chainstay": [
+       335
+      ],
+      "bbHeight": [
+       297
+      ]
+     },
+     "sources": [
+      "https://www.albes.com/products/sunday-forecaster-jared-duncan-signature",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-sunday-forecaster-jared-duncan-signature-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 229 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.75\"",
+     "title": "Sunday Forecaster Jared Duncan Signature",
+     "gen": "Forecaster Jared Duncan Signature",
+     "price": "679,95 USD (prix public, albes.com)",
+     "weight": "26.78lbs (with brakes)",
+     "source": "https://www.albes.com/products/sunday-forecaster-jared-duncan-signature",
+     "specs": {
+      "frame": "Sunday Forecaster, 20.75\" TT, 100% chromoly frame with integrated 1-1/8\" head tube, and removable brake hardware",
+      "fork": "Sunday Forecaster, 20\" fork w/ 2-piece chromoly steerer tube and welded pre-load",
+      "brakes": "Odyssey Springfield U-brake — levier : Odyssey Springfield",
+      "crank": "165mm, 3-piece, chromoly",
+      "chainring": "Sunday Sabertooth v2, 25T, steel",
+      "bb": "Sealed, Mid, 19mm",
+      "chain": "KMC Z1 wide",
+      "rims": "Odyssey Stage 1, 20\", 36H",
+      "hubs": "Sunday, 36H, low-flange, sealed , 3/8\" inbound axle bolts",
+      "hubsR": "Odyssey Clutch v2 freecoaster, 36H, 14mm inbound axle bolts w/ 9T driver, RHD, non-drive side plastic guard",
+      "spokes": "14g steel, black",
+      "tires": "Odyssey Path Pro OEM, 20 x 2.4\" (F & R)",
+      "headset": "FSA integrated conical, 1-1/8\"",
+      "stem": "Sunday Freeze front load, 48mm",
+      "bar": "Sunday, 4-piece",
+      "grips": "Odyssey Broc Raiford",
+      "post": "Sunday Pivotal",
+      "saddle": "Sunday Badge, Pivotal",
+      "pedals": "Odyssey Twisted PC Pro",
+      "accessories": "Collier de selle : Sunday"
+     },
+     "id": "509556ac4d",
+     "geoId": "bmx-sunday-forecaster-jared-duncan-signature-1"
+    }
+   ]
+  },
+  {
+   "model": "Forecaster Maca Perez Grasset",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2027
+   ],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20.5\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75.5
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       521
+      ],
+      "chainstay": [
+       323
+      ],
+      "bbHeight": [
+       295
+      ]
+     },
+     "sources": [
+      "https://www.empirebmx.com/products/sunday-forecaster-park-maca-perez-grasset-20-5-matte-sunset-orange",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-sunday-forecaster-maca-perez-grasset-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 190 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.5\"",
+     "title": "Sunday Forecaster Park Maca Perez Grasset (20.5\") - matte sunset orange",
+     "gen": "Forecaster Maca Perez Grasset",
+     "price": "679,95 USD (prix public, empirebmx.com)",
+     "weight": "26.78lbs (with brakes)",
+     "source": "https://www.empirebmx.com/products/sunday-forecaster-park-maca-perez-grasset-20-5-matte-sunset-orange",
+     "specs": {
+      "frame": "Sunday Forecaster, 20.5\" TT, 100% chromoly frame with integrated 1-1/8\" head tube, and removable brake hardware",
+      "fork": "Sunday Forecaster, 20\" fork w/ 2-piece chromoly steerer tube and welded pre-load",
+      "brakes": "Odyssey Springfield U-brake — levier : Odyssey M2 Trigger",
+      "crank": "160mm, 3-piece, chromoly",
+      "chainring": "Sunday Sabertooth v2, 25T, steel",
+      "bb": "Sealed, Mid, 19mm",
+      "chain": "KMC Z1 wide",
+      "rims": "Odyssey Stage 1, 20\", 36H",
+      "hubs": "Sunday, 36H, low-flange, sealed , 3/8\" inbound axle bolts",
+      "hubsR": "Sunday 36H, sealed, 14mm male axle w/ 9T Driver",
+      "spokes": "14g steel, black",
+      "tires": "Odyssey Path Pro OEM, 20 x 2.4\" (F & R)",
+      "headset": "FSA integrated conical, 1-1/8\"",
+      "stem": "Sunday Freeze top load, 48mm",
+      "bar": "Sunday, 2-piece",
+      "grips": "Sunday Cornerstone",
+      "post": "Sunday Pivotal",
+      "saddle": "Sunday Badge, Pivotal",
+      "pedals": "Odyssey Twisted PC Pro",
+      "accessories": "Collier de selle : Sunday"
+     },
+     "id": "64f74d7b1a",
+     "geoId": "bmx-sunday-forecaster-maca-perez-grasset-1"
+    }
+   ]
+  },
+  {
+   "model": "Forecaster Maca Perez Grasset Signature",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20.5\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75.5
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       521
+      ],
+      "bbHeight": [
+       295
+      ]
+     },
+     "sources": [
+      "https://www.albes.com/products/sunday-forecaster-maca-perez-grasset-signature-park-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-sunday-forecaster-maca-perez-grasset-signature-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 190 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.5\"",
+     "title": "Sunday Forecaster Maca Perez Grasset Signature Park Bike",
+     "gen": "Forecaster Maca Perez Grasset Signature",
+     "price": "679,95 USD (prix public, albes.com)",
+     "weight": "26.78lbs (with brakes)",
+     "source": "https://www.albes.com/products/sunday-forecaster-maca-perez-grasset-signature-park-bike",
+     "specs": {
+      "frame": "Sunday Forecaster, 20.5\" TT, 100% chromoly frame with integrated 1-1/8\" head tube, and removable brake hardware",
+      "fork": "Sunday Forecaster, 20\" fork w/ 2-piece chromoly steerer tube and welded pre-load",
+      "brakes": "Odyssey Springfield U-brake — levier : Odyssey M2 Trigger",
+      "crank": "160mm, 3-piece, chromoly",
+      "chainring": "Sunday Sabertooth v2, 25T, steel",
+      "bb": "Sealed, Mid, 19mm",
+      "chain": "KMC Z1 wide",
+      "rims": "Odyssey Stage 1, 20\", 36H",
+      "hubs": "Sunday, 36H, low-flange, sealed , 3/8\" inbound axle bolts",
+      "hubsR": "Sunday 36H, sealed, 14mm male axle w/ 9T Driver",
+      "spokes": "14g steel, black",
+      "tires": "Odyssey Path Pro OEM, 20 x 2.4\" (F & R)",
+      "headset": "FSA integrated conical, 1-1/8\"",
+      "stem": "Sunday Freeze top load, 48mm",
+      "bar": "Sunday, 2-piece",
+      "grips": "Sunday Cornerstone",
+      "post": "Sunday Pivotal",
+      "saddle": "Sunday Badge, Pivotal",
+      "pedals": "Odyssey Twisted PC Pro",
+      "accessories": "Collier de selle : Sunday"
+     },
+     "id": "c86f686fc4",
+     "geoId": "bmx-sunday-forecaster-maca-perez-grasset-signature-1"
+    }
+   ]
+  },
+  {
+   "model": "Forecaster Perez",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20.5\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75.5
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       521
+      ],
+      "bbHeight": [
+       297
+      ]
+     },
+     "sources": [
+      "https://alansbmx.com/products/sunday-forecaster-20-75-tt-bike-perez-matte-sunset-orange",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-sunday-forecaster-perez-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 229 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.5\"",
+     "title": "Sunday Forecaster 20.5\" TT Bike Perez Matte Sunset Orange",
+     "gen": "Forecaster Perez",
+     "price": "669,99 GBP (prix public, alansbmx.com)",
+     "weight": "Approx. 25.8 lbs",
+     "source": "https://alansbmx.com/products/sunday-forecaster-20-75-tt-bike-perez-matte-sunset-orange",
+     "specs": {
+      "frame": "100% Chromoly",
+      "fork": "Chromoly",
+      "brakes": "Odyssey Springfield U-brake with Gyro",
+      "crank": "170mm, 3-piece chromoly",
+      "chainring": "25T",
+      "rims": "20\", double wall",
+      "hubsR": "Sealed cassette, 9T driver",
+      "tires": "Odyssey Path Pro 20\" x 2.4\"",
+      "stem": "Front load",
+      "bar": "Chromoly, 9\" rise",
+      "accessories": "Rotor (gyro) : Odyssey Gyro system"
+     },
+     "id": "992c553503",
+     "geoId": "bmx-sunday-forecaster-perez-1"
+    }
+   ]
+  },
+  {
+   "model": "Forecaster Raiford",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 21\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75.5
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       533
+      ],
+      "bbHeight": [
+       297
+      ]
+     },
+     "sources": [
+      "https://alansbmx.com/products/sunday-forecaster-21-tt-bike-raiford-gloss-sky-blue",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-sunday-forecaster-raiford-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 229 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 21\"",
+     "title": "Sunday Forecaster 21\" TT Bike Raiford Gloss Sky Blue",
+     "gen": "Forecaster Raiford",
+     "price": "669,99 GBP (prix public, alansbmx.com)",
+     "weight": "Approx. 11.56kg / 25.5 lbs",
+     "source": "https://alansbmx.com/products/sunday-forecaster-21-tt-bike-raiford-gloss-sky-blue",
+     "specs": {
+      "frame": "100% Chromoly",
+      "fork": "Chromoly",
+      "brakes": "Odyssey Springfield U-brake",
+      "crank": "170mm, 3-piece chromoly",
+      "chainring": "25T",
+      "rims": "20\", double wall",
+      "hubsR": "Sealed cassette, 9T (LHD or RHD)",
+      "tires": "Odyssey Path Pro 20\" x 2.4\"",
+      "stem": "Front load",
+      "bar": "Chromoly, 9\" rise"
+     },
+     "id": "849e9b47bf",
+     "geoId": "bmx-sunday-forecaster-raiford-1"
+    }
+   ]
+  },
+  {
+   "model": "Forecaster Raiford Signature",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 21\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75.5
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       533
+      ],
+      "chainstay": [
+       335
+      ],
+      "bbHeight": [
+       297
+      ]
+     },
+     "sources": [
+      "https://www.albes.com/products/sunday-forecaster-raiford-signature-bike-2023",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-sunday-forecaster-raiford-signature-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 229 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 21\"",
+     "title": "Sunday Forecaster Raiford Signature Bike",
+     "gen": "Forecaster Raiford Signature",
+     "price": "679,95 USD (prix public, albes.com)",
+     "weight": "26.78lbs (with brakes)",
+     "source": "https://www.albes.com/products/sunday-forecaster-raiford-signature-bike-2023",
+     "specs": {
+      "frame": "Sunday Forecaster, 21\" TT, 100% chromoly frame with integrated 1-1/8\" head tube, and removable brake hardware",
+      "fork": "Sunday Forecaster, 20\" fork w/ 2-piece chromoly steerer tube and welded pre-load",
+      "brakes": "Odyssey Springfield U-brake — levier : Odyssey Springfield",
+      "crank": "170mm, 3-piece, chromoly",
+      "chainring": "Sunday Sabertooth v2, 25T, steel",
+      "bb": "Sealed, Mid, 19mm",
+      "chain": "KMC Z1 wide",
+      "rims": "Odyssey Stage 1, 20\", 36H",
+      "hubs": "Sunday, 36H, low-flange, sealed , 3/8\" female axle",
+      "hubsR": "Odyssey Clutch v2 freecoaster, 36H, 14mm female axle w/ 9T driver, LHD or RHD, non-drive side plastic guard",
+      "spokes": "14g steel, black",
+      "tires": "Odyssey Path Pro OEM, 20 x 2.4\" (F & R)",
+      "headset": "FSA integrated conical, 1-1/8\"",
+      "stem": "Sunday Freeze front load, 48mm",
+      "bar": "Sunday, 2-piece",
+      "grips": "Odyssey Broc Raiford",
+      "post": "Sunday Pivotal",
+      "saddle": "Odyssey Broc Raiford Signature, Pivotal",
+      "pedals": "Odyssey Twisted PC Pro",
+      "accessories": "Collier de selle : Sunday"
+     },
+     "id": "92e2ebcfc7",
+     "geoId": "bmx-sunday-forecaster-raiford-signature-1"
+    }
+   ]
+  },
+  {
+   "model": "Forecaster Silva Signature",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20.75\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75.5
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       527
+      ],
+      "chainstay": [
+       335
+      ],
+      "bbHeight": [
+       297
+      ]
+     },
+     "sources": [
+      "https://www.albes.com/products/sunday-forecaster-silva-signature-bike-2023",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-sunday-forecaster-silva-signature-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 229 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.75\"",
+     "title": "Sunday Forecaster Silva Signature Bike",
+     "gen": "Forecaster Silva Signature",
+     "price": "579,95 USD (prix public, albes.com)",
+     "weight": "26.78lbs (with brakes)",
+     "source": "https://www.albes.com/products/sunday-forecaster-silva-signature-bike-2023",
+     "specs": {
+      "frame": "Sunday Forecaster, 20.75\" TT, 100% chromoly frame with integrated 1-1/8\" head tube, and removable brake hardware",
+      "fork": "Sunday Forecaster, 20\" fork w/ 2-piece chromoly steerer tube and welded pre-load",
+      "brakes": "Odyssey Springfield U-brake — levier : Odyssey Springfield",
+      "crank": "170mm, 3-piece, chromoly",
+      "chainring": "Sunday Sabertooth v2, 25T, steel",
+      "bb": "Sealed, Mid, 19mm",
+      "chain": "KMC Z1 wide",
+      "rims": "Odyssey Stage 1, 20\", 36H",
+      "hubs": "Sunday, 36H, low-flange, sealed , 3/8\" female axle",
+      "hubsR": "Sunday 36H, sealed cassette, 14mm male axle w/ 9T Driver",
+      "spokes": "14g steel, black",
+      "tires": "Odyssey Path Pro OEM, 20 x 2.4\" (F & R)",
+      "headset": "FSA integrated conical, 1-1/8\"",
+      "stem": "Sunday Freeze front load, 48mm",
+      "bar": "Sunday, 2-piece",
+      "grips": "Odyssey Broc Raiford",
+      "post": "Sunday Pivotal",
+      "saddle": "Sunday Silva, Pivotal",
+      "pedals": "Odyssey Twisted PC Pro",
+      "accessories": "Collier de selle : Sunday"
+     },
+     "id": "d9baa1b820",
+     "geoId": "bmx-sunday-forecaster-silva-signature-1"
+    }
+   ]
+  },
+  {
+   "model": "High-C 29\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [
+    2027
+   ],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 23.5\""
+     ],
+     "geometry": {
+      "headAngle": [
+       71
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       597
+      ],
+      "chainstay": [
+       444
+      ]
+     },
+     "sources": [
+      "https://alansbmx.com/products/sunday-high-c-29-inch-bike-gloss-classic-white",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "29\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-sunday-high-c-29-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 23.5\"",
+     "title": "Sunday High-C 29 Inch Bike Gloss Classic White",
+     "gen": "High-C 29\"",
+     "price": "659,99 GBP (prix public, alansbmx.com)",
+     "weight": "29.1lbs",
+     "source": "https://alansbmx.com/products/sunday-high-c-29-inch-bike-gloss-classic-white",
+     "specs": {
+      "frame": "Sunday High-C, 23.5\" top tube, 100% chromoly frame",
+      "fork": "Sunday High-C, 29\", 100% chromoly fork w/ 1-piece steerer tube and welded pre-load",
+      "brakes": "Aluminum V-Brake — levier : Avid FR5",
+      "crank": "175mm, 3-piece, chromoly",
+      "chainring": "Sunday Sabretooth v2, 27T, 6061 aluminum",
+      "bb": "Sealed, Mid, 19mm",
+      "chain": "KMC Z1 wide",
+      "rims": "DP-24 aluminum, 29\", 36H, double wall",
+      "hubs": "Sunday, 36H, low-flange, sealed , 3/8\" axle",
+      "hubsR": "Sunday, 36H, sealed , 3/8\" axle w/ Odyssey 13T freewheel",
+      "spokes": "14g steel, black",
+      "tires": "Maxxis Torch, 29 x 2.1\" (F & R)",
+      "headset": "FSA integrated conical, 1-1/8\"",
+      "stem": "Sunday Freeze top load, 48mm",
+      "bar": "Fairdale MX-6, 100% chromoly, 2-piece",
+      "grips": "Sunday Cornerstone",
+      "post": "Micro-adjust, aluminum, 27.2mm",
+      "saddle": "Sunday Badge, Railed",
+      "pedals": "Odyssey Twisted PC Pro",
+      "accessories": "Collier de selle : Sunday Quick Release, 29.8mm"
+     },
+     "id": "b8e77a5875",
+     "geoId": "bmx-sunday-high-c-29-1"
+    }
+   ]
+  },
+  {
+   "model": "Primer",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2027
+   ],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20\"",
+      "TT 20.5\"",
+      "TT 20.75\"",
+      "TT 21\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75,
+       75.5,
+       75,
+       75
+      ],
+      "seatAngle": [
+       71,
+       71,
+       71,
+       71
+      ],
+      "topTube": [
+       508,
+       521,
+       527,
+       533
+      ],
+      "chainstay": [
+       335,
+       323,
+       335,
+       335
+      ],
+      "bbHeight": [
+       292,
+       295,
+       292,
+       292
+      ]
+     },
+     "sources": [
+      "https://alansbmx.com/products/sunday-primer-20-75-tt-bike-gloss-pine-green",
+      "https://alansbmx.com/products/sunday-primer-20-75-tt-bike-gloss-pine-green-copy",
+      "https://alansbmx.com/products/sunday-primer-park-20-5-tt-bike-gloss-berry",
+      "https://www.empirebmx.com/products/sunday-primer-21-matte-dark-brown",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-sunday-primer-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 178 / 222 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.5\"",
+     "title": "Sunday Primer Park 20.5\" TT Bike Gloss Berry",
+     "gen": "Primer",
+     "price": "499,99 GBP (prix public, alansbmx.com)",
+     "weight": "11.71kg / 25.8lbs (with brakes)",
+     "source": "https://alansbmx.com/products/sunday-primer-park-20-5-tt-bike-gloss-berry",
+     "specs": {
+      "frame": "Sunday Primer, 20.5\" top tube, integrated 1-1/8\" head tube",
+      "fork": "Sunday Primer, 20\" fork w/ 2-piece steerer tube and welded pre-load",
+      "brakes": "Odyssey Springfield U-brake — levier : Odyssey M2 Trigger",
+      "crank": "160mm, 3-piece, chromoly",
+      "chainring": "Sunday Sabertooth v2, 25T, steel",
+      "bb": "Sealed, Mid, 19mm",
+      "chain": "KMC S1",
+      "rims": "P-7X aluminum, 20\", 36H",
+      "hubs": "Sunday, 36H, low-flange, loose-ball, 3/8\" axle",
+      "hubsR": "Sunday, 36H, sealed, 14mm axle w/ 9T Driver",
+      "spokes": "14g steel, black",
+      "tires": "Odyssey Path Pro OEM, 20 x 2.4\" (F & R)",
+      "headset": "FSA integrated, 1-1/8\"",
+      "stem": "Sunday Freeze top load, 48mm",
+      "bar": "Sunday, 2-piece",
+      "grips": "Sunday Cornerstone",
+      "post": "Integrated",
+      "saddle": "Sunday Badge, seat and post combo",
+      "pedals": "FPD platform, plastic",
+      "accessories": "Collier de selle : Sunday"
+     },
+     "id": "12c8b20066",
+     "geoId": "bmx-sunday-primer-1"
+    },
+    {
+     "build": "TT 20.75\"",
+     "title": "Sunday Primer 20.75\" TT Bike Gloss Pine Green",
+     "gen": "Primer",
+     "price": "499,99 GBP (prix public, alansbmx.com)",
+     "weight": "25.8lbs (with brakes)",
+     "source": "https://alansbmx.com/products/sunday-primer-20-75-tt-bike-gloss-pine-green",
+     "specs": {
+      "frame": "Sunday Primer, 20.75\" top tube, integrated 1-1/8\" head tube",
+      "fork": "Sunday Primer, 20\" fork w/ 2-piece steerer tube and welded pre-load",
+      "brakes": "Odyssey Springfield U-brake — levier : Odyssey Springfield",
+      "crank": "165mm, 3-piece, chromoly",
+      "chainring": "Sunday Sabertooth v2, 25T, steel",
+      "bb": "Sealed, Mid, 19mm",
+      "chain": "KMC S1",
+      "rims": "P-7X aluminum, 20\", 36H",
+      "hubs": "Sunday, 36H, low-flange, loose-ball, 3/8\" axle",
+      "hubsR": "Sunday, 36H, sealed, 14mm axle w/ 9T Driver",
+      "spokes": "14g steel, black",
+      "tires": "Odyssey Path Pro OEM, 20 x 2.4\" (F & R)",
+      "headset": "FSA integrated, 1-1/8\"",
+      "stem": "Sunday Freeze top load, 48mm",
+      "bar": "Sunday, 2-piece",
+      "grips": "Sunday Cornerstone",
+      "post": "Integrated",
+      "saddle": "Sunday Badge, seat and post combo",
+      "pedals": "FPD platform, plastic",
+      "accessories": "Collier de selle : Sunday"
+     },
+     "id": "86755d77f8",
+     "geoId": "bmx-sunday-primer-1"
+    },
+    {
+     "build": "TT 20\"",
+     "title": "Sunday Primer 20\" TT Bike Gloss Billiard Green",
+     "gen": "Primer",
+     "price": "499,99 GBP (prix public, alansbmx.com)",
+     "weight": "11.7kg / 25.8lbs (with brakes)",
+     "source": "https://alansbmx.com/products/sunday-primer-20-75-tt-bike-gloss-pine-green-copy",
+     "specs": {
+      "frame": "Sunday Primer, 20\" top tube, integrated 1-1/8\" head tube",
+      "fork": "Sunday Primer, 20\" fork w/ 2-piece steerer tube and welded pre-load",
+      "brakes": "Odyssey Springfield U-brake — levier : Odyssey Springfield",
+      "crank": "160mm, 3-piece, chromoly",
+      "chainring": "Sunday Sabertooth v2, 25T, steel",
+      "bb": "Sealed, Mid, 19mm",
+      "chain": "KMC S1",
+      "rims": "P-7X aluminum, 20\", 36H",
+      "hubs": "Sunday, 36H, low-flange, loose-ball, 3/8\" axle",
+      "hubsR": "Sunday, 36H, sealed, 14mm axle w/ 9T Driver",
+      "spokes": "14g steel, black",
+      "tires": "Odyssey Path Pro OEM, 20 x 2.4\" (F & R)",
+      "headset": "FSA integrated, 1-1/8\"",
+      "stem": "Sunday Freeze front load, 48mm",
+      "bar": "Sunday, 2-piece",
+      "grips": "Sunday Cornerstone",
+      "post": "Integrated",
+      "saddle": "Sunday Badge, seat and post combo",
+      "pedals": "FPD platform, plastic",
+      "accessories": "Collier de selle : Sunday"
+     },
+     "id": "2f5a8293dd",
+     "geoId": "bmx-sunday-primer-1"
+    },
+    {
+     "build": "TT 21\"",
+     "title": "Sunday Primer (21\") - matte dark brown",
+     "gen": "Primer",
+     "price": "509,95 USD (prix public, empirebmx.com)",
+     "weight": "25.8lbs (with brakes)",
+     "source": "https://www.empirebmx.com/products/sunday-primer-21-matte-dark-brown",
+     "specs": {
+      "frame": "Sunday Primer, 21\" top tube, integrated 1-1/8\" head tube",
+      "fork": "Sunday Primer, 20\" fork w/ 2-piece steerer tube and welded pre-load",
+      "brakes": "Odyssey Springfield U-brake — levier : Odyssey Springfield",
+      "crank": "170mm, 3-piece, chromoly",
+      "chainring": "Sunday Sabertooth v2, 25T, steel",
+      "bb": "Sealed, Mid, 19mm",
+      "chain": "KMC S1",
+      "rims": "P-7X aluminum, 20\", 36H",
+      "hubs": "Sunday, 36H, low-flange, loose-ball, 3/8\" axle",
+      "hubsR": "Sunday, 36H, sealed, 14mm axle w/ 9T Driver",
+      "spokes": "14g steel, black",
+      "tires": "Odyssey Path Pro OEM, 20 x 2.4\" (F & R)",
+      "headset": "FSA integrated, 1-1/8\"",
+      "stem": "Sunday Freeze top load, 48mm",
+      "bar": "Sunday, 2-piece",
+      "grips": "Sunday Cornerstone",
+      "post": "Integrated",
+      "saddle": "Sunday Badge, seat and post combo",
+      "pedals": "FPD platform, plastic",
+      "accessories": "Collier de selle : Sunday"
+     },
+     "id": "558fbf4c85",
+     "geoId": "bmx-sunday-primer-1"
+    }
+   ]
+  },
+  {
+   "model": "Primer 14\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [
+    2027
+   ],
+   "geo": [
+    {
+     "years": [
+      2027
+     ],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.sourcebmx.com/products/sunday-primer-14-bmx-bike-2027-gloss-marine-blue"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "14\""
+     },
+     "id": "bmx-sunday-primer-14-1"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "model": "Primer 16\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [
+    2027
+   ],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 16\"",
+      "TT 16.5\""
+     ],
+     "geometry": {
+      "headAngle": [
+       74.5,
+       74.5
+      ],
+      "seatAngle": [
+       71,
+       71
+      ],
+      "topTube": [
+       406,
+       419
+      ],
+      "chainstay": [
+       269,
+       269
+      ]
+     },
+     "sources": [
+      "https://www.albes.com/products/sunday-primer-16-bike-2023",
+      "https://www.sourcebmx.com/products/sunday-primer-16-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "16\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-sunday-primer-16-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 175 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 16.5\"",
+     "title": "Sunday Primer 16\" Bike",
+     "gen": "Primer 16\"",
+     "price": "389,95 USD (prix public, albes.com)",
+     "weight": "23.3lbs (with brakes)",
+     "source": "https://www.albes.com/products/sunday-primer-16-bike-2023",
+     "specs": {
+      "frame": "Sunday Primer, 16.5\" top tube, integrated 1-1/8\" head tube",
+      "fork": "Sunday Primer, 16\" fork w/ 2-piece steerer tube and welded pre-load",
+      "brakes": "Odyssey Springfield U-brake — levier : Aluminum, U-brake compatible",
+      "crank": "127mm, 3-piece, chromoly",
+      "chainring": "Sunday Sabertooth v2, 25T, steel",
+      "bb": "Sealed, Mid, 19mm",
+      "chain": "KMC S1",
+      "rims": "P-7X aluminum, 16\", 20H",
+      "hubs": "Sunday, 20H, low-flange, loose-ball, 3/8\" axle",
+      "hubsR": "Sunday, 20H, sealed, 14mm axle w/ 10T Driver",
+      "spokes": "14g steel, black",
+      "tires": "Sunday Current, 16 x 2.1\" (F & R)",
+      "headset": "FSA integrated, 1-1/8\"",
+      "stem": "Top load, aluminum, 40mm",
+      "bar": "Sunday, 2-piece",
+      "grips": "Velo Junior",
+      "post": "Integrated",
+      "saddle": "Sunday Badge, seat and post combo",
+      "pedals": "Wellgo Junior platform, plastic",
+      "accessories": "Collier de selle : Sunday"
+     },
+     "id": "befa7aef8f",
+     "geoId": "bmx-sunday-primer-16-1"
+    },
+    {
+     "build": "TT 16\"",
+     "title": "Sunday Primer 16\" BMX Bike",
+     "gen": "Primer 16\"",
+     "price": "429,99 GBP (prix public, sourcebmx.com)",
+     "weight": "23.3lbs (10.6kg)",
+     "source": "https://www.sourcebmx.com/products/sunday-primer-16-bmx-bike",
+     "specs": {
+      "frame": "100% Hi-Ten Steel",
+      "fork": "100% Hi-Ten Steel",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25T",
+      "bb": "19mm Mid",
+      "rims": "Single Wall",
+      "hubs": "10mm Loose Ball",
+      "hubsR": "14mm Loose Ball Cassette",
+      "tires": "2.1\"",
+      "headset": "Integrated",
+      "stem": "Alloy Top Load",
+      "bar": "MATERIAL: Hi-Ten",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Plastic"
+     },
+     "id": "be8d24e5a0",
+     "geoId": "bmx-sunday-primer-16-1"
+    }
+   ]
+  },
+  {
+   "model": "Primer 18\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [
+    2027
+   ],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 18.5\""
+     ],
+     "geometry": {
+      "headAngle": [
+       74.5
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       470
+      ],
+      "chainstay": [
+       297
+      ],
+      "bbHeight": [
+       263
+      ]
+     },
+     "sources": [
+      "https://www.albes.com/products/sunday-primer-18-bike-2023",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "18\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-sunday-primer-18-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 190 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 18.5\"",
+     "title": "Sunday Primer 18\" Bike",
+     "gen": "Primer 18\"",
+     "price": "409,95 USD (prix public, albes.com)",
+     "weight": "23.3lbs (with brakes)",
+     "source": "https://www.albes.com/products/sunday-primer-18-bike-2023",
+     "specs": {
+      "frame": "Sunday Primer, 18.5\" top tube, integrated 1-1/8\" head tube",
+      "fork": "Sunday Primer, 18\" fork w/ 2-piece steerer tube and welded pre-load",
+      "brakes": "Odyssey Springfield U-brake — levier : Aluminum, U-brake compatible",
+      "crank": "140mm, 3-piece, chromoly",
+      "chainring": "Sunday Sabertooth v2, 25T, steel",
+      "bb": "Sealed, Mid, 19mm",
+      "chain": "KMC S1",
+      "rims": "P-7X aluminum, 18\", 28H",
+      "hubs": "Sunday, 28H, low-flange, loose-ball, 3/8\" axle",
+      "hubsR": "Sunday, 28H, sealed, 14mm axle w/ 9T Driver",
+      "spokes": "14g steel, black",
+      "tires": "Sunday Current, 18 x 2.2\" (F & R)",
+      "headset": "FSA integrated, 1-1/8\"",
+      "stem": "Sunday Freeze front load, 48mm",
+      "bar": "Sunday, 2-piece",
+      "grips": "Sunday Cornerstone",
+      "post": "Integrated",
+      "saddle": "Sunday Badge, seat and post combo",
+      "pedals": "Wellgo platform, plastic",
+      "accessories": "Collier de selle : Sunday"
+     },
+     "id": "984533f370",
+     "geoId": "bmx-sunday-primer-18-1"
+    }
+   ]
+  },
+  {
+   "model": "Primer AL 18\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 18.5\""
+     ],
+     "geometry": {
+      "headAngle": [
+       74.5
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       470
+      ],
+      "chainstay": [
+       297
+      ],
+      "bbHeight": [
+       263
+      ]
+     },
+     "sources": [
+      "https://www.empirebmx.com/products/sunday-primer-al-18",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "18\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-sunday-primer-al-18-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 190 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 18.5\"",
+     "title": "Sunday Primer AL 18\"",
+     "gen": "Primer AL 18\"",
+     "price": "469,95 USD (prix public, empirebmx.com)",
+     "weight": "23.3lbs (with brakes)",
+     "source": "https://www.empirebmx.com/products/sunday-primer-al-18",
+     "specs": {
+      "frame": "Sunday Primer Aluminum, 18.5\" top tube, integrated 1-1/8\" head tube",
+      "fork": "Sunday Primer, 18\" fork w/ 2-piece steerer tube and welded pre-load",
+      "brakes": "Odyssey Springfield U-brake — levier : Aluminum, U-brake compatible",
+      "crank": "140mm, 3-piece, chromoly",
+      "chainring": "Sunday Sabertooth v2, 25T, steel",
+      "bb": "Sealed, Mid, 19mm",
+      "chain": "KMC S1",
+      "rims": "P-7X aluminum, 18\", 28H",
+      "hubs": "Sunday, 28H, low-flange, loose-ball, 3/8\" axle",
+      "hubsR": "Sunday, 28H, sealed, 14mm axle w/ 9T Driver",
+      "spokes": "14g steel, black",
+      "tires": "Odyssey Path Pro, 18 x 2.3\" (F & R)",
+      "headset": "FSA integrated, 1-1/8\"",
+      "stem": "Sunday Freeze front load, 48mm",
+      "bar": "Sunday, 2-piece",
+      "grips": "Sunday Cornerstone",
+      "post": "Integrated",
+      "saddle": "Sunday Badge, seat and post combo",
+      "pedals": "FPD platform, plastic",
+      "accessories": "Collier de selle : Sunday"
+     },
+     "id": "2b7856b8d3",
+     "geoId": "bmx-sunday-primer-al-18-1"
+    }
+   ]
+  },
+  {
+   "model": "Scout",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2025,
+    2027
+   ],
+   "geo": [
+    {
+     "years": [
+      2025
+     ],
+     "sizes": [
+      "TT 20.75\"",
+      "TT 21\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75.5,
+       75.5
+      ],
+      "seatAngle": [
+       71,
+       71
+      ],
+      "topTube": [
+       527,
+       533
+      ],
+      "chainstay": [
+       335,
+       335
+      ],
+      "bbHeight": [
+       292,
+       292
+      ]
+     },
+     "sources": [
+      "https://alansbmx.com/products/sunday-scout-20-75-tt-bike-matte-midnight-purple",
+      "https://www.empirebmx.com/products/sunday-scout-21-2025",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-sunday-scout-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 229 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.75\"",
+     "title": "Sunday Scout 20.75\" TT Bike Matte Midnight Purple",
+     "gen": "Scout",
+     "price": "569,99 GBP (prix public, alansbmx.com)",
+     "weight": "12.17kg / 26.82lbs (with brakes)",
+     "source": "https://alansbmx.com/products/sunday-scout-20-75-tt-bike-matte-midnight-purple",
+     "specs": {
+      "frame": "Sunday Scout, 20.75\" top tube, integrated 1-1/8\" head tube, chromoly down tube and dropouts",
+      "fork": "Sunday Scout, 20\" fork w/ 2-piece chromoly steerer tube and welded pre-load",
+      "brakes": "Odyssey Springfield U-brake — levier : Odyssey Springfield",
+      "crank": "165mm, 3-piece, chromoly",
+      "chainring": "Sunday Sabertooth v2, 25T, steel",
+      "bb": "Sealed, Mid, 19mm",
+      "chain": "KMC Z1 wide",
+      "rims": "P-7X aluminum, 20\", 20H",
+      "hubs": "Sunday, 36H, low-flange, sealed, 3/8\" axle",
+      "hubsR": "Sunday 36H, sealed, 14mm axle w/ 9T Driver",
+      "spokes": "14g steel, black",
+      "tires": "Odyssey Path Pro OEM, 20 x 2.4\" (F & R)",
+      "headset": "FSA integrated, 1-1/8\"",
+      "stem": "Sunday Freeze top load, 48mm",
+      "bar": "Sunday, 2-piece",
+      "grips": "Odyssey Broc Raiford",
+      "post": "Sunday, Pivotal",
+      "saddle": "Sunday Badge, Pivotal",
+      "pedals": "Odyssey Twisted PC Pro",
+      "accessories": "Collier de selle : Sunday"
+     },
+     "id": "eebcc32922",
+     "geoId": "bmx-sunday-scout-1"
+    },
+    {
+     "year": "2025",
+     "build": "TT 21\"",
+     "title": "Sunday Scout (21\") 2025",
+     "gen": "Scout",
+     "price": "569,95 USD (prix public, empirebmx.com)",
+     "weight": "26.82lbs (with brakes)",
+     "source": "https://www.empirebmx.com/products/sunday-scout-21-2025",
+     "specs": {
+      "frame": "Sunday Scout, 21\" top tube, integrated 1-1/8\" head tube, chromoly down tube and dropouts",
+      "fork": "Sunday Scout, 20\" fork w/ 2-piece chromoly steerer tube and welded pre-load",
+      "brakes": "Odyssey Springfield U-brake — levier : Odyssey Springfield",
+      "crank": "170mm, 3-piece, chromoly",
+      "chainring": "Sunday Sabertooth v2, 25T, steel",
+      "bb": "Sealed, Mid, 19mm",
+      "chain": "KMC Z1 wide",
+      "rims": "P-7X aluminum, 20\", 20H",
+      "hubs": "Sunday, 36H, low-flange, sealed, 3/8\" axle",
+      "hubsR": "Sunday 36H, sealed, 14mm axle w/ 9T Driver",
+      "spokes": "14g steel, black",
+      "tires": "Odyssey Path Pro OEM, 20 x 2.4\" (F & R)",
+      "headset": "FSA integrated, 1-1/8\"",
+      "stem": "Sunday Freeze top load, 48mm",
+      "bar": "Sunday, 2-piece",
+      "grips": "Odyssey Broc Raiford Signature",
+      "post": "Sunday, Pivotal",
+      "saddle": "Sunday Badge, Pivotal",
+      "pedals": "Odyssey Twisted PC Pro",
+      "accessories": "Collier de selle : Sunday"
+     },
+     "id": "87389ac5db",
+     "geoId": "bmx-sunday-scout-1"
+    },
+    {
+     "year": "2025",
+     "build": "TT 20.75\"",
+     "title": "Sunday Scout (20.75\") 2025 - matte cool mint",
+     "gen": "Scout",
+     "price": "569,95 USD (prix public, empirebmx.com)",
+     "weight": "26.82lbs (with brakes)",
+     "source": "https://www.empirebmx.com/products/sunday-scout-20-75-2025-matte-cool-mint",
+     "specs": {
+      "frame": "Sunday Scout, 20.75\" top tube, integrated 1-1/8\" head tube, chromoly down tube and dropouts",
+      "fork": "Sunday Scout, 20\" fork w/ 2-piece chromoly steerer tube and welded pre-load",
+      "brakes": "Odyssey Springfield U-brake — levier : Odyssey Springfield",
+      "crank": "170mm, 3-piece, chromoly",
+      "chainring": "Sunday Sabertooth v2, 25T, steel",
+      "bb": "Sealed, Mid, 19mm",
+      "chain": "KMC Z1 wide",
+      "rims": "P-7X aluminum, 20\", 20H",
+      "hubs": "Sunday, 36H, low-flange, sealed, 3/8\" axle",
+      "hubsR": "Sunday 36H, sealed, 14mm axle w/ 9T Driver",
+      "spokes": "14g steel, black",
+      "tires": "Odyssey Path Pro OEM, 20 x 2.4\" (F & R)",
+      "headset": "FSA integrated, 1-1/8\"",
+      "stem": "Sunday Freeze top load, 48mm",
+      "bar": "Sunday, 2-piece",
+      "grips": "Odyssey Broc Raiford",
+      "post": "Sunday, Pivotal",
+      "saddle": "Sunday Badge, Pivotal",
+      "pedals": "Odyssey Twisted PC Pro",
+      "accessories": "Collier de selle : Sunday"
+     },
+     "id": "34e224b75a",
+     "geoId": "bmx-sunday-scout-1"
+    },
+    {
+     "build": "TT 21\"",
+     "title": "Sunday Scout (21\") - gloss metallic dark silver",
+     "gen": "Scout",
+     "price": "579,95 USD (prix public, empirebmx.com)",
+     "weight": "26.82lbs (with brakes)",
+     "source": "https://www.empirebmx.com/products/sunday-scout-21-gloss-metallic-dark-silver",
+     "specs": {
+      "frame": "Sunday Scout, 21\" top tube, integrated 1-1/8\" head tube, chromoly down tube and dropouts",
+      "fork": "Sunday Scout, 20\" fork w/ 2-piece chromoly steerer tube and welded pre-load",
+      "brakes": "Odyssey Springfield U-brake — levier : Odyssey Springfield",
+      "crank": "170mm, 3-piece, chromoly",
+      "chainring": "Sunday Sabertooth v2, 25T, steel",
+      "bb": "Sealed, Mid, 19mm",
+      "chain": "KMC Z1 wide",
+      "rims": "P-7X aluminum, 20\", 20H",
+      "hubs": "Sunday, 36H, low-flange, sealed, 3/8\" axle",
+      "hubsR": "Sunday 36H, sealed, 14mm axle w/ 9T Driver",
+      "spokes": "14g steel, black",
+      "tires": "Odyssey Path Pro OEM, 20 x 2.4\" (F & R)",
+      "headset": "FSA integrated, 1-1/8\"",
+      "stem": "Sunday Freeze top load, 48mm",
+      "bar": "Sunday, 2-piece",
+      "grips": "Odyssey Jake Seeley Signature",
+      "post": "Sunday, Pivotal",
+      "saddle": "Sunday Badge, Pivotal",
+      "pedals": "Odyssey Twisted PC Pro",
+      "accessories": "Collier de selle : Sunday"
+     },
+     "id": "cb3f53353e",
+     "geoId": "bmx-sunday-scout-1"
+    }
+   ]
+  },
+  {
+   "model": "Silvawave Brett Silva",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2027
+   ],
+   "geo": [
+    {
+     "years": [
+      2027
+     ],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.sourcebmx.com/products/sunday-silvawave-brett-silva-bmx-bike-2027-lhd"
+     ],
+     "frameOnly": true,
+     "frame": {},
+     "id": "bmx-sunday-silvawave-brett-silva-1"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "model": "Silvawave Brett Silva CSST",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 21\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       533
+      ],
+      "chainstay": [
+       342
+      ],
+      "bbHeight": [
+       295
+      ]
+     },
+     "sources": [
+      "https://www.empirebmx.com/products/sunday-silvawave-brett-silva-21-csst-gloss-dark-brick-red",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-sunday-silvawave-brett-silva-csst-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 241 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 21\"",
+     "title": "Sunday Silvawave Brett Silva (21\") CSST - gloss dark brick red",
+     "gen": "Silvawave Brett Silva CSST",
+     "price": "949,95 USD (prix public, empirebmx.com)",
+     "weight": "TBD",
+     "source": "https://www.empirebmx.com/products/sunday-silvawave-brett-silva-21-csst-gloss-dark-brick-red",
+     "specs": {
+      "frame": "Sunday Silvawave, 21\" TT, 100% chromoly, aftermarket frame, w/ removable brake hardware",
+      "fork": "Sunday Pro, 20\", 100% chromoly fork w/ 1-piece steerer tube and welded pre-load, 25mm offset",
+      "brakes": "Odyssey Springfield U-brake — levier : Odyssey Springfield",
+      "crank": "165mm, 3-piece, chromoly (LHD/RHD Compatible)",
+      "chainring": "Sunday Sabretooth v2, 25T, 6061 aluminum",
+      "bb": "Sealed, Mid, 19mm",
+      "chain": "Odyssey Bluebird Half-Link",
+      "rims": "Odyssey Quadrant, 20\", 36H",
+      "hubs": "Sunday, 36H, low-flange, sealed , 3/8\" inbound axle bolts",
+      "hubsR": "Odyssey C5 Cassette Hub, 36H, 14mm axle, 9T Driver, non-drive side plastic guard, RHD/LHD Switchable",
+      "spokes": "14g steel, black",
+      "tires": "Sunday Street Sweeper v2, 20 x 2.4\" (F & R)",
+      "headset": "FSA integrated conical, 1-1/8\"",
+      "stem": "Sunday Freeze top load, 48mm",
+      "bar": "Sunday, 9 x 28.5\", 12° backsweep, 4° upsweep, 100% chromoly, 2-piece",
+      "grips": "Odyssey Broc Raiford",
+      "post": "Sunday Pivotal, 300mm",
+      "saddle": "Sunday Brett Silva, Pivotal",
+      "pedals": "Odyssey Twisted PC Pro",
+      "accessories": "Collier de selle : Integrated"
+     },
+     "id": "c3063597e0",
+     "geoId": "bmx-sunday-silvawave-brett-silva-csst-1"
+    }
+   ]
+  },
+  {
+   "model": "Silvawave Brett Silva Signature",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 21\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       533
+      ],
+      "chainstay": [
+       342
+      ],
+      "bbHeight": [
+       295
+      ]
+     },
+     "sources": [
+      "https://alansbmx.com/products/sunday-silvawave-brett-silva-signature-gloss-dark-brick-red",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-sunday-silvawave-brett-silva-signature-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 241 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 21\"",
+     "title": "Sunday Silvawave Brett Silva Signature 21\" TT Bike Gloss Dark Brick Red",
+     "gen": "Silvawave Brett Silva Signature",
+     "price": "959,99 GBP (prix public, alansbmx.com)",
+     "weight": "TBD",
+     "source": "https://alansbmx.com/products/sunday-silvawave-brett-silva-signature-gloss-dark-brick-red",
+     "specs": {
+      "frame": "Sunday Silvawave, 21\" TT, 100% chromoly, aftermarket frame, w/ removable brake hardware",
+      "fork": "Sunday Pro, 20\", 100% chromoly fork w/ 1-piece steerer tube and welded pre-load, 25mm offset",
+      "brakes": "Odyssey Springfield U-brake — levier : Odyssey Springfield",
+      "crank": "165mm, 3-piece, chromoly (LHD/RHD Compatible)",
+      "chainring": "Sunday Sabretooth v2, 25T, 6061 aluminum",
+      "bb": "Sealed, Mid, 19mm",
+      "chain": "Odyssey Bluebird Half-Link",
+      "rims": "Odyssey Quadrant, 20\", 36H",
+      "hubs": "Sunday, 36H, low-flange, sealed , 3/8\" inbound axle bolts",
+      "hubsR": "Odyssey C5 Cassette Hub, 36H, 14mm axle, 9T Driver, non-drive side plastic guard, RHD/LHD Switchable",
+      "spokes": "14g steel, black",
+      "tires": "Sunday Street Sweeper v2, 20 x 2.4\" (F & R)",
+      "headset": "FSA integrated conical, 1-1/8\"",
+      "stem": "Sunday Freeze top load, 48mm",
+      "bar": "Sunday, 9 x 28.5\", 12° backsweep, 4° upsweep, 100% chromoly, 2-piece",
+      "grips": "Odyssey Broc Raiford",
+      "post": "Sunday Pivotal, 300mm",
+      "saddle": "Sunday Brett Silva, Pivotal",
+      "pedals": "Odyssey Twisted PC Pro",
+      "accessories": "Collier de selle : Integrated"
+     },
+     "id": "f8d398e833",
+     "geoId": "bmx-sunday-silvawave-brett-silva-signature-1"
+    }
+   ]
+  },
+  {
+   "model": "Soundwave Special",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2025
+   ],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 21\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       533
+      ],
+      "chainstay": [
+       335
+      ],
+      "bbHeight": [
+       292
+      ]
+     },
+     "sources": [
+      "https://alansbmx.com/products/sunday-soundwave-freecoaster-special-21-tt-bike-gloss-lichen-blue",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-sunday-soundwave-special-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 229 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 21\"",
+     "title": "Sunday Soundwave Special 21\" TT Bike Gloss Lichen Blue",
+     "gen": "Soundwave Special",
+     "price": "1599,99 GBP (prix public, alansbmx.com)",
+     "weight": "23.41lbs (brakeless)",
+     "source": "https://alansbmx.com/products/sunday-soundwave-freecoaster-special-21-tt-bike-gloss-lichen-blue",
+     "specs": {
+      "frame": "Sunday Soundwave v3, 21\" top tube, 100% chromoly aftermarket frame, 41-Thermal® lifetime warranty, removable brake hardware",
+      "fork": "Sunday Darkwave, 20\", 100% chromoly aftermarket fork, 41-Thermal® lifetime warranty, 28mm offset",
+      "brakes": "Odyssey Springfield U-brake — levier : Odyssey Monolever",
+      "crank": "Odyssey Thunderbolt+, 170mm, 100% chromoly, 41-Thermal® lifetime warranty, RHD",
+      "chainring": "Odyssey Utility Pro, 25T w/ plastic guard",
+      "bb": "Sealed, Mid, 22mm",
+      "chain": "KMC Z1 eHX-W",
+      "rims": "Odyssey Hazard Lite, 20\", 36H",
+      "hubs": "Odyssey Vandero Pro, 36H, sealed, 3/8\" female axle, 2 plastic guards",
+      "hubsR": "Odyssey Clutch v2 Freecoaster, 36H, 14mm female axle w/ 9T driver, non-drive plastic guard",
+      "spokes": "14g steel, black",
+      "tires": "Odyssey Path Pro , aftermarket, 20 x 2.4\" (F & R)",
+      "headset": "FSA integrated conical, 1-1/8\"",
+      "stem": "Sunday Freeze top load, 48mm",
+      "bar": "Odyssey Super Highway,100% chromoly aftermarket bar, 2-piece",
+      "grips": "Odyssey BROC",
+      "post": "Odyssey Pivotal",
+      "saddle": "Odyssey Slugger Stitch, Pivotal",
+      "pedals": "Odyssey Twisted PC Pro",
+      "accessories": "Collier de selle : Sunday aftermarket"
+     },
+     "id": "93e157c479",
+     "geoId": "bmx-sunday-soundwave-special-1"
+    },
+    {
+     "year": "2025",
+     "build": "TT 21\"",
+     "title": "Sunday Soundwave Special (21\") 2025",
+     "gen": "Soundwave Special",
+     "price": "1449,95 USD (prix public, empirebmx.com)",
+     "weight": "23.41lbs (brakeless)",
+     "source": "https://www.empirebmx.com/products/sunday-soundwave-special-21-2025",
+     "specs": {
+      "frame": "Sunday Soundwave v3, 21\" top tube, 100% chromoly aftermarket frame, 41-Thermal® lifetime warranty, removable brake hardware",
+      "fork": "Sunday Darkwave, 20\", 100% chromoly aftermarket fork, 41-Thermal® lifetime warranty, 28mm offset",
+      "brakes": "Odyssey Springfield U-brake — levier : Odyssey Monolever",
+      "crank": "Odyssey Thunderbolt+, 170mm, 100% chromoly, 41-Thermal® lifetime warranty",
+      "chainring": "Odyssey Utility Pro, 25T w/ plastic guard",
+      "bb": "Sealed, Mid, 22mm",
+      "chain": "KMC Z1 eHX-W",
+      "rims": "Odyssey Hazard Lite, 20\", 36H",
+      "hubs": "Odyssey Vandero Pro, 36H, sealed, 3/8\" female axle, 2 plastic guards",
+      "hubsR": "Odyssey Clutch Pro freecoaster, 36H, 14mm female axle w/ 9T driver, RHD, drive + non-drive side plastic guard",
+      "spokes": "14g steel, black",
+      "tires": "Odyssey Path Pro, aftermarket, 20 x 2.4\" (F & R)",
+      "headset": "FSA integrated conical, 1-1/8\"",
+      "stem": "Sunday Freeze top load, 48mm",
+      "bar": "Odyssey Super Highway,100% chromoly aftermarket bar, 2-piece",
+      "grips": "Odyssey BROC",
+      "post": "Odyssey Pivotal",
+      "saddle": "Odyssey Slugger Stitch, Pivotal",
+      "pedals": "Odyssey Twisted PC Pro",
+      "accessories": "Collier de selle : Sunday aftermarket"
+     },
+     "id": "828eb3a117",
+     "geoId": "bmx-sunday-soundwave-special-1"
+    }
+   ]
+  },
+  {
+   "model": "Soundwave Special FC",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2027
+   ],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 21\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       533
+      ],
+      "chainstay": [
+       335
+      ],
+      "bbHeight": [
+       292
+      ]
+     },
+     "sources": [
+      "https://www.albes.com/products/sunday-soundwave-special-fc-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-sunday-soundwave-special-fc-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 229 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 21\"",
+     "title": "Sunday Soundwave Special FC Bike",
+     "gen": "Soundwave Special FC",
+     "price": "1449,95 USD (prix public, albes.com)",
+     "weight": "23.41lbs (brakeless)",
+     "source": "https://www.albes.com/products/sunday-soundwave-special-fc-bike",
+     "specs": {
+      "frame": "Sunday Soundwave v3, 21\" top tube, 100% chromoly aftermarket frame, 41-Thermal® lifetime warranty, removable brake hardware",
+      "fork": "Sunday Darkwave, 20\", 100% chromoly aftermarket fork, 41-Thermal® lifetime warranty, 28mm offset",
+      "brakes": "Odyssey Springfield U-brake — levier : Odyssey Monolever",
+      "crank": "Odyssey Thunderbolt+, 170mm, 100% chromoly, 41-Thermal® lifetime warranty, LHD or RHD",
+      "chainring": "Odyssey Utility Pro, 25T w/ plastic guard",
+      "bb": "Sealed, Mid, 22mm",
+      "chain": "KMC Z1 eHX-W",
+      "rims": "Odyssey Hazard Lite, 20\", 36H",
+      "hubs": "Odyssey Vandero Pro, 36H, sealed, 3/8\" female axle, 2 plastic guards",
+      "hubsR": "Odyssey Clutch Pro Freecoaster, 36H, 14mm female axle w/ 9T driver, plastic guard s",
+      "spokes": "14g steel, black",
+      "tires": "Odyssey Path Pro , aftermarket, 20 x 2.4\" (F & R)",
+      "headset": "FSA integrated conical, 1-1/8\"",
+      "stem": "Sunday Freeze top load, 48mm",
+      "bar": "Odyssey Super Highway,100% chromoly aftermarket bar, 2-piece",
+      "grips": "Odyssey BROC",
+      "post": "Odyssey Pivotal",
+      "saddle": "Odyssey Slugger Stitch, Pivotal",
+      "pedals": "Odyssey Twisted PC Pro",
+      "accessories": "Collier de selle : Sunday aftermarket"
+     },
+     "id": "1a75b16c61",
+     "geoId": "bmx-sunday-soundwave-special-fc-1"
+    }
+   ]
+  },
+  {
+   "model": "Sweeper Jake Seeley",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2027
+   ],
+   "geo": [
+    {
+     "years": [
+      2027
+     ],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.sourcebmx.com/products/sunday-street-sweeper-jake-seeley-bmx-bike-2027"
+     ],
+     "frameOnly": true,
+     "frame": {},
+     "id": "bmx-sunday-sweeper-jake-seeley-1"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "model": "Sweeper Jake Seeley FC",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20.75\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75.25
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       527
+      ],
+      "headTube": [
+       119
+      ],
+      "chainstay": [
+       323
+      ],
+      "bbHeight": [
+       297
+      ]
+     },
+     "sources": [
+      "https://www.empirebmx.com/products/sunday-street-sweeper-jake-seeley-20-75-fc-gloss-berry",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-sunday-sweeper-jake-seeley-fc-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 225 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.75\"",
+     "title": "Sunday Street Sweeper Jake Seeley (20.75\") FC - gloss berry",
+     "gen": "Sweeper Jake Seeley FC",
+     "price": "949,95 USD (prix public, empirebmx.com)",
+     "weight": "24.97lbs (brakeless)",
+     "source": "https://www.empirebmx.com/products/sunday-street-sweeper-jake-seeley-20-75-fc-gloss-berry",
+     "specs": {
+      "frame": "Sunday Street Sweeper, 20.75\" top tube, 100% chromoly aftermarket frame, removable brake hardware",
+      "fork": "Sunday Pro, 20\", 100% chromoly fork w/ 1-piece steerer tube and welded pre-load, 25mm offset",
+      "brakes": "Odyssey Springfield U-brake — levier : Odyssey Springfield",
+      "crank": "160mm, 3-piece, chromoly (LHD/RHD Compatible)",
+      "chainring": "Sunday Sabretooth v2, 25T, 6061 aluminum",
+      "bb": "Sealed, Mid, 19mm",
+      "chain": "KMC Z1 wide",
+      "rims": "Odyssey Quadrant, 20\", 36H",
+      "hubs": "Sunday, 36H, low-flange, sealed , 3/8\" inbound axle bolts",
+      "hubsR": "Odyssey Clutch PRO freecoaster, 36H, 14mm inbound axle bolts w/ 9T driver, RHD, plastic guards",
+      "spokes": "14g steel, black",
+      "tires": "Sunday Street Sweeper v2, 20 x 2.4\" (F & R)",
+      "headset": "FSA integrated conical, 1-1/8\"",
+      "stem": "Sunday Freeze top load, 48mm",
+      "bar": "Pad",
+      "grips": "Sunday Jake Seeley",
+      "post": "Sunday Pivotal",
+      "saddle": "Sunday Blockhead, Pivotal",
+      "pedals": "Odyssey Twisted PC Pro",
+      "accessories": "Collier de selle : Integrated"
+     },
+     "id": "ed8f1d3217",
+     "geoId": "bmx-sunday-sweeper-jake-seeley-fc-1"
+    }
+   ]
+  },
+  {
+   "model": "Sweeper Jake Seeley Signature",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20.75\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75.25
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       527
+      ],
+      "headTube": [
+       119
+      ],
+      "chainstay": [
+       323
+      ],
+      "bbHeight": [
+       297
+      ]
+     },
+     "sources": [
+      "https://www.albes.com/products/sunday-street-sweeper-jake-seeley-signature-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-sunday-sweeper-jake-seeley-signature-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 225 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.75\"",
+     "title": "Sunday Street Sweeper Jake Seeley Signature Bike",
+     "gen": "Sweeper Jake Seeley Signature",
+     "price": "949,95 USD (prix public, albes.com)",
+     "weight": "24.97lbs (brakeless)",
+     "source": "https://www.albes.com/products/sunday-street-sweeper-jake-seeley-signature-bike",
+     "specs": {
+      "frame": "Sunday Street Sweeper, 20.75\" top tube, 100% chromoly aftermarket frame, removable brake hardware",
+      "fork": "Sunday Pro, 20\", 100% chromoly fork w/ 1-piece steerer tube and welded pre-load, 25mm offset",
+      "brakes": "Odyssey Springfield U-brake — levier : Odyssey Springfield",
+      "crank": "160mm, 3-piece, chromoly (LHD/RHD Compatible)",
+      "chainring": "Sunday Sabretooth v2, 25T, 6061 aluminum",
+      "bb": "Sealed, Mid, 19mm",
+      "chain": "KMC Z1 wide",
+      "rims": "Odyssey Quadrant, 20\", 36H",
+      "hubs": "Sunday, 36H, low-flange, sealed , 3/8\" inbound axle bolts",
+      "hubsR": "Odyssey Clutch PRO freecoaster, 36H, 14mm inbound axle bolts w/ 9T driver, RHD, plastic guards",
+      "spokes": "14g steel, black",
+      "tires": "Sunday Street Sweeper v2, 20 x 2.4\" (F & R)",
+      "headset": "FSA integrated conical, 1-1/8\"",
+      "stem": "Sunday Freeze top load, 48mm",
+      "bar": "Pad",
+      "grips": "Sunday Jake Seeley",
+      "post": "Sunday Pivotal",
+      "saddle": "Sunday Blockhead, Pivotal",
+      "pedals": "Odyssey Twisted PC Pro",
+      "accessories": "Collier de selle : Integrated"
+     },
+     "id": "9fa412428c",
+     "geoId": "bmx-sunday-sweeper-jake-seeley-signature-1"
+    }
+   ]
+  },
+  {
+   "model": "Sweeper Seeley",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20.75\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75.25
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       527
+      ],
+      "headTube": [
+       119
+      ],
+      "chainstay": [
+       323
+      ],
+      "bbHeight": [
+       297
+      ]
+     },
+     "sources": [
+      "https://alansbmx.com/products/sunday-street-sweeper-20-75-tt-bike-seeley-gloss-berry",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-sunday-sweeper-seeley-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 225 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.75\"",
+     "title": "Sunday Street Sweeper 20.75\" TT Bike Seeley Gloss Berry",
+     "gen": "Sweeper Seeley",
+     "price": "959,99 GBP (prix public, alansbmx.com)",
+     "weight": "24.97lbs (brakeless)",
+     "source": "https://alansbmx.com/products/sunday-street-sweeper-20-75-tt-bike-seeley-gloss-berry",
+     "specs": {
+      "frame": "Sunday Street Sweeper, 20.75\" top tube, 100% chromoly aftermarket frame, removable brake hardware",
+      "fork": "Sunday Pro, 20\", 100% chromoly fork w/ 1-piece steerer tube and welded pre-load, 25mm offset",
+      "brakes": "Odyssey Springfield U-brake — levier : Odyssey Springfield",
+      "crank": "160mm, 3-piece, chromoly",
+      "chainring": "Sunday Sabretooth v2, 25T, 6061 aluminum",
+      "bb": "Sealed, Mid, 19mm",
+      "chain": "KMC Z1 wide",
+      "rims": "Odyssey Quadrant, 20\", 36H",
+      "hubs": "Sunday, 36H, low-flange, sealed , 3/8\" female axle",
+      "hubsR": "Odyssey Clutch v2 freecoaster, 36H, 14mm female axle w/ 9T driver, non-drive PC guard",
+      "spokes": "14g steel, black",
+      "tires": "Sunday Street Sweeper v2, 20 x 2.4\" (F & R)",
+      "headset": "FSA integrated conical, 1-1/8\"",
+      "stem": "Sunday Freeze Top load, 48mm",
+      "bar": "Sunday, 100% chromoly, 4-piece with bar pad",
+      "grips": "Sunday Jake Seeley",
+      "post": "Sunday Pivotal",
+      "saddle": "Sunday Seeley, Pivotal",
+      "pedals": "Odyssey Twisted PC Pro",
+      "accessories": "Collier de selle : Integrated"
+     },
+     "id": "2c8969004b",
+     "geoId": "bmx-sunday-sweeper-seeley-1"
+    }
+   ]
+  },
+  {
+   "model": "Wavelength",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 21\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       533
+      ],
+      "chainstay": [
+       347
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/sunday-wavelength-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-sunday-wavelength-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 21\"",
+     "title": "Sunday Wavelength BMX Bike",
+     "gen": "Wavelength",
+     "price": "1429,99 GBP (prix public, sourcebmx.com)",
+     "weight": "TBC",
+     "source": "https://www.sourcebmx.com/products/sunday-wavelength-bmx-bike",
+     "specs": {
+      "frame": "100% Chromoly",
+      "fork": "100% Chromoly",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25T",
+      "bb": "22mm Mid",
+      "rims": "Double Wall",
+      "hubs": "10mm Sealed Female",
+      "hubsR": "14mm Sealed Cassette",
+      "tires": "2.45\"",
+      "headset": "Integrated",
+      "stem": "Alloy Top Load",
+      "bar": "MATERIAL: Chromoly",
+      "saddle": "Pivotal Seat",
+      "pedals": "Plastic"
+     },
+     "id": "9bfe9cf3f4",
+     "geoId": "bmx-sunday-wavelength-1"
+    }
+   ]
+  },
+  {
+   "model": "Wavelength Cassette Gary Young",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2027
+   ],
+   "geo": [
+    {
+     "years": [
+      2027
+     ],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.sourcebmx.com/products/sunday-wavelength-cassette-gary-young-bmx-bike-2027"
+     ],
+     "frameOnly": true,
+     "frame": {},
+     "id": "bmx-sunday-wavelength-cassette-gary-young-1"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "model": "Wavelength Gary Young CSST",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 21\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       533
+      ],
+      "chainstay": [
+       347
+      ],
+      "bbHeight": [
+       292
+      ]
+     },
+     "sources": [
+      "https://www.empirebmx.com/products/sunday-wavelength-gary-young-21-csst-matte-metallic-gold",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-sunday-wavelength-gary-young-csst-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 229 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 21\"",
+     "title": "Sunday Wavelength Gary Young (21\") CSST - matte metallic gold",
+     "gen": "Wavelength Gary Young CSST",
+     "price": "1349,95 USD (prix public, empirebmx.com)",
+     "source": "https://www.empirebmx.com/products/sunday-wavelength-gary-young-21-csst-matte-metallic-gold",
+     "specs": {
+      "frame": "Sunday Wavelength, 21\" TT, 100% chromoly, aftermarket frame, w/ removable brake hardware",
+      "fork": "Sunday Darkwave, 20\", 100% chromoly, 41-Thermal, aftermarket fork, 28mm offset",
+      "brakes": "Odyssey Evo 2.5 — levier : Odyssey Monolever",
+      "crank": "Odyssey Calibur v2, 170mm, 100% chromoly, RHD/LHD Compatible",
+      "chainring": "Odyssey BOYD Sprocket, 25T",
+      "bb": "Sealed, Mid, 22mm",
+      "chain": "KMC Z1 eHX-W",
+      "rims": "Odyssey Hazard Lite, 20\", 36H",
+      "hubs": "Odyssey Vandero Pro, 36H, sealed, 3/8\" inbound axle bolts, 2 plastic guards",
+      "hubsR": "Odyssey Hexagram cassette, 36H, 14mm inbound axle bolts w/ 9T driver, RHD/LHD Switchable, w/ plastic guards",
+      "spokes": "14g steel, black",
+      "tires": "Odyssey Aitken Street, 2.45\" (F & R)",
+      "headset": "FSA integrated conical, 1-1/8\"",
+      "stem": "Sunday Freeze top load, 48mm",
+      "bar": "Odyssey Super Highway Bar, 41-Thermal, aftermarket bar",
+      "grips": "Odyssey Broc Raiford Signature",
+      "post": "Odyssey Pivotal",
+      "saddle": "Odyssey Slugger Stitch, Pivotal",
+      "pedals": "Odyssey Twisted PC Pro",
+      "accessories": "Collier de selle : Sunday aftermarket"
+     },
+     "id": "9625988980",
+     "geoId": "bmx-sunday-wavelength-gary-young-csst-1"
+    }
+   ]
+  },
+  {
+   "model": "Wavelength Gary Young Signature",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 21\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       533
+      ],
+      "chainstay": [
+       347
+      ],
+      "bbHeight": [
+       292
+      ]
+     },
+     "sources": [
+      "https://www.albes.com/products/sunday-wavelength-gary-young-signature-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-sunday-wavelength-gary-young-signature-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 229 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 21\"",
+     "title": "Sunday Wavelength Gary Young Signature Bike",
+     "gen": "Wavelength Gary Young Signature",
+     "price": "1249,95 USD (prix public, albes.com)",
+     "source": "https://www.albes.com/products/sunday-wavelength-gary-young-signature-bike",
+     "specs": {
+      "frame": "Sunday Wavelength, 21\" TT, 100% chromoly, aftermarket frame, w/ removable brake hardware",
+      "fork": "Sunday Darkwave, 20\", 100% chromoly, 41-Thermal, aftermarket fork, 28mm offset",
+      "brakes": "Odyssey Evo 2.5 — levier : Odyssey Monolever",
+      "crank": "Odyssey Calibur V2, 170mm, 100% chromoly, RHD/LHD Compatible",
+      "chainring": "Odyssey BOYD Sprocket, 25T",
+      "bb": "Sealed, Mid, 22mm",
+      "chain": "KMC Z1 eHX-W",
+      "rims": "Odyssey Hazard Lite, 20\", 36H",
+      "hubs": "Odyssey Vandero Pro, 36H, sealed, 3/8\" female axle, 2 plastic guards",
+      "hubsR": "Odyssey Antigram V2 cassette, 36H, 14mm female axle w/ 9T driver, RHD/LHD Switchable, non-drive side plastic guard",
+      "spokes": "14g steel, black",
+      "tires": "Odyssey Aitken Street, 2.45\" (F & R)",
+      "headset": "FSA integrated conical, 1-1/8\"",
+      "stem": "Sunday Freeze top load, 48mm",
+      "bar": "Odyssey Super Highway Bar, 41-Thermal, aftermarket bar",
+      "grips": "Odyssey Warnin'",
+      "post": "Odyssey Pivotal",
+      "saddle": "Odyssey Slugger Stitch, Pivotal",
+      "pedals": "Odyssey Twisted PC Pro",
+      "accessories": "Collier de selle : Sunday aftermarket"
+     },
+     "id": "428fd92bed",
+     "geoId": "bmx-sunday-wavelength-gary-young-signature-1"
+    }
+   ]
+  },
+  {
+   "model": "Wavelength Young",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 21\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       533
+      ],
+      "chainstay": [
+       347
+      ],
+      "bbHeight": [
+       292
+      ]
+     },
+     "sources": [
+      "https://alansbmx.com/products/sunday-wavelength-21-tt-bike-young-matte-metallic-gold",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-sunday-wavelength-young-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 229 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 21\"",
+     "title": "Sunday Wavelength 21\" TT Bike Young Matte Metallic Gold",
+     "gen": "Wavelength Young",
+     "price": "1449,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/sunday-wavelength-21-tt-bike-young-matte-metallic-gold",
+     "specs": {
+      "frame": "Sunday Wavelength, 21\" TT, 100% chromoly, aftermarket frame, w/ removable brake hardware",
+      "fork": "Sunday Darkwave, 20\", 100% chromoly, 41-Thermal, aftermarket fork, 28mm offset",
+      "brakes": "Odyssey Evo 2.5 — levier : Odyssey Monolever",
+      "crank": "Odyssey Calibur V2, 170mm, 100% chromoly, RHD/LHD Compatible",
+      "chainring": "Odyssey BOYD Sprocket, 25T",
+      "bb": "Sealed, Mid, 22mm",
+      "chain": "KMC Z1 eHX-W",
+      "rims": "Odyssey Hazard Lite, 20\", 36H",
+      "hubs": "Odyssey Vandero Pro, 36H, sealed, 3/8\" female axle, 2 plastic guards",
+      "hubsR": "Odyssey Antigram V2 cassette, 36H, 14mm female axle w/ 9T driver, RHD/LHD Switchable, non-drive side plastic guard",
+      "spokes": "14g steel, black",
+      "tires": "Odyssey Aitken Street, 2.45\" (F & R)",
+      "headset": "FSA integrated conical, 1-1/8\"",
+      "stem": "Sunday Freeze top load, 48mm",
+      "bar": "Odyssey Super Highway Bar, 41-Thermal, aftermarket bar",
+      "grips": "Odyssey Warnin'",
+      "post": "Odyssey Pivotal",
+      "saddle": "Odyssey Slugger Stitch, Pivotal",
+      "pedals": "Odyssey Twisted PC Pro",
+      "accessories": "Collier de selle : Sunday aftermarket"
+     },
+     "id": "09ba2df53a",
+     "geoId": "bmx-sunday-wavelength-young-1"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-09"
+}

@@ -1,0 +1,1268 @@
+{
+ "brand": "SE Bikes",
+ "models": [
+  {
+   "model": "Basher",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.albes.com/products/se-bikes-basher-20-bike"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-se-bikes-basher-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Basher",
+     "title": "SE Bikes Basher 20\" Bike",
+     "gen": "Basher",
+     "price": "399,99 USD (prix public, albes.com)",
+     "source": "https://www.albes.com/products/se-bikes-basher-20-bike",
+     "specs": {
+      "frame": "6061 Aluminum, Sloping Top Tube w/ Low Standover, Looptail Rear End, Retro Dropouts",
+      "fork": "Landing Gear, Cowboy Cut, Hi-Ten Steel",
+      "crank": "One-piece Steel, 140mm, 40T Sprocket",
+      "chain": "KMC S1",
+      "wheels": "36H Alloy Rims, 16T Freewheel",
+      "tires": "Speedy Knobby, 20\" x 2.4\" Front & Rear",
+      "headset": "1-1/8\" Threadless",
+      "stem": "Top-Load Alloy, 50mm Reach",
+      "bar": "25.5\" x 7\", Hi-Ten Steel",
+      "grips": "Mushroom, Flangeless",
+      "post": "SE Straight Post, 27.2mm, Hi-Ten Steel",
+      "saddle": "SE Racing",
+      "pedals": "Resin Platform",
+      "brakes": "Levier : Alloy 2-Finger",
+      "accessories": "Collier de selle : Alloy, 31.8mm Inner Diameter"
+     },
+     "id": "fce3362cdf",
+     "geoId": "bmx-se-bikes-basher-1"
+    }
+   ]
+  },
+  {
+   "model": "Basher 16\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.albes.com/products/se-bikes-basher-16-bike"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "16\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-se-bikes-basher-16-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Basher 16\"",
+     "title": "SE Bikes Basher 16\" Bike",
+     "gen": "Basher 16\"",
+     "price": "369,99 USD (prix public, albes.com)",
+     "source": "https://www.albes.com/products/se-bikes-basher-16-bike",
+     "specs": {
+      "frame": "6061 Aluminum, Sloping Top Tube w/ Low Standover, Looptail Rear End, Retro Dropouts",
+      "fork": "Landing Gear, Cowboy Cut, Hi-Ten Steel",
+      "crank": "One-piece Steel, 114mm, 36T Sprocket",
+      "chain": "KMC S1",
+      "wheels": "28H Alloy Rims, 16T Coaster Brake",
+      "tires": "Speedy Knobby, 16\" x 2.4\" Front & Rear",
+      "headset": "1-1/8\" Threadless",
+      "stem": "Top-Load Alloy, 50mm Reach",
+      "bar": "22\" x 6\", Hi-Ten Steel",
+      "grips": "Dual Ply Polygon, Flangeless",
+      "post": "SE Straight Post, 27.2mm, Hi-Ten Steel",
+      "saddle": "SE Racing",
+      "pedals": "Resin Platform",
+      "brakes": "Levier : Alloy 2-Finger",
+      "accessories": "Collier de selle : Alloy, 31.8mm Inner Diameter"
+     },
+     "id": "9babb5f1a6",
+     "geoId": "bmx-se-bikes-basher-16-1"
+    }
+   ]
+  },
+  {
+   "model": "Basher 24\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.albes.com/products/se-bikes-basher-24-bike"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "24\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-se-bikes-basher-24-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Basher 24\"",
+     "title": "SE Bikes Basher 24\" Bike",
+     "gen": "Basher 24\"",
+     "price": "449,99 USD (prix public, albes.com)",
+     "source": "https://www.albes.com/products/se-bikes-basher-24-bike",
+     "specs": {
+      "frame": "6061 Aluminum, Sloping Top Tube w/ Low Standover, Looptail Rear End, Retro Dropouts",
+      "fork": "Landing Gear, Cowboy Cut, Hi-Ten Steel",
+      "crank": "One-piece Steel, 165mm, 33T Sprocket",
+      "chain": "KMC S1",
+      "wheels": "36H Alloy Rims, 16T Freewheel",
+      "tires": "Speedy Knobby, 24\" x 2.4\" Front & Rear",
+      "headset": "1-1/8\" Threadless",
+      "stem": "Top-Load Alloy, 50mm Reach",
+      "bar": "25.5\" x 7\", Hi-Ten Steel",
+      "grips": "Mushroom, Flangeless",
+      "post": "SE Straight Post, 27.2mm, Hi-Ten Steel",
+      "saddle": "SE Racing",
+      "pedals": "Resin Platform",
+      "brakes": "Levier : Alloy 2-Finger",
+      "accessories": "Collier de selle : Alloy, 31.8mm Inner Diameter"
+     },
+     "id": "4569442ad9",
+     "geoId": "bmx-se-bikes-basher-24-1"
+    }
+   ]
+  },
+  {
+   "model": "Big Flyer 29\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 23.5\""
+     ],
+     "geometry": {
+      "headAngle": [
+       71
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       597
+      ],
+      "chainstay": [
+       457
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/se-bikes-big-flyer-29-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "29\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-se-bikes-big-flyer-29-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 23.5\"",
+     "title": "SE Bikes Big Flyer 29\" BMX Bike",
+     "gen": "Big Flyer 29\"",
+     "price": "699,99 GBP (prix public, sourcebmx.com)",
+     "weight": "32lbs",
+     "source": "https://www.sourcebmx.com/products/se-bikes-big-flyer-29-bmx-bike",
+     "specs": {
+      "frame": "6061 aluminum",
+      "fork": "Landing Gear, Cr-Mo",
+      "brakes": "Promax V-Brake",
+      "crank": "SE 3-pc Cr-Mo, 175mm",
+      "chainring": "36T SE Sprocket",
+      "bb": "Sealed Bearing Mid Bottom Bracket",
+      "rims": "Double-wall",
+      "hubs": "SE Racing Alloy 36H Flp-Flop Hub",
+      "hubsR": "SE Racing Alloy 36H Sealed Flp-Flop Hub, 16T Freewheel",
+      "tires": "SE Bozack, Street Proven Multi Purpose Compound, Wrap Around Urban Tread Pattern, Grooved SE Wing Logo, 29\" x 2.4\" Front & Rear",
+      "headset": "FSA No.10 Internal, 1-1/8\"",
+      "stem": "SE BIKELIFE Alloy Top-Load, 48mm Reach",
+      "bar": "Big Honkin' Cruiser Bar, 30\" x 6\", 10° Backsweep, 1° Upsweep",
+      "saddle": "SE Big Flyer Seat w/ Super Grippy Top Cover",
+      "pedals": "SE Nylon Fiber Platform"
+     },
+     "id": "05fa693b56",
+     "geoId": "bmx-se-bikes-big-flyer-29-1"
+    },
+    {
+     "build": "Big Flyer 29\"",
+     "title": "SE Bikes Big Flyer 29\" Bike",
+     "gen": "Big Flyer 29\"",
+     "price": "749,99 USD (prix public, albes.com)",
+     "weight": "32 lbs / 14.51 kgs",
+     "source": "https://www.albes.com/products/se-bikes-big-flyer-29-bike-2023",
+     "specs": {
+      "frame": "6061 Aluminum Floval Tubing, Internal Head Tube, 68mm Wide Mid Bottom Bracket, Wide Rear Stays, SE Wave Dropouts",
+      "fork": "Landing Gear, Cr-Mo",
+      "crank": "SE 3-pc Cr-Mo, 175mm, Sealed Bearing Mid Bottom Bracket, 150mm Spindle Length, 19mm Spindle Diameter, 36T SE Sprocket",
+      "chain": "KMC S1",
+      "wheels": "SE Racing Alloy 36H Flip-Flop Hubs, Sealed Rear, w/ Double-wall Rims, 16T Freewheel, Stainless Spokes",
+      "tires": "SE Bozack, Street Proven Multi Purpose Compound, Wrap Around Urban Tread Pattern, Grooved SE Wing Logo, 29\" x 2.4\" Front & Rear",
+      "headset": "FSA Internal, No.10, 1-1/8\"",
+      "stem": "SE Bike Life Alloy Top-Load, 48mm Reach",
+      "bar": "Big Honkin' Cruiser Bar, 30\" x 6\", 10° Backsweep, 1° Upsweep",
+      "grips": "SE Bike Life Grips w/ SE Rubber End Plugs",
+      "post": "Race Rocker Micro-Adjust Alloy, 27.2mm",
+      "saddle": "SE Big Flyer Seat w/ Super Grippy Top Cover",
+      "pedals": "SE Nylon Fiber Platform",
+      "brakes": "Levier : Promax 2-Finger Alloy",
+      "accessories": "Collier de selle : Alloy, 31.8mm Inner Diameter"
+     },
+     "id": "ea74567291",
+     "geoId": "bmx-se-bikes-big-flyer-29-1"
+    }
+   ]
+  },
+  {
+   "model": "Big Flyer HD 29\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.albes.com/products/se-bikes-big-flyer-hd-29-bike"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "29\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-se-bikes-big-flyer-hd-29-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Big Flyer HD 29\"",
+     "title": "SE Bikes Big Flyer HD 29\" Bike",
+     "gen": "Big Flyer HD 29\"",
+     "price": "949,95 USD (prix public, albes.com)",
+     "source": "https://www.albes.com/products/se-bikes-big-flyer-hd-29-bike",
+     "specs": {
+      "frame": "6061 Aluminum Floval Tubing, Internal Head Tube, 68mm Wide Mid Bottom Bracket, Wide Rear Stays, Disc Brake Tabs, 135mm Spaced SE Wave Dropouts",
+      "fork": "Landing Gear, Cr-Mo",
+      "crank": "SE 3-pc Cr-Mo, 170mm, Sealed Bearing Mid Bottom Bracket, 150mm Spindle Length, 19mm Spindle Diameter, 36T SE Sprocket",
+      "chain": "KMC S1",
+      "wheels": "SE Racing Alloy 36H, 135mm Sealed Rear Disc Hub, 100mm Front Hub, Rear Hub, Double-wall Rims, 17T Freewheel, Stainless Spokes",
+      "tires": "SE Bozack, Street Proven Multi-Purpose Compound, Wrap Around Urban Tread Pattern, Grooved SE Wing Logo, 29\" x 2.4\" Front & Rear",
+      "headset": "FSA Internal, No.10, 1-1/8\"",
+      "stem": "SE Bike Life Alloy Top-Load, 48mm Reach",
+      "bar": "Big Honkin' Cruiser Bar, 30\" x 6\", 10° Backsweep, 1° Upsweep",
+      "grips": "SE Flangeless Mushroom Wing Grips w/ SE Rubber End Plugs",
+      "post": "Micro-Adjust Alloy, 27.2mm",
+      "saddle": "New SE Captive Seat, Concave Design for Ultimate Hold & Comfort",
+      "pedals": "SE Nylon Fiber Platform",
+      "brakes": "Levier : Tektro HD-M281, 2-Finger, Adjustable Reach, Rear Only",
+      "accessories": "Collier de selle : Alloy, 31.8mm Inner Diameter"
+     },
+     "id": "ed0971816f",
+     "geoId": "bmx-se-bikes-big-flyer-hd-29-1"
+    }
+   ]
+  },
+  {
+   "model": "Big Ripper 29\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 23.5\""
+     ],
+     "geometry": {
+      "headAngle": [
+       71
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       599
+      ],
+      "chainstay": [
+       429
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/se-big-ripper-29-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "29\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-se-bikes-big-ripper-29-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 23.5\"",
+     "title": "SE Big Ripper 29\" BMX Bike",
+     "gen": "Big Ripper 29\"",
+     "price": "899,99 GBP (prix public, sourcebmx.com)",
+     "weight": "32lbs",
+     "source": "https://www.sourcebmx.com/products/se-big-ripper-29-bmx-bike",
+     "specs": {
+      "frame": "6062 Aluminum",
+      "fork": "Landing Gear, Full Cr-Mo",
+      "brakes": "Tektro 855AL V-Brake, Slick Cable",
+      "crank": "SE V-Ridge 3-pc Cr-Mo, Cranks, 175mm",
+      "chainring": "36T Alloy SE Racing Sprocket",
+      "bb": "Sealed American Bottom Bracket",
+      "rims": "Double-wall Rim",
+      "hubs": "Sealed Bearing 36H High-Flange Alloy Flip Flop Hub",
+      "hubsR": "Sealed Bearing 36H High-Flange Alloy Flip Flop Hubs, 16T Freewheel",
+      "tires": "SE Bozack, Street Proven Multi Purpose Compound, Wrap Around Urban Tread Pattern, Grooved SE Wing Logo, 29\" x 2.4\" Front & Rear",
+      "headset": "Tange 1-1/8\" Threadless",
+      "stem": "Retro Alloy Top-Load w/ Engraved SE Logo on Top & Sides, 55mm Reach",
+      "bar": "Big Honkin' Cr-Mo Cruiser Bar, 29\" x 7\", 12° Backsweep, 2° Upsweep",
+      "saddle": "SE Flyer Seat w/ Custom SE Bottle Opener Brace",
+      "pedals": "X-Pedo Low-profile Platform w/ Removable Pins"
+     },
+     "id": "f67af95e77",
+     "geoId": "bmx-se-bikes-big-ripper-29-1"
+    },
+    {
+     "build": "Big Ripper 29\"",
+     "title": "SE Bikes Big Ripper 29\" Bike",
+     "gen": "Big Ripper 29\"",
+     "price": "1099,99 USD (prix public, albes.com)",
+     "source": "https://www.albes.com/products/se-bikes-big-ripper-2023",
+     "specs": {
+      "frame": "6061 Aluminum Floval Tubing, Looptail Rear End, 68mm American Bottom Bracket, Wide Rear Stays, Retro Dropouts",
+      "fork": "Landing Gear, Full Cr-Mo",
+      "crank": "SE V-Ridge 3-pc Cr-Mo Cranks, 170mm, Sealed American Bottom Bracket, 160mm Spindle Length, 19mm Spindle Diameter, 36T Alloy SE Racing Sprocket",
+      "chain": "KMC S1",
+      "wheels": "Sealed Bearing 36H High-Flange Alloy Flip Flop Hubs, Double-wall Rims w/ Eyelets, 17T 9-Pawl, 108 Clicks LOUD Freewheel, Stainless Spokes",
+      "tires": "SE Bozack, Street Proven Multi-Purpose Compound, Wrap Around Urban Tread Pattern, Grooved SE Wing Logo, 29\" x 2.4\" Front & Rear",
+      "headset": "Tange 1-1/8\" Threadless",
+      "stem": "Retro Alloy Top-Load w/ Engraved SE Logo on Top & Sides, 55mm Reach",
+      "bar": "Big Honkin' Cr-Mo Cruiser Bar, 29\" x 7\", 12° Backsweep, 2° Upsweep",
+      "grips": "Special Edition ODI Mushroom II Dual-Ply Grips, Made in USA",
+      "post": "Micro-Adjust Alloy, 27.2mm",
+      "saddle": "New SE Captive Seat, Concave Design for Ultimate Hold & Comfort, w/ Custom SE Bottle Opener Brace",
+      "pedals": "X-Pedo Low-profile Platform w/ Removable Pins",
+      "brakes": "Levier : Tektro 316A, 2-Finger Alloy",
+      "accessories": "Collier de selle : SE Racing Champ Clamp, Alloy, 31.8mm Inner Diameter"
+     },
+     "id": "10b1b52b0a",
+     "geoId": "bmx-se-bikes-big-ripper-29-1"
+    }
+   ]
+  },
+  {
+   "model": "Big Ripper HD 29\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.albes.com/products/se-bikes-big-ripper-hd-29-bike-2023"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "29\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-se-bikes-big-ripper-hd-29-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Big Ripper HD 29\"",
+     "title": "SE Bikes Big Ripper HD 29\" Bike",
+     "gen": "Big Ripper HD 29\"",
+     "price": "999,99 USD (prix public, albes.com)",
+     "weight": "33.5 lbs / 15.19 kgs",
+     "source": "https://www.albes.com/products/se-bikes-big-ripper-hd-29-bike-2023",
+     "specs": {
+      "frame": "6061 Aluminum Floval Tubing, Internally-machined Integrated Head Tube, Looptail Rear End, 68mm American Bottom Bracket, Wide Rear Stays, Retro Dropouts",
+      "fork": "Landing Gear, Full Cr-Mo, Disc Tabs",
+      "crank": "SE V-Ridge 3-pc Cr-Mo Cranks, 175mm, Sealed American Bottom Bracket, 160mm Spindle Length, 19mm Spindle Diameter, 36T Alloy SE Racing Sprocket",
+      "chain": "KMC S1",
+      "wheels": "SE Racing Alloy 36H Disc Hubs, 100mm Front Hub, 135mm Sealed Rear Hub, w/ Double-wall Rims, 16T 9-Pawl LOUD Freewheel (Electric Blue Features 17T freewheel)",
+      "tires": "SE Bozack, Street Proven Multi Purpose Compound, Wrap Around Urban Tread Pattern, Grooved SE Wing Logo, 29\" x 2.4\" Front & Rear",
+      "headset": "FSA Integrated Orbit CE, Sealed 1-1/8\"",
+      "stem": "Retro Alloy Top-Load w/ Engraved SE Logo on Top & Sides, 55mm Reach",
+      "bar": "Big Honkin' Cr-Mo Cruiser Bar, 29\" x 7\", 12° Backsweep, 2° Upsweep",
+      "grips": "Special Edition ODI Mushroom II Dual-Ply Grips, Made in USA, w/ 45 Years of Radness SE Donuts",
+      "post": "Micro-Adjust Alloy, 27.2mm",
+      "saddle": "SE Flyer Seat w/ Custom SE Bottle Opener Brace",
+      "pedals": "Wellgo Low-profile Platform",
+      "brakes": "Levier : Tektro HD-M285, 2-Finger Alloy, Front & Rear",
+      "accessories": "Collier de selle : SE Racing Champ Clamp, Alloy, 31.8mm Inner Diameter"
+     },
+     "id": "5e0b2581e1",
+     "geoId": "bmx-se-bikes-big-ripper-hd-29-1"
+    }
+   ]
+  },
+  {
+   "model": "Blocks Flyer 26\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 22\""
+     ],
+     "geometry": {
+      "headAngle": [
+       73
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       559
+      ],
+      "chainstay": [
+       432
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/se-bikes-blocks-flyer-26-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "26\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-se-bikes-blocks-flyer-26-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 22\"",
+     "title": "SE Bikes Blocks Flyer 26\" BMX Bike",
+     "gen": "Blocks Flyer 26\"",
+     "price": "698,99 GBP (prix public, sourcebmx.com)",
+     "weight": "SE Blocks Flyer Seat w/ Super Grippy Top Cover",
+     "source": "https://www.sourcebmx.com/products/se-bikes-blocks-flyer-26-bmx-bike",
+     "specs": {
+      "frame": "6061 aluminum",
+      "fork": "Landing Gear",
+      "brakes": "Promax V-Brake",
+      "crank": "SE 3-pc Cr-Mo, 175mm",
+      "chainring": "39T SE Sprocket",
+      "bb": "Sealed Bearing Mid Bottom Bracket",
+      "rims": "Double-wall",
+      "hubs": "SE Racing Alloy 36H Hub",
+      "hubsR": "SE Racing Sealed Alloy 36H Hub, 17T Freewheel",
+      "tires": "SE Bozack, Street Proven Multi Purpose Compound, Wrap Around Urban Tread Pattern, Grooved SE Wing Logo, 26\" x 2.4\" Front & Rear",
+      "headset": "FSA No.10, 1-1/8\" Internal",
+      "stem": "SE BIKELIFE Alloy Top-Load, 55mm Reach",
+      "bar": "Big Honkin' Cruiser Bar, 30\" x 6\", 10° Backsweep, 1° Upsweep",
+      "saddle": "SE Blocks Flyer Seat w/ Super Grippy Top Cover",
+      "pedals": "SE Nylon Fiber Platform"
+     },
+     "id": "1c893b6ed0",
+     "geoId": "bmx-se-bikes-blocks-flyer-26-1"
+    },
+    {
+     "build": "Blocks Flyer 26\"",
+     "title": "SE Bikes Blocks Flyer 26\" Bike",
+     "gen": "Blocks Flyer 26\"",
+     "price": "849,99 USD (prix public, albes.com)",
+     "weight": "30.6 lbs / 13.88 kgs",
+     "source": "https://www.albes.com/products/se-bikes-blocks-flyer-26-bike-2023",
+     "specs": {
+      "frame": "6061 Aluminum Floval Tubing, Internal Head Tube, 68mm Wide Mid Bottom Bracket, Wide Rear Stays, SE Wave Dropouts",
+      "fork": "Landing Gear",
+      "crank": "SE 3-pc Cr-Mo, 175mm, Sealed Bearing Mid Bottom Bracket, 150mm Spindle Length, 19mm Spindle Diameter, 39T SE Sprocket",
+      "chain": "KMC S1",
+      "wheels": "SE Racing Alloy 36H Hubs, Sealed Rear, w/ Double-wall Rims, 17T Freewheel, Stainless Spokes",
+      "tires": "SE Bozack, Street Proven Multi Purpose Compound, Wrap Around Urban Tread Pattern, Grooved SE Wing Logo, 26\" x 2.4\" Front & Rear",
+      "headset": "FSA Internal, No.10, 1-1/8\"",
+      "stem": "SE Bike Life Alloy Top-Load, 55mm Reach",
+      "bar": "Big Honkin' Cruiser Bar, 30\" x 6\", 10° Backsweep, 1° Upsweep",
+      "grips": "SE Bike Life Grips w/ SE Rubber End Plugs",
+      "post": "Race Rocker Micro-Adjust Alloy, 27.2mm",
+      "saddle": "SE Blocks Flyer Seat w/ Super Grippy Top Cover",
+      "pedals": "SE Nylon Fiber Platform",
+      "brakes": "Levier : Promax 2-Finger Alloy",
+      "accessories": "Collier de selle : Alloy, 31.8mm Inner Diameter"
+     },
+     "id": "10af666a85",
+     "geoId": "bmx-se-bikes-blocks-flyer-26-1"
+    }
+   ]
+  },
+  {
+   "model": "Colossal Ripper",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.albes.com/products/se-bikes-colossal-ripper"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "frame": "Aluminium"
+     },
+     "id": "bmx-se-bikes-colossal-ripper-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Colossal Ripper",
+     "title": "SE Bikes Colossal Ripper",
+     "gen": "Colossal Ripper",
+     "price": "1299,99 USD (prix public, albes.com)",
+     "source": "https://www.albes.com/products/se-bikes-colossal-ripper",
+     "specs": {
+      "frame": "6061 Aluminum Floval Tubing, Retro Dropouts Internally-machined Integrated Head Tube, Stiff SE Bubble BB Yoke, Looptail Rear End, Internal Cable Routing, Disc Tabs, 68mm American Bottom Bracket, Wide Rear Stays",
+      "fork": "Landing Gear, Full Cr-Mo, Disc Tabs",
+      "crank": "SE V-Ridge 3-pc Cr-Mo Cranks, 170mm, Sealed American Bottom Bracket, 160mm Spindle Length, 19mm Spindle Diameter, 36T Alloy SE Racing Sprocket",
+      "chain": "KMC S1",
+      "wheels": "Alloy 36H Nutted Hubs, Sealed Rear, 100mm Front Hub & 135mm Rear Hub, w/ Double-Wall Disc Rims, 19T, 38 Clicks Freewheel, Stainless Spokes",
+      "tires": "SE Bozack, Street Proven Multi-Purpose Compound, Wrap Around Urban Tread Pattern, Grooved SE Wing Logo, 32\" x 2.4\" Front & Rear",
+      "headset": "FSA Sealed Bearing, Integrated, Orbit CE, 1-1/8\"",
+      "stem": "Retro Alloy Top-Load w/ Engraved SE Logo on Top & Sides, 55mm Reach",
+      "bar": "Colossal 4pc Cr-Mo Cruiser Bar, 28.5\" x 8.25\", 10° Backsweep, 1° Upsweep",
+      "grips": "S-1E Dual-Ply, Sleeved Grips, w/ Strong Hold Knurling, Raised SE Bubble Tread, BMX Innovations End Cap",
+      "post": "Micro-Adjust Alloy, 27.2mm",
+      "saddle": "New SE Captive Seat, Concave Design for Ultimate Hold & Comfort, w/ Custom SE Bottle Opener Brace",
+      "pedals": "X-Pedo Low-profile Platform w/ Removable Pins",
+      "brakes": "Levier : Shimano MT200, 2/3-Finger, Mineral Oil, Funnel Bleeding, Front & Rear",
+      "accessories": "Collier de selle : SE Racing Champ Clamp, Alloy, 31.8mm Inner Diameter"
+     },
+     "id": "cdcb6cadef",
+     "geoId": "bmx-se-bikes-colossal-ripper-1"
+    }
+   ]
+  },
+  {
+   "model": "Colossal Ripper 32\" Single Speed",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.sourcebmx.com/products/se-bikes-colossal-ripper-32-single-speed-bike"
+     ],
+     "frameOnly": true,
+     "frame": {},
+     "id": "bmx-se-bikes-colossal-ripper-32-single-speed-1"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "model": "FAST Ripper 29\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.albes.com/products/se-bikes-fast-ripper-29-inch-bike-2021"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "29\""
+     },
+     "id": "bmx-se-bikes-fast-ripper-29-1"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "model": "Fat Quad 26\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.albes.com/products/se-bikes-fat-quad-26-bike-1"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "26\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-se-bikes-fat-quad-26-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Fat Quad 26\"",
+     "title": "SE Bikes Fat Quad 26\" Bike",
+     "gen": "Fat Quad 26\"",
+     "price": "1199,99 USD (prix public, albes.com)",
+     "weight": "35.8 lbs / 16.23 kgs",
+     "source": "https://www.albes.com/products/se-bikes-fat-quad-26-bike-1",
+     "specs": {
+      "frame": "6060 Aluminum, Single Downtube Fat Quad Design, Internally-machined Integrated Head Tube, Looptail Rear End, Retro Dropouts, 100mm Euro Bottom Bracket, 170mm Spaced Dropouts, Disc Brake Tabs",
+      "fork": "Landing Gear, Full Cr-Mo, Disc Tabs, 450mm Axle to Crown, 38mm Offset, 135mm Spaced Dropouts",
+      "crank": "SE V-Ridge 3-pc Cr-Mo Cranks,175mm, External Sealed Bearing Euro Bottom Bracket, 200mm Spindle length, 19mm Spindle Diameter, 27T Alloy SE Racing Sprocket",
+      "chain": "KMC S1",
+      "wheels": "Alloy 36H Hubs, Sealed Rear, 135mm Front Hub & 170mm Rear Hub, w/ SE Bubble Fat 65mm Rims, 14T Cassette, Stainless Spokes",
+      "tires": "Vee Tire Co x SE Racing Chicane, 26\" x 3.5\", 72TPI, Front & Rear,",
+      "headset": "FSA Orbit CE, Sealed 1-1/8\" Integrated",
+      "stem": "Retro Alloy Top-Load w/ Engraved SE Logo on Top & Sides, 55mm Reach",
+      "bar": "Big Honkin' Cr-Mo Cruiser Bar, 29\" x 7\", 12° Backsweep, 2° Upsweep",
+      "grips": "Special Edition ODI Mushroom II Dual-Ply Grips, Made in USA",
+      "post": "Micro-Adjust Alloy, 27.2mm",
+      "saddle": "SE Flyer Seat w/ Custom SE Bottle Opener Brace",
+      "pedals": "X-Pedo Low-profile Platform w/ Removable Pins",
+      "brakes": "Levier : Tektro HD-M285, 2-Finger Alloy, Front & Rear",
+      "accessories": "Collier de selle : SE Racing Champ Clamp, Alloy, 31.8mm Inner Diameter"
+     },
+     "id": "6369faa5ac",
+     "geoId": "bmx-se-bikes-fat-quad-26-1"
+    }
+   ]
+  },
+  {
+   "model": "Fat Ripper 26\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.albes.com/products/se-bikes-fat-ripper-26-bike"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "26\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-se-bikes-fat-ripper-26-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Fat Ripper 26\"",
+     "title": "SE Bikes Fat Ripper 26\" Bike",
+     "gen": "Fat Ripper 26\"",
+     "price": "1199,99 USD (prix public, albes.com)",
+     "source": "https://www.albes.com/products/se-bikes-fat-ripper-26-bike",
+     "specs": {
+      "frame": "6066 Aluminum Floval Tubing, Internally-machined Integrated Head Tube, Symmetrical Looptail Rear End, Seatstays Wrap, Disc Brake Tabs, 100mm Euro Bottom Bracket, 170mm Spaced Dropouts",
+      "fork": "Landing Gear, Full Cr-Mo, Disc Tabs, 450mm Axle to Crown, 38mm Offset, 135mm Spaced Dropouts",
+      "crank": "SE V-Ridge 3-pc Cr-Mo Cranks,170mm, External Sealed Bearing Euro Bottom Bracket, 200mm Spindle length, 19mm Spindle Diameter, 27T Alloy SE Racing Sprocket",
+      "chain": "KMC S1",
+      "wheels": "Alloy 36H Hubs, Sealed Rear, 135mm Front Hub & 170mm Rear Hub, SE Bubble Fat 65mm Rims w/ Metal Eyelets, 14T Cassette, Stainless Spokes",
+      "tires": "SE x Vee Tire Co Chicane, 26\" x 3.5\", 72TPI, Front & Rear",
+      "headset": "FSA Integrated Orbit CE, Sealed 1-1/8\"",
+      "stem": "Retro Alloy Top-Load w/ Engraved SE Logo on Top & Sides, 55mm Reach",
+      "bar": "Big Honkin' Cr-Mo Cruiser Bar, 29\" x 7\", 12° Backsweep, 2° Upsweep",
+      "grips": "Special Edition ODI Mushroom II Dual-Ply Grips, Made in USA, w/ SE Donuts",
+      "post": "Micro-Adjust Alloy, 27.2mm",
+      "saddle": "New SE Captive Seat, Concave Design for Ultimate Hold & Comfort, w/ Custom SE Bottle Opener Brace",
+      "pedals": "Wellgo Low-profile Platform",
+      "brakes": "Levier : Shimano MT200, 2/3-Finger, Mineral Oil, Funnel Bleeding, Rear Only",
+      "accessories": "Collier de selle : Alloy, 31.8mm Inner Diameter"
+     },
+     "id": "46ad1b0a02",
+     "geoId": "bmx-se-bikes-fat-ripper-26-1"
+    }
+   ]
+  },
+  {
+   "model": "Floval Flyer Cruiser 24\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Race",
+   "category": "Cruiser",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "24\""
+     ],
+     "geometry": {
+      "headAngle": [
+       73.5
+      ],
+      "seatAngle": [
+       73
+      ],
+      "chainstay": [
+       391
+      ],
+      "wheelbase": [
+       980
+      ],
+      "bbHeight": [
+       305
+      ]
+     },
+     "sources": [
+      "https://www.albes.com/products/se-bikes-floval-flyer-24-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "24\""
+     },
+     "id": "bmx-se-bikes-floval-flyer-24-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "Floval Flyer 24\"",
+     "title": "SE Bikes Floval Flyer 24\" Bike",
+     "gen": "Floval Flyer 24\"",
+     "price": "929,99 USD (prix public, albes.com)",
+     "source": "https://www.albes.com/products/se-bikes-floval-flyer-24-bike",
+     "specs": {
+      "crank": "180mm",
+      "stem": "53mm",
+      "bar": "Width",
+      "post": "Diameter",
+      "saddle": "Tube, Center To Top"
+     },
+     "id": "433bef7a46",
+     "geoId": "bmx-se-bikes-floval-flyer-24-1"
+    }
+   ]
+  },
+  {
+   "model": "Lil Flyer 16\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.albes.com/products/se-bikes-lil-flyer-16-bike-2022"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "16\""
+     },
+     "id": "bmx-se-bikes-lil-flyer-16-1"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "model": "Micro Ripper Balance 12\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "Draisienne",
+   "category": "Draisienne",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.albes.com/products/s-e-bikes-micro-ripper-balance-bike-2022"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "12\""
+     },
+     "id": "bmx-se-bikes-micro-ripper-balance-12-1"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "model": "Monster Ripper 29+ 29\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.albes.com/products/se-bikes-monster-ripper-29-bike-2022"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "29\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-se-bikes-monster-ripper-29-29-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Monster Ripper 29+ 29\"",
+     "title": "SE Bikes Monster Ripper 29+ Bike",
+     "gen": "Monster Ripper 29+ 29\"",
+     "price": "999,99 USD (prix public, albes.com)",
+     "weight": "34.2 lbs / 15.51 kgs",
+     "source": "https://www.albes.com/products/se-bikes-monster-ripper-29-bike-2022",
+     "specs": {
+      "frame": "6061 Aluminum Floval Tubing, Internally-machined Integrated Head Tube, Looptail Rear End, Retro Dropouts, 73mm Euro Bottom Bracket, 142mm Spaced Dropouts, Disc Brake Tabs",
+      "fork": "Landing Gear, Full Cr-Mo, Disc Tabs, 445mm Axle to Crown, 39mm Offset, 110mm Spaced Dropouts",
+      "crank": "SE Racing 175mm Forged Alloy 2-pc Cranks, Pedal Boss Inserts, External Sealed Euro Bottom Bracket, 24mm Hollow Alloy Spindle, 39T Alloy Chainring",
+      "chain": "KMC S2",
+      "wheels": "Alloy 36H Nutted Hubs, Sealed Rear, 110mm Front Hub & 142mm Rear Hub, w/ 42mm Double-Wall Disc Rims, 20T Cassette, Stainless Spokes",
+      "tires": "Vee Tire Co x SE Racing Speedster, 29” x 2.8” Front & Rear",
+      "headset": "FSA Integrated Orbit CE, Sealed 1-1/8”",
+      "stem": "Retro Alloy Top-Load w/ Engraved SE Logo on Top & Sides, 55mm Reach",
+      "bar": "Big Honkin’ Cr-Mo Cruiser Bar, 29” x 7”, 12° Backsweep, 2° Upsweep",
+      "grips": "Special Edition ODI Mushroom II Dual-Ply Grips, Made in USA, w/ 45 Years of Radness SE Donuts",
+      "post": "Micro-Adjust Alloy, 27.2mm",
+      "saddle": "Monster Flyer Seat w/ Custom SE Bottle Opener Brace",
+      "pedals": "Wellgo Low-profile Platform",
+      "brakes": "Levier : Tektro HD-M285, 2-Finger Alloy, Front & Rear",
+      "accessories": "Collier de selle : Alloy, 31.8mm Inner Diameter"
+     },
+     "id": "be3e42672d",
+     "geoId": "bmx-se-bikes-monster-ripper-29-29-1"
+    }
+   ]
+  },
+  {
+   "model": "OM Flyer 26\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.albes.com/products/se-bikes-om-flyer-26-bike-2023"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "26\""
+     },
+     "id": "bmx-se-bikes-om-flyer-26-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "OM Flyer 26\"",
+     "title": "SE Bikes OM Flyer 26\" Bike",
+     "gen": "OM Flyer 26\"",
+     "price": "1049,95 USD (prix public, albes.com)",
+     "source": "https://www.albes.com/products/se-bikes-om-flyer-26-bike-2023",
+     "specs": {
+      "frame": "100% Cr-Mo Tubing, Butted Top Tube & Down Tube, Looptail Rear End, 68mm American Bottom Bracket, Wide Rear Stays, Retro Dropouts",
+      "fork": "Landing Gear, Full Cr-Mo",
+      "crank": "SE V-Ridge 3-pc Cr-Mo Cranks, 170mm, Sealed Bearing American Bottom Bracket, SE Star Spider, 150mm Spindle Length, 19mm Spindle Diameter, 33T Alloy SE Racing Sprocket",
+      "chain": "KMC S1",
+      "wheels": "Sealed Bearing SE Mohawk Flip Flop Hubs, 36H High-Flange Alloy, Double-wall Rims w/ Eyelets, 14T Freewheel, Stainless Spokes",
+      "tires": "SE Bozack, Street Proven Multi-Purpose Compound, Wrap Around Urban Tread Pattern, Grooved SE Wing Logo, 26\" x 2.4\" Front & Rear",
+      "headset": "Tange 1-1/8\" Threadless",
+      "stem": "Scot Enterprises Retro Alloy Top-Load w/ Engraved SE Logo on Top & Sides, 55mm Reach",
+      "bar": "Cr-Mo Power Wing Cruiser Bar, 28\" x 7\", 10° Backsweep, 1° Upsweep",
+      "grips": "Oakley B-1B, Made in USA",
+      "post": "Micro-Adjust Alloy, 25.4mm",
+      "saddle": "SE Flyer Seat w/ Custom SE Bottle Opener Brace",
+      "pedals": "X-Pedo Low-profile Platform w/ Removable Pins",
+      "brakes": "Levier : Tektro 316A, 2-Finger Alloy",
+      "accessories": "Collier de selle : SE Racing Champ Clamp, Alloy, 28.6mm Inner Diameter"
+     },
+     "id": "6f3b67f684",
+     "geoId": "bmx-se-bikes-om-flyer-26-1"
+    }
+   ]
+  },
+  {
+   "model": "PK Ripper Super Elite",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Race",
+   "category": "Race",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.albes.com/products/s-e-bikes-pk-ripper-super-elite-race-bike"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-se-bikes-pk-ripper-super-elite-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "PK Ripper Super Elite",
+     "title": "S.E Bikes PK Ripper Super Elite Race Bike",
+     "gen": "PK Ripper Super Elite",
+     "price": "1049,99 USD (prix public, albes.com)",
+     "source": "https://www.albes.com/products/s-e-bikes-pk-ripper-super-elite-race-bike",
+     "specs": {
+      "frame": "Super Elite Design, Lightweight 6066 Aluminum Floval Tubing w/ Bi-Oval Down Tube, 1-1/8\"-1.5\" Tapered Integrated Head Tube, PF30 Bottom Bracket, 68mm Wide BB, Tapered Rear Stays, 3D 20mm Dropouts, Built-in Chain Tensioners",
+      "fork": "Super Elite Landing Gear, Full Cr-Mo, Tapered Steerer Tube, Tapered Legs, 20mm Closed Dropouts",
+      "crank": "SE Racing 175mm Forged Alloy 2-pc Crankset, Sealed PF30 Bottom Bracket, 30mm Hollow Alloy Spindle, Alloy 44T Chainring, BCD 104mm",
+      "chain": "KMC Z1",
+      "wheels": "Sealed Bearing Alloy Hubs, 20mm Hollow Front Through Axle, 15mm Hollow Rear Through Axle, Alienation Deviant 32H Front & Alienation Black Sheep 36H Rear, Double-Wall Rims, 16T Cassette, Stainless Spokes",
+      "tires": "Vee Tire Co Speed Booster, 20\" x 1.95\" Front, 20\" x 1.75\" Rear",
+      "headset": "Neco, Sealed 1-1/8\"-1.5\" Tapered, Integrated Headset",
+      "stem": "Promax Impact, 6061-T6 Aluminum, CNC Machined Hollowed Out Center, Lightweight External Cutouts, Hidden Top Cap, 53mm Reach",
+      "bar": "Cr-Mo PK Bar, 28.5\" x 8.25\", 10° Backsweep, 1° Upsweep",
+      "grips": "SE Racing Mushroom Wing Grips w/ SE Rubber End Plugs",
+      "post": "Pivotal Alloy, 27.2mm, Promax Quick Release Seat Clamp",
+      "saddle": "SE Racing Pivotal Race Seat",
+      "pedals": "X-Pedo Low-profile Platform w/ Removable Pins",
+      "brakes": "Levier : Promax SE-342, 2-Finger Alloy",
+      "accessories": "Collier de selle : Promax Quick Release, 31.8mm Inner Diameter"
+     },
+     "id": "587c11e72b",
+     "geoId": "bmx-se-bikes-pk-ripper-super-elite-1"
+    }
+   ]
+  },
+  {
+   "model": "Quadangle looptail 29\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.albes.com/products/se-bikes-quadangle-looptail-29-bike"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "29\""
+     },
+     "id": "bmx-se-bikes-quadangle-looptail-29-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Quadangle looptail 29\"",
+     "title": "SE Bikes Quadangle looptail 29\" Bike",
+     "gen": "Quadangle looptail 29\"",
+     "price": "1199,99 USD (prix public, albes.com)",
+     "source": "https://www.albes.com/products/se-bikes-quadangle-looptail-29-bike",
+     "specs": {
+      "frame": "100% Cr-Mo Tubing, Classic Double Downtube Design, Internal Cable Routing, Looptail Rear End, heat Treated Retro Dropouts, Limited Edition & Individually Numbered on the Inside of the Rear Dropout",
+      "fork": "Landing Gear, Full Cr-Mo",
+      "crank": "SE TSC Cr-Mo 3-pc Lightweight Cranks, Non-pinch bolt, Full Wrap Pedal Bosses, 170mm, Sealed American Bottom Bracket, 141mm Spindle Length, 19mm Spindle Diameter, 33T Alloy SE Quad Sprocket",
+      "chain": "KMC S1",
+      "wheels": "SE Mohawk Sealed Bearing Flip Flop Hubs, 36H High-Flange Alloy, Double-wall Rims w/ Eyelets, 15T 9-Pawl, 108 Clicks LOUD Freewheel, Stainless Spokes",
+      "tires": "Vee Tire Co x SE Racing Speedster, 29\" x 2.10\" Front & Rear",
+      "headset": "Tange 1-1/8\" Threadless",
+      "stem": "Retro Alloy Top-Load w/ Engraved SE Logo & Lightweight Cutouts, 55mm Reach",
+      "bar": "Cr-Mo Power Wing Cruiser Bar, 28\" x 7\", 10° Backsweep, 1° Upsweep",
+      "grips": "ODI Long Neck Grips, Made in USA, w/ ODI End Plugs",
+      "post": "Micro-Adjust Alloy, 27.2mm",
+      "saddle": "New SE Captive Seat, Concave Design for Ultimate Hold & Comfort, w/ Custom SE Bottle Opener Brace",
+      "pedals": "X-Pedo Low-profile Platform w/ Removable Pins",
+      "brakes": "Levier : Tektro 316A, 2-Finger Alloy",
+      "accessories": "Collier de selle : SE Racing Champ Clamp, Alloy, 29.8mm Inner Diameter"
+     },
+     "id": "b6a3179253",
+     "geoId": "bmx-se-bikes-quadangle-looptail-29-1"
+    }
+   ]
+  },
+  {
+   "model": "Ripper",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Race",
+   "category": "Race",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.albes.com/products/se-bikes-mini-ripper-race-bike",
+      "https://www.albes.com/products/se-bikes-ripper-bike-1"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-se-bikes-ripper-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Ripper",
+     "title": "SE Bikes Ripper Bike",
+     "gen": "Ripper",
+     "price": "699,95 USD (prix public, albes.com)",
+     "source": "https://www.albes.com/products/se-bikes-ripper-bike-1",
+     "specs": {
+      "frame": "6061 Aluminum Floval Tubing, 68mm Wide Euro Bottom Bracket, SE Wave Dropouts",
+      "fork": "Landing Gear",
+      "crank": "SE 3-pc 6061 Alloy, 170mm, Euro-Sealed Bearing Bottom Bracket, 117.5mm Spindle Length, 38T Chainring",
+      "chain": "KMC S1",
+      "wheels": "SE Racing Alloy 36H Flip-Flop Hubs w/ Alex C1000 Rims, 14T Freewheel",
+      "tires": "Vee Tire Co x SE Racing Cub, 20\" x 2.0\" Front & Rear",
+      "headset": "Tange 1-1/8\" Threadless",
+      "stem": "SE Top-Load Alloy w/ Weight-Saving Cutouts, Hidden Top Cap, 40mm Reach",
+      "bar": "SE Wing Bar, 25.5\" x 7\", 11° Backsweep, 3° Upsweep",
+      "grips": "SE Flangeless Mushroom Wing Grips w/ SE Rubber End Plugs",
+      "post": "ace Rocker Micro-Adjust Alloy, 27.2mm",
+      "saddle": "SE Ripper Seat w/ Super Grippy Top Cover",
+      "pedals": "SE Nylon Fiber Platform",
+      "brakes": "Levier : Promax 2-Finger Alloy",
+      "accessories": "Collier de selle : Alloy, 31.8mm Inner Diameter"
+     },
+     "id": "bebb8cf076",
+     "geoId": "bmx-se-bikes-ripper-1"
+    },
+    {
+     "build": "Mini",
+     "title": "SE Bikes Mini Ripper Race Bike",
+     "gen": "Ripper",
+     "price": "749,99 USD (prix public, albes.com)",
+     "weight": "15.8 lbs / 7.03 kgs",
+     "source": "https://www.albes.com/products/se-bikes-mini-ripper-race-bike",
+     "specs": {
+      "frame": "Lightweight 6066 Aluminum Floval Tubing, Internally Machined Integrated Head Tube, Bi-Oval Down Tube, 68mm Wide BB, Rectangular Seat & Chainstays, 3D-Forged Dropouts",
+      "fork": "6066 Alloy Landing Gear, Alloy Steerer Tube",
+      "crank": "SE Racing 3-pc Alloy, 145mm, Euro-Sealed Bearing Bottom Bracket, 103mm Spindle Length, 37T Alloy Chainring",
+      "chain": "KMC Z1",
+      "wheels": "Sealed Bearing Hollow Axle Alloy Hubs w/ Alienation Ankle Biter Double-Wall, 28H Rims, 14T Cassette, Stainless Spokes",
+      "tires": "Vee Tire Co Speed Booster 20\" x 1-1/8\" Front & Rear",
+      "headset": "Neco Sealed 1\" Integrated Headset",
+      "stem": "Promax Impact Mini 1\", 6061-T6 Alloy, CNC Machined Hollowed Out Center, Lightweight External Cutouts, Hidden Top Cap, 40mm Reach",
+      "bar": "Alloy SE Mini Wing Bar, 20.5\" x 2.5\", 8° Backsweep, 1° Upsweep",
+      "grips": "Mini Grips",
+      "post": "Integrated Alloy, 22.2mm",
+      "saddle": "SE Racing Mini w/ Integrated Alloy Post",
+      "pedals": "Wellgo Alloy Caged, Cr-Mo Axle",
+      "brakes": "Levier : Promax SE-341, 2-Finger Alloy",
+      "accessories": "Collier de selle : Alloy, 25.4mm Inner Diameter"
+     },
+     "id": "9b68c628ab",
+     "geoId": "bmx-se-bikes-ripper-1"
+    }
+   ]
+  },
+  {
+   "model": "So Cal Flyer 24\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 21.25\""
+     ],
+     "geometry": {
+      "headAngle": [
+       73.5
+      ],
+      "seatAngle": [
+       72
+      ],
+      "topTube": [
+       541
+      ],
+      "chainstay": [
+       413
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/se-bikes-so-cal-flyer-24-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "24\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-se-bikes-so-cal-flyer-24-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 21.25\"",
+     "title": "SE Bikes So Cal Flyer 24\" BMX Bike",
+     "gen": "So Cal Flyer 24\"",
+     "price": "678,99 GBP (prix public, sourcebmx.com)",
+     "weight": "28.3 lbs",
+     "source": "https://www.sourcebmx.com/products/se-bikes-so-cal-flyer-24-bmx-bike",
+     "specs": {
+      "frame": "6061 aluminum",
+      "fork": "Landing Gear",
+      "brakes": "Promax V Brake",
+      "crank": "SE 3-pc Cr-Mo, 180mm",
+      "chainring": "32T SE Sprocket",
+      "bb": "Sealed Mid",
+      "rims": "Double-wall",
+      "hubs": "SE Racing Alloy 36H",
+      "hubsR": "SE Racing Alloy 36H Flip-Flop Hubs 14T Freewheel",
+      "tires": "SE Bozack, Street Proven Multi Purpose Compound, Wrap Around Urban Tread Pattern, Grooved SE Wing Logo, 24\" x 2.4\" Front & Rear",
+      "headset": "FSA No.10, 1-1/8\" Internal",
+      "stem": "SE BIKELIFE Alloy Top-Load, 55mm Reach",
+      "bar": "Big Honkinish Cruiser Bar, 28.5\" x 6.5\", 10° Backsweep, 1° Upsweep",
+      "saddle": "SE So Cal Flyer Seat w/ Super Grippy Top Cover",
+      "pedals": "SE Nylon Fiber Platform"
+     },
+     "id": "2fa132a39b",
+     "geoId": "bmx-se-bikes-so-cal-flyer-24-1"
+    },
+    {
+     "build": "So Cal Flyer 24\"",
+     "title": "SE Bikes So Cal Flyer 24\" Bike",
+     "gen": "So Cal Flyer 24\"",
+     "price": "789,95 USD (prix public, albes.com)",
+     "source": "https://www.albes.com/products/se-bikes-so-cal-flyer-24-bike-2023",
+     "specs": {
+      "frame": "6061 Aluminum Floval Tubing, Internal Head Tube, 68mm Wide Mid Bottom Bracket, Wide Rear Stays, SE Wave Dropouts",
+      "fork": "Landing Gear",
+      "crank": "SE 3-pc Cr-Mo, 170mm, Sealed Bearing Mid Bottom Bracket, 150mm Spindle Length, 19mm Spindle Diameter, 33T SE Sprocket",
+      "chain": "KMC S1",
+      "wheels": "SE Racing Alloy 36H Flip-Flop Hubs w/ Double-wall Rims, 14T Freewheel",
+      "tires": "SE Bozack, Street Proven Multi-Purpose Compound, Wrap Around Urban Tread Pattern, Grooved SE Wing Logo, 24\" x 2.4\" Front & Rear",
+      "headset": "FSA Internal, No.10, 1-1/8\"",
+      "stem": "SE Bike Life Alloy Top-Load, 55mm Reach",
+      "bar": "Big Honkinish Cruiser Bar, 28.5\" x 6.5\", 10° Backsweep, 1° Upsweep",
+      "grips": "SE Flangeless Mushroom Wing Grips w/ SE Rubber End Plugs",
+      "post": "Micro-Adjust Alloy, 27.2mm",
+      "saddle": "New SE Captive Seat, Concave Design for Ultimate Hold & Comfort, w/ Custom SE Bottle Opener Brace (Silver Streak & Matte Red Models w/ SE Flyer Seat)",
+      "pedals": "SE Nylon Fiber Platform",
+      "brakes": "Levier : Promax 2-Finger Alloy",
+      "accessories": "Collier de selle : Alloy, 31.8mm Inner Diameter"
+     },
+     "id": "b01aa64dc8",
+     "geoId": "bmx-se-bikes-so-cal-flyer-24-1"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-09"
+}

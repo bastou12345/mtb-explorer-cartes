@@ -1,0 +1,109 @@
+{
+ "brand": "Wildcat",
+ "models": [
+  {
+   "model": "Lynx 16\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.albes.com/products/lynx-16-bmx-black",
+      "https://www.albes.com/products/lynx-16-bmx-blue"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "16\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-wildcat-lynx-16-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Lynx 16\"",
+     "title": "Lynx 16\" BMX Black",
+     "gen": "Lynx 16\"",
+     "price": "649,00 USD (prix public, albes.com)",
+     "source": "https://www.albes.com/products/lynx-16-bmx-black",
+     "specs": {
+      "frame": "full 4130 chromoly, CNC MID BB, L-16\", Integrated head tube, removable U brake bracket, including chain tensioners",
+      "fork": "CNC steer tube, inner thread, CNC hollow, taper tube legs, aluminium press top cap",
+      "brakes": "6061 aluminium U brake",
+      "crank": "3pcs, 4130 chromoly, sealed bearing, 140mm long, 8 spindles axle",
+      "chainring": "7075 aluminum, full CNC machine, 25t, guard sprocket",
+      "chain": "Pro half link",
+      "cassette": "mini cassette 9t driver, full CNC, sealed bearing, 60sounds",
+      "rims": "double wall aluminium, 16x28",
+      "hubs": "16x28H, aluminium, full CNC, 7075",
+      "hubsR": "16x28H, 6061 aluminium shell, T6, full CNC, 9t driver, sealed bearing",
+      "tires": "Pro street, 16x2.25, 60PSI",
+      "stem": "Top load, 6061 aluminium",
+      "grips": "145mm long, soft carton with flange",
+      "post": "6061 aluminium, 25.4, full CNC",
+      "saddle": "Pivotal seat, Kevlar coated,",
+      "pedals": "Nylon material, 9/16"
+     },
+     "id": "fb8ce047a1",
+     "geoId": "bmx-wildcat-lynx-16-1"
+    }
+   ]
+  },
+  {
+   "model": "Pro Series P30",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.albes.com/products/pro-series-p30-black"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-wildcat-pro-series-p30-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Pro Series P30",
+     "title": "Pro Series P30 Black",
+     "gen": "Pro Series P30",
+     "price": "599,00 USD (prix public, albes.com)",
+     "weight": "rating : 265lb capacity on 3 piece crank bikes.",
+     "source": "https://www.albes.com/products/pro-series-p30-black",
+     "specs": {
+      "frame": "Full 4130 Cro Moly frame",
+      "fork": "CNC tube",
+      "brakes": "disc brakes with gyro kit",
+      "crank": "Solid 3-piece Cro Moly crank with Wildcat patented high-speed bearings",
+      "chain": "Half link pro, KMC",
+      "cassette": "Pro 9t, CNC 2 bearing",
+      "tires": "Pro Street 2022 tires, up to 65psi (recommend 45psi), lighter and faster roll speed",
+      "stem": "6061 Aluminum forged, top load",
+      "bar": "Super light and strong, 4 piece 6061 Auminum — medium size",
+      "saddle": "Pivotal Kevlar coated anodised black aluminum seat post"
+     },
+     "id": "7a95a24590",
+     "geoId": "bmx-wildcat-pro-series-p30-1"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-09"
+}

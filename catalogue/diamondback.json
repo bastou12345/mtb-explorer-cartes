@@ -1,0 +1,153 @@
+{
+ "brand": "Diamondback",
+ "models": [
+  {
+   "model": "Floor Pump",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.diamondback.com/products/floor-bike-pump"
+     ],
+     "frameOnly": true,
+     "frame": {},
+     "id": "bmx-diamondback-floor-pump-1"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "model": "PL-26 26\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [
+    2025
+   ],
+   "geo": [
+    {
+     "years": [
+      2025
+     ],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://bikes.fan/diamondback-pl-26-2025/"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "26\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-diamondback-pl-26-26-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2025",
+     "build": "PL-26 26\"",
+     "title": "Diamondback PL-26 2025",
+     "gen": "PL-26 26\"",
+     "price": "825 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/diamondback-pl-26-2025/",
+     "specs": {
+      "frame": "Full Chromo",
+      "fork": "Chromo",
+      "brakes": "Tektro — levier : Tektro",
+      "crank": "Classic Flight Cranks, Dual Pinch, Chromo, w/Chrome Finish and Retro Decal, 180mm",
+      "bb": "Sealed Euro BB",
+      "chain": "KMC Z33",
+      "cassette": "17t",
+      "rims": "Alloy, 36h",
+      "hubs": "Aluminum Fully Sealed",
+      "hubsR": "Aluminum, Flip-Flop, Fully Sealed",
+      "spokes": "14g Stainless Steel",
+      "tires": "Vee Speedster 26 x 2.0",
+      "headset": "Sealed Integrated Headset 1 1/8, Aluminum top cap",
+      "stem": "RL Aluminum HollowPoint 55mm",
+      "bar": "Chromo 7.5\" Rise/ 28.5\" Wide 10 deg Back, 4 deg Up, Chrome Finish",
+      "grips": "RL Pro Hex Grips",
+      "post": "Aluminum 25.4mm",
+      "saddle": "Retro Kashimax style, no cover",
+      "pedals": "Bear Cage Aluminum 9/16\" Platform"
+     },
+     "id": "1ee19378d4",
+     "geoId": "bmx-diamondback-pl-26-26-1"
+    }
+   ]
+  },
+  {
+   "model": "SQB-26 26\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [
+    2025
+   ],
+   "geo": [
+    {
+     "years": [
+      2025
+     ],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://bikes.fan/diamondback-sqb-26-2025/"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "26\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-diamondback-sqb-26-26-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2025",
+     "build": "SQB-26 26\"",
+     "title": "Diamondback SQB-26 2025",
+     "gen": "SQB-26 26\"",
+     "price": "850 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/diamondback-sqb-26-2025/",
+     "specs": {
+      "frame": "6061 Alloy, Gussets, Oversized CS",
+      "fork": "Full Chromo",
+      "brakes": "Tektro — levier : Tektro",
+      "crank": "Classic Flight Cranks, Dual Pinch, Chromo, w/Chrome Finish and Retro Decal, 180mm",
+      "bb": "Bottom Bracket Sealed Euro BB",
+      "chain": "KMC Z33",
+      "cassette": "17t",
+      "rims": "Alloy, 36h",
+      "hubs": "Aluminum Fully Sealed",
+      "hubsR": "Aluminum, Flip-Flop, Fully Sealed",
+      "spokes": "4g Stainless Stee",
+      "tires": "Vee Speedster 26 x 2.125",
+      "headset": "Sealed Integrated Headset 1 1/8, Aluminum top cap",
+      "stem": "RL Aluminum HollowPoint 55mm",
+      "bar": "V-Bar, Chromo 7.5\" Rise/ 28.5\" Wide, 10 Deg Back, 4 Deg Up, Chrome Finish",
+      "grips": "RL Pro Hex Grips",
+      "post": "Aluminum 27.2mm",
+      "saddle": "Redline Sport w/ Classic Pleat Pattern",
+      "pedals": "Bear Cage Aluminum 9/16\" Platform"
+     },
+     "id": "a1966fdfac",
+     "geoId": "bmx-diamondback-sqb-26-26-1"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-09"
+}

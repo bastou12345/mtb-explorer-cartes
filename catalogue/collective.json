@@ -1,0 +1,77 @@
+{
+ "brand": "Collective",
+ "models": [
+  {
+   "model": "CS 16\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.sourcebmx.com/products/collective-cs-junior-16-bmx-bike-black"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "16\""
+     },
+     "id": "bmx-collective-cs-16-1"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "model": "CS-Pro Cassette",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.sourcebmx.com/products/collective-cs-pro-cassette-bmx-bike-black"
+     ],
+     "frameOnly": true,
+     "frame": {},
+     "id": "bmx-collective-cs-pro-cassette-1"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "model": "CS-Pro Freecoaster",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.sourcebmx.com/products/collective-cs-pro-freecoaster-bmx-bike-black"
+     ],
+     "frameOnly": true,
+     "frame": {},
+     "id": "bmx-collective-cs-pro-freecoaster-1"
+    }
+   ],
+   "builds": []
+  }
+ ],
+ "updated": "2026-12-09"
+}

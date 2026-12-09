@@ -1,0 +1,568 @@
+{
+ "brand": "Eastern",
+ "models": [
+  {
+   "model": "Big Reaper Ltd 26\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.easternbikes.com/products/big-reaper-26-ltd"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "26\""
+     },
+     "id": "bmx-eastern-big-reaper-ltd-26-1"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "model": "Cobra",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.easternbikes.com/products/cobra"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-eastern-cobra-1"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "model": "Commando Ltd 24\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.easternbikes.com/products/commando"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "24\""
+     },
+     "id": "bmx-eastern-commando-ltd-24-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Commando Ltd 24\"",
+     "title": "Commando 24\" Ltd",
+     "gen": "Commando Ltd 24\"",
+     "price": "449,99 USD (prix public, easternbikes.com)",
+     "source": "https://www.easternbikes.com/products/commando",
+     "specs": {
+      "frame": "Not intended for tricks or jumping. · Chromoly Frame and Fork · 3-Piece, Tubular Heat-Treated Chromoly Cranks · Alloy Sprocket · Layback Seatpost · Eastern Riblet Grips · 24\" Eastern Tires · Sealed Rear Hub"
+     },
+     "id": "96b0c174a8",
+     "geoId": "bmx-eastern-commando-ltd-24-1"
+    }
+   ]
+  },
+  {
+   "model": "Element",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.easternbikes.com/products/element",
+      "https://www.sourcebmx.com/products/eastern-element-20-bmx-bike"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-eastern-element-1"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "model": "Growler 26\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.easternbikes.com/products/growler-26"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "26\""
+     },
+     "id": "bmx-eastern-growler-26-1"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "model": "Growler 29\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.easternbikes.com/products/growler-29"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "29\""
+     },
+     "id": "bmx-eastern-growler-29-1"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "model": "Growler Ltd 26\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.easternbikes.com/products/growler-26-ltd"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "26\""
+     },
+     "id": "bmx-eastern-growler-ltd-26-1"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "model": "Javelin",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.albes.com/products/eastern-javelin-20-bmx-bike",
+      "https://www.easternbikes.com/products/javelin"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier (chromoly + hi-ten)"
+     },
+     "id": "bmx-eastern-javelin-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Javelin",
+     "title": "Eastern Bikes Javelin Bike",
+     "gen": "Javelin",
+     "price": "399,99 USD (prix public, albes.com)",
+     "weight": "25.7 Lbs | Top Tube: 20.5\"",
+     "source": "https://www.albes.com/products/eastern-javelin-20-bmx-bike",
+     "specs": {
+      "frame": "Hi-Tensile Steel with Chromoly Down Tube, Mid BB, Internal Headset, Top Tube Size: 20.5″, Chainstay Length: 13.38″",
+      "fork": "Chromoly Steerer Tube with Hi-tensile steel Tapered legs, 3/8\" dropouts, Fork Rake: 28mm",
+      "brakes": "U-Brake, Forged Alloy, Wide Body, Grey Brake Pads",
+      "crank": "3-Piece, Tubular Heat-Treated Chromoly, 170mm",
+      "bb": "Sealed Bearing Mid",
+      "chain": "KMC Z510 1/2 x 1/8",
+      "rims": "Alloy, Double Wall, 36 Spokes",
+      "hubs": "Sealed Bearings, Forged Alloy Shell, 36 Spokes, 3/8\" Chromoly Axle",
+      "hubsR": "Sealed Bearings, Forged Alloy Shell, 36 Spokes, 14mm Chromoly Axle",
+      "tires": "20 x 2.3",
+      "headset": "Integrated 45°X45° Sealed Cartridge Bearing",
+      "stem": "Forged Alloy Top Load Stem",
+      "bar": "Hi-Ten 8.5\" Upsweep/Backsweep 12⁰/1⁰",
+      "grips": "Eastern Riblet Grips",
+      "pedals": "Eastern Atom Plastic Pedal with 9/16\" Axle"
+     },
+     "id": "947ac18a24",
+     "geoId": "bmx-eastern-javelin-1"
+    }
+   ]
+  },
+  {
+   "model": "Lowdown",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20\""
+     ],
+     "geometry": {
+      "topTube": [
+       508
+      ],
+      "chainstay": [
+       340
+      ]
+     },
+     "sources": [
+      "https://www.albes.com/products/eastern-bikes-lowdown-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-eastern-lowdown-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20\"",
+     "title": "Eastern Bikes Lowdown Bike",
+     "gen": "Lowdown",
+     "price": "299,95 USD (prix public, albes.com)",
+     "source": "https://www.albes.com/products/eastern-bikes-lowdown-bike",
+     "specs": {
+      "frame": "Hi Tensile Steel Lowdown",
+      "fork": "Lowdown - Hi-Tensile Steel, Tapered legs, 3/8\" dropouts",
+      "brakes": "U-Brake, Forged Alloy",
+      "crank": "3-Piece, Tubular Heat-Treated Chromoly, Bolt for Sprocket, Pinch Bolt with 8-Splined Spindle, 165mm 28.6mm Round Arm",
+      "bb": "AM",
+      "chain": "KMC Z410 1/2 x 1/8",
+      "rims": "Alloy, Single Wall, Drilled for 36 Spokes (20\")",
+      "hubs": "Loose Ball, Forged Alloy Shell, Drilled for 36 Spokes, 3/8\" Chromoly Axle",
+      "hubsR": "Sealed Bearings, Forged Alloy Shell Drilled for 36 Spokes, 14mm Chromoly Axle 9 Tooth Driver",
+      "spokes": "14 Gauge with Brass Nipples",
+      "tires": "20 x 2.25",
+      "headset": "Aheadset",
+      "stem": "Forged Alloy Front Load Stem",
+      "bar": "Pad",
+      "grips": "Eastern Riblet Grips",
+      "post": "Steel 200mm",
+      "saddle": "Padded Seat with Railed Supports",
+      "pedals": "Eastern Atom Plastic Pedal with 3/8 Chromoly Axle"
+     },
+     "id": "3cd7e1b024",
+     "geoId": "bmx-eastern-lowdown-1"
+    }
+   ]
+  },
+  {
+   "model": "Nightwasp",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.easternbikes.com/products/nightwasp",
+      "https://www.sourcebmx.com/products/eastern-nightwasp-20-bmx-bike"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-eastern-nightwasp-1"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "model": "Orbit",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.easternbikes.com/products/orbit"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-eastern-orbit-1"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "model": "Paydirt",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.easternbikes.com/products/paydirt"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-eastern-paydirt-1"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "model": "Pusher Balance",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "Draisienne",
+   "category": "Draisienne",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.easternbikes.com/products/pusher"
+     ],
+     "frameOnly": true,
+     "frame": {},
+     "id": "bmx-eastern-pusher-balance-1"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "model": "Reaper",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.easternbikes.com/products/reaper"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-eastern-reaper-1"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "model": "Shovelhead",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.easternbikes.com/products/shovelhead",
+      "https://www.sourcebmx.com/products/eastern-shovelhead-20-bmx-bike"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-eastern-shovelhead-1"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "model": "Thunderbird V1",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.easternbikes.com/products/thunderbird-v1"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-eastern-thunderbird-v1-1"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "model": "Thunderbird V2",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.easternbikes.com/products/thunderbird-v2"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-eastern-thunderbird-v2-1"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "model": "Traildigger",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.easternbikes.com/products/traildigger",
+      "https://www.sourcebmx.com/products/eastern-traildigger-20-bmx-bike"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-eastern-traildigger-1"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "model": "Wolfdog",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.easternbikes.com/products/wolfdog",
+      "https://www.sourcebmx.com/products/eastern-wolfdog-20-bmx-bike"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-eastern-wolfdog-1"
+    }
+   ],
+   "builds": []
+  }
+ ],
+ "updated": "2026-12-09"
+}

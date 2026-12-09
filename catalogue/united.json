@@ -1,0 +1,443 @@
+{
+ "brand": "United",
+ "models": [
+  {
+   "model": "Motocross",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 21\""
+     ],
+     "geometry": {
+      "headAngle": [
+       74.5
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       533
+      ],
+      "chainstay": [
+       337
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/united-motocross-21-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-united-motocross-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 21\"",
+     "title": "United Motocross 21\" BMX Bike",
+     "gen": "Motocross",
+     "price": "499,99 GBP (prix public, sourcebmx.com)",
+     "weight": "TBC",
+     "source": "https://www.sourcebmx.com/products/united-motocross-21-bmx-bike",
+     "specs": {
+      "frame": "Chromoly Top Tube",
+      "fork": "Chromoly Steerer Tube and Hi-Ten Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "28T",
+      "bb": "19mm Mid",
+      "rims": "Single Wall",
+      "hubs": "10mm Sealed Female",
+      "hubsR": "14mm Sealed Cassette",
+      "tires": "2.3\"",
+      "headset": "Integrated",
+      "stem": "Alloy Top Load",
+      "bar": "MATERIAL: Hi-Ten",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Plastic"
+     },
+     "id": "4d079f402a",
+     "geoId": "bmx-united-motocross-1"
+    }
+   ]
+  },
+  {
+   "model": "Recruit",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 18.5\"",
+      "TT 20.25\""
+     ],
+     "geometry": {
+      "topTube": [
+       470,
+       514
+      ]
+     },
+     "sources": [
+      "https://alansbmx.com/products/united-recruit-18-5-tt-bike-gloss-black",
+      "https://www.unitedbikeco.com/products/cbun48bk",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-united-recruit-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.25\"",
+     "title": "United Recruit 20.25\" Gloss Black",
+     "gen": "Recruit",
+     "price": "429,99 USD (prix public, unitedbikeco.com)",
+     "weight": "11.3KG",
+     "source": "https://www.unitedbikeco.com/products/cbun48bk",
+     "specs": {
+      "frame": "1020 HI TEN, WELDED BRAKE MOUNTS, 1 1/8” HEAD TUBE, MID BB, EMBOSSED LOGO TOP TUBE GUSSET",
+      "fork": "CROMO STEERER TUBE, 1020 TAPERED HI TENSILE STEEL LEGS",
+      "brakes": "990",
+      "crank": "3PC 165MM, TUBULAR, 8 SPLINE, PRINTED UNITED LOGO",
+      "chainring": "25T STEEL",
+      "bb": "UNITED SEALED BEARING MID",
+      "chain": "X410",
+      "rims": "ALLOY 36H, SINGLE WALL",
+      "hubs": "36H, LOOSEBALL BEARINGS, 10MM AXLE",
+      "hubsR": "36H SEALED ALLOY CASSETTE HUB WITH 14MM AXLE, SEALED BEARING 9T DRIVER, 4 PAWL, ULTRA LOUD MECHANISM",
+      "tires": "2.3\"",
+      "headset": "UNITED INTEGRATED SEALED BEARING",
+      "stem": "UNITED 50MM REACH TOP LOAD STEM WITH EMBOSSED UNITED LOGO ON FACEPLATE AND FORGED DETAILING ON SIDES",
+      "bar": "8.25” X 27” 1020 HI TENSILE STEEL WITH 1.5° UP SWEEP, 11° BACK SWEEP",
+      "grips": "UNITED TEAM GRIPS & UNITED BAR ENDS",
+      "post": "INTEGRATED WITH SEAT",
+      "saddle": "UNITED PADDED SEAT/POST COMBO WITH CUSTOM SEWN PATCH ON REAR",
+      "pedals": "UNITED SUPREME PC",
+      "color": "GLOSS BLACK",
+      "accessories": "Collier de selle : ALLOY"
+     },
+     "id": "6f9a2e240e",
+     "geoId": "bmx-united-recruit-1"
+    },
+    {
+     "build": "TT 18.5\"",
+     "title": "United Recruit 18.5\" TT Bike Gloss Black",
+     "gen": "Recruit",
+     "price": "429,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/united-recruit-18-5-tt-bike-gloss-black",
+     "specs": {
+      "frame": "1020 Hi Ten, Welded Brake Mounts, 1 1/8” Head Tube, Embossed Logo Top Tube Gusset",
+      "fork": "Cromo Steerer Tube, 1020 Tapered Hi Tensile Steel Legs",
+      "brakes": "990",
+      "crank": "3pc 165mm, Tubular, 8 Spline, Printed United Logo",
+      "chainring": "25t Steel",
+      "bb": "United Sealed Bearing Mid",
+      "chain": "X410",
+      "rims": "Alloy 36h, Single Wall",
+      "hubs": "36h, Looseball Bearings, 10mm Axle",
+      "hubsR": "36h Sealed Alloy Cassette Hub With 14mm Axle, Sealed Bearing 9t Driver, 4 Pawl, Ultra Loud Mechanism",
+      "tireF": "United Direct 20 X 2.3” 65psi",
+      "tireR": "United Direct 20 X 2.1” 65psi",
+      "headset": "United Integrated Sealed Bearing",
+      "stem": "United 50mm Reach Top Load Stem With Embossed United Logo On Faceplate And Forged Detailing On Sides",
+      "bar": "8.25” X 27” 1020 Hi Tensile Steel With 1.5° Up Sweep, 11° Back Sweep",
+      "grips": "United Team Grips & United Bar Ends",
+      "post": "Integrated With Seat",
+      "saddle": "United Padded Seat/post Combo With Custom Sewn Patch On Rear",
+      "pedals": "United Supreme Pc",
+      "accessories": "Collier de selle : Alloy"
+     },
+     "id": "4c0273d6fa",
+     "geoId": "bmx-united-recruit-1"
+    }
+   ]
+  },
+  {
+   "model": "Recruit 16\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 16\""
+     ],
+     "geometry": {
+      "topTube": [
+       406
+      ]
+     },
+     "sources": [
+      "https://www.unitedbikeco.com/products/cbun45bk",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "16\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-united-recruit-16-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 16\"",
+     "title": "United Recruit 16\" Gloss Black",
+     "gen": "Recruit 16\"",
+     "price": "409,99 USD (prix public, unitedbikeco.com)",
+     "weight": "10KG",
+     "source": "https://www.unitedbikeco.com/products/cbun45bk",
+     "specs": {
+      "frame": "1020 HI-TEN, WELDED BRAKE MOUNTS, 1 1/8” HEAD TUBE, MID BB, EMBOSSED LOGO DOWN TUBE GUESST",
+      "fork": "CROMO STEERER TUBE, 1020 HI TENSILE STEEL LEGS",
+      "brakes": "990",
+      "crank": "3PC 127MM TUBULAR, 8 SPLINE WITH PRINTED UNITED LOGO",
+      "chainring": "25T STEEL",
+      "bb": "MID BB",
+      "chain": "X410",
+      "rims": "ALLOY 20H SINGLE WALL",
+      "hubs": "20H 10MM AXLE",
+      "hubsR": "20H SEALED CASSETTE HUB WITH 14MM CROMO AXLE 9T DRIVER",
+      "tires": "2.4\"",
+      "headset": "UNITED INTEGRATED SEALED BEARING",
+      "stem": "UNITED 40MM REACH TOP LOAD STEM",
+      "bar": "7” X 22.5” 1020 HI TENSILE STEEL WITH 1.5° UP-SWEEP & 11° BACK SWEEP",
+      "grips": "UNITED MUSHROOM JR & UNITED BAR ENDS",
+      "saddle": "UNITED RECRUIT JR RAILED WITH UNITED SEWN PATCH ON REAR SEAT POST STEEL W/GUTS 25.4MM",
+      "pedals": "JR SIZE PLASTIC",
+      "color": "GLOSS BLACK",
+      "accessories": "Collier de selle : ALLOY"
+     },
+     "id": "a3af01b84a",
+     "geoId": "bmx-united-recruit-16-1"
+    }
+   ]
+  },
+  {
+   "model": "Recruit 18\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 18\""
+     ],
+     "geometry": {
+      "topTube": [
+       457
+      ]
+     },
+     "sources": [
+      "https://www.unitedbikeco.com/products/cbun46bk",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "18\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-united-recruit-18-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 18\"",
+     "title": "United Recruit 18\" Gloss Black",
+     "gen": "Recruit 18\"",
+     "price": "419,99 USD (prix public, unitedbikeco.com)",
+     "weight": "10.9KG",
+     "source": "https://www.unitedbikeco.com/products/cbun46bk",
+     "specs": {
+      "frame": "1020 HI TEN, WELDED BRAKE MOUNTS, 1 1/8” HEAD TUBE, MID BB, EMBOSSED LOGO TOP TUBE GUSSET",
+      "fork": "CNC CROMO STEERER TUBE, 1020 TAPERED HI TENSILE STEEL LEGS",
+      "brakes": "990",
+      "crank": "3PC 140MM, TUBULAR, 8 SPLINE, PRINTED UNITED LOGO",
+      "chainring": "25T STEEL",
+      "bb": "UNITED SEALED BEARING MID",
+      "chain": "X410",
+      "rims": "Avant : ALLOY 20H, SINGLE WALL / Arrière : ALLOY 36H, SINGLE WALL",
+      "hubs": "20H, LOOSEBALL BEARINGS, 10MM AXLE",
+      "hubsR": "36H SEALED CASSETTE HUB WITH 14MM AXLE, SEALED BEARING 9T DRIVER, 4 PAWL, ULTRA LOUD MECHANISM",
+      "tires": "2.3\"",
+      "headset": "UNITED INTEGRATED SEALED BEARING",
+      "stem": "UNITED 40MM REACH TOP LOAD STEM WITH EMBOSSED UNITED LOGO ON FACEPLATE AND FORGED DETAILING ON SIDES",
+      "bar": "7.75” X 26” 1020 HI TENSILE STEEL WITH 1.5° UP SWEEP, 11° BACK SWEEP",
+      "grips": "UNITED JR & UNITED ENDS",
+      "post": "STEEL W/GUTS 25.4MM",
+      "saddle": "UNITED RECRUIT JR RAILED WITH UNITED SEWN PATCH ON REAR",
+      "pedals": "JUNIOR SIZE PLASTIC",
+      "color": "GLOSS BLACK",
+      "accessories": "Collier de selle : ALLOY"
+     },
+     "id": "5ff0bd7c9e",
+     "geoId": "bmx-united-recruit-18-1"
+    }
+   ]
+  },
+  {
+   "model": "Recruit 18.5\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 18.5\""
+     ],
+     "geometry": {
+      "topTube": [
+       470
+      ]
+     },
+     "sources": [
+      "https://www.unitedbikeco.com/products/cbun47bk",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-united-recruit-18-5-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 18.5\"",
+     "title": "United Recruit 18.5\" Gloss Black",
+     "gen": "Recruit 18.5\"",
+     "price": "429,99 USD (prix public, unitedbikeco.com)",
+     "weight": "11KG",
+     "source": "https://www.unitedbikeco.com/products/cbun47bk",
+     "specs": {
+      "frame": "1020 HI TEN, WELDED BRAKE MOUNTS, 1 1/8” HEAD TUBE, MID BB, EMBOSSED LOGO TOP TUBE GUSSET",
+      "fork": "CROMO STEERER TUBE, 1020 TAPERED HI TENSILE STEEL LEGS",
+      "brakes": "990",
+      "crank": "3PC 165MM, TUBULAR, 8 SPLINE, PRINTED UNITED LOGO",
+      "chainring": "25T STEEL",
+      "bb": "UNITED SEALED BEARING MID",
+      "chain": "X410",
+      "rims": "20\" ALLOY 36H, SINGLE WALL",
+      "hubs": "36H, LOOSEBALL BEARINGS, 10MM AXLE",
+      "hubsR": "36H SEALED ALLOY CASSETTE HUB WITH 14MM AXLE, SEALED BEARING 9T DRIVER, 4 PAWL, ULTRA LOUD MECHANISM",
+      "tires": "2.3\"",
+      "headset": "UNITED INTEGRATED SEALED BEARING",
+      "stem": "UNITED 50MM REACH TOP LOAD STEM WITH EMBOSSED UNITED LOGO ON FACEPLATE AND FORGED DETAILING ON SIDES",
+      "bar": "8.25” X 27” 1020 HI TENSILE STEEL WITH 1.5° UP SWEEP, 11° BACK SWEEP",
+      "grips": "UNITED TEAM GRIPS & UNITED BAR ENDS",
+      "post": "INTEGRATED WITH SEAT",
+      "saddle": "UNITED PADDED SEAT/POST COMBO WITH CUSTOM SEWN PATCH ON REAR",
+      "pedals": "UNITED SUPREME PC",
+      "color": "GLOSS BLACK",
+      "accessories": "Collier de selle : ALLOY"
+     },
+     "id": "63ad86b5e2",
+     "geoId": "bmx-united-recruit-18-5-1"
+    }
+   ]
+  },
+  {
+   "model": "Rooftop",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20.75\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75.3
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       528
+      ],
+      "chainstay": [
+       325
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/united-rooftop-20-8-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-united-rooftop-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.75\"",
+     "title": "United Rooftop 20.8\" BMX Bike",
+     "gen": "Rooftop",
+     "price": "529,99 GBP (prix public, sourcebmx.com)",
+     "weight": "TBC",
+     "source": "https://www.sourcebmx.com/products/united-rooftop-20-8-bmx-bike",
+     "specs": {
+      "frame": "Chromoly Top Tube",
+      "fork": "Chromoly Steerer Tube and Hi-Ten Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25T",
+      "bb": "19mm Mid",
+      "rims": "Single Wall",
+      "hubs": "10mm Sealed Female",
+      "hubsR": "14mm Sealed Cassette",
+      "tires": "2.4\"",
+      "headset": "Integrated",
+      "stem": "Alloy Front Load",
+      "bar": "MATERIAL: Hi-Ten",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Plastic"
+     },
+     "id": "eb7c1e2050",
+     "geoId": "bmx-united-rooftop-1"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-09"
+}

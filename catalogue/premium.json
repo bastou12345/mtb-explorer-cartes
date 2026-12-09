@@ -1,0 +1,214 @@
+{
+ "brand": "Premium",
+ "models": [
+  {
+   "model": "La Vida",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2021
+   ],
+   "geo": [
+    {
+     "years": [
+      2021
+     ],
+     "sizes": [
+      "21\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71.5
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/premium-la-vida-2021/"
+     ],
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-premium-la-vida-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2021",
+     "build": "La Vida",
+     "title": "Premium La Vida 2021",
+     "gen": "La Vida",
+     "price": "549 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/premium-la-vida-2021/",
+     "specs": {
+      "frame": "100% Full Cr-Mo, Integrated Headtube, MID BB, Removable Brake Mounts",
+      "fork": "100% Cr-Mo, Internal Threaded Steer Tube, Tapered Legs, 28mm Offset",
+      "brakes": "Die Cast Alloy 990 — levier : Alloy w/ Hinge Clamp",
+      "crank": "3pc Seamless Tubular Cr-Mo 8 Spline, 175mm",
+      "bb": "Sealed MID 19mm BB",
+      "chain": "KMC, Z410",
+      "cassette": "6061 Alloy, 28t",
+      "rims": "36H, Double Wall",
+      "hubs": "36H, Alloy Shell Sealed Bearing, 3/8\"Axle",
+      "hubsR": "36H, Freecoaster, Alloy Shell Sealed Bearing, 14mm Axle",
+      "tires": "Premium CK 20x2.4\"",
+      "headset": "Integrated Sealed Bearing",
+      "stem": "Premium Top-Loader, 50mm Reach",
+      "bar": "100% Cr-Mo 9.25\" Rise, 10* back - 3* Up",
+      "grips": "Premium Team Flangless",
+      "post": "Alloy Pivotal, 25.4mm",
+      "saddle": "Premium Padded Pivitol",
+      "pedals": "Premium Kenetic, Loose Ball 9/16\""
+     },
+     "id": "fbfe46406f",
+     "geoId": "bmx-premium-la-vida-1"
+    }
+   ]
+  },
+  {
+   "model": "Stray",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2021
+   ],
+   "geo": [
+    {
+     "years": [
+      2021
+     ],
+     "sizes": [
+      "20.5\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       72
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/premium-stray-2021/"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-premium-stray-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2021",
+     "build": "Stray",
+     "title": "Premium Stray 2021",
+     "gen": "Stray",
+     "price": "379 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/premium-stray-2021/",
+     "specs": {
+      "frame": "100% Hi-Ten Steel, 1 1/8\" Headtube, American BB",
+      "fork": "100% Hi-Ten Steel, 1 1/8\" Headtube, American BB",
+      "brakes": "Die Cast Alloy 990 — levier : Alloy w/ Hinge Clamp",
+      "crank": "KMC, Z410",
+      "bb": "American Loose Ball",
+      "chain": "KMC, Z410",
+      "cassette": "Steel, 25t",
+      "rims": "36H Alloy Single Wall",
+      "hubs": "36H, Steel Shell Loose Ball, 3/8\"Axle",
+      "hubsR": "36H, Cassette Alloy Shell, Semi-Sealed, 14mm Axle",
+      "tires": "Premium CK 2.4",
+      "headset": "1 1/8\" Threadless, Loose Ball",
+      "stem": "Premium Top-Loader, 50mm Reach",
+      "bar": "100% Hi-Ten Steel, 8.75\" rise, 10* back - 3* Up",
+      "grips": "Premium Team Flangless",
+      "post": "25.4mm",
+      "saddle": "Premium Slim Padded 1pc",
+      "pedals": "Plastic Platform, Loose Ball 9/16\""
+     },
+     "id": "173c501869",
+     "geoId": "bmx-premium-stray-1"
+    }
+   ]
+  },
+  {
+   "model": "Subway",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2021
+   ],
+   "geo": [
+    {
+     "years": [
+      2021
+     ],
+     "sizes": [
+      "20.5\"",
+      "21\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75,
+       75
+      ],
+      "seatAngle": [
+       72,
+       72
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/premium-subway-2021/"
+     ],
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-premium-subway-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2021",
+     "build": "Subway",
+     "title": "Premium Subway 2021",
+     "gen": "Subway",
+     "price": "469 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/premium-subway-2021/",
+     "specs": {
+      "frame": "Cr-Mo Downtube, Integrated Headtube, MID BB",
+      "fork": "Internal Threaded Cr-Mo Steer Tube, Hi-Ten Taper Legs, 28mm Offset",
+      "brakes": "Die Cast Alloy 990 — levier : Alloy w/ Hinge Clamp",
+      "crank": "3pc Seamless Tubular Cr-Mo 8 Spline, 175mm",
+      "bb": "Sealed MID 19mm BB",
+      "chain": "KMC, Z410",
+      "cassette": "Steel 25t",
+      "rims": "36H Alloy Double Wall",
+      "hubs": "36H, Alloy Shell Sealed Bearing, 3/8\"Axle",
+      "hubsR": "36H, Freecoaster, Alloy Shell Sealed Bearing, 3/8\"Axle",
+      "tires": "Premium CK 20x2.4\"",
+      "headset": "Integrated Sealed Bearing",
+      "stem": "Premium Top-Loader, 50mm Reach",
+      "bar": "100% Hi-Ten Steel, 9\" rise, 10* back - 3* Up",
+      "grips": "Premium Team Flangless",
+      "post": "Alloy Pivotal, 25.4mm",
+      "saddle": "Premium Padded Pivotal",
+      "pedals": "Premium Kenetic, Loose Ball 9/16\""
+     },
+     "id": "32de8f059c",
+     "geoId": "bmx-premium-subway-1"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-09"
+}

@@ -1,0 +1,133 @@
+{
+ "brand": "Torker",
+ "models": [
+  {
+   "model": "LP Balance 12\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://alansbmx.com/products/torker-lp-12-blanace-bike"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "12\""
+     },
+     "id": "bmx-torker-lp-balance-12-1"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "model": "MX26 26\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.albes.com/products/torker-mx26-bike"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "26\""
+     },
+     "id": "bmx-torker-mx26-26-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "MX26 26\"",
+     "title": "Torker MX26 Bike",
+     "gen": "MX26 26\"",
+     "price": "1299,95 USD (prix public, albes.com)",
+     "source": "https://www.albes.com/products/torker-mx26-bike",
+     "specs": {
+      "fork": "Torker MX26 Heat Treated Cro-mo",
+      "brakes": "Tektro Alloy V Brake with Alloy 2 Finger Lever",
+      "crank": "Redline Dual Pinch",
+      "bb": "Sealed Euro BB",
+      "chain": "Ring - Alloy 4 Bar 3/32nd",
+      "rims": "26\" Double Wall Alloy 7x Style w/ Eyelets",
+      "hubs": "Sealed Bearing Large Flange",
+      "headset": "Sealed Bearing Integrated",
+      "stem": "Torker Ultra 6 - 48mm",
+      "bar": "Torker Pro Cruiser Bar",
+      "grips": "Oakley B-1B by ODI (Yellow Core / Black Sleeve - See pictures)",
+      "post": "Clamp - 28.6 Alloy Quick Release",
+      "saddle": "Torker Race Saddle - Padded (See pictures)",
+      "pedals": "Alloy Platform Sealed Bearing"
+     },
+     "id": "a966449a9e",
+     "geoId": "bmx-torker-mx26-26-1"
+    }
+   ]
+  },
+  {
+   "model": "MX29 29\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.albes.com/products/torker-mx29-bike"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "29\""
+     },
+     "id": "bmx-torker-mx29-29-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "MX29 29\"",
+     "title": "Torker MX29 Bike",
+     "gen": "MX29 29\"",
+     "price": "1299,95 USD (prix public, albes.com)",
+     "source": "https://www.albes.com/products/torker-mx29-bike",
+     "specs": {
+      "fork": "Torker MX29 Heat Treated Cro-mo",
+      "brakes": "Tektro Alloy V Brake with Alloy 2 Finger Lever",
+      "crank": "Redline Dual Pinch",
+      "bb": "Sealed Euro BB",
+      "chain": "Ring - Alloy 4 Bar 3/32nd",
+      "rims": "29\" Double Wall Alloy 7x Style w/ Eyelets",
+      "hubs": "Sealed Bearing Large Flange",
+      "headset": "Sealed Bearing Integrated",
+      "stem": "Torker Ultra 6 - 48mm",
+      "bar": "Torker Pro Cruiser Bar",
+      "grips": "Oakley B-1B by ODI (Yellow Core / Black Sleeve - See pictures)",
+      "post": "Clamp - 28.6 Alloy Quick Release",
+      "saddle": "Torker Race Saddle - Padded (See pictures)",
+      "pedals": "Alloy Platform Sealed Bearing"
+     },
+     "id": "2c272ce57c",
+     "geoId": "bmx-torker-mx29-29-1"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-09"
+}

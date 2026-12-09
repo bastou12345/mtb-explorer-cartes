@@ -1,0 +1,566 @@
+{
+ "brand": "Rixin",
+ "models": [
+  {
+   "model": "Billy Perry Big Apple",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 21\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75.5
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       533
+      ],
+      "chainstay": [
+       325
+      ],
+      "bbHeight": [
+       297
+      ]
+     },
+     "sources": [
+      "https://alansbmx.com/products/rixin-big-apple-bike-black",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly",
+      "offset": 25
+     },
+     "id": "bmx-rixin-billy-perry-big-apple-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 241 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 21\"",
+     "title": "Rixin Billy Perry Big Apple 20\" bike",
+     "gen": "Billy Perry Big Apple",
+     "price": "699,95 USD (prix public, empirebmx.com)",
+     "weight": "24lbs 7oz",
+     "source": "https://www.empirebmx.com/products/rixin-billy-perry-big-apple-20-bike",
+     "specs": {
+      "frame": "100% 4130 Chromoly",
+      "fork": "100% 4130 Chromoly w/ Tapered Legs (25mm offset)",
+      "brakes": "990 U-brakes — levier : Alloy 2-Finger",
+      "crank": "3-Piece Tubular Chromoly 8-Spline (165mm Length)",
+      "chainring": "Theory Verify, 6061-T6 Aluminum (25T)",
+      "bb": "Sealed Mid (19mm)",
+      "chain": "Theory 410",
+      "cassette": "9T Sealed",
+      "rims": "6061 Aluminum Double Wall (36H)",
+      "hubs": "Alloy Low Flange, Sealed (3/8\" Axle)",
+      "hubsR": "Alloy Sealed Cassette (14mm Axle)",
+      "tires": "Merritt Option (20 x 2.35\")",
+      "headset": "Theory Sealed Integrated",
+      "stem": "Theory Bond Top Load (50mm)",
+      "bar": "Chromoly (9.25\" Rise x 29.5\" Wide) with FTL crossbar pad",
+      "grips": "Merritt Billy Perry signature",
+      "post": "Alloy Pivotal, 250mm (25.4mm)",
+      "saddle": "Rixin Big Apple Pivotal",
+      "pedals": "Merritt P1",
+      "accessories": "Collier de selle : Alloy Clamp"
+     },
+     "id": "64620220c2",
+     "geoId": "bmx-rixin-billy-perry-big-apple-1"
+    },
+    {
+     "build": "Billy Perry Big Apple",
+     "title": "Rixin Billy Perry Big Apple Bike",
+     "gen": "Billy Perry Big Apple",
+     "price": "699,95 USD (prix public, albes.com)",
+     "weight": "24lbs 7oz",
+     "source": "https://www.albes.com/products/rixin-billy-perry-big-apple-bike",
+     "specs": {
+      "frame": "100% 4130 Chromoly",
+      "fork": "100% 4130 Chromoly w/ Tapered Legs (25mm offset)",
+      "brakes": "990 U-brakes — levier : Alloy 2-Finger",
+      "crank": "3-Piece Tubular Chromoly 8-Spline (165mm Length)",
+      "chainring": "Theory Verify, 6061-T6 Aluminum (25T)",
+      "bb": "Sealed Mid (19mm)",
+      "chain": "Theory 410",
+      "cassette": "9T Sealed",
+      "rims": "6061 Aluminum Double Wall (36H)",
+      "hubs": "Alloy Low Flange, Sealed (3/8\" Axle)",
+      "hubsR": "Alloy Sealed Cassette (14mm Axle)",
+      "tires": "Merritt Option (20 x 2.35\")",
+      "headset": "Theory Sealed Integrated",
+      "stem": "Theory Bond Top Load (50mm)",
+      "bar": "Chromoly (9.25\" Rise x 29.5\" Wide) with FTL crossbar pad",
+      "grips": "Merritt Billy Perry signature",
+      "post": "Alloy Pivotal, 250mm (25.4mm)",
+      "saddle": "Rixin Big Apple Pivotal",
+      "pedals": "Merritt P1",
+      "accessories": "Collier de selle : Alloy Clamp"
+     },
+     "id": "dac0b29761",
+     "geoId": "bmx-rixin-billy-perry-big-apple-1"
+    }
+   ]
+  },
+  {
+   "model": "District 29\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 23.5\""
+     ],
+     "geometry": {
+      "headAngle": [
+       71
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       597
+      ]
+     },
+     "sources": [
+      "https://alansbmx.com/products/rixin-district-29-inch-bike-teal-rain",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "29\"",
+      "frame": "Aluminium",
+      "offset": 30
+     },
+     "id": "bmx-rixin-district-29-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 23.5\"",
+     "title": "Rixin District 29 Inch Bike Teal Rain",
+     "gen": "District 29\"",
+     "price": "699,99 GBP (prix public, alansbmx.com)",
+     "weight": "31lbs 5oz",
+     "source": "https://alansbmx.com/products/rixin-district-29-inch-bike-teal-rain",
+     "specs": {
+      "frame": "6061 aluminum w/ bottle cage mounts, dropper post entry door",
+      "fork": "100% 4130 chromoly w/ tapered legs (30mm offset)",
+      "brakes": "shimano mt 200 hydraulic disc, 160mm rotor — levier : shimano mt 201 hydraulic disc",
+      "crank": "3-piece tubular chromoly 8-spline (170mm length)",
+      "chainring": "theory legacy, 6061-t6 aluminum (32t)",
+      "bb": "sealed mid (19mm)",
+      "chain": "theory 410",
+      "cassette": "16t",
+      "rims": "6061 aluminum double wall (36h)",
+      "hubs": "alloy low flange, sealed (3/8\" axle)",
+      "hubsR": "theory turnstyle alloy high engagement disc, sealed (14mm axle)",
+      "tires": "theory method (29 x 2.5\")",
+      "headset": "theory sealed integrated",
+      "stem": "theory bond top load (50mm)",
+      "bar": "hi-ten (5\" rise x 30\" wide)",
+      "grips": "theory data flanged 150mm w/ theory bar ends",
+      "post": "alloy micro adjust 27.2 x 300mm",
+      "saddle": "rixin district railed",
+      "pedals": "theory outside nylon",
+      "accessories": "Collier de selle : alloy QR clamp"
+     },
+     "id": "1f03f1ac0b",
+     "geoId": "bmx-rixin-district-29-1"
+    }
+   ]
+  },
+  {
+   "model": "Express",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20.5\""
+     ],
+     "geometry": {
+      "topTube": [
+       521
+      ]
+     },
+     "sources": [
+      "https://alansbmx.com/products/rixin-express-xl-21-tt-bike-raw",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly",
+      "offset": 30
+     },
+     "id": "bmx-rixin-express-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.5\"",
+     "title": "Rixin Express 20\" bike",
+     "gen": "Express",
+     "price": "439,95 USD (prix public, empirebmx.com)",
+     "weight": "24lbs 7oz",
+     "source": "https://www.empirebmx.com/products/rixin-express-20-bike",
+     "specs": {
+      "frame": "4130 Chromoly DT",
+      "fork": "100% 4130 Chromoly w/ Tapered Legs (30mm offset)",
+      "brakes": "990 U-brakes — levier : Alloy 2-Finger",
+      "crank": "3-Piece Tubular Chromoly 8-Spline (165mm Length)",
+      "chainring": "Theory Verify, 6061-T6 Aluminum (25T)",
+      "bb": "Sealed Mid (19mm)",
+      "chain": "Theory 410",
+      "cassette": "9T Sealed",
+      "rims": "6061 Aluminum Single Wall (36H)",
+      "hubs": "Alloy Low Flange, Sealed (3/8\" Axle)",
+      "hubsR": "Alloy Sealed Cassette (14mm Axle)",
+      "tires": "Street Design (20 x 2.4\")",
+      "headset": "Theory Sealed Integrated",
+      "stem": "Theory Bond Top Load (50mm)",
+      "bar": "Hi-Ten (9.0\" Rise x 29.5\" Wide)",
+      "grips": "Theory Data flanged 150mm w/ Theory Bar ends",
+      "post": "Alloy Pivotal, 250mm (25.4mm)",
+      "saddle": "Rixin Pivotal",
+      "pedals": "Theory Outside Nylon",
+      "accessories": "Collier de selle : Alloy Clamp"
+     },
+     "id": "bb514f5ee0",
+     "geoId": "bmx-rixin-express-1"
+    },
+    {
+     "build": "Express",
+     "title": "Rixin Express Bike",
+     "gen": "Express",
+     "price": "439,00 USD (prix public, albes.com)",
+     "weight": "24lbs 7 ounces",
+     "source": "https://www.albes.com/products/rixin-express-bike",
+     "specs": {
+      "frame": "4130 chromoly dt",
+      "fork": "100% 4130 chromoly w/ tapered legs (30mm offset)",
+      "brakes": "990 u-brakes — levier : alloy 2-finger",
+      "crank": "3-Piece tubular chromoly 8-spline (165mm length)",
+      "chainring": "theory verify, 6061-t6 aluminum (25t)",
+      "bb": "sealed mid (19mm)",
+      "chain": "theory 410",
+      "cassette": "9T sealed",
+      "rims": "6061 aluminum single wall (36h)",
+      "hubs": "alloy low flange, sealed (3/8\" axle)",
+      "hubsR": "alloy sealed cassette (14mm axle)",
+      "tires": "street design (20 x 2.4\")",
+      "headset": "theory sealed integrated",
+      "stem": "theory bond top load (50mm)",
+      "bar": "hi-ten (9\" rise x 29.25\" wide)",
+      "grips": "theory data flanged 150mm w/ theory bar ends",
+      "post": "alloy pivotal, 250mm (25.4mm)",
+      "saddle": "rixin pivotal",
+      "pedals": "theory outside nylon",
+      "accessories": "Collier de selle : alloy clamp"
+     },
+     "id": "360070d364",
+     "geoId": "bmx-rixin-express-1"
+    }
+   ]
+  },
+  {
+   "model": "Express XL",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 21\""
+     ],
+     "geometry": {
+      "topTube": [
+       533
+      ]
+     },
+     "sources": [
+      "https://alansbmx.com/products/rixin-express-20-5-tt-bike-black",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly",
+      "offset": 30
+     },
+     "id": "bmx-rixin-express-xl-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 21\"",
+     "title": "Rixin Express XL 20\" bike",
+     "gen": "Express XL",
+     "price": "439,95 USD (prix public, empirebmx.com)",
+     "weight": "24lbs 7oz",
+     "source": "https://www.empirebmx.com/products/rixin-express-xl-20-bike",
+     "specs": {
+      "frame": "4130 Chromoly DT",
+      "fork": "100% 4130 Chromoly w/ Tapered Legs (30mm offset)",
+      "brakes": "990 U-brakes — levier : Alloy 2-Finger",
+      "crank": "3-Piece Tubular Chromoly 8-Spline (165mm Length)",
+      "chainring": "Theory Verify, 6061-T6 Aluminum (25T)",
+      "bb": "Sealed Mid (19mm)",
+      "chain": "Theory 410",
+      "cassette": "9T Sealed",
+      "rims": "6061 Aluminum Single Wall (36H)",
+      "hubs": "Alloy Low Flange, Sealed (3/8\" Axle)",
+      "hubsR": "Alloy Sealed Cassette (14mm Axle)",
+      "tires": "Street Design (20 x 2.4\")",
+      "headset": "Theory Sealed Integrated",
+      "stem": "Theory Bond Top Load (50mm)",
+      "bar": "Hi-Ten (9.25\" Rise x 29.5\" Wide)",
+      "grips": "Theory Data flanged 150mm w/ Theory Bar ends",
+      "post": "Alloy Pivotal, 250mm (25.4mm)",
+      "saddle": "Rixin Pivotal",
+      "pedals": "Theory Outside Nylon",
+      "accessories": "Collier de selle : Alloy Clamp"
+     },
+     "id": "dd1742a06b",
+     "geoId": "bmx-rixin-express-xl-1"
+    },
+    {
+     "build": "Express XL",
+     "title": "Rixin Express XL Bike",
+     "gen": "Express XL",
+     "price": "439,00 USD (prix public, albes.com)",
+     "weight": "24lbs 7oz",
+     "source": "https://www.albes.com/products/rixin-express-xl-bike",
+     "specs": {
+      "frame": "4130 chromoly dt",
+      "fork": "100% 4130 chromoly w/ tapered legs (30mm offset)",
+      "brakes": "990 u-brakes — levier : alloy 2-finger",
+      "crank": "3-piece tubular chromoly 8-spline (165mm length)",
+      "chainring": "theory verify, 6061-t6 aluminum (25t)",
+      "bb": "sealed mid (19mm)",
+      "chain": "theory 410",
+      "cassette": "9t sealed",
+      "rims": "6061 aluminum single wall (36h)",
+      "hubs": "alloy low flange, sealed (3/8\" axle)",
+      "hubsR": "alloy sealed cassette (14mm axle)",
+      "tires": "street design (20 x 2.4\")",
+      "headset": "theory sealed integrated",
+      "stem": "theory bond top load (50mm)",
+      "bar": "hi-ten (9.25\" rise x 29.5\" wide)",
+      "grips": "theory data flanged 150mm w/ theory bar ends",
+      "post": "alloy pivotal, 250mm (25.4mm)",
+      "saddle": "rixin pivotal",
+      "pedals": "theory outside nylon",
+      "accessories": "Collier de selle : alloy clamp"
+     },
+     "id": "ab5540ee21",
+     "geoId": "bmx-rixin-express-xl-1"
+    }
+   ]
+  },
+  {
+   "model": "Local",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20.25\""
+     ],
+     "geometry": {
+      "headAngle": [
+       74.5
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       514
+      ],
+      "bbHeight": [
+       292
+      ]
+     },
+     "sources": [
+      "https://alansbmx.com/products/rixin-local-20-25-tt-bike-blue",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier hi-ten",
+      "offset": 30
+     },
+     "id": "bmx-rixin-local-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 216 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.25\"",
+     "title": "Rixin Local 20.25\" TT Bike Blue",
+     "gen": "Local",
+     "price": "459,99 GBP (prix public, alansbmx.com)",
+     "weight": "11.45kg / 25lbs 4oz",
+     "source": "https://alansbmx.com/products/rixin-local-20-25-tt-bike-blue",
+     "specs": {
+      "frame": "Hi-ten",
+      "fork": "Hi Ten Steel w/tapered Legs",
+      "brakes": "990 U-Brakes — levier : Alloy 2-finger",
+      "crank": "3-Piece Tubular Chromoly 8-Spline (165mm Length)",
+      "chainring": "Stamped Steel 25T",
+      "bb": "Sealed Mid (19mm)",
+      "chain": "Theory 410",
+      "cassette": "9T Sealed",
+      "rims": "6061 Aluminum Single Wall (36H)",
+      "hubs": "Alloy Low Flange, Sealed (3/8\" Axle)",
+      "hubsR": "Alloy Sealed Cassette (14mm Axle)",
+      "tires": "Street Design (20 x 2.4\")",
+      "headset": "1-1/8\" Sealed Standard Threadless",
+      "stem": "Theory Bond Top Load (50mm)",
+      "bar": "Hi-Ten Steel (8.75\" Rise x 28.5\" Wide)",
+      "grips": "Theory Data Flanged 150mm w/Theory Bar Ends",
+      "post": "Theory Level Combo Seat/Alloy Post",
+      "saddle": "Theory Level Combo Seat/Alloy Post",
+      "pedals": "Theory Outside Nylon",
+      "accessories": "Collier de selle : Alloy Clamp"
+     },
+     "id": "2899cd09f5",
+     "geoId": "bmx-rixin-local-1"
+    }
+   ]
+  },
+  {
+   "model": "Prospect 29\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 23.5\""
+     ],
+     "geometry": {
+      "headAngle": [
+       71
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       597
+      ]
+     },
+     "sources": [
+      "https://www.albes.com/products/rixin-prospect-29-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "29\"",
+      "frame": "Acier hi-ten",
+      "offset": 30
+     },
+     "id": "bmx-rixin-prospect-29-1",
+     "note": "Cotes publiées en pouces, converties en mm. Taille du pilote conseillée : 5'4\" and taller."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 23.5\"",
+     "title": "Rixin Prospect 29\" Bike",
+     "gen": "Prospect 29\"",
+     "price": "699,95 USD (prix public, albes.com)",
+     "weight": "34 lbs",
+     "source": "https://www.albes.com/products/rixin-prospect-29-bike",
+     "specs": {
+      "frame": "100% Hi-Ten steel with bottle cage mounts",
+      "fork": "100% 4130 chromoly with tapered legs, 30mm offset",
+      "brakes": "Mechanical disc, 160mm rotor — levier : Alloy 2-finger",
+      "crank": "3-piece tubular chromoly 8-spline, 170mm",
+      "chainring": "Theory stamped steel, 32T",
+      "bb": "Sealed American, 19mm",
+      "chain": "Theory 410",
+      "rims": "6061 aluminum single wall, 36H",
+      "hubs": "Alloy low flange sealed, 3/8\" axle",
+      "hubsR": "Alloy thread-on disc body sealed, 14mm axle",
+      "tires": "Kenda Kwick Nine, 29 x 2.4\"",
+      "headset": "1-1/8\" standard threadless sealed",
+      "stem": "Theory Bond top load, 50mm",
+      "bar": "Hi-Ten, 6\" rise x 30\" wide",
+      "grips": "Theory Data flanged 150mm with Theory bar ends",
+      "post": "Alloy micro-adjust, 27.2 x 300mm",
+      "saddle": "Theory Reflect railed",
+      "pedals": "Theory Outside nylon"
+     },
+     "id": "9126710fb3",
+     "geoId": "bmx-rixin-prospect-29-1"
+    },
+    {
+     "build": "Prospect 29\"",
+     "title": "Rixin Prospect 29 Inch Bike Grey",
+     "gen": "Prospect 29\"",
+     "price": "599,99 GBP (prix public, alansbmx.com)",
+     "weight": "34lbs",
+     "source": "https://alansbmx.com/products/rixin-prospect-29-inch-bike-grey",
+     "specs": {
+      "frame": "100% hi-ten steel w/ bottle cage mounts",
+      "fork": "100% 4130 chromoly w/ tapered legs (30mm offset)",
+      "brakes": "mechanical disc, 160mm rotor — levier : alloy 2-finger",
+      "crank": "3-piece tubular chromoly 8-spline (170mm length)",
+      "chainring": "theory stamped steel (32 tooth)",
+      "bb": "sealed american (19mm)",
+      "chain": "theory 410",
+      "rims": "6061 aluminum single wall (36h)",
+      "hubs": "alloy low flange, sealed (3/8\" axle)",
+      "hubsR": "alloy thread-on disc body, sealed (14mm axle)",
+      "tires": "kenda kwick nine (29 x 2.4\")",
+      "headset": "1-1/8\" standard threadless",
+      "stem": "theory bond top load (50mm)",
+      "bar": "hi-ten (6\" rise x 30\" wide)",
+      "grips": "theory data flanged 150mm w/ theory bar ends",
+      "post": "alloy micro adjust 27.2 x 300mm",
+      "saddle": "theory reflect railed",
+      "pedals": "theory outside nylon",
+      "accessories": "Collier de selle : alloy clamp"
+     },
+     "id": "b6ecad336f",
+     "geoId": "bmx-rixin-prospect-29-1"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-09"
+}

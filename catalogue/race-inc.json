@@ -1,0 +1,94 @@
+{
+ "brand": "Race Inc.",
+ "models": [
+  {
+   "model": ". Retro RA26-R Cruiser 26\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Race",
+   "category": "Cruiser",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.albes.com/products/race-inc-retro-ra26-r-bike"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "26\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-race-inc-retro-ra26-r-26-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": ". Retro RA26-R 26\"",
+     "title": "Race Inc. Retro RA26-R 26\" Bike",
+     "gen": ". Retro RA26-R 26\"",
+     "price": "799,95 USD (prix public, albes.com)",
+     "source": "https://www.albes.com/products/race-inc-retro-ra26-r-bike",
+     "specs": {
+      "frame": "22\" Top Tube. 6061 T-6 Aluminum, one piece loop tail design. Slotted 20mm drop out with a 10mm adapter included. American bottom bracket shell.",
+      "fork": "Race Inc. design made by Tange. 4130 Chromoly with 20mm dropouts with a 10mm adapter included. Threadless 1-1/8\" steerer tube.",
+      "brakes": "Box Three V-Brake. Box Three long reach lever.",
+      "wheels": "Sealed bearing High flange design hubs laced up to a double wall 6061 T-6 alloy rim. 17T chrome plated freewheel. Wrapped in Duro, brick style 26\" x 2.125\" tires.",
+      "stem": "6061 T-6 Aluminum with cnc finishing. 55mm reach.",
+      "bar": "Race Inc. retro cruiser bar. 4130 chromoly. 6\" rise, 29\" width, 7 backsweep, and 2 upsweep."
+     },
+     "id": "d06e649b84",
+     "geoId": "bmx-race-inc-retro-ra26-r-26-1"
+    }
+   ]
+  },
+  {
+   "model": ". Retro RA29-R Cruiser 29\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Race",
+   "category": "Cruiser",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.albes.com/products/race-inc-retro-ra29-r-bike"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "29\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-race-inc-retro-ra29-r-29-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": ". Retro RA29-R 29\"",
+     "title": "Race Inc. Retro RA29-R 29\" Bike",
+     "gen": ". Retro RA29-R 29\"",
+     "price": "899,95 USD (prix public, albes.com)",
+     "source": "https://www.albes.com/products/race-inc-retro-ra29-r-bike",
+     "specs": {
+      "frame": "23.6\" Top Tube. 6061 T-6 Aluminum, one piece loop tail design. Slotted 20mm drop out with a 10mm adapter included. American bottom bracket shell.",
+      "fork": "Race Inc. design made by Tange. 4130 Chromoly tubing with 20mm dropouts with a 10mm adapter included. Threadless 1-1/8\" oversized steerer tube.",
+      "brakes": "Box Three V-Brake. Box Three long reach lever.",
+      "wheels": "Sealed bearing High flange design hubs laced up to a double wall 6061 T-6 alloy rim. 17T chrome plated freewheel. Wrapped in IRC Intezzo 29\"x 2.0\" tires.",
+      "stem": "6061 T-6 Aluminum with cnc finishing. 55mm reach.",
+      "bar": "Race Inc. retro cruiser bar. 4130 chromoly. 6\" rise, 29\" width, 7 backsweep, and 2 upsweep."
+     },
+     "id": "0627929425",
+     "geoId": "bmx-race-inc-retro-ra29-r-29-1"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-09"
+}

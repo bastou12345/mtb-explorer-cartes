@@ -1,0 +1,773 @@
+{
+ "brand": "Framed",
+ "models": [
+  {
+   "model": "Appeal 26\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://bikes.fan/framed-appeal-bmx-26-2022/"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "26\""
+     },
+     "id": "bmx-framed-appeal-26-1"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "model": "Attack",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://bikes.fan/framed-attack-bmx-20-2021/"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier (chromoly + hi-ten)"
+     },
+     "id": "bmx-framed-attack-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Attack",
+     "title": "Framed Attack - BMX 20\" 2021",
+     "gen": "Attack",
+     "price": "500 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/framed-attack-bmx-20-2021/",
+     "specs": {
+      "frame": "Chromoly front triangle, Hi-Ten steel rear triangle",
+      "fork": "Chromoly Fork 1-1/8in steerer",
+      "brakes": "rim — levier : Framed Alloy Lever",
+      "crank": "Forge 3 pc Chromoly 175mm w/ Unsealed American Bottom Bracket",
+      "bb": "10.5in",
+      "chain": "KMC Z410",
+      "cassette": "25t Steel",
+      "rims": "20in Anodized 36h Double Wall Alloy Pinned Rim",
+      "hubs": "3/8in KT Unsealed Hub",
+      "hubsR": "Quando Unsealed Alloy Hub w/9t Cassette, 14 mm Axle",
+      "headset": "Neco Press in Headset",
+      "stem": "Framed Alloy Front Load",
+      "grips": "Velo Mushroom 150 mm",
+      "pedals": "9/16in Nylon Composite"
+     },
+     "id": "8198c079c4",
+     "geoId": "bmx-framed-attack-1"
+    }
+   ]
+  },
+  {
+   "model": "Attack XL",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://bikes.fan/framed-attack-xl-bmx-20-2022/"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-framed-attack-xl-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Attack XL",
+     "title": "Framed Attack XL - BMX 20\" 2022",
+     "gen": "Attack XL",
+     "price": "420 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/framed-attack-xl-bmx-20-2022/",
+     "specs": {
+      "frame": "Chromoly Triangle",
+      "fork": "Chromoly, 1-1/8in steerer tube",
+      "brakes": "rim — levier : Apse Alloy Lever W/Adjuster",
+      "crank": "Forge 3Pc Chromoly 175mm W/Unsealed American Bottom Bracket",
+      "bb": "10.5in",
+      "chain": "Kmc Z410",
+      "cassette": "25T Steel",
+      "rims": "36H Double Wall Anodized Alloy Pinned",
+      "hubs": "3/8in Kt Unsealed Hub",
+      "hubsR": "14mm Kt/Quando Unsealed W/9T Freewheel",
+      "tires": "Wanda King 20 x 2.125in Front 20 x 1.95in Rear",
+      "headset": "Neco 28.6 6/34/30mm",
+      "stem": "Framed Alloy Front Load",
+      "bar": "Framed 2Pc Chromoly Bars 8 x 28in",
+      "grips": "Velo Mushroom 150mm",
+      "post": "Integrated",
+      "saddle": "Frame Padded Pro",
+      "pedals": "9/16in Nylon Composite"
+     },
+     "id": "2dbe3855e8",
+     "geoId": "bmx-framed-attack-xl-1"
+    }
+   ]
+  },
+  {
+   "model": "Defendant 22\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://bikes.fan/framed-defendant-bmx-22-2022/"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "22\""
+     },
+     "id": "bmx-framed-defendant-22-1"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "model": "Framed Plaintiff 29 Mens 29\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [
+    2020
+   ],
+   "geo": [
+    {
+     "years": [
+      2020
+     ],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://bikes.fan/framed-framed-plaintiff-29-bmx-bike-mens-2020/"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "29\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-framed-framed-plaintiff-29-mens-29-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2020",
+     "build": "Framed Plaintiff 29 Mens 29\"",
+     "title": "Framed Framed Plaintiff 29 BMX Bike Mens 2020",
+     "gen": "Framed Plaintiff 29 Mens 29\"",
+     "price": "350 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/framed-framed-plaintiff-29-bmx-bike-mens-2020/",
+     "specs": {
+      "frame": "Aluminum Alloy",
+      "fork": "1-1/8th Chromoly Fork",
+      "brakes": "rim — levier : Alloy Lever with Alloy Body",
+      "crank": "3 piece crank",
+      "bb": "12.75in",
+      "chain": "KMC Z410",
+      "cassette": "33 Tooth Steel",
+      "rims": "Alloy Double Wall 36 Hole",
+      "hubs": "Alloy 36H Semi Sealed 3/8in Axle",
+      "hubsR": "Alloy 36H Semi Sealed 14mm Axle",
+      "tires": "29 x 2.125in",
+      "headset": "Standard 1 1/8in Loose Ball Unsealed",
+      "stem": "Framed Alloy Front Load",
+      "grips": "Velo Kraton Rubber",
+      "pedals": "9/16in Nylon Composite"
+     },
+     "id": "6050d56361",
+     "geoId": "bmx-framed-framed-plaintiff-29-mens-29-1"
+    }
+   ]
+  },
+  {
+   "model": "Getaway 24\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://bikes.fan/framed-getaway-bmx-bike-24-2022/"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "24\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-framed-getaway-24-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Getaway 24\"",
+     "title": "Framed Getaway BMX Bike - 24\" 2022",
+     "gen": "Getaway 24\"",
+     "price": "450 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/framed-getaway-bmx-bike-24-2022/",
+     "specs": {
+      "frame": "Framed 6061 Aluminum Alloy",
+      "fork": "Framed CroMoly",
+      "brakes": "rim — levier : Full Alloy with Barrel Adjuster",
+      "crank": "CroMoly 3pcs Crank, 175mm Length Arm with 8T Spline Interface",
+      "chain": "KMC Z410 1/2\"X1/8\"",
+      "rims": "Alloy Double Wall 32 Hole",
+      "hubs": "KT 14G x 36H x M9x100",
+      "hubsR": "KT 14G x 36H x M9x115 w/ 16T Driver",
+      "spokes": "14G Black w/ Brass nipples",
+      "tires": "Kenda KRAD 24\" x 1.95\" Wire Bead",
+      "headset": "Neco Sealed Bearing",
+      "stem": "Alloy 65mm",
+      "bar": "CroMoly 203, 720mm Wide",
+      "grips": "Velo 140mm Long, Ultra Grippy Soft Rubber",
+      "post": "Alloy 27.2mm",
+      "saddle": "Velo",
+      "pedals": "Alloy Body with Ball Bearing, 9/16\""
+     },
+     "id": "71ccb264f9",
+     "geoId": "bmx-framed-getaway-24-1"
+    }
+   ]
+  },
+  {
+   "model": "Impact",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://bikes.fan/framed-impact-20-bmx-20-2021/"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-framed-impact-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Impact",
+     "title": "Framed Impact 20 - BMX 20\" 2021",
+     "gen": "Impact",
+     "price": "230 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/framed-impact-20-bmx-20-2021/",
+     "specs": {
+      "frame": "Hi-Ten Steel",
+      "fork": "Hi-Ten Steel 1-1/8in steerer tube",
+      "brakes": "rim — levier : Framed Alloy Lever with Nylon Body",
+      "crank": "1 pc Forged Steel 175mm w/ Unsealed American Bottom Bracket",
+      "bb": "12in",
+      "chain": "KMC Z410",
+      "cassette": "36t Steel",
+      "rims": "20in Single Wall Alloy 36h Pinned Rim",
+      "hubs": "Alloy 36H Unsealed 3/8in Axle",
+      "hubsR": "Alloy 36H Unsealed 14mm Axle",
+      "tires": "Front 20 X 2.125in, Rear 20 x 1.95in",
+      "headset": "Neco Press in",
+      "stem": "Framed Alloy Front Load",
+      "bar": "Framed Hi-Ten Steel 2 Piece 8in X 28in",
+      "grips": "Velo Mushroom 150 mm",
+      "pedals": "1/2in Nylon Composite"
+     },
+     "id": "d9753ae773",
+     "geoId": "bmx-framed-impact-1"
+    }
+   ]
+  },
+  {
+   "model": "Impact 16\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://bikes.fan/framed-impact-16-bmx-16-2022/"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "16\""
+     },
+     "id": "bmx-framed-impact-16-1"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "model": "Impact 18\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://bikes.fan/framed-impact-18-bmx-18-2021/"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "18\""
+     },
+     "id": "bmx-framed-impact-18-1"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "model": "Impact XL",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://bikes.fan/framed-impact-xl-20-bmx-20-2022/"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-framed-impact-xl-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Impact XL",
+     "title": "Framed Impact XL 20 - BMX 20\" 2022",
+     "gen": "Impact XL",
+     "price": "230 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/framed-impact-xl-20-bmx-20-2022/",
+     "specs": {
+      "frame": "Hi-Ten Steel",
+      "fork": "Hi-Ten Steel 1-1/8in steerer",
+      "brakes": "rim — levier : Framed Alloy Lever",
+      "crank": "1 pc Forged Steel 175mm w/ Unsealed American Bottom Bracket",
+      "bb": "12in",
+      "chain": "KMC Z410",
+      "cassette": "36t Steel",
+      "rims": "20in Single Wall Alloy 36H Pinned Rim",
+      "hubs": "Alloy 36H unsealed 3/8in axle",
+      "hubsR": "Alloy 36H unsealed 14mm axle",
+      "tires": "Front 20 x 2.125in, Rear 20 x 1.95in",
+      "headset": "Neco Press in",
+      "stem": "Framed Alloy Front Load",
+      "bar": "Framed Bars 8 x 28in",
+      "grips": "Velo Mushroom 150 mm",
+      "pedals": "1/2in Nylon Composite"
+     },
+     "id": "9e0f5e19b5",
+     "geoId": "bmx-framed-impact-xl-1"
+    }
+   ]
+  },
+  {
+   "model": "Plaintiff 29 Mens 29\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [
+    2020
+   ],
+   "geo": [
+    {
+     "years": [
+      2020
+     ],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://bikes.fan/framed-plaintiff-29-bmx-bike-mens-2020/"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "29\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-framed-plaintiff-29-mens-29-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2020",
+     "build": "Plaintiff 29 Mens 29\"",
+     "title": "Framed Plaintiff 29 BMX Bike Mens 2020",
+     "gen": "Plaintiff 29 Mens 29\"",
+     "price": "350 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/framed-plaintiff-29-bmx-bike-mens-2020/",
+     "specs": {
+      "frame": "Aluminum Alloy",
+      "fork": "1-1/8th Chromoly Fork",
+      "brakes": "Rim — levier : Alloy Lever with Alloy Body",
+      "crank": "3 piece crank",
+      "bb": "12.75in",
+      "chain": "KMC Z410",
+      "cassette": "33 Tooth Steel",
+      "rims": "Alloy Double Wall 36 Hole",
+      "hubs": "Alloy 36H Semi Sealed 3/8in Axle",
+      "hubsR": "Alloy 36H Semi Sealed 14mm Axle",
+      "tires": "29 x 2.125in",
+      "headset": "Standard 1 1/8in Loose Ball Unsealed",
+      "stem": "Framed Alloy Front Load",
+      "grips": "Velo Kraton Rubber",
+      "pedals": "9/16in Nylon Composite"
+     },
+     "id": "e80555e361",
+     "geoId": "bmx-framed-plaintiff-29-mens-29-1"
+    }
+   ]
+  },
+  {
+   "model": "Team",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://bikes.fan/framed-team-bmx-20-2021/"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-framed-team-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Team",
+     "title": "Framed Team - BMX 20\" 2021",
+     "gen": "Team",
+     "price": "360 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/framed-team-bmx-20-2021/",
+     "specs": {
+      "frame": "Hi-Ten Steel",
+      "fork": "1-1/8th Hi-Ten Steel",
+      "brakes": "rim — levier : Framed Alloy Lever",
+      "crank": "3pc Forged Steel 175mm w/ Unsealed American",
+      "bb": "10.5in",
+      "chain": "KMC Z410",
+      "cassette": "25t Steel",
+      "rims": "20in Single Wall Alloy 36h Pinned Rim",
+      "hubs": "3/8in KT Unsealed Alloy Hub",
+      "hubsR": "Quando Unsealed Alloy Hub w/9t Cassette, 14 mm Axle",
+      "tires": "Wanda King, Front 20 x 2.125in, Rear 20 x 1.95",
+      "headset": "Neco Press in",
+      "stem": "Framed Alloy Front Load",
+      "bar": "Framed Bars 8 x 28in",
+      "grips": "Velo Mushroom 150 mm",
+      "pedals": "9/16in Framed Team BMX Pedals"
+     },
+     "id": "705dba6712",
+     "geoId": "bmx-framed-team-1"
+    }
+   ]
+  },
+  {
+   "model": "Twenty6er 26\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://bikes.fan/framed-twenty6er-bmx-26-2021/",
+      "https://bikes.fan/framed-twenty6er-bmx-26-2022/"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "26\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-framed-twenty6er-26-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Twenty6er 26\"",
+     "title": "Framed Twenty6er - BMX 26\" 2021",
+     "gen": "Twenty6er 26\"",
+     "price": "450 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/framed-twenty6er-bmx-26-2021/",
+     "specs": {
+      "frame": "6061 Alloy",
+      "fork": "Hi-Ten Steel With Chromoly Legs",
+      "brakes": "rim — levier : Framed Alloy Lever",
+      "crank": "3 Piece Forged Steel 175mm, Euro Sealed 68mm BB",
+      "bb": "11.25in",
+      "chain": "KMC Z410",
+      "cassette": "32 Tooth Alloy",
+      "rims": "Alloy Double Wall 36 Hole",
+      "hubs": "Alloy 36H Sealed 3/8in Axle",
+      "hubsR": "Alloy 36H Sealed 3/8in Axle",
+      "tires": "26 x 2.0in Front, 26 x 2.0in Rear",
+      "headset": "Standard 1 1/8in Loose Ball Unsealed",
+      "stem": "Framed Alloy Top Load",
+      "bar": "Hi-Ten Steel 8 x 28.5in",
+      "grips": "Velo Mushroom 150mm",
+      "pedals": "9/16in Alloy"
+     },
+     "id": "0c1d8cd6ff",
+     "geoId": "bmx-framed-twenty6er-26-1"
+    }
+   ]
+  },
+  {
+   "model": "Twenty9er 29\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [
+    2021
+   ],
+   "geo": [
+    {
+     "years": [
+      2021
+     ],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://bikes.fan/framed-twenty9er-bmx-bike-2021/"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "29\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-framed-twenty9er-29-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2021",
+     "build": "Twenty9er 29\"",
+     "title": "Framed Twenty9er BMX Bike 2021",
+     "gen": "Twenty9er 29\"",
+     "price": "450 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/framed-twenty9er-bmx-bike-2021/",
+     "specs": {
+      "frame": "6061 Alloy",
+      "fork": "Hi-Ten Steel With Chromoly Legs",
+      "brakes": "mechanicalDisc — levier : Avid Alloy Lever",
+      "crank": "3-Piece Forged Steel 175mm",
+      "bb": "Euro Sealed 68mm",
+      "chain": "KMC Z410",
+      "rims": "Alloy Double Wall 36 Hole",
+      "hubs": "Alloy 36H Sealed 3/8\" Axle",
+      "hubsR": "Alloy 36H Sealed 3/8\" Axle",
+      "tires": "29\" X 2.0\" Front, 29\" X 2.0\" Rear",
+      "headset": "Standard 1 1/8\" Loose Ball Unsealed",
+      "stem": "Framed Alloy Top Load",
+      "bar": "2 Piece Hi-Ten Steel; 8\" X 28.5\"",
+      "grips": "Velo Mushroom 150mm",
+      "post": "27.2mm X 300mm Alloy Post",
+      "saddle": "Suede Bmx Style, Steel Rail",
+      "pedals": "9'16\" Alloy"
+     },
+     "id": "6debccdd6c",
+     "geoId": "bmx-framed-twenty9er-29-1"
+    }
+   ]
+  },
+  {
+   "model": "Verdict",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://bikes.fan/framed-verdict-bmx-20-2021/"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-framed-verdict-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Verdict",
+     "title": "Framed Verdict - BMX 20\" 2021",
+     "gen": "Verdict",
+     "price": "300 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/framed-verdict-bmx-20-2021/",
+     "specs": {
+      "frame": "Hi-Ten Steel",
+      "fork": "Hi-Ten Steel 1-1/8in",
+      "brakes": "rim — levier : Framed Alloy Lever",
+      "crank": "1 Piece Forged Steel 175mm",
+      "bb": "American Loose Ball Unsealed",
+      "chain": "KMC Z410",
+      "rims": "Alloy Single Wall 36 Hole",
+      "hubs": "Alloy 36H Unsealed 3/8in Axle",
+      "hubsR": "Alloy 36H Unsealed 14mm Axle",
+      "tires": "20 x 2.125in Front, 20 x 1.95in Rear",
+      "headset": "1/8in Loose Ball Unsealed",
+      "stem": "Framed Alloy Front Load",
+      "bar": "Framed Hi-Ten Steel 2 Piece 8 x 28in",
+      "grips": "Velo Mushroom 150mm",
+      "post": "25.4mm Alloy",
+      "saddle": "1 Piece Seat and Post",
+      "pedals": "1/2in Nylon Composite"
+     },
+     "id": "829a5b5e4e",
+     "geoId": "bmx-framed-verdict-1"
+    }
+   ]
+  },
+  {
+   "model": "Witness",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://bikes.fan/framed-witness-bmx-20-2021/",
+      "https://bikes.fan/framed-witness-bmx-20-2022/"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-framed-witness-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Witness",
+     "title": "Framed Witness - BMX 20\" 2021",
+     "gen": "Witness",
+     "price": "520 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/framed-witness-bmx-20-2021/",
+     "specs": {
+      "frame": "100% CroMoly",
+      "fork": "100% CroMoly Fork",
+      "brakes": "rim — levier : Artek Alloy lever with composite body",
+      "crank": "Framed 3 piece 175mm Steel Cranks with Unsealed American Bottom Bracket",
+      "bb": "11.9\"",
+      "chain": "KMC 1/2\" x 1/8\"",
+      "rims": "DM-36 20\"x1.5\" Double Wall Alloy Rims",
+      "hubs": "Fast Ace 3/8\" 36 Hole Alloy Hub",
+      "hubsR": "Fast Ace 3/8\" 36 Hole Alloy Hub with 9 Tooth Driver",
+      "tires": "Innova Mimosa 60 tpi, 20x2.3\", Max PSI 60",
+      "headset": "1 1/8\" Threadless Headset",
+      "stem": "Framed Alloy Stem",
+      "bar": "100% CroMoly 8.75\" Rise, 12 deg. back sweep, 1\" up sweep",
+      "grips": "Velo soft rubber with ultra fine ridge channels",
+      "post": "Framed Alloy 25.4 direct mount",
+      "saddle": "Velo Denim fabric direct mount",
+      "pedals": "Resin Composite Platform Pedals"
+     },
+     "id": "c5185ea717",
+     "geoId": "bmx-framed-witness-1"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-09"
+}

@@ -1,0 +1,2454 @@
+{
+ "brand": "Meybo",
+ "models": [
+  {
+   "model": "Clipper",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Race",
+   "category": "Race",
+   "rearSuspension": false,
+   "years": [
+    2026
+   ],
+   "geo": [
+    {
+     "years": [
+      2026
+     ],
+     "sizes": [
+      "Pro"
+     ],
+     "geometry": {
+      "topTube": [
+       533
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/meybo-2026-clipper-race-bike-pro-21",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-meybo-clipper-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "year": "2026",
+     "build": "Expert",
+     "title": "Meybo 2026 Clipper Race Bike Expert",
+     "gen": "Clipper",
+     "price": "749,99 GBP (prix public, sourcebmx.com)",
+     "weight": "TBC",
+     "source": "https://www.sourcebmx.com/products/meybo-2026-clipper-race-bike-expert",
+     "specs": {
+      "bb": "TYPE :",
+      "headset": "TYPE :",
+      "accessories": "Rotor (gyro) : TABS :"
+     },
+     "id": "b0b16f8f69",
+     "geoId": "bmx-meybo-clipper-1"
+    },
+    {
+     "year": "2026",
+     "build": "Expert XL",
+     "title": "Meybo 2026 Clipper Race Bike Expert XL",
+     "gen": "Clipper",
+     "price": "749,99 GBP (prix public, sourcebmx.com)",
+     "weight": "TBC",
+     "source": "https://www.sourcebmx.com/products/meybo-2026-clipper-race-bike-expert-xl",
+     "specs": {
+      "bb": "TYPE :",
+      "headset": "TYPE :",
+      "accessories": "Rotor (gyro) : TABS :"
+     },
+     "id": "a88441ce00",
+     "geoId": "bmx-meybo-clipper-1"
+    },
+    {
+     "year": "2026",
+     "build": "Junior",
+     "title": "Meybo 2026 Clipper Race Bike Junior",
+     "gen": "Clipper",
+     "price": "749,99 GBP (prix public, sourcebmx.com)",
+     "weight": "TBC",
+     "source": "https://www.sourcebmx.com/products/meybo-2026-clipper-race-bike-junior",
+     "specs": {
+      "bb": "TYPE :",
+      "headset": "TYPE :",
+      "accessories": "Rotor (gyro) : TABS :"
+     },
+     "id": "e80373fe51",
+     "geoId": "bmx-meybo-clipper-1"
+    },
+    {
+     "year": "2026",
+     "build": "Mini",
+     "title": "Meybo 2026 Clipper Race Bike Mini",
+     "gen": "Clipper",
+     "price": "749,99 GBP (prix public, sourcebmx.com)",
+     "weight": "TBC",
+     "source": "https://www.sourcebmx.com/products/meybo-2026-clipper-race-bike-mini",
+     "specs": {
+      "bb": "TYPE :",
+      "headset": "TYPE :",
+      "accessories": "Rotor (gyro) : TABS :"
+     },
+     "id": "5be28f601f",
+     "geoId": "bmx-meybo-clipper-1"
+    },
+    {
+     "year": "2026",
+     "build": "Pro",
+     "title": "Meybo 2026 Clipper Race Bike Pro 21\"",
+     "gen": "Clipper",
+     "price": "749,99 GBP (prix public, sourcebmx.com)",
+     "weight": "TBC",
+     "source": "https://www.sourcebmx.com/products/meybo-2026-clipper-race-bike-pro-21",
+     "specs": {
+      "bb": "TYPE :",
+      "headset": "TYPE :",
+      "accessories": "Rotor (gyro) : TABS :"
+     },
+     "id": "bfc88bc0e7",
+     "geoId": "bmx-meybo-clipper-1"
+    }
+   ]
+  },
+  {
+   "model": "Clipper Cruiser 24\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Race",
+   "category": "Cruiser",
+   "rearSuspension": false,
+   "years": [
+    2026
+   ],
+   "geo": [
+    {
+     "years": [
+      2026
+     ],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.sourcebmx.com/products/meybo-2026-clipper-race-bike-cruiser-pro-22"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "24\""
+     },
+     "id": "bmx-meybo-clipper-cruiser-24-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2026",
+     "build": "Pro",
+     "title": "Meybo 2026 Clipper Race Bike Cruiser Pro 22\"",
+     "gen": "Clipper Cruiser 24\"",
+     "price": "749,99 GBP (prix public, sourcebmx.com)",
+     "weight": "TBC",
+     "source": "https://www.sourcebmx.com/products/meybo-2026-clipper-race-bike-cruiser-pro-22",
+     "specs": {
+      "bb": "TYPE :",
+      "headset": "TYPE :",
+      "accessories": "Rotor (gyro) : TABS :"
+     },
+     "id": "0dca3d05de",
+     "geoId": "bmx-meybo-clipper-cruiser-24-1"
+    }
+   ]
+  },
+  {
+   "model": "Clipper Disc",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Race",
+   "category": "Race",
+   "rearSuspension": false,
+   "years": [
+    2025,
+    2026
+   ],
+   "geo": [
+    {
+     "years": [
+      2025,
+      2026
+     ],
+     "sizes": [
+      "Pro",
+      "Pro XXL"
+     ],
+     "geometry": {
+      "topTube": [
+       559,
+       559
+      ]
+     },
+     "sources": [
+      "https://alansbmx.com/products/meybo-2025-clipper-disc-pro-22-race-bike-red-maroon",
+      "https://alansbmx.com/products/meybo-2026-clipper-disc-pro-22-tt-race-bike-black-green-white",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-meybo-clipper-disc-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "year": "2026",
+     "build": "Pro",
+     "title": "Meybo 2026 Clipper Disc Pro 22\" TT Race Bike Black / Green / White",
+     "gen": "Clipper Disc",
+     "price": "699,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/meybo-2026-clipper-disc-pro-22-tt-race-bike-black-green-white",
+     "specs": {
+      "frame": "Meybo Clipper Pro 22\" Alloy 6061",
+      "fork": "Sd Pro Fork Cr-Mo Lite tapered 1.5 - 11/8\"",
+      "crank": "Sd Pro Crankset Bob 4Hole Black 175 Mm",
+      "chainring": "4 Hole 43T Black",
+      "chain": "KMC E8 3/32 Silver/Black",
+      "cassette": "16T Silver",
+      "rims": "20x1.75 Pro Double Wall 36H",
+      "hubs": "SD Sealed Front Hub 36H",
+      "hubsR": "SD Sealed Cassette Disc Hub 36H 4 Pawls",
+      "spokes": "Spokes Black",
+      "tires": "Vee Tire Speedbooster 20x1.60",
+      "headset": "Sealed Full Integrated 11/8“",
+      "stem": "Stem 1 1/8” 53mm Black",
+      "bar": "SD cr-mo pro handlebar 8”",
+      "grips": "130 mm lock-on grips",
+      "saddle": "PC Combo pro seat 27,2 black",
+      "pedals": "Alloy Black",
+      "brakes": "Levier : Shimano MT401 Hydraulic Lever",
+      "accessories": "Collier de selle : Black 31,8"
+     },
+     "id": "0b020ade31",
+     "geoId": "bmx-meybo-clipper-disc-1"
+    },
+    {
+     "build": "Pro",
+     "title": "Meybo Clipper Disc Pro 22\" TT Race Bike Black / Grey / Dark Grey",
+     "gen": "Clipper Disc",
+     "price": "649,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/meybo-clipper-disc-pro-22-race-bike-black-grey-dark-grey",
+     "specs": {
+      "frame": "Meybo Clipper Pro 22",
+      "fork": "SD pro 11/8“ fork",
+      "crank": "SD Pro outboard bearing 4hole 175mm",
+      "chainring": "4 Hole 43T Black",
+      "chain": "KMC 610HX 3/32 Silver",
+      "cassette": "16T Silver",
+      "rims": "20x1.75 Pro Double Wall 36H",
+      "hubs": "Sealed Pro Hub 36H",
+      "hubsR": "Sealed Cassette Hub 36H 4 Pawls",
+      "spokes": "Spokes Black",
+      "tires": "Tioga Powerblock 20x1.75",
+      "headset": "Sealed Full Integrated 11/8“",
+      "stem": "SD Stem 1 1/8” 53mm",
+      "bar": "SD cr-mo pro handlebar 8”",
+      "grips": "130 mm lock-on grips",
+      "saddle": "SD pivotal slim black",
+      "pedals": "Alloy Black",
+      "brakes": "Levier : Disc",
+      "accessories": "Collier de selle : Black 31.8"
+     },
+     "id": "2c843c4761",
+     "geoId": "bmx-meybo-clipper-disc-1"
+    },
+    {
+     "year": "2026",
+     "build": "Mini",
+     "title": "Meybo 2026 Clipper Disc Mini Race Bike Black / Green / White",
+     "gen": "Clipper Disc",
+     "price": "699,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/meybo-2026-clipper-disc-mini-race-bike-black-green-white",
+     "specs": {
+      "frame": "Meybo Clipper Mini Alloy 6061",
+      "fork": "Sd Mini/Junior Fork Cr-Mo Lite tapered 1\"",
+      "crank": "SD Expert 5Lite Crankset Bob Black 5Hole 140 Mm",
+      "chainring": "5 Hole 36T Black",
+      "chain": "KMC E8 3/32 Silver/Black",
+      "cassette": "16T Silver",
+      "rims": "20x 1 1/8 Double Wall - Eyelets",
+      "hubs": "SD Sealed Front Hub 36H",
+      "hubsR": "SD Sealed Cassette Disc Hub 36H 4 Pawls",
+      "spokes": "Spokes Black",
+      "tires": "Vee Tire Speedbooster 1 1/8",
+      "headset": "Sealed Full Integrated 1”",
+      "stem": "Stem 1” 40mm Black",
+      "bar": "SD Alloy Mini Handlebar 3,5\"",
+      "grips": "115 mm lock-on grips",
+      "saddle": "PC Combo mini seat 22.2 black",
+      "pedals": "Alloy Black",
+      "brakes": "Levier : Shimano MT401 Hydraulic Lever",
+      "accessories": "Collier de selle : Black 22,2"
+     },
+     "id": "68c563723a",
+     "geoId": "bmx-meybo-clipper-disc-1"
+    },
+    {
+     "year": "2026",
+     "build": "Junior",
+     "title": "Meybo 2026 Clipper Disc Junior Race Bike Black / Pink / White",
+     "gen": "Clipper Disc",
+     "price": "699,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/meybo-2026-clipper-disc-junior-race-bike-black-pink-white",
+     "specs": {
+      "frame": "Meybo Clipper Junior Alloy 6061",
+      "fork": "Sd Mini/Junior Fork Cr-Mo Lite tapered 1\"",
+      "crank": "SD Expert 5Lite Crankset Bob Black 5Hole 145 Mm",
+      "chainring": "5 Hole 37T Black",
+      "chain": "KMC E8 3/32 Silver/Black",
+      "cassette": "16T Silver",
+      "rims": "20x 1 1/8 Double Wall - Eyelets",
+      "hubs": "SD Sealed Front Hub 36H",
+      "hubsR": "SD Sealed Cassette Disc Hub 36H 4 Pawls",
+      "spokes": "Spokes Black",
+      "tires": "Vee Tire Speedbooster 1 1/8",
+      "headset": "Sealed Full Integrated 1”",
+      "stem": "Stem 1” 40mm Black",
+      "bar": "SD Alloy Junior Handlebar 4,5\"",
+      "grips": "115 mm lock-on grips",
+      "saddle": "PC Combo mini seat 22.2 black",
+      "pedals": "Alloy Black",
+      "brakes": "Levier : Shimano MT401 Hydraulic Lever",
+      "accessories": "Collier de selle : Black 25,4"
+     },
+     "id": "9f80f56088",
+     "geoId": "bmx-meybo-clipper-disc-1"
+    },
+    {
+     "year": "2026",
+     "build": "Expert",
+     "title": "Meybo 2026 Clipper Disc Expert Race Bike Black / Green / White",
+     "gen": "Clipper Disc",
+     "price": "699,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/meybo-2026-clipper-disc-expert-race-bike-black-green-white",
+     "specs": {
+      "frame": "Meybo Clipper Expert Alloy 6061",
+      "fork": "Sd Expert Fork Cr-Mo Lite tapered 11/8\"",
+      "crank": "SD Expert 5Lite Crankset Bob Black 5Hole 155 Mm",
+      "chainring": "5 Hole 39T Black",
+      "chain": "KMC E8 3/32 Silver/Black",
+      "cassette": "16T Silver",
+      "rims": "20x 1 3/8 Double Wall - Eyelets",
+      "hubs": "SD Sealed Front Hub 36H",
+      "hubsR": "SD Sealed Cassette Disc Hub 36H 4 Pawls",
+      "spokes": "Spokes Black",
+      "tires": "Vee Tire Speedbooster 1 3/8",
+      "headset": "Sealed Full Integrated 1 1/8”",
+      "stem": "Stem 1 1/8” 40mm Black",
+      "bar": "SD Alloy Expert Handlebar 5,5\"",
+      "grips": "130 mm lock-on grips",
+      "saddle": "PC Combo mini seat 25.4 black",
+      "pedals": "Alloy Black",
+      "brakes": "Levier : Shimano MT401 Hydraulic Lever",
+      "accessories": "Collier de selle : Black 28,6"
+     },
+     "id": "f6fdd5a623",
+     "geoId": "bmx-meybo-clipper-disc-1"
+    },
+    {
+     "year": "2026",
+     "build": "Expert XL",
+     "title": "Meybo 2026 Clipper Disc Expert XL Race Bike Black / Green / White",
+     "gen": "Clipper Disc",
+     "price": "699,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/meybo-2026-clipper-disc-expert-xl-race-bike-black-green-white",
+     "specs": {
+      "frame": "Meybo Clipper Expert-XL Alloy 6061 20.67\" Toptube",
+      "fork": "Sd Expert Fork Cr-Mo Lite tapered 11/8\"",
+      "crank": "SD Expert 5Lite Crankset Bob Black 5Hole 160 Mm",
+      "chainring": "5 Hole 40T Black",
+      "chain": "KMC E8 3/32 Silver/Black",
+      "cassette": "16T Silver",
+      "rims": "20x 1 3/8 Double Wall - Eyelets",
+      "hubs": "SD Sealed Front Hub 36H",
+      "hubsR": "SD Sealed Cassette Disc Hub 36H 4 Pawls",
+      "spokes": "Spokes Black",
+      "tires": "Vee Tire Speedbooster 1 3/8",
+      "headset": "Sealed Full Integrated 1 1/8”",
+      "stem": "Stem 1 1/8” 40mm Black",
+      "bar": "SD Alloy Expert Handlebar 6\"",
+      "grips": "130 mm lock-on grips",
+      "saddle": "PC Combo mini seat 25.4 black",
+      "pedals": "Alloy Black",
+      "brakes": "Levier : Shimano MT401 Hydraulic Lever",
+      "accessories": "Collier de selle : Black 28,6"
+     },
+     "id": "451b117637",
+     "geoId": "bmx-meybo-clipper-disc-1"
+    }
+   ]
+  },
+  {
+   "model": "Clipper G6.2 Disc",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Race",
+   "category": "Race",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "Pro"
+     ],
+     "geometry": {
+      "topTube": [
+       533
+      ]
+     },
+     "sources": [
+      "https://alansbmx.com/products/meybo-clipper-g6-2-disc-pro-21-tt-race-bike-black-orange-grey",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-meybo-clipper-g6-2-disc-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "Mini",
+     "title": "Meybo Clipper G6.2 Disc Mini Race Bike Black / Orange / Grey",
+     "gen": "Clipper G6.2 Disc",
+     "price": "849,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/meybo-clipper-g6-2-disc-mini-race-bike-black-orange-grey",
+     "specs": {
+      "frame": "Meybo Clipper Mini Alloy 6061",
+      "fork": "SD Mini/Junior Fork Cr-Mo Lite tapered 1\"",
+      "crank": "SD Expert 5Lite Crankset Bob Black 5 Hole 140mm",
+      "chainring": "5 Hole 36T Black",
+      "chain": "KMC E8 3/32 Silver/Black",
+      "cassette": "16T Silver",
+      "rims": "20x 1 1/8 Double Wall Black",
+      "hubs": "SD Sealed Front Hub 28H Bolt In",
+      "hubsR": "SD Sealed Cassette Disc Hub 28H Bolt In 4 Pawls",
+      "spokes": "Standard 14G Black",
+      "tires": "Vee Tire Speedbooster 20x 1 1/8",
+      "headset": "Sealed Full Integrated 1”",
+      "stem": "Stem 1” 40mm Black",
+      "bar": "SD Alloy Mini Handlebar 3.5\"",
+      "grips": "115 mm lock-on grips",
+      "saddle": "PC Combo mini seat 22.2 black",
+      "pedals": "Platform Alloy Black",
+      "brakes": "Levier : Shimano MT401 Hydraulic Lever",
+      "accessories": "Collier de selle : Black 25,4"
+     },
+     "id": "f03945e54d",
+     "geoId": "bmx-meybo-clipper-g6-2-disc-1"
+    },
+    {
+     "build": "Junior",
+     "title": "Meybo Clipper G6.2 Disc Junior Race Bike Black / Orange / Grey",
+     "gen": "Clipper G6.2 Disc",
+     "price": "849,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/meybo-clipper-g6-2-disc-junior-race-bike-black-orange-grey",
+     "specs": {
+      "frame": "Meybo Clipper Junior Alloy 6061",
+      "fork": "SD Mini/Junior Fork Cr-Mo Lite tapered 1\"",
+      "crank": "SD Expert 5Lite Crankset Bob Black 5 Hole 145mm",
+      "chainring": "5 Hole 37T Black",
+      "chain": "KMC E8 3/32 Silver/Black",
+      "cassette": "16T Silver",
+      "rims": "20x 1 1/8 Double Wall Black",
+      "hubs": "SD Sealed Front Hub 28H Bolt In",
+      "hubsR": "SD Sealed Cassette Disc Hub 28H Bolt In 4 Pawls",
+      "spokes": "Standard 14G Black",
+      "tires": "Vee Tire Speedbooster 20x 1 1/8",
+      "headset": "Sealed Full Integrated 1”",
+      "stem": "Stem 1” 40mm Black",
+      "bar": "SD Alloy Junior Handlebar 4.5\"",
+      "grips": "115 mm lock-on grips",
+      "saddle": "PC Combo mini seat 22.2 black",
+      "pedals": "Platform Alloy Black",
+      "brakes": "Levier : Shimano MT401 Hydraulic Lever",
+      "accessories": "Collier de selle : Black 25,4"
+     },
+     "id": "ee7beb1160",
+     "geoId": "bmx-meybo-clipper-g6-2-disc-1"
+    },
+    {
+     "build": "Expert",
+     "title": "Meybo Clipper G6.2 Disc Expert Race Bike Black / Orange / Grey",
+     "gen": "Clipper G6.2 Disc",
+     "price": "849,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/meybo-clipper-g6-2-disc-expert-race-bike-black-orange-grey",
+     "specs": {
+      "frame": "Meybo Clipper Expert Alloy 6061",
+      "fork": "SD Expert Fork Cr-Mo Lite tapered 1 1/8\"",
+      "crank": "SD Expert 5Lite Crankset Bob Black 5 Hole 155mm",
+      "chainring": "5 Hole 39T Black",
+      "chain": "KMC E8 3/32 Silver/Black",
+      "cassette": "16T Silver",
+      "rims": "20x 1 3/8 Double Wall Black",
+      "hubs": "SD Sealed Front Hub 36H Bolt In",
+      "hubsR": "SD Sealed Cassette Disc Hub 36H Bolt In 4 Pawls",
+      "spokes": "Standard 14G Black",
+      "tires": "Vee Tire Speedbooster 20x 1 3/8",
+      "headset": "Sealed Full Integrated 1 1/8”",
+      "stem": "Stem 1 1/8” 40mm Black",
+      "bar": "SD Alloy Expert Handlebar 5.5\"",
+      "grips": "130 mm lock-on grips",
+      "saddle": "PC Combo mini seat 25.4 black",
+      "pedals": "Platform Alloy Black",
+      "brakes": "Levier : Shimano MT401 Hydraulic Lever",
+      "accessories": "Collier de selle : Black 28,6"
+     },
+     "id": "bb855d0a76",
+     "geoId": "bmx-meybo-clipper-g6-2-disc-1"
+    },
+    {
+     "build": "Expert XL",
+     "title": "Meybo Clipper G6.2 Disc Expert XL Race Bike Black / Orange / Grey",
+     "gen": "Clipper G6.2 Disc",
+     "price": "849,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/meybo-clipper-g6-2-disc-expert-xl-race-bike-black-orange-grey",
+     "specs": {
+      "frame": "Meybo Clipper Expert XL Alloy 6061",
+      "fork": "SD Expert Fork Cr-Mo Lite tapered 1 1/8\"",
+      "crank": "SD Expert 5Lite Crankset Bob Black 5 Hole 160mm",
+      "chainring": "5 Hole 40T Black",
+      "chain": "KMC E8 3/32 Silver/Black",
+      "cassette": "16T Silver",
+      "rims": "20x 1 3/8 Double Wall Black",
+      "hubs": "SD Sealed Front Hub 36H Bolt In",
+      "hubsR": "SD Sealed Cassette Disc Hub 36H Bolt In 4 Pawls",
+      "spokes": "Standard 14G Black",
+      "tires": "Vee Tire Speedbooster 20x 1 3/8",
+      "headset": "Sealed Full Integrated 1 1/8”",
+      "stem": "Stem 1 1/8” 40mm Black",
+      "bar": "SD Alloy Expert Handlebar 6\"",
+      "grips": "130 mm lock-on grips",
+      "saddle": "PC Combo mini seat 25.4 black",
+      "pedals": "Platform Alloy Black",
+      "brakes": "Levier : Shimano MT401 Hydraulic Lever",
+      "accessories": "Collier de selle : Black 28,6"
+     },
+     "id": "447c8ff9a6",
+     "geoId": "bmx-meybo-clipper-g6-2-disc-1"
+    },
+    {
+     "build": "Pro",
+     "title": "Meybo Clipper G6.2 Disc Pro 21\" TT Race Bike Black / Orange / Grey",
+     "gen": "Clipper G6.2 Disc",
+     "price": "849,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/meybo-clipper-g6-2-disc-pro-21-tt-race-bike-black-orange-grey",
+     "specs": {
+      "frame": "Meybo Clipper Pro 21 Alloy 6061",
+      "fork": "SD Pro Fork Cr-Mo Lite tapered 1.5 - 1 1/8\"",
+      "crank": "SD Pro Crankset Bob 4 Hole Black 170mm",
+      "chainring": "4 Hole 43T Black",
+      "chain": "KMC E8 3/32 Silver/Black",
+      "cassette": "16T Silver",
+      "rims": "20x1.75 Pro Double Wall 36H",
+      "hubs": "SD Sealed Front Hub 36H Bolt In",
+      "hubsR": "SD Sealed Cassette Disc Hub 36H Bolt In 4 Pawls",
+      "spokes": "Standard 14G Black",
+      "tires": "Vee Tire Speedbooster 20x1.60",
+      "headset": "Sealed Full Integrated 1 1/8 - 1.5 Tapered",
+      "stem": "Stem 1 1/8” 53mm Black",
+      "bar": "SD Cr-Mo Pro Handlebar 7.5”",
+      "grips": "130 mm lock-on grips",
+      "saddle": "PC Combo pro seat 27,2 black",
+      "pedals": "Platform Alloy Black",
+      "brakes": "Levier : Shimano MT401 Hydraulic Lever",
+      "accessories": "Collier de selle : Black 31,8"
+     },
+     "id": "c2057c852c",
+     "geoId": "bmx-meybo-clipper-g6-2-disc-1"
+    }
+   ]
+  },
+  {
+   "model": "Clipper G6.2 Disc Cruiser",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Race",
+   "category": "Cruiser",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://alansbmx.com/products/meybo-clipper-g6-2-disc-cruiser-pro-22-race-bike-navy-gold-white"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-meybo-clipper-g6-2-disc-cruiser-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Pro",
+     "title": "Meybo Clipper G6.2 Disc Cruiser Pro 22 Race Bike Navy / Gold / White",
+     "gen": "Clipper G6.2 Disc Cruiser",
+     "price": "849,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/meybo-clipper-g6-2-disc-cruiser-pro-22-race-bike-navy-gold-white",
+     "specs": {
+      "frame": "Meybo Clipper Pro 22 Cruiser Alloy 6061",
+      "fork": "Sd Pro Fork Cr-Mo Lite tapered 1.5 - 11/8\"",
+      "crank": "Sd Pro Crankset Bob 4Hole Black 175 Mm",
+      "chainring": "4 Hole 39T Black",
+      "chain": "KMC E8 3/32 Silver/Black",
+      "cassette": "17T Silver",
+      "rims": "20x1.75 Pro Double Wall 36H",
+      "hubs": "SD Sealed Front Hub 36H Bolt In",
+      "hubsR": "SD Sealed Cassette Disc Hub 36H Bolt In 4 Pawls",
+      "spokes": "Standard 14G Black",
+      "tires": "Vee Tire Speedbooster 20x1.75",
+      "headset": "Sealed Full Integrated 11/8-1.5 Tapered",
+      "stem": "Stem 1 1/8” 53mm Black",
+      "bar": "SD cr-mo pro handlebar 5,75”",
+      "grips": "130 mm lock-on grips",
+      "saddle": "PC Combo pro seat 27,2 black",
+      "pedals": "Platform Alloy Black",
+      "brakes": "Levier : Shimano MT401 Hydraulic Lever",
+      "accessories": "Collier de selle : Black 31,8"
+     },
+     "id": "e495b767be",
+     "geoId": "bmx-meybo-clipper-g6-2-disc-cruiser-1"
+    }
+   ]
+  },
+  {
+   "model": "Clipper G6.2 Disc Cruiser 24\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Race",
+   "category": "Cruiser",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://alansbmx.com/products/meybo-clipper-g6-2-disc-cruiser-pro-22-race-bike-black-orange-grey"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "24\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-meybo-clipper-g6-2-disc-cruiser-24-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Pro",
+     "title": "Meybo Clipper G6.2 Disc Cruiser Pro 22 Race Bike Black / Orange / Grey",
+     "gen": "Clipper G6.2 Disc Cruiser 24\"",
+     "price": "849,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/meybo-clipper-g6-2-disc-cruiser-pro-22-race-bike-black-orange-grey",
+     "specs": {
+      "frame": "Meybo Clipper Pro 22 Cruiser Alloy 6061",
+      "fork": "SD Pro Fork Cr-Mo Lite tapered 1.5 - 1 1/8\"",
+      "crank": "SD Pro Crankset Bob 4 Hole Black 175mm",
+      "chainring": "4 Hole 39T Black",
+      "chain": "KMC E8 3/32 Silver/Black",
+      "cassette": "17T Silver",
+      "rims": "24x1.75 Pro Double Wall 36H",
+      "hubs": "SD Sealed Front Hub 36H Bolt In",
+      "hubsR": "SD Sealed Cassette Disc Hub 36H Bolt In 4 Pawls",
+      "spokes": "Standard 14G Black",
+      "tires": "Vee Tire Speedbooster 24x1.75",
+      "headset": "Sealed Full Integrated 1 1/8 - 1.5 Tapered",
+      "stem": "Stem 1 1/8” 53mm Black",
+      "bar": "SD Cr-Mo Pro Handlebar 5.75”",
+      "grips": "130 mm lock-on grips",
+      "saddle": "PC Combo pro seat 27,2 black",
+      "pedals": "Platform Alloy Black",
+      "brakes": "Levier : Shimano MT401 Hydraulic Lever",
+      "accessories": "Collier de selle : Black 31,8"
+     },
+     "id": "8489f5d592",
+     "geoId": "bmx-meybo-clipper-g6-2-disc-cruiser-24-1"
+    }
+   ]
+  },
+  {
+   "model": "Patron",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Race",
+   "category": "Race",
+   "rearSuspension": false,
+   "years": [
+    2026
+   ],
+   "geo": [
+    {
+     "years": [
+      2026
+     ],
+     "sizes": [
+      "Pro"
+     ],
+     "geometry": {
+      "topTube": [
+       559
+      ]
+     },
+     "sources": [
+      "https://alansbmx.com/products/meybo-2026-patron-disc-pro-22-tt-race-bike-black-grey-lime",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-meybo-patron-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "year": "2026",
+     "build": "Pro",
+     "title": "Meybo 2026 Patron Pro 22\" TT Race Bike Black / Grey / Lime",
+     "gen": "Patron",
+     "price": "2399,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/meybo-2026-patron-disc-pro-22-tt-race-bike-black-grey-lime",
+     "specs": {
+      "frame": "Meybo HSX Patron Frame Alloy 6061 Pro 22\"",
+      "fork": "SD Pro Tapered 1.5 Carbon Fork V2 CNC steerer 20\" with 20MM dropouts",
+      "crank": "SD Pro Hollow crankset 4hole, outboard bearings 175mm",
+      "chainring": "Bolts:",
+      "chain": "KMC Chain X9 3/32 black",
+      "cassette": "16T",
+      "rims": "SD M58 V2 20x 1.75 Carbon Rim 25mm",
+      "hubs": "SD Ace Pro Hub 36H 20mm through axle",
+      "hubsR": "Sd Ace Pro Cassette HSX Hub 15Mm Through Axle 36H Sealed Bearing 180 Clicks",
+      "spokes": "Spokes Black",
+      "tires": "Tioga Fastr-X 20x 1.75 Wired",
+      "headset": "FSA Sealed Full Integrated Tapered Headset",
+      "stem": "SD CNC Stem 11/8” 50mm",
+      "bar": "SD Cr-Mo Butted Lite 8\" pro",
+      "grips": "SD 130 mm lock on grips",
+      "saddle": "Box Two pro seat 27,2 black",
+      "pedals": "Wellgo LU-313 platform",
+      "brakes": "Levier : Shimano MT501 Hydraulic Lever",
+      "accessories": "Collier de selle : SD quick-release clamp 31,8 black"
+     },
+     "id": "1d40ac7c22",
+     "geoId": "bmx-meybo-patron-1"
+    },
+    {
+     "year": "2026",
+     "build": "Expert XL",
+     "title": "Meybo 2026 Patron Expert XL Race Bike Black / Grey / Lime",
+     "gen": "Patron",
+     "price": "2199,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/meybo-2026-patron-expert-xl-race-bike-black-grey-lime",
+     "specs": {
+      "frame": "Meybo HSX Patron Frame Alloy 6061 Expert-XL",
+      "fork": "SD Expert 1-1/8 Carbon Fork V2 CNC steerer 20\" with 10mm Dropout",
+      "crank": "SD expert 4-lite 4hole, outboard bearings 160mm",
+      "chainring": "Bolts:",
+      "chain": "KMC Chain X9 3/32 black",
+      "cassette": "16T",
+      "rims": "SD M83 V2 20x 1 3/8 Carbon Rim 25mm",
+      "hubs": "SD Ace Expert Hub 36H 8mm bolts",
+      "hubsR": "Sd Ace Cassette HSX Hub 15Mm Through Axle 36H Sealed Bearing 180 Clicks",
+      "spokes": "Spokes Black",
+      "tires": "Tioga Fastr-X 20x 1 3/8 Foldable",
+      "headset": "FSA Sealed Full Integrated 11/8”",
+      "stem": "SD CNC Stem 11/8” 50mm",
+      "bar": "SD Alloy Expert Handlebar 6\"",
+      "grips": "SD 130 mm lock on grips",
+      "saddle": "Box Two mini seat 25,4 black",
+      "pedals": "Wellgo B-219 platform",
+      "brakes": "Levier : Shimano MT501 Hydraulic Lever",
+      "accessories": "Collier de selle : SD qr clamb 28,6 black"
+     },
+     "id": "c186617561",
+     "geoId": "bmx-meybo-patron-1"
+    },
+    {
+     "year": "2026",
+     "build": "Expert",
+     "title": "Meybo 2026 Patron Expert Race Bike Black / Grey / Lime",
+     "gen": "Patron",
+     "price": "2199,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/meybo-2026-patron-expert-race-bike-black-grey-lime",
+     "specs": {
+      "frame": "Meybo HSX Patron Frame Alloy 6061 Expert",
+      "fork": "SD Expert 1-1/8 Carbon Fork V2 CNC steerer 20\" with 10mm Dropout",
+      "crank": "SD expert 4-lite 4hole, outboard bearings 155mm",
+      "chainring": "Bolts:",
+      "chain": "KMC Chain X9 3/32 black",
+      "cassette": "16T",
+      "rims": "SD M83 V2 20x 1 3/8 Carbon Rim 25mm",
+      "hubs": "SD Ace Expert Hub 36H 8mm bolts",
+      "hubsR": "Sd Ace Cassette HSX Hub 15Mm Through Axle 36H Sealed Bearing 180 Clicks",
+      "spokes": "Spokes Black",
+      "tires": "Tioga Fastr-X 20x 1 3/8 Foldable",
+      "headset": "FSA Sealed Full Integrated 11/8”",
+      "stem": "SD CNC Stem 11/8” 50mm",
+      "bar": "SD Alloy Expert Handlebar 5,5\"",
+      "grips": "SD 130 mm lock on grips",
+      "saddle": "Box Two mini seat 25,4 black",
+      "pedals": "Wellgo B-219 Sealed Bearing CNC platform",
+      "brakes": "Levier : Shimano MT501 Hydraulic Lever",
+      "accessories": "Collier de selle : SD qr clamb 28,6 black"
+     },
+     "id": "2def307aad",
+     "geoId": "bmx-meybo-patron-1"
+    }
+   ]
+  },
+  {
+   "model": "Patron Cruiser 24\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Race",
+   "category": "Cruiser",
+   "rearSuspension": false,
+   "years": [
+    2026
+   ],
+   "geo": [
+    {
+     "years": [
+      2026
+     ],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.sourcebmx.com/products/meybo-2026-patron-race-bike-cruiser-pro-22-black-with-grey-and-lime"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "24\""
+     },
+     "id": "bmx-meybo-patron-cruiser-24-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2026",
+     "build": "Pro",
+     "title": "Meybo 2026 Patron Race Bike Cruiser Pro 22\" - Black with Grey and Lime",
+     "gen": "Patron Cruiser 24\"",
+     "price": "2099,99 GBP (prix public, sourcebmx.com)",
+     "weight": "TBC",
+     "source": "https://www.sourcebmx.com/products/meybo-2026-patron-race-bike-cruiser-pro-22-black-with-grey-and-lime",
+     "specs": {
+      "bb": "TYPE :",
+      "headset": "TYPE :",
+      "accessories": "Rotor (gyro) : TABS :"
+     },
+     "id": "5c70efe55f",
+     "geoId": "bmx-meybo-patron-cruiser-24-1"
+    }
+   ]
+  },
+  {
+   "model": "Patron G3.1",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Race",
+   "category": "Race",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "Pro XL",
+      "Pro XXL",
+      "Pro XXXL"
+     ],
+     "geometry": {
+      "topTube": [
+       546,
+       559,
+       572
+      ]
+     },
+     "sources": [
+      "https://alansbmx.com/products/meybo-patron-g3-1-pro-21-5-tt-race-bike-navy-papaya",
+      "https://alansbmx.com/products/meybo-patron-g3-1-pro-22-5-tt-race-bike-navy-papaya",
+      "https://alansbmx.com/products/meybo-patron-g3-1-pro-22-tt-race-bike-navy-papaya",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-meybo-patron-g3-1-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "Expert",
+     "title": "Meybo Patron G3.1 Expert Race Bike Navy / Papaya",
+     "gen": "Patron G3.1",
+     "price": "2299,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/meybo-patron-g3-1-expert-race-bike-navy-papaya",
+     "specs": {
+      "frame": "Meybo HSX Patron Frame Alloy 6061 Expert",
+      "fork": "SD Expert 11/8\" Carbon Fork V2 CNC steerer",
+      "crank": "SD B-85 Crankset 155mm, Black - BCD 104 - 24mm Spindle",
+      "chainring": "Bolts:",
+      "chain": "KMC Chain X9 3/32 black",
+      "cassette": "16T Silver",
+      "rims": "SD M83 V2 20x 1 3/8 Carbon Rim 25mm",
+      "hubs": "SD Ace V2 Front Hub Black 10mm 28H",
+      "hubsR": "SD Ace V2 Rear Cassette HSX Disc Hub Black 15mm 28H 6Pawl",
+      "spokes": "Spokes Black",
+      "tires": "Tioga Fastr-X 20x 1 3/8 Foldable",
+      "headset": "SD Sealed Full Integrated 11/8\"",
+      "stem": "SD CNC Stem 11/8” 50mm",
+      "bar": "SD Alloy Expert 5,5\"",
+      "grips": "SD 130 mm lock on grips",
+      "saddle": "SD Revolt Saddle 25.4",
+      "pedals": "SD CNC Flatpedal V2 Expert Black",
+      "brakes": "Levier : SD Salvo Hydraulic Black",
+      "accessories": "Collier de selle : SD qr clamb 28,6 black"
+     },
+     "id": "c5cb7c9488",
+     "geoId": "bmx-meybo-patron-g3-1-1"
+    },
+    {
+     "build": "Expert XL",
+     "title": "Meybo Patron G3.1 Expert XL Race Bike Navy / Papaya",
+     "gen": "Patron G3.1",
+     "price": "2299,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/meybo-patron-g3-1-expert-xl-race-bike-navy-papaya",
+     "specs": {
+      "frame": "Meybo HSX Patron Frame Alloy 6061 Expert-XL",
+      "fork": "SD Expert 11/8\" Carbon Fork V2 CNC steerer",
+      "crank": "SD B-85 Crankset 160mm, Black - BCD 104 - 24mm Spindle",
+      "chainring": "Bolts:",
+      "chain": "KMC Chain X9 3/32 black",
+      "cassette": "16T Silver",
+      "rims": "SD M83 V2 20x 1 3/8 Carbon Rim 25mm",
+      "hubs": "SD Ace V2 Front Hub Black 10mm 28H",
+      "hubsR": "SD Ace V2 Rear Cassette HSX Disc Hub Black 15mm 28H 6Pawl",
+      "spokes": "Spokes Black",
+      "tires": "Tioga Fastr-X 20x 1 3/8 Foldable",
+      "headset": "SD Sealed Full Integrated 11/8\"",
+      "stem": "SD CNC Stem 11/8” 50mm",
+      "bar": "SD Alloy Expert 5,5\"",
+      "grips": "SD 130 mm lock on grips",
+      "saddle": "SD Revolt Saddle 25.4",
+      "pedals": "SD CNC Flatpedal V2 Expert Black",
+      "brakes": "Levier : SD Salvo Hydraulic Black",
+      "accessories": "Collier de selle : SD qr clamb 28,6 black"
+     },
+     "id": "012f53cfaf",
+     "geoId": "bmx-meybo-patron-g3-1-1"
+    },
+    {
+     "build": "Pro XL",
+     "title": "Meybo Patron G3.1 Pro XL 21.5\" TT Race Bike Navy / Papaya",
+     "gen": "Patron G3.1",
+     "price": "2399,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/meybo-patron-g3-1-pro-21-5-tt-race-bike-navy-papaya",
+     "specs": {
+      "frame": "Meybo HSX Patron Frame Alloy 6061 Pro 21.5",
+      "fork": "SD Pro Tapered 1.5 Carbon Fork V2 CNC steerer",
+      "crank": "SD B-85 Crankset 170mm, Black - BCD 104 - 24mm Spindle",
+      "chainring": "Bolts:",
+      "chain": "KMC Chain X9 3/32 black",
+      "cassette": "16T Silver",
+      "rims": "SD M58 V2 20x 1.75 Carbon Rim 25mm",
+      "hubs": "SD Ace V2 Front Hub Black 20mm 36H",
+      "hubsR": "SD Ace V2 Rear Cassette HSX Disc Hub Black 15mm 36H 6Pawl",
+      "spokes": "Spokes Black",
+      "tires": "Tioga Fastr-X 20x 1.60 Wired",
+      "headset": "SD Sealed Full Integrated 11/8-1.5 Tapered",
+      "stem": "SD CNC Stem 11/8” 50mm",
+      "bar": "SD Cr-Mo Butted Lite 7,5\" pro",
+      "grips": "SD 130 mm lock on grips",
+      "saddle": "SD Revolt Saddle 27.2",
+      "pedals": "Platform Alloy Black",
+      "brakes": "Levier : SD Salvo Hydraulic Black",
+      "accessories": "Collier de selle : SD qr clamb 31,8 black"
+     },
+     "id": "a4edc1393d",
+     "geoId": "bmx-meybo-patron-g3-1-1"
+    },
+    {
+     "build": "Pro XXXL",
+     "title": "Meybo Patron G3.1 Pro XXXL 22.5\" TT Race Bike Navy / Papaya",
+     "gen": "Patron G3.1",
+     "price": "2399,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/meybo-patron-g3-1-pro-22-5-tt-race-bike-navy-papaya",
+     "specs": {
+      "frame": "Meybo HSX Patron Frame Alloy 6061 Pro 22.5",
+      "fork": "SD Pro Tapered 1.5 Carbon Fork V2 CNC steerer",
+      "crank": "SD B-85 Crankset 175mm, Black - BCD 104 - 24mm Spindle",
+      "chainring": "Bolts:",
+      "chain": "KMC Chain X9 3/32 black",
+      "cassette": "16T Silver",
+      "rims": "SD M58 V2 20x 1.75 Carbon Rim 25mm",
+      "hubs": "SD Ace V2 Front Hub Black 20mm 36H",
+      "hubsR": "SD Ace V2 Rear Cassette HSX Disc Hub Black 15mm 36H 6Pawl",
+      "spokes": "Spokes Black",
+      "tires": "Tioga Fastr-X 20x 1.75 Wired",
+      "headset": "SD Sealed Full Integrated 11/8-1.5 Tapered",
+      "stem": "SD CNC Stem 11/8” 50mm",
+      "bar": "SD Cr-Mo Butted Lite 8\" pro",
+      "grips": "SD 130 mm lock on grips",
+      "saddle": "SD Revolt Saddle 27.2",
+      "pedals": "Platform Alloy Black",
+      "brakes": "Levier : SD Salvo Hydraulic Black",
+      "accessories": "Collier de selle : SD qr clamb 31,8 black"
+     },
+     "id": "f72b96d267",
+     "geoId": "bmx-meybo-patron-g3-1-1"
+    },
+    {
+     "build": "Pro XXL",
+     "title": "Meybo Patron G3.1 Pro XXL 22\" TT Race Bike Navy / Papaya",
+     "gen": "Patron G3.1",
+     "price": "2399,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/meybo-patron-g3-1-pro-22-tt-race-bike-navy-papaya",
+     "specs": {
+      "frame": "Meybo HSX Patron Frame Alloy 6061 Pro 22",
+      "fork": "SD Pro Tapered 1.5 Carbon Fork V2 CNC steerer",
+      "crank": "SD B-85 Crankset 175mm, Black - BCD 104 - 24mm Spindle",
+      "chainring": "Bolts:",
+      "chain": "KMC Chain X9 3/32 black",
+      "cassette": "16T Silver",
+      "rims": "SD M58 V2 20x 1.75 Carbon Rim 25mm",
+      "hubs": "SD Ace V2 Front Hub Black 20mm 36H",
+      "hubsR": "SD Ace V2 Rear Cassette HSX Disc Hub Black 15mm 36H 6Pawl",
+      "spokes": "Spokes Black",
+      "tires": "Tioga Fastr-X 20x 1.75 Wired",
+      "headset": "SD Sealed Full Integrated 11/8-1.5 Tapered",
+      "stem": "SD CNC Stem 11/8” 50mm",
+      "bar": "SD Cr-Mo Butted Lite 8\" pro",
+      "grips": "SD 130 mm lock on grips",
+      "saddle": "SD Revolt Saddle 27.2",
+      "pedals": "Platform Alloy Black",
+      "brakes": "Levier : SD Salvo Hydraulic Black",
+      "accessories": "Collier de selle : SD qr clamb 31,8 black"
+     },
+     "id": "471ff725dd",
+     "geoId": "bmx-meybo-patron-g3-1-1"
+    }
+   ]
+  },
+  {
+   "model": "Patron G3.1 Cruiser 24\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Race",
+   "category": "Cruiser",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://alansbmx.com/products/meybo-patron-g3-1-cruiser-pro-22-race-bike-navy-papaya"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "24\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-meybo-patron-g3-1-cruiser-24-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Pro",
+     "title": "Meybo Patron G3.1 Cruiser Pro 22 Race Bike Navy / Papaya",
+     "gen": "Patron G3.1 Cruiser 24\"",
+     "price": "2399,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/meybo-patron-g3-1-cruiser-pro-22-race-bike-navy-papaya",
+     "specs": {
+      "frame": "Meybo HSX Patron Frame Alloy 6061 Cruiser Pro 22",
+      "fork": "SD Pro Tapered 1.5 Carbon Fork V2 CNC steerer",
+      "crank": "SD B-85 Crankset 175mm, Black - BCD 104 - 24mm Spindle",
+      "chainring": "Bolts:",
+      "chain": "KMC Chain X9 3/32 black",
+      "cassette": "18T Silver",
+      "rims": "SD M58 V2 24x 1.75 Carbon Rim 25mm",
+      "hubs": "SD Ace V2 Front Hub Black 20mm 36H",
+      "hubsR": "SD Ace V2 Rear Cassette HSX Disc Hub Black 15mm 36H 6Pawl",
+      "spokes": "Spokes Black",
+      "tires": "Tioga Fastr-X 24x 1.75 Wired",
+      "headset": "SD Sealed Full Integrated 11/8-1.5 Tapered",
+      "stem": "SD CNC Stem 11/8” 50mm",
+      "bar": "SD Cr-Mo Butted Lite 5,75\" pro",
+      "grips": "SD 130 mm lock on grips",
+      "saddle": "SD Revolt Saddle 27.2",
+      "pedals": "Platform Alloy Black",
+      "brakes": "Levier : SD Salvo Hydraulic Black",
+      "accessories": "Collier de selle : SD qr clamb 31,8 black"
+     },
+     "id": "864118b3d6",
+     "geoId": "bmx-meybo-patron-g3-1-cruiser-24-1"
+    }
+   ]
+  },
+  {
+   "model": "Patron Pro & Rim Cruiser 24\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Race",
+   "category": "Cruiser",
+   "rearSuspension": false,
+   "years": [
+    2026
+   ],
+   "geo": [
+    {
+     "years": [
+      2026
+     ],
+     "sizes": [
+      "Cruiser"
+     ],
+     "geometry": {
+      "topTube": [
+       559
+      ]
+     },
+     "sources": [
+      "https://alansbmx.com/products/meybo-2026-patron-cruiser-pro-22-tt-race-bike-black-grey-lime",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "24\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-meybo-patron-pro-rim-24-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "year": "2026",
+     "build": "Cruiser · fourche carbone",
+     "title": "Meybo 2026 Patron Cruiser Pro 22\" TT Carbon Fork & Rim Race Bike Black / Grey / Lime",
+     "gen": "Patron Pro & Rim 24\"",
+     "price": "1799,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/meybo-2026-patron-cruiser-pro-22-tt-race-bike-black-grey-lime",
+     "specs": {
+      "frame": "Meybo HSX Patron Frame Alloy 6061 Cruiser Pro 22",
+      "fork": "SD Pro Tapered 1.5 Carbon Fork V2 CNC steerer 24\" with 20MM dropouts",
+      "crank": "SD Pro Hollow crankset 4hole, outboard bearings 175mm",
+      "chainring": "Bolts:",
+      "chain": "KMC Chain X9 3/32 black",
+      "cassette": "18T",
+      "rims": "SD M58 V2 24x 1.75 Carbon Rim 25mm",
+      "hubs": "SD Ace Pro Hub 36H 20mm through axle",
+      "hubsR": "Sd Ace Pro Cassette HSX Hub 15Mm Through Axle 36H Sealed Bearing 180 Clicks",
+      "spokes": "Spokes Black",
+      "tires": "Tioga Fastr-X 24x 1.75 Wired",
+      "headset": "FSA Sealed Full Integrated Tapered Headset",
+      "stem": "SD CNC Stem 11/8” 50mm",
+      "bar": "SD Cr-Mo Butted Lite 5,75\" pro",
+      "grips": "SD 130 mm lock on grips",
+      "saddle": "Box Two pro seat 27,2 black",
+      "pedals": "Wellgo LU-313 platform",
+      "brakes": "Levier : Shimano MT501 Hydraulic Lever",
+      "accessories": "Collier de selle : SD qr clamp 31,8 black"
+     },
+     "id": "f1626bbb0c",
+     "geoId": "bmx-meybo-patron-pro-rim-24-1"
+    }
+   ]
+  },
+  {
+   "model": "Rascal 18\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [
+    2026
+   ],
+   "geo": [
+    {
+     "years": [
+      2026
+     ],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://alansbmx.com/products/meybo-2026-rascal-micro-18-race-bike-purple-neon-yellow"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "18\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-meybo-rascal-18-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2026",
+     "build": "Micro",
+     "title": "Meybo 2026 Rascal Micro 18\" Race Bike Purple / Neon Yellow",
+     "gen": "Rascal 18\"",
+     "price": "499,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/meybo-2026-rascal-micro-18-race-bike-purple-neon-yellow",
+     "specs": {
+      "frame": "Meybo Rascal Micro Alloy 6061 15.95\" topube",
+      "fork": "18\" Full Hi-ten Mini 1” Fork",
+      "crank": "SD Square 125mm Black",
+      "chainring": "5 Hole 36T Black",
+      "chain": "KMC Z6 3/32 Gray",
+      "rims": "18x1 Double Wall black",
+      "hubs": "Sealed Hub 28H black",
+      "hubsR": "Sealed flipflop Hub 28H black",
+      "spokes": "Spokes Black",
+      "tires": "VeeTire Speedster 18\"x1\"",
+      "headset": "Sealed Full Integrated 1”",
+      "stem": "SD Stem 1” 30mm",
+      "bar": "SD Alloy Micro Handlebar",
+      "grips": "115 mm Non Lock Grip",
+      "saddle": "PC Combo mini seat 22.2mm black",
+      "pedals": "Alloy Black",
+      "brakes": "Levier : Tektro Micro 353 RS Black",
+      "accessories": "Collier de selle : Black 25.4mm"
+     },
+     "id": "98db1b5fc1",
+     "geoId": "bmx-meybo-rascal-18-1"
+    }
+   ]
+  },
+  {
+   "model": "Rascal G1.4 18\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://alansbmx.com/products/meybo-rascal-g1-4-micro-18-race-bike-mint-orange"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "18\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-meybo-rascal-g1-4-18-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Micro",
+     "title": "Meybo Rascal G1.4 Micro 18\" Race Bike Mint / Orange",
+     "gen": "Rascal G1.4 18\"",
+     "price": "499,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/meybo-rascal-g1-4-micro-18-race-bike-mint-orange",
+     "specs": {
+      "frame": "Meybo Rascal 18\" Micro Alloy 6061",
+      "fork": "Full Hi-ten Mini 1” Fork",
+      "crank": "SD Square 125mm Black",
+      "chainring": "4 Hole 36T Black",
+      "chain": "KMC Z6 3/32 grey",
+      "rims": "18x1 Double Wall black",
+      "hubs": "Sealed Hub 28H black",
+      "hubsR": "Sealed flipflop Hub 28H black",
+      "spokes": "Standard 14G Black",
+      "tires": "VeeTire Speedster 18x1",
+      "headset": "Sealed Full Integrated 1”",
+      "stem": "SD Stem 1” 30mm",
+      "bar": "SD Alloy Micro Handlebar",
+      "grips": "115 mm Non Lock Grip",
+      "saddle": "PC Combo mini seat 22.2 black",
+      "pedals": "Platform Alloy Black",
+      "brakes": "Levier : Tektro Micro 353 RS Black",
+      "accessories": "Collier de selle : Black 25,4"
+     },
+     "id": "a7d7a8dc31",
+     "geoId": "bmx-meybo-rascal-g1-4-18-1"
+    }
+   ]
+  },
+  {
+   "model": "Superclass",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Race",
+   "category": "Race",
+   "rearSuspension": false,
+   "years": [
+    2026
+   ],
+   "geo": [
+    {
+     "years": [
+      2026
+     ],
+     "sizes": [
+      "Pro"
+     ],
+     "geometry": {
+      "topTube": [
+       559
+      ]
+     },
+     "sources": [
+      "https://alansbmx.com/products/meybo-2026-superclass-pro-22-tt-race-bike-black-grey-purple",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-meybo-superclass-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "year": "2026",
+     "build": "Pro",
+     "title": "Meybo 2026 Superclass Pro 22\" TT Race Bike Black / Grey / Purple",
+     "gen": "Superclass",
+     "price": "1299,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/meybo-2026-superclass-pro-22-tt-race-bike-black-grey-purple",
+     "specs": {
+      "frame": "Meybo Superclass Pro 22 Alloy 6061",
+      "fork": "SD Pro Tapered 1.5 Carbon Fork V2 CNC steerer 20\" with 20MM dropouts",
+      "crank": "SD B-85 Crankset 175mm, Black - BCD 104 - 24mm Spindle",
+      "chainring": "Bolts:",
+      "chain": "KMC Chain X9 3/32 black",
+      "cassette": "17T Silver",
+      "rims": "Black 20x 1.75 Double Wall - Eyelets",
+      "hubs": "SD Base Pro Hub 36H 20mm through axle",
+      "hubsR": "SD Base Pro Cassette Disc Hub 36H 5 Pawls 180 clicks 10mm bolts",
+      "spokes": "Spokes Black",
+      "tires": "Tioga powerblock 20x1.75 60TPI",
+      "headset": "FSA Sealed Full Integrated Tapered Headset",
+      "stem": "Stem 11/8” 53mm",
+      "bar": "SD cr-mo 8\" pro Handlebar",
+      "grips": "SD 130 mm lock on grips",
+      "saddle": "PC Combo pro seat 27,2 black",
+      "pedals": "Wellgo LU-313 platform",
+      "brakes": "Levier : Shimano MT501 Hydraulic Lever",
+      "accessories": "Collier de selle : SD qr clamb 31,8 black"
+     },
+     "id": "250470dd68",
+     "geoId": "bmx-meybo-superclass-1"
+    },
+    {
+     "year": "2026",
+     "build": "Expert XL",
+     "title": "Meybo 2026 Superclass Expert XL Race Bike Black / Grey / Purple",
+     "gen": "Superclass",
+     "price": "1299,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/meybo-2026-superclass-expert-xl-race-bike-black-grey-purple",
+     "specs": {
+      "frame": "Meybo Superclass Expert-XL Alloy 6061",
+      "fork": "SD Expert 1-1/8 Carbon Fork V2 CNC steerer 20\" with 10mm Dropout",
+      "crank": "SD B-85 Crankset 160mm, Black - BCD 104 - 24mm Spindle",
+      "chainring": "Bolts:",
+      "chain": "KMC Chain X9 3/32 black",
+      "cassette": "17T Silver",
+      "rims": "Black 20x 1 3/8 Double Wall - Eyelets",
+      "hubs": "SD Base Expert Hub 36H 8mm bolts",
+      "hubsR": "SD Base Cassette Disc Hub 36H 5 Pawls 180 clicks 8mm bolts",
+      "spokes": "Spokes Black",
+      "tires": "Tioga Powerblock 20x 1 3/8 60TPI",
+      "headset": "FSA Sealed Full Integrated Headset",
+      "stem": "Stem 11/8” 40mm",
+      "bar": "SD Alloy Expert 6\"",
+      "grips": "SD 130 mm lock on grips",
+      "saddle": "PC Combo mini seat 25,4 black",
+      "pedals": "Wellgo LU-3204 platform",
+      "brakes": "Levier : Shimano MT501 Hydraulic Lever",
+      "accessories": "Collier de selle : SD qr clamb 28,6 black"
+     },
+     "id": "c336a7b496",
+     "geoId": "bmx-meybo-superclass-1"
+    },
+    {
+     "year": "2026",
+     "build": "Expert",
+     "title": "Meybo 2026 Superclass Race Bike Expert - Black with Grey and Purple",
+     "gen": "Superclass",
+     "price": "1149,99 GBP (prix public, sourcebmx.com)",
+     "weight": "TBC",
+     "source": "https://www.sourcebmx.com/products/meybo-2026-superclass-race-bike-expert-black-with-grey-and-purple",
+     "specs": {
+      "bb": "TYPE :",
+      "headset": "TYPE :",
+      "accessories": "Rotor (gyro) : TABS :"
+     },
+     "id": "93b5c9497f",
+     "geoId": "bmx-meybo-superclass-1"
+    },
+    {
+     "year": "2026",
+     "build": "Junior",
+     "title": "Meybo 2026 Superclass Race Bike Junior - Black with Grey and Purple",
+     "gen": "Superclass",
+     "price": "1149,99 GBP (prix public, sourcebmx.com)",
+     "weight": "TBC",
+     "source": "https://www.sourcebmx.com/products/meybo-2026-superclass-race-bike-junior-black-with-grey-and-purple",
+     "specs": {
+      "bb": "TYPE :",
+      "headset": "TYPE :",
+      "accessories": "Rotor (gyro) : TABS :"
+     },
+     "id": "1b448a89bc",
+     "geoId": "bmx-meybo-superclass-1"
+    }
+   ]
+  },
+  {
+   "model": "Superclass Cruiser 24\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Race",
+   "category": "Cruiser",
+   "rearSuspension": false,
+   "years": [
+    2026
+   ],
+   "geo": [
+    {
+     "years": [
+      2026
+     ],
+     "sizes": [
+      "Pro"
+     ],
+     "geometry": {
+      "topTube": [
+       533
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/meybo-2026-superclass-race-bike-cruiser-pro-21-black-with-grey-and-purple",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "24\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-meybo-superclass-cruiser-24-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "year": "2026",
+     "build": "Pro",
+     "title": "Meybo 2026 Superclass Cruiser Pro Race Bike Black / Grey / Purple",
+     "gen": "Superclass Cruiser 24\"",
+     "price": "1299,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/meybo-2026-superclass-cruiser-pro-22-tt-race-bike-black-grey-purple",
+     "specs": {
+      "frame": "Meybo Superclass Cruiser Frame Alloy 6061 Pro 22\" or 23",
+      "fork": "SD Pro Tapered 1.5 Carbon Fork V2 CNC steerer 24\" with 20MM dropouts",
+      "crank": "SD B-85 Crankset 175mm, Black - BCD 104 - 24mm Spindle",
+      "chainring": "4 Hole 41T Black",
+      "chain": "KMC Chain X9 3/32 black",
+      "cassette": "16T",
+      "rims": "Black 24x 1.75 Double Wall - Eyelets",
+      "hubs": "SD Base Pro Cassette Disc Hub 36H 5 Pawls 180 clicks 10mm bolts",
+      "hubsR": "Sd Ace Pro Cassette HSX Hub 15Mm Through Axle 36H Sealed Bearing 180 Clicks",
+      "spokes": "Spokes Black",
+      "tires": "Tioga powerblock 24x1.75 60TPI",
+      "headset": "FSA Sealed Full Integrated Tapered Headset",
+      "stem": "SD Stem 11/8” 53mm",
+      "bar": "SD Cr-Mo Butted Lite 5.75\" pro",
+      "grips": "SD 130 mm lock on grips",
+      "saddle": "PC Combo pro seat 27,2 black",
+      "pedals": "Wellgo LU-313 platform",
+      "brakes": "Levier : Shimano MT501 Hydraulic Lever",
+      "accessories": "Collier de selle : SD qr clamb 31,8 black"
+     },
+     "id": "b638568d37",
+     "geoId": "bmx-meybo-superclass-cruiser-24-1"
+    }
+   ]
+  },
+  {
+   "model": "Superclass G4.1",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Race",
+   "category": "Race",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "Pro",
+      "Pro XXL",
+      "Pro XXXXL"
+     ],
+     "geometry": {
+      "topTube": [
+       533,
+       559,
+       584
+      ]
+     },
+     "sources": [
+      "https://alansbmx.com/products/meybo-superclass-g4-1-pro-21-tt-race-bike-grey-teal",
+      "https://alansbmx.com/products/meybo-superclass-g4-1-pro-22-tt-race-bike-grey-teal",
+      "https://alansbmx.com/products/meybo-superclass-g4-1-pro-23-tt-race-bike-grey-teal",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-meybo-superclass-g4-1-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "Expert",
+     "title": "Meybo Superclass G4.1 Expert Race Bike Grey / Teal",
+     "gen": "Superclass G4.1",
+     "price": "1299,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/meybo-superclass-g4-1-expert-race-bike-grey-teal",
+     "specs": {
+      "frame": "Meybo HSX Superclass Frame Alloy 6061 Expert",
+      "fork": "SD Expert 11/8\" Carbon Fork V2 CNC steerer",
+      "crank": "SD B-85 Crankset 155mm, Black - BCD 104 - 24mm Spindle",
+      "chainring": "Bolts:",
+      "chain": "KMC Chain X9 3/32 black",
+      "cassette": "17T Silver",
+      "rims": "Black 20x 1 1/8 Double Wall - Eyelets",
+      "hubs": "SD Base Expert Hub 36H 8mm bolts",
+      "hubsR": "SD Base HSX Cassette Disc Hub 15MM 36H 4 Pawls 168 clicks",
+      "spokes": "Spokes Black",
+      "tires": "Tioga Powerblock 20x 1 3/8 60TPI",
+      "headset": "SD Sealed Full Integrated 11/8\"",
+      "stem": "Stem 11/8” 40mm",
+      "bar": "SD Alloy Expert 5,5\"",
+      "grips": "SD 130 mm lock on grips",
+      "saddle": "PC Combo mini seat 25,4 black",
+      "pedals": "SD CNC Flatpedal V2 Expert Black",
+      "brakes": "Levier : Shimano MT501 Hydraulic Lever",
+      "accessories": "Collier de selle : SD qr clamb 28,6 black"
+     },
+     "id": "8ecf6df6bc",
+     "geoId": "bmx-meybo-superclass-g4-1-1"
+    },
+    {
+     "build": "Expert XL",
+     "title": "Meybo Superclass G4.1 Expert XL Race Bike Grey / Teal",
+     "gen": "Superclass G4.1",
+     "price": "1299,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/meybo-superclass-g4-1-expert-xl-race-bike-grey-teal",
+     "specs": {
+      "frame": "Meybo HSX Superclass Frame Alloy 6061 Expert-XL",
+      "fork": "SD Expert 11/8\" Carbon Fork V2 CNC steerer",
+      "crank": "SD B-85 Crankset 160mm, Black - BCD 104 - 24mm Spindle",
+      "chainring": "Bolts:",
+      "chain": "KMC Chain X9 3/32 black",
+      "cassette": "17T Silver",
+      "rims": "Black 20x 1 1/8 Double Wall - Eyelets",
+      "hubs": "SD Base Expert Hub 36H 8mm bolts",
+      "hubsR": "SD Base HSX Cassette Disc Hub 15MM 36H 4 Pawls 168 clicks",
+      "spokes": "Spokes Black",
+      "tires": "Tioga Powerblock 20x 1 3/8 60TPI",
+      "headset": "SD Sealed Full Integrated 11/8\"",
+      "stem": "Stem 11/8” 40mm",
+      "bar": "SD Alloy Expert 6\"",
+      "grips": "SD 130 mm lock on grips",
+      "saddle": "PC Combo mini seat 25,4 black",
+      "pedals": "SD CNC Flatpedal V2 Expert Black",
+      "brakes": "Levier : Shimano MT501 Hydraulic Lever",
+      "accessories": "Collier de selle : SD qr clamb 28,6 black"
+     },
+     "id": "e383a36b5a",
+     "geoId": "bmx-meybo-superclass-g4-1-1"
+    },
+    {
+     "build": "Junior",
+     "title": "Meybo Superclass G4.1 Junior Race Bike Grey / Teal",
+     "gen": "Superclass G4.1",
+     "price": "1299,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/meybo-superclass-g4-1-junior-race-bike-grey-teal",
+     "specs": {
+      "frame": "Meybo HSX Superclass Frame Alloy 6061 Junior",
+      "fork": "SD Junior 1\" Carbon Fork V2 CNC steerer",
+      "crank": "SD B-85 Crankset 145mm, Black - BCD 104 - 24mm Spindle",
+      "chainring": "Bolts:",
+      "chain": "KMC Chain X9 3/32 black",
+      "cassette": "17T Silver",
+      "rims": "Black 20x 1 1/8 Double Wall - Eyelets",
+      "hubs": "SD Base Expert Hub 28H 8mm bolts",
+      "hubsR": "SD Base HSX Cassette Disc Hub 15MM 28H 4 Pawls 168 clicks",
+      "spokes": "Spokes Black",
+      "tires": "Tioga Powerblock 20x 1 1/8 60TPI",
+      "headset": "SD Sealed Full Integrated 1”",
+      "stem": "Stem 1” 40mm",
+      "bar": "SD Alloy Junior 4,5\"",
+      "grips": "115mm bmx lock on grips",
+      "saddle": "PC Combo mini seat 22.2 black",
+      "pedals": "SD CNC Flatpedal V2 Expert Black",
+      "brakes": "Levier : Shimano MT501 Hydraulic Lever",
+      "accessories": "Collier de selle : SD qr clamb 25,4 black"
+     },
+     "id": "714220dcb7",
+     "geoId": "bmx-meybo-superclass-g4-1-1"
+    },
+    {
+     "build": "Pro XXXXL",
+     "title": "Meybo Superclass G4.1 Pro XXXXL 23\" TT Race Bike Grey / Teal",
+     "gen": "Superclass G4.1",
+     "price": "1399,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/meybo-superclass-g4-1-pro-23-tt-race-bike-grey-teal",
+     "specs": {
+      "frame": "Meybo HSX Superclass Frame Alloy 6061 Pro 23",
+      "fork": "SD Pro Tapered 1.5 Carbon Fork V2 CNC steerer",
+      "crank": "SD B-85 Crankset 175mm, Black - BCD 104 - 24mm Spindle",
+      "chainring": "Bolts:",
+      "chain": "KMC Chain X9 3/32 black",
+      "cassette": "17T Silver",
+      "rims": "Black 20x 1.75 Double Wall - Eyelets",
+      "hubs": "SD Base Pro 20MM Front Hub 36H",
+      "hubsR": "SD Base HSX Cassette Disc Hub 15MM 36H 4 Pawls 168 clicks",
+      "spokes": "Spokes Black",
+      "tires": "Tioga powerblock 20x1.75 60TPI",
+      "headset": "SD Sealed Full Integrated 11/8-1.5 Tapered",
+      "stem": "Stem 11/8” 53mm",
+      "bar": "SD cr-mo 8\" pro Handlebar",
+      "grips": "SD 130 mm lock on grips",
+      "saddle": "PC Combo pro seat 27,2 black",
+      "pedals": "Platform Alloy Black",
+      "brakes": "Levier : Shimano MT501 Hydraulic Lever",
+      "accessories": "Collier de selle : SD qr clamb 31,8 black"
+     },
+     "id": "d887cae413",
+     "geoId": "bmx-meybo-superclass-g4-1-1"
+    },
+    {
+     "build": "Pro",
+     "title": "Meybo Superclass G4.1 Pro 21\" TT Race Bike Grey / Teal",
+     "gen": "Superclass G4.1",
+     "price": "1399,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/meybo-superclass-g4-1-pro-21-tt-race-bike-grey-teal",
+     "specs": {
+      "frame": "Meybo HSX Superclass Frame Alloy 6061 Pro 21",
+      "fork": "SD Pro Tapered 1.5 Carbon Fork V2 CNC steerer",
+      "crank": "SD B-85 Crankset 170mm, Black - BCD 104 - 24mm Spindle",
+      "chainring": "Bolts:",
+      "chain": "KMC Chain X9 3/32 black",
+      "cassette": "17T Silver",
+      "rims": "Black 20x 1.50/75 Double Wall - Eyelets",
+      "hubs": "SD Base Pro 20MM Front Hub 36H",
+      "hubsR": "SD Base HSX Cassette Disc Hub 15MM 36H 4 Pawls 168 clicks",
+      "spokes": "Spokes Black",
+      "tires": "Tioga powerblock 20x1.60 60TPI",
+      "headset": "SD Sealed Full Integrated 11/8-1.5 Tapered",
+      "stem": "Stem 11/8” 53mm",
+      "bar": "SD cr-mo 7\" pro Handlebar",
+      "grips": "SD 130 mm lock on grips",
+      "saddle": "PC Combo pro seat 27,2 black",
+      "pedals": "Platform Alloy Black",
+      "brakes": "Levier : Shimano MT501 Hydraulic Lever",
+      "accessories": "Collier de selle : SD qr clamb 31,8 black"
+     },
+     "id": "cb514ceb0e",
+     "geoId": "bmx-meybo-superclass-g4-1-1"
+    },
+    {
+     "build": "Pro XXL",
+     "title": "Meybo Superclass G4.1 Pro XXL 22\" TT Race Bike Grey / Teal",
+     "gen": "Superclass G4.1",
+     "price": "1399,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/meybo-superclass-g4-1-pro-22-tt-race-bike-grey-teal",
+     "specs": {
+      "frame": "Meybo HSX Superclass Frame Alloy 6061 Pro 22",
+      "fork": "SD Pro Tapered 1.5 Carbon Fork V2 CNC steerer",
+      "crank": "SD B-85 Crankset 175mm, Black - BCD 104 - 24mm Spindle",
+      "chainring": "Bolts:",
+      "chain": "KMC Chain X9 3/32 black",
+      "cassette": "17T Silver",
+      "rims": "Black 20x 1.75 Double Wall - Eyelets",
+      "hubs": "SD Base Pro 20MM Front Hub 36H",
+      "hubsR": "SD Base HSX Cassette Disc Hub 15MM 36H 4 Pawls 168 clicks",
+      "spokes": "Spokes Black",
+      "tires": "Tioga powerblock 20x1.75 60TPI",
+      "headset": "SD Sealed Full Integrated 11/8-1.5 Tapered",
+      "stem": "Stem 11/8” 53mm",
+      "bar": "SD cr-mo 8\" pro Handlebar",
+      "grips": "SD 130 mm lock on grips",
+      "saddle": "PC Combo pro seat 27,2 black",
+      "pedals": "Platform Alloy Black",
+      "brakes": "Levier : Shimano MT501 Hydraulic Lever",
+      "accessories": "Collier de selle : SD qr clamb 31,8 black"
+     },
+     "id": "56bca6bf66",
+     "geoId": "bmx-meybo-superclass-g4-1-1"
+    }
+   ]
+  },
+  {
+   "model": "Superclass G4.1 Cruiser 24\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Race",
+   "category": "Cruiser",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://alansbmx.com/products/meybo-superclass-g4-1-cruiser-pro-21-race-bike-grey-teal",
+      "https://alansbmx.com/products/meybo-superclass-g4-1-cruiser-pro-22-race-bike-grey-teal"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "24\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-meybo-superclass-g4-1-cruiser-24-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Pro",
+     "title": "Meybo Superclass G4.1 Cruiser Pro 22 Race Bike Grey / Teal",
+     "gen": "Superclass G4.1 Cruiser 24\"",
+     "price": "1399,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/meybo-superclass-g4-1-cruiser-pro-22-race-bike-grey-teal",
+     "specs": {
+      "frame": "Meybo HSX Superclass Frame Alloy 6061 Pro 22 Cruiser",
+      "fork": "SD Pro Tapered 1.5 Carbon Fork V2 CNC steerer",
+      "crank": "SD B-85 Crankset 175mm, Black - BCD 104 - 24mm Spindle",
+      "chainring": "Bolts:",
+      "chain": "KMC Chain X9 3/32 black",
+      "cassette": "18T Silver",
+      "rims": "Black 24x 1.75 Double Wall - Eyelets",
+      "hubs": "SD Base Pro 20MM Front Hub 36H",
+      "hubsR": "SD Base HSX Cassette Disc Hub 15MM 36H 4 Pawls 168 clicks",
+      "spokes": "Spokes Black",
+      "tires": "Tioga powerblock 24x1.75 60TPI",
+      "headset": "SD Sealed Full Integrated 11/8-1.5 Tapered",
+      "stem": "Stem 11/8” 53mm",
+      "bar": "SD cr-mo 5,75\" pro Handlebar",
+      "grips": "SD 130 mm lock on grips",
+      "saddle": "PC Combo pro seat 27,2 black",
+      "pedals": "Platform Alloy Black",
+      "brakes": "Levier : Shimano MT501 Hydraulic Lever",
+      "accessories": "Collier de selle : SD qr clamb 31,8 black"
+     },
+     "id": "94e46b2c5e",
+     "geoId": "bmx-meybo-superclass-g4-1-cruiser-24-1"
+    }
+   ]
+  },
+  {
+   "model": "TLNT",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Race",
+   "category": "Race",
+   "rearSuspension": false,
+   "years": [
+    2025,
+    2026
+   ],
+   "geo": [
+    {
+     "years": [
+      2026
+     ],
+     "sizes": [
+      "Pro"
+     ],
+     "geometry": {
+      "topTube": [
+       546
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/meybo-2026-tlnt-race-bike-pro-21-5",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-meybo-tlnt-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "year": "2026",
+     "build": "Micro",
+     "title": "Meybo 2026 TLNT Micro Race Bike Black / White / Blue",
+     "gen": "TLNT",
+     "price": "499,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/meybo-2026-tlnt-micro-race-bike-black-white-blue",
+     "specs": {
+      "frame": "6061 Alloy",
+      "fork": "Full High Ten Mini 1\"",
+      "brakes": "Caliper — levier : Tektro Mini 353 RS",
+      "crank": "SD 130mm",
+      "chainring": "35T 5 Hole Black",
+      "bb": "Square Sealed Bearing",
+      "chain": "KMC Z33 3/32 Silver",
+      "cassette": "Freewheel 16T 3/32",
+      "rims": "20 x 1 1/8\" Double Wall",
+      "hubs": "Sealed 28H",
+      "hubsR": "Sealed Flipflop 28H",
+      "spokes": "Steel, Black",
+      "tires": "Vee Tire Speedbooster 20 x 1 1/8\"",
+      "headset": "Sealed Fully Integrated 1\"",
+      "stem": "SD 30mm",
+      "bar": "SD Alloy Micro",
+      "grips": "SD 115mm",
+      "saddle": "PC Combo Mini 22.2 Black",
+      "pedals": "Alloy Black",
+      "accessories": "Collier de selle : 25.4"
+     },
+     "id": "3693b70401",
+     "geoId": "bmx-meybo-tlnt-1"
+    },
+    {
+     "year": "2026",
+     "build": "Expert XL",
+     "title": "Meybo 2026 TLNT Expert XL Race Bike Pink / White / Black",
+     "gen": "TLNT",
+     "price": "499,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/meybo-2026-tlnt-expert-xl-race-bike-pink-white-black",
+     "specs": {
+      "frame": "Alloy 6061",
+      "fork": "Full High Ten Expert 1-1/8\"",
+      "brakes": "Caliper — levier : Tektro Mini 316 AG",
+      "crank": "SD Black 155mm",
+      "chainring": "39T 5 Hole Black",
+      "bb": "Square Sealed Bearing",
+      "chain": "KMC Z33 3/32 Silver",
+      "cassette": "Freewheel 16T 3/32",
+      "rims": "20 x 1 3/8\" Double Wall",
+      "hubs": "SD Sealed 36H",
+      "hubsR": "Sealed Flipflop 36H",
+      "spokes": "Steel, Black",
+      "tires": "Vee Tire Speedbooster 20 x 1 3/8\"",
+      "headset": "Sealed Full Integrated 1 1/8\"",
+      "stem": "1 1/8\" 40mm Black",
+      "bar": "SD Alloy Expert",
+      "grips": "SD 130mm",
+      "saddle": "PC Combo Mini 25.4 Black",
+      "pedals": "Alloy Black",
+      "accessories": "Collier de selle : 28.6mm Black"
+     },
+     "id": "f4c86bef7b",
+     "geoId": "bmx-meybo-tlnt-1"
+    },
+    {
+     "year": "2026",
+     "build": "Expert",
+     "title": "Meybo 2026 TLNT Expert Race Bike Black / White / Blue",
+     "gen": "TLNT",
+     "price": "499,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/meybo-2026-tlnt-expert-race-bike-black-white-blue",
+     "specs": {
+      "frame": "Meybo TLNT Expert Alloy 6061",
+      "fork": "Full Hi-ten Expert 1 1/8” Fork",
+      "crank": "SD Square 155mm Black",
+      "chainring": "5 Hole 39T Black",
+      "chain": "KMC Z6 3/32 Gray",
+      "cassette": "16T Silver",
+      "rims": "20x 1 3/8 Double Wall black",
+      "hubs": "SD Sealed Front Hub 36H",
+      "hubsR": "SD Sealed Cassette Disc Hub 36H 4 Pawls",
+      "spokes": "Spokes Black",
+      "tires": "VeeTire Speedster 20x 1 3/8",
+      "headset": "Sealed Full Integrated 11/8“",
+      "stem": "SD Stem 1 1/8” 40mm",
+      "bar": "SD Alloy Expert Handlebar",
+      "grips": "130 mm Non Lock Grip",
+      "saddle": "PC Combo mini seat 25.4 black",
+      "pedals": "Alloy Black",
+      "brakes": "Levier : Shimano MT201 Hydraulic Lever",
+      "accessories": "Collier de selle : Black 28,6"
+     },
+     "id": "2af4339d6d",
+     "geoId": "bmx-meybo-tlnt-1"
+    },
+    {
+     "year": "2026",
+     "build": "Pro",
+     "title": "Meybo 2026 TLNT Race Bike Pro 21.5\"",
+     "gen": "TLNT",
+     "price": "529,99 GBP (prix public, sourcebmx.com)",
+     "weight": "TBC",
+     "source": "https://www.sourcebmx.com/products/meybo-2026-tlnt-race-bike-pro-21-5",
+     "specs": {
+      "bb": "TYPE :",
+      "headset": "TYPE :",
+      "accessories": "Rotor (gyro) : TABS :"
+     },
+     "id": "4d627f0b49",
+     "geoId": "bmx-meybo-tlnt-1"
+    },
+    {
+     "year": "2026",
+     "build": "Junior",
+     "title": "Meybo 2026 TLNT Race Bike Junior",
+     "gen": "TLNT",
+     "price": "529,99 GBP (prix public, sourcebmx.com)",
+     "weight": "TBC",
+     "source": "https://www.sourcebmx.com/products/meybo-2026-tlnt-race-bike-junior",
+     "specs": {
+      "bb": "TYPE :",
+      "headset": "TYPE :",
+      "accessories": "Rotor (gyro) : TABS :"
+     },
+     "id": "f62d02d5ba",
+     "geoId": "bmx-meybo-tlnt-1"
+    },
+    {
+     "year": "2026",
+     "build": "Mini",
+     "title": "Meybo 2026 TLNT Race Bike Mini",
+     "gen": "TLNT",
+     "price": "529,99 GBP (prix public, sourcebmx.com)",
+     "weight": "TBC",
+     "source": "https://www.sourcebmx.com/products/meybo-2026-tlnt-race-bike-mini",
+     "specs": {
+      "bb": "TYPE :",
+      "headset": "TYPE :",
+      "accessories": "Rotor (gyro) : TABS :"
+     },
+     "id": "2d500a0757",
+     "geoId": "bmx-meybo-tlnt-1"
+    },
+    {
+     "year": "2025",
+     "build": "Pro",
+     "title": "Meybo 2025 TLNT Race Bike Pro 21.5\" - Blue with Yellow and White",
+     "gen": "TLNT",
+     "price": "489,99 GBP (prix public, sourcebmx.com)",
+     "weight": "TBC",
+     "source": "https://www.sourcebmx.com/products/meybo-2025-tlnt-race-bike-pro-21-5-blue-with-yellow-and-white",
+     "specs": {
+      "bb": "TYPE :",
+      "headset": "TYPE :",
+      "accessories": "Rotor (gyro) : TABS :"
+     },
+     "id": "6278afe960",
+     "geoId": "bmx-meybo-tlnt-1"
+    },
+    {
+     "year": "2025",
+     "build": "Expert",
+     "title": "Meybo 2025 TLNT Race Bike Expert - Blue with Yellow and White",
+     "gen": "TLNT",
+     "price": "439,99 GBP (prix public, sourcebmx.com)",
+     "weight": "TBC",
+     "source": "https://www.sourcebmx.com/products/meybo-2025-tlnt-race-bike-expert-blue-with-yellow-and-white",
+     "specs": {
+      "bb": "TYPE :",
+      "headset": "TYPE :",
+      "accessories": "Rotor (gyro) : TABS :"
+     },
+     "id": "2938061151",
+     "geoId": "bmx-meybo-tlnt-1"
+    },
+    {
+     "year": "2025",
+     "build": "Expert XL",
+     "title": "Meybo 2025 TLNT Race Bike Expert XL - Blue with Yellow and White",
+     "gen": "TLNT",
+     "price": "439,99 GBP (prix public, sourcebmx.com)",
+     "weight": "TBC",
+     "source": "https://www.sourcebmx.com/products/meybo-2025-tlnt-race-bike-expert-xl-blue-with-yellow-and-white",
+     "specs": {
+      "bb": "TYPE :",
+      "headset": "TYPE :",
+      "accessories": "Rotor (gyro) : TABS :"
+     },
+     "id": "a606198327",
+     "geoId": "bmx-meybo-tlnt-1"
+    },
+    {
+     "year": "2025",
+     "build": "Junior",
+     "title": "Meybo 2025 TLNT Race Bike Junior  - Blue with Yellow and White",
+     "gen": "TLNT",
+     "price": "439,99 GBP (prix public, sourcebmx.com)",
+     "weight": "TBC",
+     "source": "https://www.sourcebmx.com/products/meybo-2025-tlnt-race-bike-junior-blue-with-yellow-and-white",
+     "specs": {
+      "bb": "TYPE :",
+      "headset": "TYPE :",
+      "accessories": "Rotor (gyro) : TABS :"
+     },
+     "id": "4059c30e60",
+     "geoId": "bmx-meybo-tlnt-1"
+    },
+    {
+     "year": "2025",
+     "build": "Mini",
+     "title": "Meybo 2025 TLNT Race Bike Mini - Blue with Yellow and White",
+     "gen": "TLNT",
+     "price": "439,99 GBP (prix public, sourcebmx.com)",
+     "weight": "TBC",
+     "source": "https://www.sourcebmx.com/products/meybo-2025-tlnt-race-bike-mini-blue-with-yellow-and-white",
+     "specs": {
+      "bb": "TYPE :",
+      "headset": "TYPE :",
+      "accessories": "Rotor (gyro) : TABS :"
+     },
+     "id": "83d67c1a3c",
+     "geoId": "bmx-meybo-tlnt-1"
+    },
+    {
+     "year": "2025",
+     "build": "Micro",
+     "title": "Meybo 2025 TLNT Race Bike Micro - Blue with Yellow and White",
+     "gen": "TLNT",
+     "price": "439,99 GBP (prix public, sourcebmx.com)",
+     "weight": "TBC",
+     "source": "https://www.sourcebmx.com/products/meybo-2025-tlnt-race-bike-micro-blue-with-yellow-and-white",
+     "specs": {
+      "bb": "TYPE :",
+      "headset": "TYPE :",
+      "accessories": "Rotor (gyro) : TABS :"
+     },
+     "id": "a4ca2c8e88",
+     "geoId": "bmx-meybo-tlnt-1"
+    }
+   ]
+  },
+  {
+   "model": "TLNT 24 Cruiser 24\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Race",
+   "category": "Cruiser",
+   "rearSuspension": false,
+   "years": [
+    2026
+   ],
+   "geo": [
+    {
+     "years": [
+      2026
+     ],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://alansbmx.com/products/meybo-2026-tlnt-24-pro-cruiser-race-bike-pink-white-black"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "24\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-meybo-tlnt-24-24-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2026",
+     "build": "Cruiser",
+     "title": "Meybo 2026 TLNT 24 Pro Cruiser Race Bike Pink / White / Blue",
+     "gen": "TLNT 24 24\"",
+     "price": "499,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/meybo-2026-tlnt-24-pro-cruiser-race-bike-pink-white-black",
+     "specs": {
+      "frame": "Meybo TLNT Cruiser Alloy 6061 22\" Toptube",
+      "fork": "Full Hi-ten Pro 1 1/8” Fork",
+      "crank": "SD Pro outboard bearing 4hole 175mm",
+      "chainring": "4 Hole 35T Black",
+      "chain": "KMC Z6 3/32 Gray",
+      "cassette": "16T Silver",
+      "rims": "24x 1.75 Double Wall black",
+      "hubs": "SD Sealed Front Hub 36H",
+      "hubsR": "SD Sealed Cassette Disc Hub 36H 4 Pawls",
+      "spokes": "Spokes Black",
+      "tires": "Tioga Powerblock 24x1.75",
+      "headset": "Sealed Full Integrated 11/8“",
+      "stem": "Stem 1 1/8” 53mm",
+      "bar": "SD cr-mo pro handlebar 5,75”",
+      "grips": "130 mm Non Lock Grip",
+      "saddle": "PC Combo pro seat 27,2 black",
+      "pedals": "Alloy Black",
+      "brakes": "Levier : Shimano MT201 Hydraulic Lever",
+      "accessories": "Collier de selle : Black 31,8"
+     },
+     "id": "f1839b29d2",
+     "geoId": "bmx-meybo-tlnt-24-24-1"
+    }
+   ]
+  },
+  {
+   "model": "TLNT Cruiser 24\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Race",
+   "category": "Cruiser",
+   "rearSuspension": false,
+   "years": [
+    2025,
+    2026
+   ],
+   "geo": [
+    {
+     "years": [
+      2025,
+      2026
+     ],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.sourcebmx.com/products/meybo-2025-tlnt-race-bike-cruiser-pro-22-blue-with-yellow-and-white",
+      "https://www.sourcebmx.com/products/meybo-2026-tlnt-race-bike-cruiser-pro-22"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "24\""
+     },
+     "id": "bmx-meybo-tlnt-cruiser-24-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2026",
+     "build": "Pro",
+     "title": "Meybo 2026 TLNT Race Bike Cruiser Pro 22\"",
+     "gen": "TLNT Cruiser 24\"",
+     "price": "529,99 GBP (prix public, sourcebmx.com)",
+     "weight": "TBC",
+     "source": "https://www.sourcebmx.com/products/meybo-2026-tlnt-race-bike-cruiser-pro-22",
+     "specs": {
+      "bb": "TYPE :",
+      "headset": "TYPE :",
+      "accessories": "Rotor (gyro) : TABS :"
+     },
+     "id": "271280571b",
+     "geoId": "bmx-meybo-tlnt-cruiser-24-1"
+    },
+    {
+     "year": "2025",
+     "build": "Pro",
+     "title": "Meybo 2025 TLNT Race Bike Cruiser Pro 22\" - Blue with Yellow and White",
+     "gen": "TLNT Cruiser 24\"",
+     "price": "489,99 GBP (prix public, sourcebmx.com)",
+     "weight": "TBC",
+     "source": "https://www.sourcebmx.com/products/meybo-2025-tlnt-race-bike-cruiser-pro-22-blue-with-yellow-and-white",
+     "specs": {
+      "bb": "TYPE :",
+      "headset": "TYPE :",
+      "accessories": "Rotor (gyro) : TABS :"
+     },
+     "id": "11e4515a11",
+     "geoId": "bmx-meybo-tlnt-cruiser-24-1"
+    }
+   ]
+  },
+  {
+   "model": "TLNT G3.2",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Race",
+   "category": "Race",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "Pro XL"
+     ],
+     "geometry": {
+      "topTube": [
+       546
+      ]
+     },
+     "sources": [
+      "https://alansbmx.com/products/meybo-tlnt-g3-2-pro-21-5-tt-race-bike-black-yellow-blue",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-meybo-tlnt-g3-2-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "Expert",
+     "title": "Meybo TLNT G3.2 Expert Race Bike Black / Yellow / Blue",
+     "gen": "TLNT G3.2",
+     "price": "599,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/meybo-tlnt-g3-2-expert-race-bike-black-yellow-blue",
+     "specs": {
+      "frame": "Meybo TLNT Expert Alloy 6061",
+      "fork": "Full Hi-ten Expert 1 1/8” Fork",
+      "crank": "SD Square 155mm Black",
+      "chainring": "5 Hole 39T Black",
+      "chain": "KMC Z6 3/32 grey",
+      "rims": "20x 1 3/8 Double Wall black",
+      "hubs": "SD Sealed Front Hub 36H",
+      "hubsR": "SD Sealed Cassette Disc Hub 36H 4 Pawls",
+      "spokes": "Standard 14G Black",
+      "tires": "VeeTire Speedster 20x 1 3/8",
+      "headset": "Sealed Full Integrated 11/8“",
+      "stem": "SD Stem 1 1/8” 40mm",
+      "bar": "SD Alloy Expert Handlebar",
+      "grips": "130 mm Non Lock Grip",
+      "saddle": "PC Combo mini seat 25.4 black",
+      "pedals": "Platform Alloy Black",
+      "brakes": "Levier : Shimano MT201 Hydraulic Lever",
+      "accessories": "Collier de selle : Black 28.6"
+     },
+     "id": "5d5b84b133",
+     "geoId": "bmx-meybo-tlnt-g3-2-1"
+    },
+    {
+     "build": "Expert XL",
+     "title": "Meybo TLNT G3.2 Expert XL Race Bike Black / Yellow / Blue",
+     "gen": "TLNT G3.2",
+     "price": "599,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/meybo-tlnt-g3-2-expert-xl-race-bike-black-yellow-blue",
+     "specs": {
+      "frame": "Meybo TLNT Expert-XL Alloy 6061",
+      "fork": "Full Hi-ten Expert 1 1/8” Fork",
+      "crank": "SD Square 160mm Black",
+      "chainring": "5 Hole 40T Black",
+      "chain": "KMC Z6 3/32 grey",
+      "rims": "20x 1 3/8 Double Wall black",
+      "hubs": "SD Sealed Front Hub 36H",
+      "hubsR": "SD Sealed Cassette Disc Hub 36H 4 Pawls",
+      "spokes": "Standard 14G Black",
+      "tires": "VeeTire Speedster 20x 1 3/8",
+      "headset": "Sealed Full Integrated 11/8“",
+      "stem": "SD Stem 1 1/8” 40mm",
+      "bar": "SD Alloy Expert-XL Handlebar",
+      "grips": "130 mm Non Lock Grip",
+      "saddle": "PC Combo mini seat 25.4 black",
+      "pedals": "Platform Alloy Black",
+      "brakes": "Levier : Shimano MT201 Hydraulic Lever",
+      "accessories": "Collier de selle : Black 28.6"
+     },
+     "id": "7f543f7661",
+     "geoId": "bmx-meybo-tlnt-g3-2-1"
+    },
+    {
+     "build": "Junior",
+     "title": "Meybo TLNT G3.2 Junior Race Bike Black / Yellow / Blue",
+     "gen": "TLNT G3.2",
+     "price": "599,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/meybo-tlnt-g3-2-junior-race-bike-black-yellow-blue",
+     "specs": {
+      "frame": "Meybo TLNT Junior Alloy 6061",
+      "fork": "Full Hi-ten Mini 1” Fork",
+      "crank": "SD Square 145mm Black",
+      "chainring": "5 Hole 38T Black",
+      "chain": "KMC Z6 3/32 grey",
+      "rims": "20x 1 1/8 Double Wall black",
+      "hubs": "SD Sealed Front Hub 28H",
+      "hubsR": "SD Sealed Cassette Disc Hub 28H 4 Pawls",
+      "spokes": "Standard 14G Black",
+      "tires": "VeeTire Speedster 20x 1 1/8",
+      "headset": "Sealed Full Integrated 1”",
+      "stem": "SD Stem 1” 30mm",
+      "bar": "SD Alloy Junior Handlebar",
+      "grips": "115 mm Non Lock Grip",
+      "saddle": "PC Combo mini seat 22.2 black",
+      "pedals": "Platform Alloy Black",
+      "brakes": "Levier : Shimano MT201 Hydraulic Lever",
+      "accessories": "Collier de selle : Black 25,4"
+     },
+     "id": "3040fb675e",
+     "geoId": "bmx-meybo-tlnt-g3-2-1"
+    },
+    {
+     "build": "Micro",
+     "title": "Meybo TLNT G3.2 Micro Race Bike Black / Yellow / Blue",
+     "gen": "TLNT G3.2",
+     "price": "599,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/meybo-tlnt-g3-2-micro-race-bike-black-yellow-blue",
+     "specs": {
+      "frame": "Meybo TLNT Micro Alloy 6061",
+      "fork": "Full Hi-ten Mini 1” Fork",
+      "crank": "SD Square 130mm Black",
+      "chainring": "5 Hole 35T Black",
+      "chain": "KMC Z6 3/32 grey",
+      "rims": "20x 1 1/8 Double Wall black",
+      "hubs": "SD Sealed Front Hub 28H",
+      "hubsR": "SD Sealed Cassette Disc Hub 28H 4 Pawls",
+      "spokes": "Standard 14G Black",
+      "tires": "VeeTire Speedster 20x 1 1/8",
+      "headset": "Sealed Full Integrated 1”",
+      "stem": "SD Stem 1” 30mm",
+      "bar": "SD Alloy Micro Handlebar",
+      "grips": "115 mm Non Lock Grip",
+      "saddle": "PC Combo mini seat 22.2 black",
+      "pedals": "Platform Alloy Black",
+      "brakes": "Levier : Shimano MT201 Hydraulic Lever",
+      "accessories": "Collier de selle : Black 25,4"
+     },
+     "id": "e88cb3d055",
+     "geoId": "bmx-meybo-tlnt-g3-2-1"
+    },
+    {
+     "build": "Mini",
+     "title": "Meybo TLNT G3.2 Mini Race Bike Black / Yellow / Blue",
+     "gen": "TLNT G3.2",
+     "price": "599,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/meybo-tlnt-g3-2-mini-race-bike-black-yellow-blue",
+     "specs": {
+      "frame": "Meybo TLNT Mini Alloy 6061",
+      "fork": "Full Hi-ten Mini 1” Fork",
+      "crank": "SD Square 135mm Black",
+      "chainring": "5 Hole 36T Black",
+      "chain": "KMC Z6 3/32 grey",
+      "rims": "20x 1 1/8 Double Wall black",
+      "hubs": "SD Sealed Front Hub 28H",
+      "hubsR": "SD Sealed Cassette Disc Hub 28H 4 Pawls",
+      "spokes": "Standard 14G Black",
+      "tires": "VeeTire Speedster 20x 1 1/8",
+      "headset": "Sealed Full Integrated 1”",
+      "stem": "SD Stem 1” 30mm",
+      "bar": "SD Alloy Mini Handlebar",
+      "grips": "115 mm Non Lock Grip",
+      "saddle": "PC Combo mini seat 22.2 black",
+      "pedals": "Platform Alloy Black",
+      "brakes": "Levier : Shimano MT201 Hydraulic Lever",
+      "accessories": "Collier de selle : Black 25,4"
+     },
+     "id": "d10fb3d5a9",
+     "geoId": "bmx-meybo-tlnt-g3-2-1"
+    },
+    {
+     "build": "Pro XL",
+     "title": "Meybo TLNT G3.2 Pro XL 21.5\" TT Race Bike Black / Yellow / Blue",
+     "gen": "TLNT G3.2",
+     "price": "639,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/meybo-tlnt-g3-2-pro-21-5-tt-race-bike-black-yellow-blue",
+     "specs": {
+      "frame": "Meybo TLNT Pro 21.5 Alloy 6061",
+      "fork": "Full Hi-ten Pro 1 1/8” Fork",
+      "crank": "SD Pro outboard bearing 4hole 170mm",
+      "chainring": "4 Hole 43T Black",
+      "chain": "KMC Z6 3/32 grey",
+      "rims": "20x 1.75 Double Wall black",
+      "hubs": "SD Sealed Front Hub 36H",
+      "hubsR": "SD Sealed Cassette Disc Hub 36H 4 Pawls",
+      "spokes": "Standard 14G Black",
+      "tires": "VeeTire Speedster 20x 1.60",
+      "headset": "Sealed Full Integrated 11/8“",
+      "stem": "Stem 1 1/8” 53mm",
+      "bar": "SD cr-mo pro handlebar 8”",
+      "grips": "130 mm Non Lock Grip",
+      "saddle": "PC Combo pro seat 27,2 black",
+      "pedals": "Platform Alloy Black",
+      "brakes": "Levier : Shimano MT201 Hydraulic Lever",
+      "accessories": "Collier de selle : Black 31.8"
+     },
+     "id": "df756991a1",
+     "geoId": "bmx-meybo-tlnt-g3-2-1"
+    }
+   ]
+  },
+  {
+   "model": "TLNT G3.2 Cruiser 24\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Race",
+   "category": "Cruiser",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://alansbmx.com/products/meybo-tlnt-g3-2-cruiser-pro-22-race-bike-black-yellow-blue",
+      "https://alansbmx.com/products/meybo-tlnt-g3-2-cruiser-pro-22-race-bike-matte-grey-matte-black"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "24\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-meybo-tlnt-g3-2-cruiser-24-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Pro",
+     "title": "Meybo TLNT G3.2 Cruiser Pro 22 Race Bike Black / Yellow / Blue",
+     "gen": "TLNT G3.2 Cruiser 24\"",
+     "price": "639,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/meybo-tlnt-g3-2-cruiser-pro-22-race-bike-black-yellow-blue",
+     "specs": {
+      "frame": "Meybo TLNT Cruiser Alloy 6061",
+      "fork": "Full Hi-ten Pro 1 1/8” Fork",
+      "crank": "SD Pro outboard bearing 4hole 175mm",
+      "chainring": "4 Hole 36T Black",
+      "chain": "KMC Z6 3/32 grey",
+      "rims": "24x 1.75 Double Wall black",
+      "hubs": "SD Sealed Front Hub 36H",
+      "hubsR": "SD Sealed Cassette Disc Hub 36H 4 Pawls",
+      "spokes": "Standard 14G Black",
+      "tires": "VeeTire Speedster 24x1.75",
+      "headset": "Sealed Full Integrated 11/8“",
+      "stem": "Stem 1 1/8” 53mm",
+      "bar": "SD cr-mo pro handlebar 5,75”",
+      "grips": "130 mm Non Lock Grip",
+      "saddle": "PC Combo pro seat 27,2 black",
+      "pedals": "Platform Alloy Black",
+      "brakes": "Levier : Shimano MT201 Hydraulic Lever",
+      "accessories": "Collier de selle : Black 31.8"
+     },
+     "id": "f286f3b628",
+     "geoId": "bmx-meybo-tlnt-g3-2-cruiser-24-1"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-09"
+}

@@ -1,0 +1,50 @@
+{
+ "brand": "Free Spirit",
+ "models": [
+  {
+   "model": "Savage",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2021
+   ],
+   "geo": [
+    {
+     "years": [
+      2021
+     ],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://bikes.fan/freespirit-savage-20in-bmx-bike-2021/"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-free-spirit-savage-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2021",
+     "build": "Savage",
+     "title": "FREESPIRIT Savage 20in BMX Bike 2021",
+     "gen": "Savage",
+     "price": "219 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/freespirit-savage-20in-bmx-bike-2021/",
+     "specs": {
+      "fork": "without suspension",
+      "rims": "20\""
+     },
+     "id": "d09af51419",
+     "geoId": "bmx-free-spirit-savage-1"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-09"
+}

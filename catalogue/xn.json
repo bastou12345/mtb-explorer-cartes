@@ -1,0 +1,138 @@
+{
+ "brand": "XN",
+ "models": [
+  {
+   "model": "Tailwhip MAG , Single Speed, 2x Stunt Pegs",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2021
+   ],
+   "geo": [
+    {
+     "years": [
+      2021
+     ],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://bikes.fan/xn-tailwhip-mag-20in-freestyle-bmx-single-speed-2x-stunt-pegs-2021/"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-xn-tailwhip-mag-single-speed-2x-stunt-pegs-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2021",
+     "build": "Tailwhip MAG , Single Speed, 2x Stunt Pegs",
+     "title": "XN Tailwhip MAG 20In Freestyle BMX, Single Speed, 2x Stunt Pegs 2021",
+     "gen": "Tailwhip MAG , Single Speed, 2x Stunt Pegs",
+     "price": "297 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/xn-tailwhip-mag-20in-freestyle-bmx-single-speed-2x-stunt-pegs-2021/",
+     "specs": {
+      "fork": "without suspension",
+      "rims": "20\""
+     },
+     "id": "66cdf67e1e",
+     "geoId": "bmx-xn-tailwhip-mag-single-speed-2x-stunt-pegs-1"
+    }
+   ]
+  },
+  {
+   "model": "XN-16-20",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2021
+   ],
+   "geo": [
+    {
+     "years": [
+      2021
+     ],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://bikes.fan/xn-xn-16-20-freestyle-bmx-bike-20in-wheel-2021/"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-xn-xn-16-20-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2021",
+     "build": "XN-16-20",
+     "title": "XN XN-16-20 Freestyle BMX Bike, 20In Wheel 2021",
+     "gen": "XN-16-20",
+     "price": "258 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/xn-xn-16-20-freestyle-bmx-bike-20in-wheel-2021/",
+     "specs": {
+      "fork": "without suspension",
+      "rims": "20\""
+     },
+     "id": "d802e6a7e3",
+     "geoId": "bmx-xn-xn-16-20-1"
+    }
+   ]
+  },
+  {
+   "model": "XN-7-20",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2021
+   ],
+   "geo": [
+    {
+     "years": [
+      2021
+     ],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://bikes.fan/xn-xn-7-20-bmx-bike-20in-wheel-2021/"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-xn-xn-7-20-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2021",
+     "build": "XN-7-20",
+     "title": "XN XN-7-20 BMX Bike, 20In Wheel 2021",
+     "gen": "XN-7-20",
+     "price": "245 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/xn-xn-7-20-bmx-bike-20in-wheel-2021/",
+     "specs": {
+      "fork": "without suspension",
+      "rims": "20\""
+     },
+     "id": "9c1e9ed0fa",
+     "geoId": "bmx-xn-xn-7-20-1"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-09"
+}

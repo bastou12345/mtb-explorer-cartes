@@ -1,0 +1,176 @@
+{
+ "brand": "Bombtrack",
+ "models": [
+  {
+   "model": "Tension Apex",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.bombtrack.com/products/bombtrack-tension-apex"
+     ],
+     "frameOnly": true,
+     "frame": {},
+     "id": "bmx-bombtrack-tension-apex-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Tension Apex",
+     "title": "Bombtrack Tension Apex",
+     "gen": "Tension Apex",
+     "price": "2849,99 USD (prix public, bombtrack.com)",
+     "weight": "& Limits",
+     "source": "https://www.bombtrack.com/products/bombtrack-tension-apex",
+     "specs": {
+      "frame": "& Fork",
+      "fork": "Full carbon, TA, 1.1/2'' - 1.1/8'', fender mounts",
+      "brakes": "Brake levers: Sram Apex XPLR double tap hydraulic",
+      "rotors": "Sram Centerline 160 mm rotors",
+      "crank": "Sram Apex Wide, DUB spindle",
+      "chainring": "Sram Apex steel, narrow-wide, 40 T",
+      "bb": "Seido 86.5 mm T47 internal sealed BB for 30 mm spindle",
+      "chain": "Sram Apex, flattop, 1/2'' x 11/128'', 114L",
+      "wheels": "& Tires",
+      "rims": "WTB ST i19 double wall, TCS 2.0, 32h",
+      "hubs": "Bombtrack Arc sealed hub, 6-bolt disc",
+      "hubsR": "Bombtrack Arc sealed hub, 11-speed HG body, 6-bolt disc",
+      "tires": "XS - S Schwalbe X-One R Evo TLE 33-584, tubeless ready",
+      "headset": "Seido Pro IS, sealed integrated headset, 1.1/2'' - 1.1/8''",
+      "stem": "Seido Meander forged aluminium stem, -6°",
+      "bar": "Seido CX-10 drop bar, 31.8 mm, 10° flare",
+      "grips": "Bombtrack Command bar tape",
+      "post": "Seido Yew Offset 27.2 mm x 355 mm",
+      "saddle": "Seido Comp seat",
+      "accessories": "Collier de selle : Bombtrack Prime 31.8 mm"
+     },
+     "id": "6e524b80b7",
+     "geoId": "bmx-bombtrack-tension-apex-1"
+    }
+   ]
+  },
+  {
+   "model": "Tension C Rival AXS",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.bombtrack.com/products/bombtrack-tension-c-rival-axs"
+     ],
+     "frameOnly": true,
+     "frame": {},
+     "id": "bmx-bombtrack-tension-c-rival-axs-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Tension C Rival AXS",
+     "title": "Bombtrack Tension C Rival AXS",
+     "gen": "Tension C Rival AXS",
+     "price": "4599,99 USD (prix public, bombtrack.com)",
+     "weight": "& Limits",
+     "source": "https://www.bombtrack.com/products/bombtrack-tension-c-rival-axs",
+     "specs": {
+      "frame": "& Fork",
+      "fork": "Full carbon, TA, 1.1/2'' - 1.1/8''",
+      "brakes": "Brake levers: Sram Rival eTap AXS double tap hydraulic",
+      "rotors": "Sram Centerline 160 mm front and 140 mm rear rotor",
+      "crank": "Sram Force 1 carbon crank, DUB spindle",
+      "chainring": "Sram Force, 12-speed, 40 T",
+      "bb": "Seido T47 external sealed BB for DUB spindle",
+      "chain": "Sram Rival, flattop, 1/2'' x 11/128'', 112L",
+      "wheels": "& Tires",
+      "rims": "Seido Geon i23 double wall asymmetric, tubeless ready, 28h",
+      "hubs": "Seido Tau sealed hub, 6-bolt disc",
+      "hubsR": "Seido Tau sealed hub, XDR driver, 6-bolt disc",
+      "tires": "Challenge Grifo TLR, tanwall, 33-622, tubeless ready",
+      "headset": "Seido Pro IS, sealed integrated headset, 1.1/2'' - 1.1/8''",
+      "stem": "Ritchey Comp 4-Axis 44 forged aluminium stem, -6°",
+      "bar": "Ritchey Road Comp Streem III drop bar, 31.8 mm, 5° backsweep",
+      "grips": "Bombtrack Command bar tape",
+      "post": "Ritchey Comp aluminium seatpost 27.2 mm x 300 mm",
+      "saddle": "Seido Comp seat",
+      "color": "1: Laguna green / anthracite grey",
+      "accessories": "Collier de selle : Bombtrack Prime 31.8 mm"
+     },
+     "id": "9b5921e8e9",
+     "geoId": "bmx-bombtrack-tension-c-rival-axs-1"
+    }
+   ]
+  },
+  {
+   "model": "Tension Rival",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.bombtrack.com/products/bombtrack-tension-rival"
+     ],
+     "frameOnly": true,
+     "frame": {},
+     "id": "bmx-bombtrack-tension-rival-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Tension Rival",
+     "title": "Bombtrack Tension Rival",
+     "gen": "Tension Rival",
+     "price": "2679,99 USD (prix public, bombtrack.com)",
+     "weight": "& Limits",
+     "source": "https://www.bombtrack.com/products/bombtrack-tension-rival",
+     "specs": {
+      "frame": "& Fork",
+      "fork": "Full carbon, TA, 1.1/2'' - 1.1/8'', fender mounts",
+      "brakes": "Brake levers: Sram Rival 1 double tap hydraulic",
+      "rotors": "Sram G2 Cleansweep 160 mm rotors",
+      "crank": "Bombtrack Lyer forged aluminium crank, direct mount interface (Sram compatible), 30 mm spindle",
+      "chainring": "CNC machined aluminium, narrow-wide, 40 T",
+      "bb": "Bombtrack T47 internal sealed BB for 30 mm spindle",
+      "chain": "KMC X11 chain, 1/2'' x 11/128'', 114L",
+      "wheels": "& Tires",
+      "rims": "WTB ST i19 double wall, TCS 2.0, 32h",
+      "hubs": "Bombtrack Arc sealed hub, 6-bolt disc",
+      "hubsR": "Bombtrack Arc sealed hub, 11-speed HG body, 6-bolt disc",
+      "tires": "XS - S Vee Tire XCX 120 TPI TLR 32-584, tubeless ready",
+      "headset": "Sealed integrated aheadset, 1.1/2'' - 1.1/8''",
+      "stem": "Bombtrack Roam forged aluminium stem, -7°",
+      "bar": "Bombtrack CX-10 drop bar, 31.8 mm, 10° flare",
+      "grips": "Bombtrack Command bar tape",
+      "post": "Bombtrack Beech 27.2 mm x 400 mm",
+      "saddle": "Seido Comp seat",
+      "color": "1: Matt melon yellow",
+      "accessories": "Collier de selle : Bombtrack Origin 31.8 mm"
+     },
+     "id": "f49e775e3f",
+     "geoId": "bmx-bombtrack-tension-rival-1"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-09"
+}

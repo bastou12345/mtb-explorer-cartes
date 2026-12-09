@@ -1,0 +1,2871 @@
+{
+ "brand": "Wethepeople",
+ "models": [
+  {
+   "model": "Aerox 16\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 16.25\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71.5
+      ],
+      "topTube": [
+       411
+      ],
+      "chainstay": [
+       279
+      ],
+      "bbHeight": [
+       249
+      ]
+     },
+     "sources": [
+      "https://alansbmx.com/products/we-the-people-aerox-16-inch-bmx-bike-midnight-blue-metallic",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "16\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-wethepeople-aerox-16-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 208 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 16.25\"",
+     "title": "We The People Aerox 16 inch Bike Midnight Blue Metallic",
+     "gen": "Aerox 16\"",
+     "price": "799,99 GBP (prix public, alansbmx.com)",
+     "weight": "tba",
+     "source": "https://alansbmx.com/products/we-the-people-aerox-16-inch-bmx-bike-midnight-blue-metallic",
+     "specs": {
+      "frame": "Wethepeople Aerox 16 frame, alloy",
+      "fork": "Wethepeople Aerox 16 fork, alloy",
+      "brakes": "Salt AM aluminium caliper brake front / Salt AM aluminium u-brake rear — levier : Salt Seed brake lever, aluminium, front & rear",
+      "crank": "Salt Aerox aluminium 2pc crank, 127mm",
+      "chainring": "Salt Prime sprocket, aluminium, 25t",
+      "bb": "Salt Prime BSA bb, 68mm, sealed bearing",
+      "chain": "Salt AM chain, Z1 type",
+      "cassette": "1pc cassette driver, 10t, loose ball bearing",
+      "rims": "Salt Fraction rim, single wall, 28h",
+      "hubs": "Salt Aerox hub, aluminium, sealed 3/8\"s axle, 28h",
+      "hubsR": "Salt Aerox cassette hub, semi sealed, 9t, 10mm axle, 28h",
+      "tires": "Salt Tracer tyres, 2.2\", front & rear",
+      "headset": "Salt Pro int. headset, sealed bearing",
+      "stem": "Salt Junior topload stem, 40mm reach",
+      "bar": "Salt Aerox bar, alloy",
+      "grips": "Wethepeople Arrow 130 grips, flangeless",
+      "post": "Salt AM pivotal seat post, aluminium",
+      "saddle": "Wethepeople Seed pivotal seat",
+      "pedals": "Salt Aerox pedals, nylon/fibreglass",
+      "accessories": "Rotor (gyro) : The T-6061 alloy frame has holes for gyro tabs; so if you'd like a Gyro fitting just add it to your basket along with the Gyro tabs and we'll fit and set it up for you so you are ready for those barspins! · Collier de selle : Salt Pro seat clamp, aluminium"
+     },
+     "id": "1122e37156",
+     "geoId": "bmx-wethepeople-aerox-16-1"
+    }
+   ]
+  },
+  {
+   "model": "Arcade",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2023
+   ],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20.5\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       521
+      ],
+      "chainstay": [
+       324
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/wethepeople-arcade-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-wethepeople-arcade-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.5\"",
+     "title": "Wethepeople Arcade BMX Bike",
+     "gen": "Arcade",
+     "price": "599,99 GBP (prix public, sourcebmx.com)",
+     "weight": "27.32lbs (12kg)",
+     "source": "https://www.sourcebmx.com/products/wethepeople-arcade-bmx-bike",
+     "specs": {
+      "frame": "Chromoly Top Tube & Down Tube",
+      "fork": "Chromoly Steerer Tube and Hi-Ten Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25T",
+      "bb": "19mm Mid",
+      "rims": "Single Wall",
+      "hubs": "10mm Sealed",
+      "hubsR": "14mm Sealed Cassette",
+      "tires": "2.35\"",
+      "headset": "Integrated",
+      "stem": "Alloy Top Load",
+      "bar": "MATERIAL: Hi-Ten",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "27d58db277",
+     "geoId": "bmx-wethepeople-arcade-1"
+    },
+    {
+     "build": "Arcade",
+     "title": "We The People Arcade Bike",
+     "gen": "Arcade",
+     "price": "799,95 USD (prix public, albes.com)",
+     "weight": "12.95 kg / 28.54 lbs",
+     "source": "https://www.albes.com/products/we-the-people-arcade-bike",
+     "specs": {
+      "frame": "Wethepeople Arcade frame, 4130 crmo top & down tube, 1020 hi-ten",
+      "fork": "Salt AM 20 fork, 1020 hi-ten, 4130 crmo steerer, 26 mm offset",
+      "brakes": "éclat Talon aluminium u-brake rear — levier : Salt AM brake lever, aluminium",
+      "crank": "Salt AM tubular 3pc crank, seamless, crmo, 165 mm, 8 spline",
+      "chainring": "Salt Gateway sprocket, steel, 25t",
+      "bb": "Salt MID bb, 19 mm, press fit, sealed bearing",
+      "chain": "Salt AM chain, Z1 type",
+      "cassette": "1pc cassette driver, 9t, sealed bearing",
+      "rims": "Salt Valon rim, single wall, 36h",
+      "hubs": "Salt Pro hub, fully sealed, 3/8″s male axle, 36h",
+      "hubsR": "Salt Pro cassette hub, fully sealed, 9t, 14 mm axle, 36h",
+      "tires": "Salt+ Burn tires 2.35″, front & rear (glossy black & glossy silent green metallic) Wethepeople Activate tires 2.35″, 60PSI, front & rear (matt translucent stone grey)",
+      "headset": "Salt Pro int. headset, sealed bearing",
+      "stem": "Salt Comp topload stem, 50 mm reach",
+      "bar": "Salt Arcade bar, 1020 hi-ten",
+      "grips": "Salt+ XL grips, 155 mm, flangless",
+      "post": "Salt AM pivotal seat post / combo seat (matt black)",
+      "saddle": "éclat Bios pivotal seat, fat padded / éclat Complex combo seat, fat padded (matt black)",
+      "pedals": "Salt+ Stealth LB pedals, nylon/fiberglass",
+      "accessories": "Pegs : Salt Pro hub guards – nylon/fiberglass front (×2), nylon/fiberglass rear (×2) · Rotor (gyro) : holes for removable gyro tabs · Collier de selle : éclat Pure seat clamp, 6061-T6 forged aluminium"
+     },
+     "id": "73b07aa7e5",
+     "geoId": "bmx-wethepeople-arcade-1"
+    },
+    {
+     "year": "2023",
+     "build": "TT 20.5\"",
+     "title": "Wethepeople Arcade 2023 BMX Bike",
+     "gen": "Arcade",
+     "price": "599,99 GBP (prix public, sourcebmx.com)",
+     "weight": "27.77lbs",
+     "source": "https://www.sourcebmx.com/products/wethepeople-arcade-2023-bmx-bike",
+     "specs": {
+      "frame": "4130 crmo down tube, 1020 hi-ten",
+      "fork": "SALT “AM 20” fork, 1020 hi-ten , 4130 crmo steerer, 26mm offset",
+      "brakes": "ECLAT “TALON” alloy u-brake rear",
+      "crank": "SALT “AM” seamless tubular 3pc crank crmo 165mm, 8 Spline",
+      "chainring": "SALT “GATEWAY” steel 25t sprocket",
+      "bb": "SALT “MID” 19mm, press fit, sealed bearing",
+      "rims": "SALT “VALON” 36mm rim, single wall, 36h",
+      "hubs": "SALT “PRO” alloy hub, sealed bearing, 3/8”s axle, 36h",
+      "hubsR": "SALT “PRO” cassette hub, full sealed, 9t, 14mm axle, 36h",
+      "tires": "SALTPLUS \"BURN\" tires, 2.35\", front & rear",
+      "headset": "SALT “PRO” int. headset, sealed bearing",
+      "stem": "SALT “COMP” top load stem, 50mm reach",
+      "bar": "SALT \"ARCADE\" bar, 1020 hi-ten",
+      "saddle": "SALTPLUS \"STEALTH LB\" pedals, nylon/fiberglass",
+      "pedals": "SALTPLUS \"STEALTH LB\" pedals, nylon/fiberglass"
+     },
+     "id": "a396f3064b",
+     "geoId": "bmx-wethepeople-arcade-1"
+    }
+   ]
+  },
+  {
+   "model": "Atlas 24\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [
+    2023
+   ],
+   "geo": [
+    {
+     "years": [
+      2023
+     ],
+     "sizes": [
+      "TT 21.75\""
+     ],
+     "geometry": {
+      "headAngle": [
+       74
+      ],
+      "seatAngle": [
+       72.75
+      ],
+      "topTube": [
+       552
+      ],
+      "chainstay": [
+       381
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/wethepeople-atlas-24-2023-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "24\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-wethepeople-atlas-24-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "year": "2023",
+     "build": "TT 21.75\"",
+     "title": "Wethepeople Atlas 24\" 2023 BMX Bike",
+     "gen": "Atlas 24\"",
+     "price": "909,99 GBP (prix public, sourcebmx.com)",
+     "weight": "24.51lbs (11.1kg)",
+     "source": "https://www.sourcebmx.com/products/wethepeople-atlas-24-2023-bmx-bike",
+     "specs": {
+      "frame": "100% Chromoly",
+      "fork": "100% Hi-Ten Steel",
+      "brakes": "V-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "33t",
+      "bb": "19mm Mid",
+      "rims": "Double Wall",
+      "hubs": "Sealed",
+      "hubsR": "Sealed Cassette",
+      "tires": "1.75\"",
+      "headset": "Integrated",
+      "stem": "Alloy Top Load",
+      "bar": "MATERIAL: Chromoly",
+      "saddle": "Pivotal Seat",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "fcc442d7d5",
+     "geoId": "bmx-wethepeople-atlas-24-1"
+    },
+    {
+     "build": "TT 21.75\"",
+     "title": "WeThePeople Atlas 24\" BMX Bike",
+     "gen": "Atlas 24\"",
+     "price": "909,99 GBP (prix public, sourcebmx.com)",
+     "weight": "27.05lbs (12kg)",
+     "source": "https://www.sourcebmx.com/products/wethepeople-atlas-24-bmx-bike",
+     "specs": {
+      "frame": "100% Chromoly",
+      "fork": "100% Chromoly With Butted Tubing",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "33t",
+      "bb": "Euro",
+      "rims": "Double Wall",
+      "hubs": "Sealed",
+      "hubsR": "Sealed Cassette",
+      "tires": "1.75\"",
+      "headset": "Integrated",
+      "stem": "Alloy Top Load",
+      "bar": "MATERIAL: Chromoly",
+      "saddle": "Pivotal Seat",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "5f6194d996",
+     "geoId": "bmx-wethepeople-atlas-24-1"
+    },
+    {
+     "build": "Atlas 24\"",
+     "title": "WETHEPEOPLE Atlas 24\" Bike",
+     "gen": "Atlas 24\"",
+     "price": "1049,95 USD (prix public, albes.com)",
+     "weight": "11.45 kg / 25.24 lbs",
+     "source": "https://www.albes.com/products/wethepeople-atlas-24-bike",
+     "specs": {
+      "frame": "Wethepeople Atlas frame, 4130 full crmo race inspired frame, tapered CS & SS",
+      "fork": "Wethepeople Atlas fork, butted crmo tubing, cnc steerer",
+      "brakes": "Salt Atlas v-brake, aluminium — levier : Salt Atlas v-brake lever, aluminium",
+      "crank": "Salt+ PRO48 tubular 3pc crank, crmo, 175 mm, 48 spline",
+      "chainring": "Wethepeople Patrol sprocket, cnc, 6061-T6 aluminium, 33t",
+      "bb": "Salt+ Euro bb, 19 mm, euro threaded, sealed bearing",
+      "chain": "Wethepeople Supply chain, Z510HX type",
+      "cassette": "cassette driver, 14t cog, sealed bearing",
+      "rims": "Salt+ DB32 aero rim, double wall, 36h",
+      "hubs": "Salt+ Pro hub, fully sealed, M6 female bolts, 36h",
+      "hubsR": "Salt+ Pro cassette hub, fully sealed, M6 female bolts, 36h",
+      "tires": "Tioga Power Block tires, 1.75\", front & rear",
+      "headset": "Salt Pro int. headset, sealed bearing",
+      "stem": "Wethepeople Patrol topload stem, cnc aluminium, 28 mm rise, 53 mm reach",
+      "bar": "Wethepeople Atlas bar, 4130 full crmo",
+      "grips": "Salt EX grips, 155 mm, with flange",
+      "post": "Salt AM pivotal seat post, 27.2 mm, aluminium",
+      "saddle": "éclat Bios pivotal seat, slim padded",
+      "pedals": "éclat Contra pedals, nylon/fiberglass",
+      "accessories": "Collier de selle : Salt Pro seat clamp, aluminium"
+     },
+     "id": "4174f9c1cd",
+     "geoId": "bmx-wethepeople-atlas-24-1"
+    }
+   ]
+  },
+  {
+   "model": "Audio 22\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2023
+   ],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 22\""
+     ],
+     "geometry": {
+      "topTube": [
+       556
+      ]
+     },
+     "sources": [
+      "https://www.albes.com/products/wethepeople-audio-22-complete-freestyle-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "22\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-wethepeople-audio-22-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "year": "2023",
+     "build": "TT 22\"",
+     "title": "Wethepeople Audio 22\" 2023 BMX Bike",
+     "gen": "Audio 22\"",
+     "price": "899,99 GBP (prix public, sourcebmx.com)",
+     "weight": "26.53lbs",
+     "source": "https://www.sourcebmx.com/products/wethepeople-audio-22-2023-bmx-bike",
+     "specs": {
+      "frame": "4130 Chromoly",
+      "fork": "WETHEPEOPLE \"AUDIO\" fork, butted crmo tubing, increased thickness steerer tube, 32mm offset",
+      "brakes": "ÉCLAT “TALON” alloy u-brake rear, SALTPLUS “PROPELLER” clear brake pads",
+      "crank": "SALTPLUS “PRO48” tubular 3pc crank crmo 175mm, 48 spline",
+      "chainring": "WETHEPEOPLE \"Overbite” 22\" tires 2.3\" front & rear",
+      "bb": "SALT “MID” 19mm, press fit, sealed bearing",
+      "rims": "WETHEPEOPLE “LOGIC” double wall sleeved rim, 36h",
+      "hubs": "SALT “EX” hub, sb, 3/8”s male axle, 36h",
+      "hubsR": "SALT “EX” cassette hub, sb, 9t, 14mm axle, 36h",
+      "tires": "WETHEPEOPLE \"Overbite” 22\" tires 2.3\" front & rear",
+      "headset": "SALT “PRO” int. headset, sealed bearing",
+      "stem": "WETHEPEOPLE “LOGIC” cnc alloy top loading stem, 50mm reach",
+      "bar": "WETHEPEOPLE \"AUDIO\" bar, full 4130 crmo",
+      "saddle": "ECLAT “BIOS” mid padded pivotal seat (subject to change)",
+      "pedals": "ÉCLAT “SLASH” nylon/fiberglass pedals"
+     },
+     "id": "56a20967a0",
+     "geoId": "bmx-wethepeople-audio-22-1"
+    },
+    {
+     "build": "TT 22\"",
+     "title": "WETHEPEOPLE Audio 22\" Bike",
+     "gen": "Audio 22\"",
+     "price": "1099,95 USD (prix public, albes.com)",
+     "weight": "12.45 kg (27.44 lbs)",
+     "source": "https://www.albes.com/products/wethepeople-audio-22-complete-freestyle-bmx-bike",
+     "specs": {
+      "frame": "4130 full sanko steel",
+      "fork": "Material: CRMO tubing, 32 mm offset",
+      "crank": "Salt+ PRO48 tubular 3pc, 175 mm",
+      "tires": "Size: 22\" 2.3\"",
+      "headset": "Salt Pro sealed bearing",
+      "stem": "CNC aluminium, 50 mm reach",
+      "bar": "Material: 4130 CRMO"
+     },
+     "id": "6ecd1ec995",
+     "geoId": "bmx-wethepeople-audio-22-1"
+    }
+   ]
+  },
+  {
+   "model": "Battleship",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2023
+   ],
+   "geo": [
+    {
+     "years": [
+      2023
+     ],
+     "sizes": [
+      "TT 20.75\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75.5
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       527
+      ],
+      "chainstay": [
+       323
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/wethepeople-battleship-2023-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-wethepeople-battleship-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "year": "2023",
+     "build": "TT 20.75\"",
+     "title": "Wethepeople Battleship 2023 BMX Bike",
+     "gen": "Battleship",
+     "price": "1012,49 GBP (prix public, sourcebmx.com)",
+     "weight": "27.94lbs",
+     "source": "https://www.sourcebmx.com/products/wethepeople-battleship-2023-bmx-bike",
+     "specs": {
+      "frame": "100% Chromoly",
+      "fork": "100% Chromoly With Butted Tubing",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t With Hub Guard",
+      "bb": "22mm Mid",
+      "rims": "Double Wall",
+      "hubs": "10mm Sealed",
+      "hubsR": "Sealed Freecoaster",
+      "tires": "2.4\"",
+      "headset": "Integrated",
+      "stem": "Alloy Top Load",
+      "bar": "MATERIAL: Chromoly",
+      "saddle": "Pivotal Seat",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "4410a29a45",
+     "geoId": "bmx-wethepeople-battleship-1"
+    },
+    {
+     "build": "TT 20.75\"",
+     "title": "Wethepeople Battleship BMX Bike",
+     "gen": "Battleship",
+     "price": "1229,99 GBP (prix public, sourcebmx.com)",
+     "weight": "27.71lbs (13kg)",
+     "source": "https://www.sourcebmx.com/products/wethepeople-battleship-bmx-bike",
+     "specs": {
+      "frame": "100% Chromoly",
+      "fork": "100% Chromoly With Butted Tubing",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25T",
+      "bb": "22mm Mid",
+      "rims": "Double Wall",
+      "hubs": "10mm Sealed",
+      "hubsR": "14mm Sealed Freecoaster",
+      "tires": "2.4\"",
+      "headset": "Integrated",
+      "stem": "Alloy Top Load",
+      "bar": "MATERIAL: Chromoly",
+      "saddle": "Pivotal Seat",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "b9ddb26a2c",
+     "geoId": "bmx-wethepeople-battleship-1"
+    }
+   ]
+  },
+  {
+   "model": "CRS",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20.25\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71.5
+      ],
+      "topTube": [
+       514
+      ],
+      "chainstay": [
+       324
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/wethepeople-crs-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-wethepeople-crs-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.25\"",
+     "title": "Wethepeople CRS BMX Bike",
+     "gen": "CRS",
+     "price": "579,99 GBP (prix public, sourcebmx.com)",
+     "weight": "26.76lbs",
+     "source": "https://www.sourcebmx.com/products/wethepeople-crs-bmx-bike",
+     "specs": {
+      "frame": "100% Chromoly",
+      "fork": "Chromoly Steerer Tube and Hi-Ten Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Single Wall",
+      "hubs": "10mm Sealed",
+      "hubsR": "Sealed Freecoaster",
+      "tires": "2.35\"",
+      "headset": "Integrated",
+      "stem": "Alloy Top Load",
+      "bar": "MATERIAL: Hi-Ten",
+      "saddle": "Pivotal Seat",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "1bcecbc85b",
+     "geoId": "bmx-wethepeople-crs-1"
+    },
+    {
+     "build": "CRS",
+     "title": "We The People CRS Bike",
+     "gen": "CRS",
+     "price": "699,99 USD (prix public, albes.com)",
+     "weight": "12.30 kg / 27.11 lbs",
+     "source": "https://www.albes.com/products/we-the-people-crs-bike",
+     "specs": {
+      "frame": "Wethepeople CRS 20 frame, 4130 crmo down tube, 1020 hi-ten",
+      "fork": "Salt AM 20 fork, 1020 hi-ten, 4130 crmo steerer, 26 mm offset",
+      "brakes": "Salt+ Geo XL aluminium u-brake rear — levier : Salt AM brake lever, aluminium",
+      "crank": "Salt Rookie tubular 3pc crank, crmo, 165 mm, 8 spline",
+      "chainring": "Salt Gateway sprocket, steel, 25t",
+      "bb": "Salt MID bb, 19 mm, press fit, sealed bearing",
+      "chain": "Salt AM chain, Z1 type",
+      "cassette": "1pc cassette driver, 9t, sealed bearing",
+      "rims": "Salt Fraction rim, single wall, 36h",
+      "hubs": "Salt AM hub, fully sealed, 3/8\"s male axle, 36h",
+      "hubsR": "Salt AM cassette hub, fully sealed, 9t, 14 mm axle, 36h",
+      "tires": "Salt Tracer tires, 2.35\", front & rear",
+      "headset": "Salt Pro int. headset, sealed bearing",
+      "stem": "Salt Pro topload stem, 50 mm reach",
+      "bar": "Salt CRS 20 bar, 1020 hi-ten",
+      "grips": "Salt EX grips, 154 mm, flangless",
+      "post": "Salt AM pivotal seat post",
+      "saddle": "éclat Bios pivotal seat, mid padded",
+      "pedals": "éclat Surge pedals, nylon/fiberglass",
+      "accessories": "Pegs : – · Rotor (gyro) : holes for removable gyro tabs · Collier de selle : éclat Pure seat clamp, 6061-T6 forged aluminium"
+     },
+     "id": "a109bc32a9",
+     "geoId": "bmx-wethepeople-crs-1"
+    }
+   ]
+  },
+  {
+   "model": "CRS 18\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 18\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71.5
+      ],
+      "topTube": [
+       457
+      ],
+      "chainstay": [
+       296
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/wethepeople-crs-18-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "18\"",
+      "frame": "Acier (chromoly + hi-ten)"
+     },
+     "id": "bmx-wethepeople-crs-18-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 18\"",
+     "title": "Wethepeople CRS 18\" BMX Bike",
+     "gen": "CRS 18\"",
+     "price": "549,99 GBP (prix public, sourcebmx.com)",
+     "weight": "24.4lbs (11.1kg)",
+     "source": "https://www.sourcebmx.com/products/wethepeople-crs-18-bmx-bike",
+     "specs": {
+      "frame": "Hi-Ten Steel with Chromoly",
+      "fork": "SALT “AM 18” fork, 1020 hi-ten , 4130 crmo steerer, 26mm offset",
+      "brakes": "SALT “AM” alloy u-brake rear",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Spanish",
+      "rims": "Single Wall",
+      "hubs": "10mm Sealed",
+      "hubsR": "14mm Sealed Cassette",
+      "tires": "2.2\"",
+      "headset": "Integrated",
+      "stem": "Alloy Top Load",
+      "bar": "MATERIAL:",
+      "saddle": "Pivotal Seat",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "80191567d2",
+     "geoId": "bmx-wethepeople-crs-18-1"
+    }
+   ]
+  },
+  {
+   "model": "CRS FC",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20.25\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71.5
+      ],
+      "topTube": [
+       514
+      ],
+      "chainstay": [
+       324
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/wethepeople-crs-fc-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-wethepeople-crs-fc-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.25\"",
+     "title": "Wethepeople CRS FC BMX Bike",
+     "gen": "CRS FC",
+     "price": "491,24 GBP (prix public, sourcebmx.com)",
+     "weight": "27.14lbs (12kg)",
+     "source": "https://www.sourcebmx.com/products/wethepeople-crs-fc-bmx-bike",
+     "specs": {
+      "frame": "Chromoly Down Tube",
+      "fork": "Chromoly Steerer Tube and Hi-Ten Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Single Wall",
+      "hubs": "Sealed",
+      "hubsR": "14mm Sealed Freecoaster",
+      "tires": "2.35\"",
+      "headset": "Integrated",
+      "stem": "Alloy Top Load",
+      "bar": "MATERIAL: Hi-Ten",
+      "saddle": "Pivotal Seat",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "f06be46a4b",
+     "geoId": "bmx-wethepeople-crs-fc-1"
+    }
+   ]
+  },
+  {
+   "model": "CRS FS 18\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 18\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71.5
+      ],
+      "topTube": [
+       457
+      ],
+      "chainstay": [
+       296
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/wethepeople-crs-18-fc-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "18\"",
+      "frame": "Acier (chromoly + hi-ten)"
+     },
+     "id": "bmx-wethepeople-crs-fs-18-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 18\"",
+     "title": "Wethepeople CRS 18\" FS BMX Bike",
+     "gen": "CRS FS 18\"",
+     "price": "579,99 GBP (prix public, sourcebmx.com)",
+     "weight": "24.46lbs",
+     "source": "https://www.sourcebmx.com/products/wethepeople-crs-18-fc-bmx-bike",
+     "specs": {
+      "frame": "4130 crmo down tube, 1020 hi-ten",
+      "fork": "SALT “AM 18” fork, 1020 hi-ten , 4130 crmo steerer, 26mm offset",
+      "brakes": "SALT “AM” alloy u-brake rear",
+      "crank": "SALT “ROOKIE” tubular 3pc crank crmo 152mm, 8 Spline",
+      "chainring": "SALT “GATEWAY” steel 25t sprocket",
+      "bb": "SALT “SPANISH” 19mm, press fit, sealed bearing",
+      "rims": "SALT “FRACTION” rim, single wall, 36h",
+      "hubs": "SALT “AM” alloy hub, sealed bearings, 3/8”s axle, 36h",
+      "hubsR": "SALT “AM” cassette hub, full sealed bearings, 9t, 14mm axle, 36h",
+      "tires": "SALT “TRACER” 2.2\" front & rear",
+      "headset": "SALT “PRO” int. headset, sealed bearing",
+      "stem": "SALT “AM” top loading stem, 45mm reach",
+      "bar": "SALT \"CRS 18\" bar, 1020 hi-ten",
+      "saddle": "WETHEPEOPLE “CRS 18” pivotal seat (subject to change)",
+      "pedals": "ÉCLAT “SURGE” nylon/fiberglass pedals"
+     },
+     "id": "1fcecea377",
+     "geoId": "bmx-wethepeople-crs-fs-18-1"
+    }
+   ]
+  },
+  {
+   "model": "Crysis",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20.5\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       521
+      ],
+      "chainstay": [
+       335
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/wethepeople-crysis-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-wethepeople-crysis-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.5\"",
+     "title": "Wethepeople Crysis BMX Bike",
+     "gen": "Crysis",
+     "price": "729,99 GBP (prix public, sourcebmx.com)",
+     "weight": "26.32lbs",
+     "source": "https://www.sourcebmx.com/products/wethepeople-crysis-bmx-bike",
+     "specs": {
+      "frame": "4130 Chromoly",
+      "fork": "SALTPLUS \"CRYSIS\" fork, 4130 full crmo, 4130 crmo steerer, 26mm offset",
+      "brakes": "ÉCLAT “TALON” alloy u-brake rear",
+      "crank": "SALTPLUS “ULTRA” square profile 3pc \"TSS\" crank crmo 170mm, 8 spline",
+      "chainring": "WETHEPEOPLE “LOGIC” 6061-T6 alloy, 25t sprocket",
+      "bb": "SALT “MID” 19mm, press fit, sealed bearing",
+      "rims": "SALTPLUS \"SUMMIT” 36mm double wall rim, 36h",
+      "hubs": "SALTPLUS “PRO” hub, sealed bearing, 3/8”s female bolts, 36h",
+      "hubsR": "SALTPLUS “PRO” cassette hub, full sealed, 9t, 14mm axle, 36h SALTPLUS \"SUMMIT” 36mm double wall rim, 36h",
+      "tires": "WETHEPEOPLE “Overbite” 2.35\" front & rear",
+      "headset": "SALT “PRO” int. headset, sealed bearing",
+      "stem": "WETHEPEOPLE \"LOGIC\" frontload stem, full cnc, 48mm reach",
+      "bar": "SALTPLUS \"CRYSIS\" 2pc bar, full 4130 crmo",
+      "saddle": "ÉCLAT \"BIOS\" fat padded pivotal seat",
+      "pedals": "ÉCLAT “SLASH” loose ball, nylon/fiberglass pedals"
+     },
+     "id": "15c45ab375",
+     "geoId": "bmx-wethepeople-crysis-1"
+    }
+   ]
+  },
+  {
+   "model": "Envy",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2023
+   ],
+   "geo": [
+    {
+     "years": [
+      2023
+     ],
+     "sizes": [
+      "TT 20.5\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75.25
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       521
+      ],
+      "chainstay": [
+       333
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/wethepeople-envy-2023-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-wethepeople-envy-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "year": "2023",
+     "build": "TT 20.5\"",
+     "title": "Wethepeople Envy 2023 BMX Bike",
+     "gen": "Envy",
+     "price": "1124,99 GBP (prix public, sourcebmx.com)",
+     "weight": "24.38lbs (11.1kg)",
+     "source": "https://www.sourcebmx.com/products/wethepeople-envy-2023-bmx-bike",
+     "specs": {
+      "frame": "100% Chromoly",
+      "fork": "100% Chromoly With Butted Tubing",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "22mm Mid",
+      "rims": "Double Wall",
+      "hubs": "10mm Sealed",
+      "hubsR": "14mm Sealed Cassette",
+      "tires": "2.45\"",
+      "headset": "Integrated",
+      "stem": "Alloy Top Load",
+      "bar": "MATERIAL: Chromoly",
+      "saddle": "Combo seat/post",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "1a240ac09a",
+     "geoId": "bmx-wethepeople-envy-1"
+    },
+    {
+     "build": "TT 20.5\"",
+     "title": "Wethepeople Envy BMX Bike",
+     "gen": "Envy",
+     "price": "1349,99 GBP (prix public, sourcebmx.com)",
+     "weight": "24.32lbs (11kg)",
+     "source": "https://www.sourcebmx.com/products/wethepeople-envy-bmx-bike",
+     "specs": {
+      "frame": "100% Chromoly",
+      "fork": "100% Chromoly With Butted Tubing",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25T",
+      "bb": "22mm Mid",
+      "rims": "Double Wall",
+      "hubs": "10mm Sealed",
+      "hubsR": "14mm Sealed Cassette",
+      "tires": "2.45\"",
+      "headset": "Integrated",
+      "stem": "Alloy Top Load",
+      "bar": "MATERIAL: Chromoly",
+      "saddle": "Pivotal Seat",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "610bdd06bf",
+     "geoId": "bmx-wethepeople-envy-1"
+    },
+    {
+     "build": "Envy",
+     "title": "We The People Envy Bike",
+     "gen": "Envy",
+     "price": "1549,95 USD (prix public, albes.com)",
+     "weight": "11.45 kg / 25.24 lbs",
+     "source": "https://www.albes.com/products/we-the-people-envy-rsd-bike",
+     "specs": {
+      "frame": "Wethepeople Envy XLT, 4130 full crmo, hydroformed gussets, lasercut 6.0 mm dropouts, 120 mm head tube",
+      "fork": "Éclat Storm 25 fork, 4130 full crmo, heat-treated, 25mm offset",
+      "brakes": "éclat Device u-brake rear, aluminium, with Force brake pads — levier : éclat Sniper hinged brake lever, aluminium, two finger version",
+      "crank": "éclat Tibia tubular 2.5pc crank, 22 mm, crmo, 170 mm, 48 spline",
+      "chainring": "éclat Felix Guard sprocket, cnc, 6061-T6 aluminium, nylon/fiberglass replaceable guard, 25t",
+      "bb": "éclat CNC bb, 22 mm, press fit, sealed bearing",
+      "chain": "Wethepeople Demand chain, K1 type",
+      "cassette": "1pc cassette driver, 9t, sealed bearing, TCS System",
+      "rims": "éclat E440 rim, double wall, welded, 36h",
+      "hubs": "éclat Seismic hub, fully sealed, 3/8\"s female bolts, 36h",
+      "hubsR": "éclat Seismic cassette hub, fully sealed, 9t, 14 mm axle, 36h, TCS driver (available in RSD or LSD)",
+      "tires": "éclat Mirage tires – 2.45\" front & rear",
+      "headset": "Wethepeople Compact int. headset, sealed bearing",
+      "stem": "éclat Felix topload stem, cnc aluminium, 48 mm reach, 25.4 mm clamping",
+      "bar": "Wethepeople Envy XLT bar, 4130 full butted sanko, post liquid heat-treated, 25.4 mm clamping",
+      "grips": "éclat Shogun grips, flangeless, with éclat Tech-bolt barends",
+      "post": "éclat Torch pivotal seat post , 230 mm, aluminium",
+      "saddle": "éclat Bios pivotal seat, fat padded",
+      "pedals": "éclat Centric pedals, nylon/fiberglass",
+      "accessories": "Pegs : éclat hub guards – nylon/fiberglass front (×2), nylon/fiberglass rear (×2) · Rotor (gyro) : holes for removable gyro tabs · Collier de selle : integrated seat clamp"
+     },
+     "id": "469dcc8761",
+     "geoId": "bmx-wethepeople-envy-1"
+    }
+   ]
+  },
+  {
+   "model": "Envy Carbonic",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20.5\""
+     ],
+     "geometry": {
+      "topTube": [
+       521
+      ],
+      "headTube": [
+       75
+      ],
+      "bbHeight": [
+       297
+      ]
+     },
+     "sources": [
+      "https://www.albes.com/products/we-the-people-envy-carbonic-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-wethepeople-envy-carbonic-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 222 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.5\"",
+     "title": "We The People Envy Carbonic Bike",
+     "gen": "Envy Carbonic",
+     "price": "2299,95 USD (prix public, albes.com)",
+     "weight": "11.45 kg / 25.24 lbs",
+     "source": "https://www.albes.com/products/we-the-people-envy-carbonic-bike",
+     "specs": {
+      "frame": "Wethepeople Envy XLT, 4130 full crmo, hydroformed gussets, lasercut 6.0 mm dropouts, 120 mm head tube",
+      "fork": "Éclat Storm 25 fork, 4130 full crmo, heat-treated, 25mm offset",
+      "brakes": "éclat Device u-brake rear, aluminium, with Force brake pads — levier : éclat Sniper hinged brake lever, aluminium, two finger version",
+      "crank": "éclat Tibia tubular 2.5pc crank, 22 mm, crmo, 170 mm, 48 spline",
+      "chainring": "éclat Felix Guard sprocket, cnc, 6061-T6 aluminium, nylon/fiberglass replaceable guard, 25t",
+      "bb": "éclat CNC bb, 22 mm, press fit, sealed bearing",
+      "chain": "Wethepeople Demand chain, K1 type",
+      "cassette": "1pc cassette driver, 9t, sealed bearing, TCS System",
+      "rims": "éclat Carbonic V2 rim, Toryaca Carbon Fiber, 36h",
+      "hubs": "éclat Seismic hub, fully sealed, 3/8\"s female bolts, 36h",
+      "hubsR": "éclat Seismic cassette hub, fully sealed, 9t, 14 mm axle, 36h, TCS driver (available in RSD or LSD)",
+      "tires": "éclat Mirage tires – 2.45\" front & rear",
+      "headset": "Wethepeople Compact int. headset, sealed bearing",
+      "stem": "éclat Felix frontload stem, cnc aluminium, 48mm reach, 25.4mm clamping",
+      "bar": "Wethepeople Envy XLT bar, 4130 full butted sanko, post liquid heat-treated, 25.4 mm clamping",
+      "grips": "éclat Shogun grips, flangeless, with éclat Tech-bolt barends",
+      "post": "éclat Torch pivotal seat post , 230 mm, aluminium",
+      "saddle": "éclat Bios pivotal seat, fat padded",
+      "pedals": "éclat Centric pedals, nylon/fiberglass",
+      "accessories": "Pegs : éclat hub guards – nylon/fiberglass front (×2), nylon/fiberglass rear (×2) · Rotor (gyro) : holes for removable gyro tabs · Collier de selle : Salt QR Seat clamp, aluminium"
+     },
+     "id": "7dcd160364",
+     "geoId": "bmx-wethepeople-envy-carbonic-1"
+    }
+   ]
+  },
+  {
+   "model": "Havoc",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 21.25\""
+     ],
+     "geometry": {
+      "headAngle": [
+       74.25
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       542
+      ],
+      "chainstay": [
+       358
+      ],
+      "bbHeight": [
+       292
+      ]
+     },
+     "sources": [
+      "https://alansbmx.com/products/we-the-people-havoc-21-35tt-20-inch-bmx-bike-black",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-wethepeople-havoc-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 241 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 21.25\"",
+     "title": "We The People Havoc 21.35\" TT 20 Inch Bike Black",
+     "gen": "Havoc",
+     "price": "1279,99 GBP (prix public, alansbmx.com)",
+     "weight": "12.26kg / 27.03lbs",
+     "source": "https://alansbmx.com/products/we-the-people-havoc-21-35tt-20-inch-bmx-bike-black",
+     "specs": {
+      "frame": "WETHEPEOPLE \"HAVOC 20\" frame, trail geometry, 4130 full crmo, disc brake mount",
+      "fork": "WETHEPEOPLE \"HAVOC 20\" fork, 4130 ful crmo, 32mm offset",
+      "brakes": "MAGURA \"MT4\" hydraulic disc brake brake lever, MAGURA \"MT4\" hydraulic disc brake, 140mm rotor",
+      "crank": "SALTPLUS \"ULTRA\" square profile 3pc \"TSS\" crank, crmo, 170mm, 8 spline",
+      "chainring": "ÉCLAT \"EXILE\" sprocket, cnc, 7075-T6 alloy, 30t",
+      "bb": "SALT \"MID\" bb, 19mm, press fit, sealed bearing",
+      "chain": "WETHEPEOPLE \"SUPPLY\" chain",
+      "rims": "WETHEPEOPLE \"LOGIC\" rim, double wall, sleeved, 36h",
+      "hubs": "ÉCLAT \"EXILE\" hub, fully sealed, 3/8\"s axle, 36h",
+      "hubsR": "ÉCLAT \"EXILE DISC\" cassette hub, fully sealed, 9t, female axle, 36h, disc brake mount",
+      "tires": "ÉCLAT \"VAPOUR\" tires, 20\" x 2.4\" front, 20\" x 2.25\" rear",
+      "headset": "ÉCLAT \"WAVE 6\" int. headset, sealed bearing",
+      "stem": "ÉCLAT \"METRA\" topload stem, cnc alloy, 51mm reach, 30mm rise",
+      "bar": "WETHEPEOPLE \"HAVOC 20\" bar, full 4130 crmo",
+      "grips": "SALT \"EX\" grips, 155.4mm, with flange",
+      "post": "SALT \"AM\" pivotal seat post, 200mm, alloy",
+      "saddle": "ÉCLAT \"EXILE\" pivotal seat, slim padded",
+      "pedals": "ÉCLAT \"CONTRA\" pedals, nylon/fiberglass",
+      "accessories": "Collier de selle : ÉCLAT \"PURE\" seat clamp, forged alloy"
+     },
+     "id": "e88f32827b",
+     "geoId": "bmx-wethepeople-havoc-1"
+    },
+    {
+     "build": "Havoc",
+     "title": "WeThePeople Havoc Bike",
+     "gen": "Havoc",
+     "price": "1199,95 USD (prix public, albes.com)",
+     "weight": "12.26kg / 27.03lbs",
+     "source": "https://www.albes.com/products/wethepeople-havoc-bike",
+     "specs": {
+      "frame": "WETHEPEOPLE \"HAVOC 20\" frame, trail geometry, 4130 full crmo, disc brake mount",
+      "fork": "WETHEPEOPLE \"HAVOC 20\" fork, 4130 ful crmo, 32mm offset",
+      "brakes": "MAGURA \"MT4\" hydraulic disc brake, 140mm rotor — levier : MAGURA \"MT4\" hydraulic disc brake brake lever",
+      "crank": "SALTPLUS \"ULTRA\" square profile 3pc \"TSS\" crank, crmo, 170mm, 8 spline",
+      "chainring": "ÉCLAT \"EXILE\" sprocket, cnc, 7075-T6 alloy, 28t",
+      "bb": "SALT \"MID\" bb, 19mm, press fit, sealed bearing",
+      "chain": "WETHEPEOPLE \"SUPPLY\" chain",
+      "cassette": "1pc cassette driver, 9t, sealed bearing",
+      "rims": "WETHEPEOPLE \"LOGIC\" rim, double wall, sleeved, 36h",
+      "hubs": "ÉCLAT \"EXILE\" hub, fully sealed, 3/8\"s axle, 36h",
+      "hubsR": "ÉCLAT \"EXILE DISC\" cassette hub, fully sealed, 9t, female axle, 36h, disc brake mount",
+      "tires": "ÉCLAT \"VAPOUR\" tires, 20\" x 2.4\" front, 20\" x 2.25\" rear",
+      "headset": "ÉCLAT \"WAVE 6\" int. headset, sealed bearing",
+      "stem": "ÉCLAT \"METRA\" topload stem, cnc alloy, 51mm reach, 30mm rise",
+      "bar": "WETHEPEOPLE \"HAVOC 20\" bar, full 4130 crmo",
+      "grips": "SALT \"EX\" grips, 155.4mm, with flange",
+      "post": "SALT \"AM\" pivotal seat post, 200mm, alloy",
+      "saddle": "ÉCLAT \"EXILE\" pivotal seat, slim padded",
+      "pedals": "ÉCLAT \"CONTRA\" pedals, nylon/fiberglass",
+      "accessories": "Rotor (gyro) : no holes for removable gyro tabs · Collier de selle : ÉCLAT \"PURE\" seat clamp, forged alloy"
+     },
+     "id": "57391d83bb",
+     "geoId": "bmx-wethepeople-havoc-1"
+    }
+   ]
+  },
+  {
+   "model": "Havoc 22\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 22.25\""
+     ],
+     "geometry": {
+      "headAngle": [
+       74.25
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       565
+      ],
+      "chainstay": [
+       364
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/wethepeople-havoc-22-bmx-bike-glossy-black",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "22\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-wethepeople-havoc-22-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 22.25\"",
+     "title": "Wethepeople Havoc 22\" BMX Bike - Glossy Black",
+     "gen": "Havoc 22\"",
+     "price": "1348,99 GBP (prix public, sourcebmx.com)",
+     "weight": "27.05lbs (12.3kg)",
+     "source": "https://www.sourcebmx.com/products/wethepeople-havoc-22-bmx-bike-glossy-black",
+     "specs": {
+      "frame": "100% Chromoly",
+      "fork": "100% Chromoly",
+      "brakes": "Hydraulic Disc Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "28T",
+      "bb": "19mm Mid",
+      "rims": "Double Wall",
+      "hubs": "10mm Sealed",
+      "hubsR": "Sealed Cassette",
+      "tires": "2.3\"",
+      "headset": "Integrated",
+      "stem": "Alloy Top Load",
+      "bar": "MATERIAL: Chromoly",
+      "saddle": "Pivotal Seat",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "bab3d0f41c",
+     "geoId": "bmx-wethepeople-havoc-22-1"
+    },
+    {
+     "build": "Havoc 22\"",
+     "title": "We The People Havoc 22\" Bike",
+     "gen": "Havoc 22\"",
+     "price": "1499,95 USD (prix public, albes.com)",
+     "weight": "12.27kg / 27.05lbs",
+     "source": "https://www.albes.com/products/we-the-people-havoc-22-bike",
+     "specs": {
+      "frame": "WETHEPEOPLE \"HAVOC 22\" frame, trail geometry, 4130 full crmo, disc brake mount",
+      "fork": "WETHEPEOPLE \"HAVOC 22\" fork, 4130 ful crmo, 32mm offset",
+      "brakes": "MAGURA \"MT4\" hydraulic disc brake, 140mm rotor — levier : MAGURA \"MT4\" hydraulic disc brake brake lever",
+      "crank": "SALTPLUS \"ULTRA\" square profile 3pc \"TSS\" crank, crmo, 170mm, 8 spline",
+      "chainring": "ÉCLAT \"EXILE\" sprocket, cnc, 7075-T6 alloy, 28t",
+      "bb": "SALT \"MID\" bb, 19mm, press fit, sealed bearing",
+      "chain": "WETHEPEOPLE \"SUPPLY\" chain",
+      "cassette": "1pc cassette driver, 9t, sealed bearing",
+      "rims": "WETHEPEOPLE \"LOGIC\" rim, double wall, sleeved, 36h",
+      "hubs": "ÉCLAT \"EXILE\" hub, fully sealed, 3/8\"s axle, 36h",
+      "hubsR": "ÉCLAT \"EXILE DISC\" cassette hub, fully sealed, 9t, female axle, 36h, disc brake mount",
+      "tires": "WETHEPEOPLE \"OVERBITE\" 22\" tires, 2.3\", front & rear",
+      "headset": "ÉCLAT \"WAVE 6\" int. headset, sealed bearing",
+      "stem": "ÉCLAT \"METRA\" topload stem, cnc alloy, 51mm reach, 30mm rise",
+      "bar": "WETHEPEOPLE \"HAVOC 20\" bar, full 4130 crmo",
+      "grips": "SALT \"EX\" grips, 155.4mm, with flange",
+      "post": "SALT \"AM\" pivotal seat post, 200mm, alloy",
+      "saddle": "ÉCLAT \"EXILE\" pivotal seat, slim padded",
+      "pedals": "ÉCLAT \"CONTRA\" pedals, nylon/fiberglass",
+      "accessories": "Rotor (gyro) : no holes for removable gyro tabs · Collier de selle : ÉCLAT \"PURE\" seat clamp, forged alloy"
+     },
+     "id": "9a9324f47f",
+     "geoId": "bmx-wethepeople-havoc-22-1"
+    }
+   ]
+  },
+  {
+   "model": "Justice",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2023
+   ],
+   "geo": [
+    {
+     "years": [
+      2023
+     ],
+     "sizes": [
+      "TT 20.75\""
+     ],
+     "geometry": {
+      "headAngle": [
+       76
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       527
+      ],
+      "chainstay": [
+       324
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/wethepeople-justice-2023-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-wethepeople-justice-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "year": "2023",
+     "build": "TT 20.75\"",
+     "title": "Wethepeople Justice 2023 BMX Bike",
+     "gen": "Justice",
+     "price": "689,99 GBP (prix public, sourcebmx.com)",
+     "weight": "25.75lbs (11.7kg)",
+     "source": "https://www.sourcebmx.com/products/wethepeople-justice-2023-bmx-bike",
+     "specs": {
+      "frame": "100% Chromoly",
+      "fork": "100% Chromoly",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Avant : Single Wall / Arrière : Double Wall",
+      "hubs": "10mm Sealed",
+      "hubsR": "14mm Sealed Cassette",
+      "tires": "2.35\"",
+      "headset": "Integrated",
+      "stem": "Alloy Top Load",
+      "bar": "MATERIAL: Chromoly",
+      "saddle": "Pivotal Seat",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "a8f96e1a51",
+     "geoId": "bmx-wethepeople-justice-1"
+    }
+   ]
+  },
+  {
+   "model": "Nova",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2023
+   ],
+   "geo": [
+    {
+     "years": [
+      2023
+     ],
+     "sizes": [
+      "TT 20\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71.5
+      ],
+      "topTube": [
+       508
+      ],
+      "chainstay": [
+       324
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/wethepeople-nova-2023-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-wethepeople-nova-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "year": "2023",
+     "build": "TT 20\"",
+     "title": "Wethepeople Nova 2023 BMX Bike",
+     "gen": "Nova",
+     "price": "431,24 GBP (prix public, sourcebmx.com)",
+     "weight": "25.5lbs (11.6kg)",
+     "source": "https://www.sourcebmx.com/products/wethepeople-nova-2023-bmx-bike",
+     "specs": {
+      "frame": "1020 Hi-Ten Steel",
+      "fork": "Chromoly Steerer Tube and Hi-Ten Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Single Wall",
+      "hubs": "10mm Loose Ball",
+      "hubsR": "14mm Sealed Cassette",
+      "tires": "2.35\"",
+      "headset": "Integrated",
+      "stem": "Alloy Front Load",
+      "bar": "MATERIAL: Hi-Ten",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "24759a9548",
+     "geoId": "bmx-wethepeople-nova-1"
+    },
+    {
+     "build": "TT 20\"",
+     "title": "Wethepeople Nova BMX Bike",
+     "gen": "Nova",
+     "price": "499,99 GBP (prix public, sourcebmx.com)",
+     "weight": "26.28lbs (12kg)",
+     "source": "https://www.sourcebmx.com/products/wethepeople-nova-bmx-bike",
+     "specs": {
+      "frame": "100% Hi-Ten Steel",
+      "fork": "Chromoly Steerer Tube and Hi-Ten Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25T",
+      "bb": "19mm Mid",
+      "rims": "Single Wall",
+      "hubs": "10mm Loose Ball",
+      "hubsR": "Sealed Cassette",
+      "tires": "2.35\"",
+      "headset": "Integrated",
+      "stem": "Alloy Front Load",
+      "bar": "MATERIAL: Hi-Ten",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "707bf93d7c",
+     "geoId": "bmx-wethepeople-nova-1"
+    },
+    {
+     "build": "Nova",
+     "title": "We The People Nova Bike",
+     "gen": "Nova",
+     "price": "699,95 USD (prix public, albes.com)",
+     "weight": "11.92 kg / 26.29 lbs",
+     "source": "https://www.albes.com/products/we-the-people-nova-bike-1",
+     "specs": {
+      "frame": "Wethepeople Nova frame, 1020 hi-ten",
+      "fork": "Salt AM 20 fork, 1020 hi-ten , 4130 crmo steerer, 26 mm offset",
+      "brakes": "Salt+ Geo XL aluminium u-brake-rear — levier : Salt AM brake lever, aluminium",
+      "crank": "Salt Rookie tubular 3pc crank, crmo, 165 mm, 8 spline",
+      "chainring": "Salt Gateway sprocket, steel, 25t",
+      "bb": "Salt MID bb, 19 mm, press fit, sealed bearing",
+      "chain": "Salt AM chain, Z1 type",
+      "cassette": "1pc cassette driver, 9t, loose ball bearing",
+      "rims": "Salt Beam rim, single wall, 36h",
+      "hubs": "Salt Nova hub, aluminium, loose ball, 3/8\"s axle, 36h",
+      "hubsR": "Salt Nova cassette hub, semi sealed, 9t, 14 mm axle, 36h",
+      "tires": "Salt Tracer tires, 2.35\", front & rear",
+      "headset": "Salt Pro int. headset, sealed bearing",
+      "stem": "Salt Pro frontload stem, 50 mm reach",
+      "bar": "Salt Nova bar, 1020 hi-ten",
+      "grips": "Salt EX grips, 154 mm, flangless",
+      "post": "–",
+      "saddle": "Wethepeople Nova combo seat, mid padded",
+      "pedals": "éclat Slash pedals, nylon/fiberglass",
+      "accessories": "Pegs : – · Rotor (gyro) : holes for removable gyro tabs · Collier de selle : éclat Pure seat clamp, 6061-T6 forged aluminium"
+     },
+     "id": "4ba2737e73",
+     "geoId": "bmx-wethepeople-nova-1"
+    }
+   ]
+  },
+  {
+   "model": "Prime Balance 12\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "12\"",
+      "TT 12.25\""
+     ],
+     "geometry": {
+      "headAngle": [
+       70,
+       72
+      ]
+     },
+     "sources": [
+      "https://alansbmx.com/products/we-the-people-prime-12-inch-balance-bike-turbo-blue",
+      "https://www.sourcebmx.com/products/wethepeople-prime-bmx-balance-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "12\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-wethepeople-prime-balance-12-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 120 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "Prime Balance 12\"",
+     "title": "Wethepeople Prime BMX Balance Bike",
+     "gen": "Prime Balance 12\"",
+     "price": "289,99 GBP (prix public, sourcebmx.com)",
+     "weight": "4.45kg / 9.81lbs",
+     "source": "https://www.sourcebmx.com/products/wethepeople-prime-bmx-balance-bike",
+     "specs": {
+      "frame": "Hi Ten Steel",
+      "fork": "SALT “PRIME” fork, 1020 hi-ten, 26mm offset",
+      "crank": "BB : NA",
+      "rims": "SALT \"BEAM\" rim, single wall, 16h",
+      "hubs": "SALT \"PRIME\" hub, alloy, loose ball, 3/8\"s axel, 16h",
+      "hubsR": "SALT \"PRIME\" hub, alloy, loose ball, 3/8\"s axel, 16h",
+      "tires": "KENDA “KONTACT” 1.75\" front & rear",
+      "headset": "SALT “AM\" A-headset, 1\" loose ball",
+      "stem": "SALT “PRIME” front load stem, 30mm reach",
+      "bar": "SALT \"PRIME\" bar, 1020 hi-ten",
+      "saddle": "WETHEPEOPLE \"PRIME\" combo seat, alloy post",
+      "chainring": "Braquet N/A"
+     },
+     "id": "26c8c3bccb",
+     "geoId": "bmx-wethepeople-prime-balance-12-1"
+    },
+    {
+     "build": "TT 12.25\"",
+     "title": "We The People Prime 12 Inch Balance Bike Turbo Blue",
+     "gen": "Prime Balance 12\"",
+     "price": "290,00 GBP (prix public, alansbmx.com)",
+     "weight": "4.47 kg / 9.85 lbs",
+     "source": "https://alansbmx.com/products/we-the-people-prime-12-inch-balance-bike-turbo-blue",
+     "specs": {
+      "frame": "Wethepeople \"Prime\", 1020 Hi-Ten",
+      "fork": "Salt \"Prime\", 1020 Hi-Ten, 26mm Offset",
+      "rims": "Salt \"Beam\" Single Wall, 16h",
+      "hubs": "Salt \"Prime\" Alloy Hub, Loose Ball, 3/8\" Axle, 16h",
+      "hubsR": "Salt \"Prime\" Alloy Hub, Loose Ball, 3/8\" Axle, 16h",
+      "tires": "Kenda \"Kontact\", 1.75\" Front & Rear",
+      "headset": "Salt \"AM\" A-Headset, 1\" Loose Ball",
+      "stem": "Salt \"Prime\" Frontload Stem, 30mm Reach",
+      "bar": "Salt \"Prime\" Bar, 1020 Hi-Ten",
+      "grips": "Salt \"Prime\" Grips",
+      "saddle": "Wethepeople \"Prime\" Combo, Alloy Post"
+     },
+     "id": "9f097bf118",
+     "geoId": "bmx-wethepeople-prime-balance-12-1"
+    }
+   ]
+  },
+  {
+   "model": "Prime Drive 12\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 12.5\""
+     ],
+     "geometry": {
+      "headAngle": [
+       73
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       318
+      ],
+      "chainstay": [
+       241
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/wethepeople-prime-drive-12-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "12\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-wethepeople-prime-drive-12-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 12.5\"",
+     "title": "WeThePeople Prime Drive 12\" BMX Bike",
+     "gen": "Prime Drive 12\"",
+     "price": "428,99 GBP (prix public, sourcebmx.com)",
+     "weight": "15.28lbs (7kg)",
+     "source": "https://www.sourcebmx.com/products/wethepeople-prime-drive-12-bmx-bike",
+     "specs": {
+      "frame": "100% Hi-Ten Steel",
+      "fork": "100% Hi-Ten Steel",
+      "brakes": "V-Brake",
+      "crank": "MATERIAL: Alloy",
+      "chainring": "25t",
+      "bb": "BSA",
+      "rims": "Single Wall",
+      "hubs": "10mm Loose Ball",
+      "hubsR": "10mm Loose Ball Cassette",
+      "tires": "2.0\"",
+      "headset": "Integrated",
+      "stem": "Alloy Front Load",
+      "bar": "MATERIAL: Hi-Ten",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "757a3ba2bf",
+     "geoId": "bmx-wethepeople-prime-drive-12-1"
+    }
+   ]
+  },
+  {
+   "model": "Prodigy 18 Custom 18\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 18\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75.5
+      ],
+      "seatAngle": [
+       71.5
+      ],
+      "topTube": [
+       457
+      ],
+      "chainstay": [
+       298
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/wethepeople-prodigy-18-custom-bmx-bike-trans-red",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "18\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-wethepeople-prodigy-18-custom-18-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 18\"",
+     "title": "Wethepeople Prodigy 18 Custom BMX Bike - Trans Red",
+     "gen": "Prodigy 18 Custom 18\"",
+     "price": "1319,99 GBP (prix public, sourcebmx.com)",
+     "weight": "TBC",
+     "source": "https://www.sourcebmx.com/products/wethepeople-prodigy-18-custom-bmx-bike-trans-red",
+     "specs": {
+      "frame": "100% Chromoly",
+      "fork": "100% Chromoly",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "SALTPLUS Solidus 25T",
+      "bb": "19mm Mid",
+      "rims": "Avant : Double Wall / Arrière : Salt Summit Double Wall",
+      "hubs": "10mm Sealed",
+      "hubsR": "Salt Sealed Cassette",
+      "tires": "2.2\"",
+      "headset": "Integrated",
+      "stem": "Salt Alloy Top Load",
+      "bar": "MATERIAL: Chromoly",
+      "saddle": "SALTPLUS Pivotal Seat",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "196257db20",
+     "geoId": "bmx-wethepeople-prodigy-18-custom-18-1"
+    }
+   ]
+  },
+  {
+   "model": "Reason",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20.75\""
+     ],
+     "geometry": {
+      "headAngle": [
+       76
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       527
+      ],
+      "chainstay": [
+       324
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/wethepeople-reason-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-wethepeople-reason-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.75\"",
+     "title": "Wethepeople Reason BMX Bike",
+     "gen": "Reason",
+     "price": "699,99 GBP (prix public, sourcebmx.com)",
+     "weight": "27.20lbs",
+     "source": "https://www.sourcebmx.com/products/wethepeople-reason-bmx-bike",
+     "specs": {
+      "frame": "4130 Chromoly",
+      "fork": "SALTPLUS \"REASON\" fork, 4130 full crmo, butted crmo steerer, 15mm offset",
+      "brakes": "ÉCLAT \"TALON\" alloy u-brake-rear",
+      "crank": "SALT “REVO” square profile, 3pc 4130 crmo, 160mm, 8 spline",
+      "chainring": "WETHEPEOPLE \"PARAGON\" sprocket & nylon guard, 6061-T6 alloy, 25t",
+      "bb": "SALT “MID” 19mm, press fit, sealed bearing",
+      "rims": "Avant : SALT \"VALON” 36mm single wall rim, 36h / Arrière : SALTPLUS “SUMMIT” 36mm double wall rim, 36h",
+      "hubs": "SALT “PRO” hub, sealed bearing, 3/8”s axle, 36h",
+      "hubsR": "SALT “PRO” hub, sealed bearing, 3/8”s axle, 36h",
+      "tires": "WETHEPEOPLE \"ACTIVATE\" tires, 2.35\", 60PSI , front & rear",
+      "headset": "SALT “PRO” int. headset, sealed bearing",
+      "stem": "SALT “ZION” top loading stem, 50mm reach",
+      "bar": "WETHEPEOPLE \"REASON\" bar, 4pc, 4130 full crmo",
+      "saddle": "ECLAT \"BIOS\" fat padded Pivotal seat (subject to change)",
+      "pedals": "WETHEPEOPLE “LOGIC”, nylon/fiberglass pedals"
+     },
+     "id": "9391348a5f",
+     "geoId": "bmx-wethepeople-reason-1"
+    }
+   ]
+  },
+  {
+   "model": "Revolver",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 21\""
+     ],
+     "geometry": {
+      "headAngle": [
+       74.75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       533
+      ],
+      "chainstay": [
+       343
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/wethepeople-revolver-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-wethepeople-revolver-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 21\"",
+     "title": "Wethepeople Revolver BMX Bike",
+     "gen": "Revolver",
+     "price": "1234,99 GBP (prix public, sourcebmx.com)",
+     "weight": "27lbs (12.2kg)",
+     "source": "https://www.sourcebmx.com/products/wethepeople-revolver-bmx-bike",
+     "specs": {
+      "frame": "100% Chromoly",
+      "fork": "100% Chromoly",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "28t",
+      "bb": "22mm Mid",
+      "rims": "Double Wall",
+      "hubs": "10mm Sealed",
+      "hubsR": "Sealed Cassette",
+      "tires": "2.35\"",
+      "headset": "Integrated",
+      "stem": "Alloy Top Load",
+      "bar": "MATERIAL: Chromoly",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "bc50779b64",
+     "geoId": "bmx-wethepeople-revolver-1"
+    }
+   ]
+  },
+  {
+   "model": "Riot 14\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [
+    2023
+   ],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 14\""
+     ],
+     "geometry": {
+      "headAngle": [
+       74
+      ],
+      "seatAngle": [
+       71.5
+      ],
+      "topTube": [
+       356
+      ],
+      "chainstay": [
+       260
+      ],
+      "bbHeight": [
+       210
+      ]
+     },
+     "sources": [
+      "https://alansbmx.com/products/wethepeople-2021-riot-14-inch-bike-matt-black",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "14\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-wethepeople-riot-14-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 165 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 14\"",
+     "title": "We The People Riot 14 Inch Bike Matt Black",
+     "gen": "Riot 14\"",
+     "price": "459,99 GBP (prix public, alansbmx.com)",
+     "weight": "8.42kg / 18.45lbs",
+     "source": "https://alansbmx.com/products/wethepeople-2021-riot-14-inch-bike-matt-black",
+     "specs": {
+      "frame": "WETHEPEOPLE \"RIOT\" frame, 1020 hi-ten",
+      "fork": "SALT \"RIOT\" fork, 1020 hi-ten, 4130 crmo steerer, 26mm offset",
+      "brakes": "SALT “AM” alloy caliper brake front / SALT “AM” alloy u-brake rear FRONT CALIPER BRAKE INCLUDED BUT NOT SHOWN — levier : SALT \"RIOT\" brake lever, alloy, front & rear",
+      "crank": "SALT \"RIOT\" tubular 3pc crank, crmo, 114mm, 16 spline, hollow spindle",
+      "chainring": "SALT \"GATEWAY\" sprocket, steel, 25t",
+      "bb": "SALT \"SPANISH\" bb, 19mm, press fit, sealed bearing",
+      "chain": "SALT \"AM\" chain, Z1 type",
+      "cassette": "1pc cassette driver, 10t, loose ball bearing",
+      "rims": "SALT \"BEAM\" rim, single wall, 20h",
+      "hubs": "SALT \"RIOT\" hub, alloy, loose ball, 3/8\"s axle, 20h",
+      "hubsR": "SALT \"RIOT\" cassette hub, semi sealed, 10t, 3/8\"s axle, 20h",
+      "tires": "SALT \"TRACER\", 2.0\", front & rear",
+      "headset": "SALT \"PRO\" int. headset, sealed bearing",
+      "stem": "SALT \"JUNIOR\" topload stem, 40mm reach",
+      "bar": "SALT \"RIOT\" bar, 1020 hi-ten",
+      "grips": "WETHEPEOPLE \"ARROW 110\" grips, flangeless",
+      "saddle": "WETHEPEOPLE \"RIOT\" junior combo seat",
+      "pedals": "SALT \"JUNIOR PRO\" pedals, nylon/fiberglass",
+      "accessories": "Rotor (gyro) : holes for removable gyro tabs · Collier de selle : ÉCLAT \"PURE\" seat clamp, 6061-T6 forged alloy"
+     },
+     "id": "826397464e",
+     "geoId": "bmx-wethepeople-riot-14-1"
+    },
+    {
+     "year": "2023",
+     "build": "TT 14\"",
+     "title": "Wethepeople Riot 14\" 2023 BMX Bike",
+     "gen": "Riot 14\"",
+     "price": "459,99 GBP (prix public, sourcebmx.com)",
+     "weight": "18.45lbs (8.4kg)",
+     "source": "https://www.sourcebmx.com/products/wethepeople-riot-14-2023-bmx-bike",
+     "specs": {
+      "frame": "100% Hi-Ten Steel",
+      "fork": "Chromoly Steerer Tube and Hi-Ten Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Single Wall",
+      "hubs": "10mm Loose Ball",
+      "hubsR": "Sealed Cassette",
+      "tires": "2.0\"",
+      "headset": "Integrated",
+      "stem": "Alloy Front Load",
+      "bar": "MATERIAL: Hi-Ten",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "6348fe44eb",
+     "geoId": "bmx-wethepeople-riot-14-1"
+    }
+   ]
+  },
+  {
+   "model": "Seed 16\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 16\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71.5
+      ],
+      "topTube": [
+       406
+      ],
+      "chainstay": [
+       279
+      ],
+      "bbHeight": [
+       248
+      ]
+     },
+     "sources": [
+      "https://www.albes.com/products/we-the-people-seed-16-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "16\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-wethepeople-seed-16-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 169 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 16\"",
+     "title": "We The People Seed 16\" Bike",
+     "gen": "Seed 16\"",
+     "price": "569,95 USD (prix public, albes.com)",
+     "weight": "20.87 lbs",
+     "source": "https://www.albes.com/products/we-the-people-seed-16-bike",
+     "specs": {
+      "frame": "WeThePeople Seed Frame 1020 Hi-Ten Steel",
+      "fork": "Salt AM 16\" Fork, 1020 Hi-Ten Steel, 4130 Chromoly Steerer (28mm Offset)",
+      "brakes": "Salt AM Alloy U-Brake — levier : Salt Seed Alloy Lever",
+      "crank": "Salt Rookie 3-Piece, Tubular Chromoly (127mm Length)",
+      "chainring": "Salt Gateway, Steel (25 Tooth)",
+      "bb": "Salt Spanish Sealed Bearing (19mm)",
+      "chain": "Salt AM Z1 Type",
+      "cassette": "9 Tooth",
+      "rims": "Salt Fraction, Alloy (Single Wall) (28 Hole)",
+      "hubs": "Salt Seed Hub, Alloy Loose Ball (3/8\" Axle)",
+      "hubsR": "Salt Seed Hub, Semi-Sealed Alloy Cassette (14mm Axle)",
+      "tires": "Salt Tracer (16\" x 2.2\")",
+      "headset": "Salt Pro Integrated Sealed Bearing (1-1/8\")",
+      "stem": "Salt Junior Alloy Top Load (40mm Reach)",
+      "bar": "Salt Seed Bars 2-Piece, 1020 Hi-Ten Steel",
+      "grips": "WeThePeople Arrow 130 Grips (Flangeless)",
+      "post": "Salt AM Seat Post, Alloy (25.4mm)",
+      "saddle": "WeThePeople Seed Pivotal Seat (Spec Subject to Change, Per Manufacturer)",
+      "pedals": "Salt Junior Pro Nylon/Fiberglass (9/16\")",
+      "accessories": "Rotor (gyro) : Tabs: Dilled (Removable/Not Included) · Collier de selle : Eclat Pure Seat Clamp, 6061-T6 Forged Alloy"
+     },
+     "id": "c2f9736620",
+     "geoId": "bmx-wethepeople-seed-16-1"
+    }
+   ]
+  },
+  {
+   "model": "Sinus",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 19\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       483
+      ],
+      "chainstay": [
+       318
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/wethepeople-sinus-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-wethepeople-sinus-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 19\"",
+     "title": "WeThePeople Sinus BMX Bike",
+     "gen": "Sinus",
+     "price": "844,99 GBP (prix public, sourcebmx.com)",
+     "weight": "23.5lbs (11kg)",
+     "source": "https://www.sourcebmx.com/products/wethepeople-sinus-bmx-bike",
+     "specs": {
+      "frame": "100% Chromoly",
+      "fork": "100% Chromoly",
+      "brakes": "U-Brake With Gyro",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Double Wall",
+      "hubs": "10mm Sealed",
+      "hubsR": "14mm Sealed Freecoaster",
+      "tires": "1.95\"",
+      "headset": "Integrated",
+      "stem": "Alloy Top Load",
+      "bar": "MATERIAL: Chromoly",
+      "saddle": "Pivotal Seat",
+      "pedals": "Nylon/Fiberglass",
+      "accessories": "Rotor (gyro) : brakes allow the handlebars to turn a complete 360"
+     },
+     "id": "fa4e43a607",
+     "geoId": "bmx-wethepeople-sinus-1"
+    }
+   ]
+  },
+  {
+   "model": "Swampmaster",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 21.5\""
+     ],
+     "geometry": {
+      "headAngle": [
+       71
+      ],
+      "seatAngle": [
+       70
+      ],
+      "topTube": [
+       546
+      ],
+      "chainstay": [
+       358
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/wethepeople-swampmaster-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-wethepeople-swampmaster-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 21.5\"",
+     "title": "Wethepeople Swampmaster BMX Bike",
+     "gen": "Swampmaster",
+     "price": "1799,99 GBP (prix public, sourcebmx.com)",
+     "weight": "31.97lbs (15kg)",
+     "source": "https://www.sourcebmx.com/products/wethepeople-swampmaster-bmx-bike",
+     "specs": {
+      "frame": "100% Chromoly",
+      "fork": "Alloy",
+      "brakes": "Hydraulic Disc Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "28T",
+      "bb": "22mm Mid",
+      "rims": "Double Wall",
+      "hubs": "15mm Sealed",
+      "hubsR": "10mm Sealed Cassette",
+      "tires": "2.6\"",
+      "headset": "Integrated",
+      "stem": "Alloy Top Load",
+      "bar": "MATERIAL: Chromoly",
+      "saddle": "Pivotal Seat",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "ddd06d92dd",
+     "geoId": "bmx-wethepeople-swampmaster-1"
+    },
+    {
+     "build": "Swampmaster",
+     "title": "We The People Swampmaster Bike",
+     "gen": "Swampmaster",
+     "price": "2249,95 USD (prix public, albes.com)",
+     "weight": "14.25 kg / 31.41 lbs",
+     "source": "https://www.albes.com/products/we-the-people-swampmaster-bike",
+     "specs": {
+      "frame": "Wethepeople Swamp master frame, 4130 full crmo, Manitou Mara 170x 35mm, Swampmaster custom preset",
+      "fork": "Manitou Machete J-Unit Comp fork, adult tuning , 100 mm travel,",
+      "brakes": "BENGAL Ares 3 hydraulic disc brakes, 160 mm rotors — levier : BENGAL Ares 3 disc brake levers",
+      "crank": "Wethepeople Logic tubular 3pc crank, 22 mm, crmo, 175 mm, 48 spline",
+      "chainring": "Wethepeople Patrol sprocket, cnc, 6061-T6 aluminium, 28t",
+      "bb": "Wethepeople Compact bb, 22 mm, press fit, sealed bearing",
+      "chain": "éclat Diesel chain",
+      "cassette": "1pc cassette driver, 9t, sealed bearing",
+      "rims": "éclat Bondi rim, 38 mm wide, flash welded, double wall, 36h",
+      "hubs": "éclat Exile disc front hub, BOOST 110 mm, fully sealed, 15 mm thru axle, 36h",
+      "hubsR": "éclat Exile disc cassette hub, fully sealed, 3/8\" female bolts, 36h",
+      "tires": "Maxxis Minion DHF 20 × 2.4 front, Maxxis Minion DHR II 20 × 2.3 tires",
+      "headset": "Wethepeople Compact tapered int. headset, sealed bearing",
+      "stem": "éclat Burns topload stem, cnc aluminium, 50 mm reach, 23 mm rise",
+      "bar": "Wethepeople Swamp master bar, post liquid heat-treated 4130 crmo",
+      "grips": "Salt EX grips, 154 mm, flangless",
+      "post": "Wethepeople Team pivotal seat post, 200 mm long, 6061-T6 aluminium",
+      "saddle": "éclat Bios pivotal seat, slim padded",
+      "pedals": "Wethepeople Logic pedals, nylon/fiberglass",
+      "accessories": "Pegs : – · Rotor (gyro) : – · Collier de selle : integrated seat clamp"
+     },
+     "id": "70871f8d55",
+     "geoId": "bmx-wethepeople-swampmaster-1"
+    }
+   ]
+  },
+  {
+   "model": "Thrillseeker",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.albes.com/products/we-the-people-thrillseeker-bike"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-wethepeople-thrillseeker-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Thrillseeker",
+     "title": "We The People Thrillseeker Bike",
+     "gen": "Thrillseeker",
+     "price": "649,95 USD (prix public, albes.com)",
+     "weight": "11.55 kg / 25.46 lbs",
+     "source": "https://www.albes.com/products/we-the-people-thrillseeker-bike",
+     "specs": {
+      "frame": "Wethepeople Thrillseeker frame, 1020 hi-ten",
+      "fork": "Salt AM 20 fork, 1020 hi-ten , 4130 crmo steerer, 26 mm offset",
+      "brakes": "Salt Rookie aluminium u-brake-rear — levier : Salt Rookie brake lever, aluminium",
+      "crank": "Salt Rookie tubular 3pc crank, crmo, 165 mm, 8 spline",
+      "chainring": "Salt Gateway sprocket, steel, 25t",
+      "bb": "Salt MID bb, 19 mm, press fit, sealed bearing",
+      "chain": "Salt AM chain, Z1 type",
+      "cassette": "1pc cassette driver, 9t, loose ball bearing",
+      "rims": "Salt Rookie rim, single wall, 36h",
+      "hubs": "Salt Thrillseeker hub, aluminium, loose ball, 3/8\"s axle, 36h",
+      "hubsR": "Salt Thrillseeker cassette hub, semi sealed, 9t, 14 mm axle, 36h",
+      "tires": "Salt Strike tires, 2.3\", front & rear",
+      "headset": "Salt Pro int. headset, sealed bearing",
+      "stem": "Salt AM topload stem, 40 mm reach",
+      "bar": "Salt Thrillseeker bar, 1020 hi-ten",
+      "grips": "Salt EX grips, 154 mm, flangless",
+      "post": "–",
+      "saddle": "Wethepeople Thrillseeker combo seat, slim padded",
+      "pedals": "éclat Surge pedals, nylon/fiberglass",
+      "accessories": "Pegs : – · Rotor (gyro) : holes for removable gyro tabs · Collier de selle : Salt Rookie seat clamp, aluminium"
+     },
+     "id": "a97ffd06fc",
+     "geoId": "bmx-wethepeople-thrillseeker-1"
+    }
+   ]
+  },
+  {
+   "model": "Thrillseeker Large",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20.5\""
+     ],
+     "geometry": {
+      "headAngle": [
+       74.5
+      ],
+      "seatAngle": [
+       71.5
+      ],
+      "topTube": [
+       521
+      ],
+      "chainstay": [
+       324
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/wethepeople-thrillseeker-large-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-wethepeople-thrillseeker-large-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.5\"",
+     "title": "Wethepeople Thrillseeker Large BMX Bike",
+     "gen": "Thrillseeker Large",
+     "price": "499,99 GBP (prix public, sourcebmx.com)",
+     "weight": "25.37lbs",
+     "source": "https://www.sourcebmx.com/products/wethepeople-thrillseeker-large-bmx-bike",
+     "specs": {
+      "frame": "1020 Hi-ten steel",
+      "fork": "Salt 'AM 20' Fork, 1020 Hi-ten steel, 4130 CrMo steerer, 26mm offset",
+      "crank": "Salt 'Rookie' Tubular 3-Piece Crank, CrMo, 165mm, 8 spline",
+      "chainring": "Salt 'Gateway' Sprocket, steel, 25t",
+      "bb": "Salt 'Mid' BB, 19mm, press fit, sealed bearing",
+      "rims": "Salt 'Rookie' Rim, Single wall, 36h",
+      "hubs": "Salt 'Thrillseeker' Hub, Alloy, Loose ball, 3/8\" axle, 36h",
+      "hubsR": "Salt 'Thrillseeker' Cassette Hub, semi sealed, 9t, 14mm axle, 36h",
+      "tires": "Salt 'Strike' Tyres, 2.25\" front & rear",
+      "headset": "Salt 'Pro' integrated headset, sealed bearing",
+      "stem": "Salt 'AM' Topload Stem, 50mm reach",
+      "bar": "Salt 'Thrillseeker' Bars, 1020 Hi-ten steel",
+      "saddle": "Wethepeople 'Thrillseeker' Combo Seat, slim padded",
+      "pedals": "Eclat 'Surge' Pedals, nylon/fibreglass"
+     },
+     "id": "e6ee4f0a7f",
+     "geoId": "bmx-wethepeople-thrillseeker-large-1"
+    }
+   ]
+  },
+  {
+   "model": "Thrillseeker Medium",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20\""
+     ],
+     "geometry": {
+      "headAngle": [
+       74.5
+      ],
+      "seatAngle": [
+       71.5
+      ],
+      "topTube": [
+       508
+      ],
+      "chainstay": [
+       324
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/wethepeople-thrillseeker-medium-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-wethepeople-thrillseeker-medium-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20\"",
+     "title": "Wethepeople Thrillseeker Medium BMX Bike",
+     "gen": "Thrillseeker Medium",
+     "price": "499,99 GBP (prix public, sourcebmx.com)",
+     "weight": "25.17lbs",
+     "source": "https://www.sourcebmx.com/products/wethepeople-thrillseeker-medium-bmx-bike",
+     "specs": {
+      "frame": "1020 Hi-ten steel",
+      "fork": "Salt 'AM' Fork, 1020 Hi-ten steel, 4130 CrMo steerer, 26mm offset",
+      "crank": "Salt 'Rookie' Tubular 3-Piece Crank, CrMo, 165mm, 8 spline",
+      "chainring": "Salt 'Gateway' Sprocket, steel, 25t",
+      "bb": "Salt 'Mid' BB, 19mm, press fit, sealed bearing",
+      "rims": "Salt 'Rookie' Rim, Single wall, 36h",
+      "hubs": "Salt 'Thrillseeker' Hub, Alloy, Loose ball, 3/8\" axle, 36h",
+      "hubsR": "Salt 'Thrillseeker' Cassette Hub, semi sealed, 9t, 14mm axle, 36h",
+      "tires": "Salt 'Strike' Tyres, 2.25\" front & rear",
+      "headset": "Salt 'Pro' integrated headset, sealed bearing",
+      "stem": "Salt 'AM' Topload Stem, 50mm reach",
+      "bar": "Salt 'Thrillseeker' Bars, 1020 Hi-ten steel",
+      "saddle": "Wethepeople 'Thrillseeker' Combo Seat, slim padded",
+      "pedals": "Eclat 'Surge' Pedals, nylon/fibreglass"
+     },
+     "id": "ce3da05eee",
+     "geoId": "bmx-wethepeople-thrillseeker-medium-1"
+    }
+   ]
+  },
+  {
+   "model": "Thrillseeker Small",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "20\""
+     ],
+     "geometry": {
+      "headAngle": [
+       71.5
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/wethepeople-thrillseeker-small-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-wethepeople-thrillseeker-small-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "Thrillseeker Small",
+     "title": "Wethepeople Thrillseeker Small BMX Bike",
+     "gen": "Thrillseeker Small",
+     "price": "499,99 GBP (prix public, sourcebmx.com)",
+     "weight": "24.75lbs",
+     "source": "https://www.sourcebmx.com/products/wethepeople-thrillseeker-small-bmx-bike",
+     "specs": {
+      "frame": "1020 Hi-ten steel",
+      "fork": "Salt 'AM' Fork, 1020 Hi-ten steel, 4130 CrMo steerer, 26mm offset",
+      "crank": "BB : Salt 'Mid' BB, 19mm, press fit, sealed bearing",
+      "chainring": "Salt 'Gateway' Sprocket, steel, 25t",
+      "rims": "Salt 'Rookie' Rim, Single wall, 36h",
+      "hubs": "Salt 'Thrillseeker' Hub, Alloy, Loose ball, 3/8\" axle, 36h",
+      "hubsR": "Salt 'Thrillseeker' Cassette Hub, semi sealed, 9t, 14mm axle, 36h",
+      "tires": "Salt 'Strike' Tyres, 2.25\" front & rear",
+      "headset": "Salt 'Pro' integrated headset, sealed bearing",
+      "stem": "Salt 'AM' Topload Stem, 45mm reach",
+      "bar": "Salt 'Thrillseeker' Bars, 1020 Hi-ten steel",
+      "saddle": "Wethepeople 'Thrillseeker' Combo Seat, slim padded",
+      "pedals": "Eclat 'Surge' Pedals, nylon/fibreglass"
+     },
+     "id": "fec48ce90c",
+     "geoId": "bmx-wethepeople-thrillseeker-small-1"
+    }
+   ]
+  },
+  {
+   "model": "Thrillseeker X Large",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 21\""
+     ],
+     "geometry": {
+      "headAngle": [
+       74.5
+      ],
+      "seatAngle": [
+       71.5
+      ],
+      "topTube": [
+       533
+      ],
+      "chainstay": [
+       324
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/wethepeople-thrillseeker-x-large-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-wethepeople-thrillseeker-x-large-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 21\"",
+     "title": "Wethepeople Thrillseeker X Large BMX Bike",
+     "gen": "Thrillseeker X Large",
+     "price": "499,99 GBP (prix public, sourcebmx.com)",
+     "weight": "25.57lbs",
+     "source": "https://www.sourcebmx.com/products/wethepeople-thrillseeker-x-large-bmx-bike",
+     "specs": {
+      "frame": "Chromoly Top Tube",
+      "fork": "Chromoly Steerer Tube and Hi-Ten Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Single Wall",
+      "hubs": "10mm Loose Ball",
+      "hubsR": "14mm Sealed Cassette",
+      "tires": "2.25\"",
+      "headset": "Integrated",
+      "stem": "Alloy Top Load",
+      "bar": "MATERIAL: Hi-Ten",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "efcf46a9c1",
+     "geoId": "bmx-wethepeople-thrillseeker-x-large-1"
+    }
+   ]
+  },
+  {
+   "model": "Trust",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2023
+   ],
+   "geo": [
+    {
+     "years": [
+      2023
+     ],
+     "sizes": [
+      "TT 20.75\"",
+      "TT 21\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75.5,
+       75.5
+      ],
+      "seatAngle": [
+       71,
+       71
+      ],
+      "topTube": [
+       527,
+       533
+      ],
+      "chainstay": [
+       324,
+       335
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/wethepeople-trust-2023-bmx-bike",
+      "https://www.sourcebmx.com/products/wethepeople-trust-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-wethepeople-trust-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "year": "2023",
+     "build": "TT 21\"",
+     "title": "Wethepeople Trust 2023 BMX Bike",
+     "gen": "Trust",
+     "price": "874,99 GBP (prix public, sourcebmx.com)",
+     "weight": "26.95lbs (12.2kg)",
+     "source": "https://www.sourcebmx.com/products/wethepeople-trust-2023-bmx-bike",
+     "specs": {
+      "frame": "100% Chromoly",
+      "fork": "100% Chromoly",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Double Wall",
+      "hubs": "10mm Sealed",
+      "hubsR": "14mm Sealed Cassette",
+      "tires": "2.35\"",
+      "headset": "Integrated",
+      "stem": "Alloy Top Load",
+      "bar": "MATERIAL: Chromoly",
+      "saddle": "Pivotal Seat",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "006ff655d8",
+     "geoId": "bmx-wethepeople-trust-1"
+    },
+    {
+     "build": "TT 20.75\"",
+     "title": "Wethepeople Trust BMX Bike",
+     "gen": "Trust",
+     "price": "819,99 GBP (prix public, sourcebmx.com)",
+     "weight": "TBC",
+     "source": "https://www.sourcebmx.com/products/wethepeople-trust-bmx-bike",
+     "specs": {
+      "frame": "100% Chromoly",
+      "fork": "100% Chromoly",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25T",
+      "bb": "19mm Mid",
+      "rims": "Double Wall",
+      "hubs": "10mm Sealed",
+      "hubsR": "14mm Sealed Freecoaster",
+      "tires": "2.35\"",
+      "headset": "Integrated",
+      "stem": "Alloy Top Load",
+      "bar": "MATERIAL: Chromoly",
+      "saddle": "Pivotal Seat",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "be9d47d8ba",
+     "geoId": "bmx-wethepeople-trust-1"
+    }
+   ]
+  },
+  {
+   "model": "Trust FC",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2023
+   ],
+   "geo": [
+    {
+     "years": [
+      2023
+     ],
+     "sizes": [
+      "TT 20.75\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75.5
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       527
+      ],
+      "chainstay": [
+       324
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/wethepeople-trust-fc-2023-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-wethepeople-trust-fc-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "year": "2023",
+     "build": "TT 20.75\"",
+     "title": "Wethepeople Trust FC 2023 BMX Bike",
+     "gen": "Trust FC",
+     "price": "712,49 GBP (prix public, sourcebmx.com)",
+     "weight": "27.74lbs",
+     "source": "https://www.sourcebmx.com/products/wethepeople-trust-fc-2023-bmx-bike",
+     "specs": {
+      "frame": "100% Chromoly",
+      "fork": "100% Chromoly With Butted Tubing",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t With Hub Guard",
+      "bb": "19mm Mid",
+      "rims": "Double Wall",
+      "hubs": "10mm Sealed",
+      "hubsR": "14mm Sealed Freecoaster",
+      "tires": "2.35\"",
+      "headset": "Integrated",
+      "bar": "MATERIAL: Chromoly",
+      "saddle": "Pivotal Seat",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "3cc2a4f7f0",
+     "geoId": "bmx-wethepeople-trust-fc-1"
+    }
+   ]
+  },
+  {
+   "model": "Versus",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2023
+   ],
+   "geo": [
+    {
+     "years": [
+      2023
+     ],
+     "sizes": [
+      "TT 20.75\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75.5
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       525
+      ],
+      "chainstay": [
+       324
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/wethepeople-versus-2023-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-wethepeople-versus-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.75\"",
+     "title": "WeThePeople Versus BMX Bike",
+     "gen": "Versus",
+     "price": "809,99 GBP (prix public, sourcebmx.com)",
+     "weight": "26.39lbs (12kg)",
+     "source": "https://www.sourcebmx.com/products/wethepeople-versus-bmx-bike",
+     "specs": {
+      "frame": "100% Chromoly",
+      "fork": "100% Chromoly",
+      "brakes": "U-Brake With Gyro",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Double Wall",
+      "hubs": "10mm Sealed",
+      "hubsR": "14mm Sealed Cassette",
+      "tires": "2.25\"",
+      "headset": "Integrated",
+      "stem": "Alloy Front Load",
+      "bar": "MATERIAL: Chromoly",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Nylon/Fiberglass",
+      "accessories": "Rotor (gyro) : brakes allow the handlebars to turn a complete 360"
+     },
+     "id": "486710fe3d",
+     "geoId": "bmx-wethepeople-versus-1"
+    },
+    {
+     "year": "2023",
+     "build": "TT 20.75\"",
+     "title": "Wethepeople Versus 2023 BMX Bike",
+     "gen": "Versus",
+     "price": "809,99 GBP (prix public, sourcebmx.com)",
+     "weight": "26.74lbs (12.1kg)",
+     "source": "https://www.sourcebmx.com/products/wethepeople-versus-2023-bmx-bike",
+     "specs": {
+      "frame": "100% Chromoly",
+      "fork": "100% Chromoly",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Double Wall",
+      "hubs": "10mm Sealed",
+      "hubsR": "14mm Sealed Cassette",
+      "tires": "2.35\"",
+      "headset": "Integrated",
+      "bar": "MATERIAL: Chromoly",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "c5b08b60e1",
+     "geoId": "bmx-wethepeople-versus-1"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-09"
+}

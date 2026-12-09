@@ -1,0 +1,1733 @@
+{
+ "brand": "Early Rider",
+ "models": [
+  {
+   "model": "Bella Velio",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "Draisienne",
+   "category": "Draisienne",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.earlyrider.com/products/bella-velio-balance-bike-for-1-year-old"
+     ],
+     "frameOnly": true,
+     "frame": {},
+     "id": "bmx-early-rider-bella-velio-1",
+     "note": "Hauteur d'enjambement : 220 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "Bella Velio",
+     "title": "Bella Velio",
+     "gen": "Bella Velio",
+     "price": "175,00 USD (prix public, earlyrider.com)",
+     "weight": "2.8KG",
+     "source": "https://www.earlyrider.com/products/bella-velio-balance-bike-for-1-year-old",
+     "specs": {
+      "frame": "WALNUT & A-GRADE BIRCH LAMINATED BLEND",
+      "hubs": "6 SPOKE CONVEX HUBS",
+      "tires": "PUNCTURE PROOF EVA FOAM",
+      "headset": "BEARINGS",
+      "bar": "ENDS",
+      "grips": "SOFT TOUCH EVA FOAM",
+      "saddle": "FOOD SAFE SILICONE"
+     },
+     "id": "e0b2337860",
+     "geoId": "bmx-early-rider-bella-velio-1"
+    }
+   ]
+  },
+  {
+   "model": "Belter 12\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "12\""
+     ],
+     "geometry": {
+      "reach": [
+       218
+      ],
+      "headAngle": [
+       70
+      ],
+      "seatAngle": [
+       71
+      ],
+      "seatTube": [
+       130
+      ],
+      "headTube": [
+       80
+      ],
+      "chainstay": [
+       233
+      ]
+     },
+     "sources": [
+      "https://www.earlyrider.com/products/belter-12",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "12\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-early-rider-belter-12-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 330 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "Belter 12\"",
+     "title": "Belter 12",
+     "gen": "Belter 12\"",
+     "price": "209,00 USD (prix public, earlyrider.com)",
+     "weight": "3.4 KGS",
+     "source": "https://www.earlyrider.com/products/belter-12",
+     "specs": {
+      "frame": "HAND BRUSHED AL6061, FORGED DROP OUTS",
+      "fork": "HAND BRUSHED AL606I, FORGED DROP OUTS",
+      "brakes": "TEKTRO 837A: 102MM ARMS (Brake upgrade kit purchase) — levier : TEKTRO JL-352RS SHORT REACH (Brake upgrade kit purchase)",
+      "wheels": "12\" PNEUMATIC, SEALED CARTRIDGE, V BRAKE READY",
+      "rims": "20H ANODISED AL6061, BLACK",
+      "hubs": "CNC'D T6 AL6061, CARTRIDGE BEARINGS, AL6061 AXLES",
+      "tires": "VEE SPEEDSTER 12x2.0\" WB 27 TPI",
+      "headset": "1 1/8” CONVENTIONAL, EXTERNAL CUP",
+      "stem": "RITCHEY OS FORGED AL6061, 35MM REACH",
+      "bar": "440MM DOUBLE BUTTED AL6061, 35MM RISE, 19MM GRIP",
+      "grips": "ER SOFT TOUCH MUSHROOM, 100MM",
+      "post": "AL6061, 25.4MM",
+      "saddle": "BLACK RIVETTED FAUX LEATHER",
+      "accessories": "Collier de selle : ER BOLT SEAT CLAMP, 28.6MM"
+     },
+     "id": "f41e9a4218",
+     "geoId": "bmx-early-rider-belter-12-1"
+    }
+   ]
+  },
+  {
+   "model": "Belter 14\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 13.75\""
+     ],
+     "geometry": {
+      "reach": [
+       248
+      ],
+      "stack": [
+       310
+      ],
+      "headAngle": [
+       67
+      ],
+      "seatAngle": [
+       72
+      ],
+      "topTube": [
+       349
+      ],
+      "seatTube": [
+       185
+      ],
+      "headTube": [
+       78
+      ],
+      "chainstay": [
+       262
+      ],
+      "wheelbase": [
+       662
+      ]
+     },
+     "sources": [
+      "https://www.earlyrider.com/products/belter-14-kids-bike-age-3-5",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "14\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-early-rider-belter-14-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 13.75\"",
+     "title": "Belter 14",
+     "gen": "Belter 14\"",
+     "price": "449,00 USD (prix public, earlyrider.com)",
+     "weight": "5.4KGS W/O PEDALS",
+     "source": "https://www.earlyrider.com/products/belter-14-kids-bike-age-3-5",
+     "specs": {
+      "frame": "HAND BRUSHED AL6061, FORGED DROP OUTS",
+      "fork": "HAND BRUSHED AL6061, FORGED DROP OUTS",
+      "brakes": "TEKTRO 837AL, 102MM ARMS — levier : TEKTRO SHORT REACH JL352",
+      "crank": "CRUX CNC'D AL6061, 80MM",
+      "bb": "CRUX EXTERNAL CUP, SEALED CARTRIDGE BEARING",
+      "rims": "14 x 20H, DOUBLE WALLED AL6061",
+      "hubs": "CNC'D AL6061, SEALED CARTRIDGE BEARING",
+      "hubsR": "CNC'D AL6061, 4 SEALED BEARING CASSETTE FREE HUB,",
+      "tires": "KENDA APTOR 14 x 1.75\", 30TPI WB",
+      "headset": "1 1/8” CONVENTIONAL, BLACK",
+      "stem": "FORGED AL6061, 35MM REACH",
+      "bar": "440MM DOUBLE BUTTED AL6061, 35MM RISE, 19MM GRIP AREA",
+      "grips": "ER 19MM SOFT TOUCH MUSHROOM",
+      "post": "AL6061, 25.4MM x 150MM",
+      "saddle": "ER WING COMBO BLACK",
+      "pedals": "RESIN PLATFORM, SEALED CARTRIDGE BEARING (upgraded from image above)",
+      "accessories": "Collier de selle : ER BOLT, 28.6MM"
+     },
+     "id": "b841e3f389",
+     "geoId": "bmx-early-rider-belter-14-1"
+    }
+   ]
+  },
+  {
+   "model": "Belter 16 Auto 16\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 15.75\""
+     ],
+     "geometry": {
+      "reach": [
+       285
+      ],
+      "stack": [
+       352
+      ],
+      "headAngle": [
+       67
+      ],
+      "seatAngle": [
+       72
+      ],
+      "topTube": [
+       399
+      ],
+      "seatTube": [
+       210
+      ],
+      "headTube": [
+       90
+      ],
+      "chainstay": [
+       287
+      ],
+      "wheelbase": [
+       750
+      ]
+     },
+     "sources": [
+      "https://www.earlyrider.com/products/belter-16-kids-bike-automatic-age-4-6",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "16\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-early-rider-belter-16-auto-16-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 15.75\"",
+     "title": "Belter 16 Auto",
+     "gen": "Belter 16 Auto 16\"",
+     "price": "549,00 USD (prix public, earlyrider.com)",
+     "weight": "6.4KGS WITHOUT PEDALS",
+     "source": "https://www.earlyrider.com/products/belter-16-kids-bike-automatic-age-4-6",
+     "specs": {
+      "frame": "HAND BRUSHED AL6061, FORGED DROP OUTS",
+      "fork": "HAND BRUSHED AL6061, FORGED DROP OUTS",
+      "brakes": "TEKTRO 837AL — levier : TEKTRO SHORT REACH JL350",
+      "crank": "CRUX CNC'D AL6061, 90MM",
+      "bb": "CRUX EXTERNAL CUP, SEALED CARTRIDGE BEARING",
+      "rims": "16 x 20H, DOUBLE WALLED AL6061",
+      "hubs": "CARTRIDGE BEARING, CNC'D AL6061",
+      "hubsR": "STURMEY ARCHER 2-SPEED AUTOMATIC HUB",
+      "tires": "SCHWALBE BILLY BONKERS 16 x 2.0\" 60TPI WB",
+      "headset": "1 1/8” CONVENTIONAL, EXTERNAL CUP",
+      "stem": "FORGED AL6061, 35MM REACH",
+      "bar": "500MM DOUBLE BUTTED AL6061, 25MM RISE, 19MM GRIP AREA",
+      "grips": "ER 90MM SOFT TOUCH MUSHROOM",
+      "post": "AL6061, 25.4MM, 195MM",
+      "saddle": "ER WING COMBO BLACK",
+      "pedals": "RESIN PLATFORM, STUDDED, CARTRIDGE BEARING (upgrade since image above)",
+      "accessories": "Collier de selle : ER BOLT, 28.6MM"
+     },
+     "id": "52f646f382",
+     "geoId": "bmx-early-rider-belter-16-auto-16-1"
+    }
+   ]
+  },
+  {
+   "model": "Belter 16\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 15.75\""
+     ],
+     "geometry": {
+      "reach": [
+       285
+      ],
+      "stack": [
+       352
+      ],
+      "headAngle": [
+       67
+      ],
+      "seatAngle": [
+       72
+      ],
+      "topTube": [
+       399
+      ],
+      "seatTube": [
+       210
+      ],
+      "headTube": [
+       90
+      ],
+      "chainstay": [
+       287
+      ],
+      "wheelbase": [
+       750
+      ]
+     },
+     "sources": [
+      "https://www.earlyrider.com/products/belter-16-kids-bike-age-4-6",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "16\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-early-rider-belter-16-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 15.75\"",
+     "title": "Belter 16",
+     "gen": "Belter 16\"",
+     "price": "499,00 USD (prix public, earlyrider.com)",
+     "weight": "5.7KGS WITHOUT PEDALS",
+     "source": "https://www.earlyrider.com/products/belter-16-kids-bike-age-4-6",
+     "specs": {
+      "frame": "HAND BRUSHED AL6061, FORGED DROP OUTS",
+      "fork": "HAND BRUSHED AL6061, FORGED DROP OUTS",
+      "brakes": "TEKTRO 837AL — levier : TEKTRO SHORT REACH JL350",
+      "crank": "CRUX CNC'D AL6061, 90MM",
+      "bb": "CRUX EXTERNAL CUP, SEALED CARTRIDGE BEARING",
+      "rims": "16 x 20H, DOUBLE WALLED AL6061",
+      "hubs": "CARTRIDGE BEARING, CNC'D AL6061",
+      "hubsR": "FOUR-BEARING CASSETTE FREE HUB, CNC'D AL6061",
+      "tires": "SCHWALBE BILLY BONKERS 16 x 2.0\" 60TPI WB",
+      "headset": "1 1/8” CONVENTIONAL, EXTERNAL CUP",
+      "stem": "FORGED AL6061, 35MM REACH",
+      "bar": "500MM DOUBLE BUTTED AL6061, 35MM RISE, 19MM GRIP AREA",
+      "grips": "ER 90MM SOFT TOUCH MUSHROOM",
+      "post": "AL6061, 25.4MM, 195MM",
+      "saddle": "ER WING COMBO BLACK",
+      "pedals": "RESIN PLATFORM, STUDDED, CARTRIDGE BEARING (upgrade since image above)",
+      "accessories": "Collier de selle : ER BOLT, 28.6MM"
+     },
+     "id": "54d8a292b7",
+     "geoId": "bmx-early-rider-belter-16-1"
+    }
+   ]
+  },
+  {
+   "model": "Belter 20 Auto",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 17.75\""
+     ],
+     "geometry": {
+      "reach": [
+       323
+      ],
+      "stack": [
+       423
+      ],
+      "headAngle": [
+       67
+      ],
+      "seatAngle": [
+       73
+      ],
+      "topTube": [
+       453
+      ],
+      "seatTube": [
+       270
+      ],
+      "headTube": [
+       92
+      ],
+      "chainstay": [
+       340
+      ],
+      "wheelbase": [
+       870
+      ]
+     },
+     "sources": [
+      "https://www.earlyrider.com/products/belter-20-kids-bike-automatic-age-6-8",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-early-rider-belter-20-auto-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 17.75\"",
+     "title": "Belter 20 Auto",
+     "gen": "Belter 20 Auto",
+     "price": "599,00 USD (prix public, earlyrider.com)",
+     "weight": "7.7KGS W/O PEDALS",
+     "source": "https://www.earlyrider.com/products/belter-20-kids-bike-automatic-age-6-8",
+     "specs": {
+      "frame": "HAND BRUSHED AL6061, FORGED DROP OUTS",
+      "fork": "HAND BRUSHED AL6061, FORGED DROP OUTS",
+      "brakes": "TEKTRO 837AL — levier : TEKTRO SHORT REACH, JL-352",
+      "crank": "CRUX CNC'D AL6061, 110MM",
+      "bb": "CRUX EXTERNAL CUP, THREADED, SEALED CARTRIDGE BEARING",
+      "rims": "20 X 20H FRONT, 24H REAR, DOUBLE WALLED AL6061",
+      "hubs": "CNC’D AL6061, HOLLOW 7075 AXLE",
+      "hubsR": "STURMEY ARCHER 2-SPEED AUTO, 24H",
+      "tires": "SCHWALBE BILLY BONKERS 20 x 2.0\", 60TPI WB",
+      "headset": "1 1/8” CARTRIDGE BEARING, CONVENTIONAL",
+      "stem": "FORGED AL6061, 35MM REACH",
+      "bar": "560MM DOUBLE BUTTED AL6061, 30MM RISE",
+      "grips": "ER LOCKON",
+      "post": "AL6061, 27.2MM x 250MM",
+      "saddle": "ER WING 2",
+      "pedals": "ER AL6061, CAGE, CARTRIDGE BEARING",
+      "accessories": "Collier de selle : ER BOLT, 31.8MM"
+     },
+     "id": "a9722baa53",
+     "geoId": "bmx-early-rider-belter-20-auto-1"
+    }
+   ]
+  },
+  {
+   "model": "Belter 24\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [
+    2024
+   ],
+   "geo": [
+    {
+     "years": [
+      2024
+     ],
+     "sizes": [
+      "TT 19.25\"",
+      "TT 20.25\""
+     ],
+     "geometry": {
+      "reach": [
+       349,
+       362
+      ],
+      "stack": [
+       461,
+       497
+      ],
+      "headAngle": [
+       69,
+       67
+      ],
+      "seatAngle": [
+       73,
+       73
+      ],
+      "topTube": [
+       490,
+       514
+      ],
+      "seatTube": [
+       335,
+       320
+      ],
+      "headTube": [
+       92,
+       92
+      ],
+      "chainstay": [
+       394,
+       392
+      ],
+      "wheelbase": [
+       950,
+       992
+      ]
+     },
+     "sources": [
+      "https://www.earlyrider.com/products/belter-24-kids-bike-age-8-11",
+      "https://www.earlyrider.com/products/belter-24my24-25",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "24\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-early-rider-belter-24-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.25\"",
+     "title": "Belter 24",
+     "gen": "Belter 24\"",
+     "price": "875,00 USD (prix public, earlyrider.com)",
+     "weight": "10.2KGS W/O PEDALS",
+     "source": "https://www.earlyrider.com/products/belter-24-kids-bike-age-8-11",
+     "specs": {
+      "frame": "HAND BRUSHED AL6061, DISC FRAME, FORGED SLIDING DROP OUTS",
+      "fork": "HAND BRUSHED AL6061, DISC, FORGED BOLT THRU DROP OUTS",
+      "brakes": "TEKTRO HYDRAULIC JR, 160MM ROTORS — levier : TEKTRO SHORT REACH",
+      "crank": "CRUX 130MM FORGED CRANKSET",
+      "bb": "CRUX EXTERNAL CUP 24MM",
+      "rims": "FRONT 24H, REAR 32H DOUBLE WALLED AL6061",
+      "hubs": "AL6061 CNC'D BOLT THRU, 12 x 100MM 24H",
+      "hubsR": "SHIMANO NEXUS C6001-8D (8SPD)",
+      "tires": "SCHWALBE BILLY BONKERS 24*2.0, 60TPI WB",
+      "headset": "1 1/8” CARTRIDGE BEARING, CONVENTIONAL",
+      "stem": "FORGED AL6061, 35MM REACH",
+      "bar": "640MM DOUBLE BUTTED AL6061, 30MM RISE",
+      "grips": "ER WING 120L, 70R",
+      "post": "27.2MM, AL6061, 300MM",
+      "saddle": "ER WING 2",
+      "pedals": "ER PLATFORM PEDAL, ALLOY, CARTRDIGE BEARING",
+      "accessories": "Collier de selle : ER BOLT, 31.8MM"
+     },
+     "id": "46fce96a67",
+     "geoId": "bmx-early-rider-belter-24-1"
+    },
+    {
+     "year": "2024",
+     "build": "TT 19.25\"",
+     "title": "Belter 24 (MY24/25)",
+     "gen": "Belter 24\"",
+     "price": "699,00 USD (prix public, earlyrider.com)",
+     "weight": "10.7KGS W/O PEDALS",
+     "source": "https://www.earlyrider.com/products/belter-24my24-25",
+     "specs": {
+      "frame": "HAND BRUSHED AL6061, DISC FRAME, FORGED SLIDING DROP OUTS",
+      "fork": "HAND BRUSHED AL6061, DISC, FORGED DROP OUTS",
+      "brakes": "PROMAX DSK926 HYDRAULIC JR, 160MM ROTORS — levier : PROMAX DSK926 JR",
+      "crank": "SAMOX 150MM FORGED CRANKSET",
+      "bb": "SAMOX EXTERNAL CUP 24MM",
+      "rims": "FRONT 28H, REAR 32H DOUBLE WALLED AL6061",
+      "hubs": "SHIMANO RM-35 28H, CENTER LOCK DISC, QR SKEWER",
+      "hubsR": "SHIMANO NEXUS C6001-8D (8SPD)",
+      "tires": "VEE SPEEDSTER 24*2.0, 27TPI WB",
+      "headset": "1 1/8” CARTRIDGE BEARING, CONVENTIONAL",
+      "stem": "RITCHEY OS FORGED AL6061, 35MM REACH",
+      "bar": "640MM RITCHEY OS DOUBLE BUTTED AL6061, 18MM RISE",
+      "grips": "ER WING 120L, 70R",
+      "post": "RITCHEY, 27.2MM, AL6061, 300MM",
+      "saddle": "ER YOUTH SADDLE, BLACK",
+      "pedals": "ER PLATFORM PEDAL, ALLOY, CARTRDIGE BEARING",
+      "accessories": "Collier de selle : ER BOLT, 31.8MM"
+     },
+     "id": "37f6d66581",
+     "geoId": "bmx-early-rider-belter-24-1"
+    }
+   ]
+  },
+  {
+   "model": "Big Foot 12\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 12.5\""
+     ],
+     "geometry": {
+      "reach": [
+       218
+      ],
+      "headAngle": [
+       70
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       318
+      ],
+      "seatTube": [
+       130
+      ],
+      "headTube": [
+       80
+      ],
+      "chainstay": [
+       233
+      ]
+     },
+     "sources": [
+      "https://www.earlyrider.com/products/big-foot-12-kids-balance-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "12\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-early-rider-big-foot-12-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 330 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 12.5\"",
+     "title": "Big Foot 12",
+     "gen": "Big Foot 12\"",
+     "price": "178,00 USD (prix public, earlyrider.com)",
+     "weight": "3.75KGS",
+     "source": "https://www.earlyrider.com/products/big-foot-12-kids-balance-bike",
+     "specs": {
+      "frame": "HAND BRUSHED AL6061, FORGED DROP OUTS",
+      "fork": "HAND BRUSHED AL606I, FORGED DROP OUTS",
+      "brakes": "set up as UK standard - left hand rear — levier : TEKTRO JL-352RS SHORT REACH UK SET-UP (left hand rear)",
+      "wheels": "12\" PNEUMATIC, SEALED CARTRIDGE BEARING, V BRAKE",
+      "rims": "20H ANODISED AL6061, BLACK",
+      "hubs": "CNC’D T6 AL6061, CARTRIDGE BEARING, AL6061 AXLES",
+      "tires": "VEE CROWN GEM 12x2.25\" WB 27 TPI",
+      "headset": "1 1/8” CONVENTIONAL, EXTERNAL CUP",
+      "stem": "RITCHEY OS FORGED AL6061, 35MM REACH",
+      "bar": "440MM RITCHEY OS DOUBLE BUTTED AL6061, 18MM RISE",
+      "grips": "ER SOFT TOUCH MUSHROOM 100MM",
+      "post": "AL6061, 25.4MM",
+      "saddle": "BLACK FAUX NUBUCK LEATHER",
+      "accessories": "Collier de selle : ER BOLT SEAT CLAMP, 28.6MM"
+     },
+     "id": "35fd72d312",
+     "geoId": "bmx-early-rider-big-foot-12-1"
+    }
+   ]
+  },
+  {
+   "model": "Bonsai",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "Draisienne",
+   "category": "Draisienne",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.earlyrider.com/products/bonsai-balance-bike-for-two-year-old"
+     ],
+     "frameOnly": true,
+     "frame": {},
+     "id": "bmx-early-rider-bonsai-1",
+     "note": "Hauteur d'enjambement : 330 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "Bonsai",
+     "title": "Bonsai",
+     "gen": "Bonsai",
+     "price": "104,00 USD (prix public, earlyrider.com)",
+     "weight": "3.75KGS",
+     "source": "https://www.earlyrider.com/products/bonsai-balance-bike-for-two-year-old",
+     "specs": {
+      "frame": "TRANSVERSE LAMINATED GRADE A BIRCH VENEERS, WBP GLUE",
+      "fork": "TRANSVERSE LAMINATED GRADE A BIRCH VENEERS, WBP GLUE",
+      "wheels": "ER 12\", PNEUMATIC, SEALED CARTRIDGE BEARING",
+      "rims": "20H ANODISED AL6061, BLACK",
+      "hubs": "CNC’D AL6061, CARTRIDGE BEARING, HOLLOW AL7075 AXLE",
+      "tireF": "12.5*1.75, INNOVA-2603",
+      "tireR": "12.5*1.75 INNOVA-2603",
+      "headset": "1 1/8” CONVENTIONAL",
+      "stem": "RITCHEY OS FORGED AL6061, 60MM REACH",
+      "bar": "400MM RITCHEY OS DOUBLE BUTTED AL6061, 20MM RISE",
+      "grips": "ER SOFT TOUCH MUSHROOM",
+      "post": "AL6061, 22.2MM",
+      "saddle": "BROWN RIVETTED FAUX LEATHER",
+      "accessories": "Collier de selle : ER BOLT SEAT CLAMP, 25.4MM"
+     },
+     "id": "ca3d709258",
+     "geoId": "bmx-early-rider-bonsai-1"
+    }
+   ]
+  },
+  {
+   "model": "Charger",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 18.75\""
+     ],
+     "geometry": {
+      "reach": [
+       325
+      ],
+      "stack": [
+       488
+      ],
+      "headAngle": [
+       67
+      ],
+      "seatAngle": [
+       73
+      ],
+      "topTube": [
+       474
+      ],
+      "seatTube": [
+       245
+      ],
+      "headTube": [
+       90
+      ],
+      "chainstay": [
+       340
+      ],
+      "wheelbase": [
+       899
+      ]
+     },
+     "sources": [
+      "https://www.earlyrider.com/products/charger-20-kids-mountainbike-age-6-8",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-early-rider-charger-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 18.75\"",
+     "title": "Charger 20",
+     "gen": "Charger",
+     "price": "1099,00 USD (prix public, earlyrider.com)",
+     "weight": "10.2KGS W/O PEDALS",
+     "source": "https://www.earlyrider.com/products/charger-20-kids-mountainbike-age-6-8",
+     "specs": {
+      "frame": "HAND BRUSHED AL6061, FORGED SLIDING DROP OUTS",
+      "fork": "RST F1RST 100MM TRAVEL AIR SUSPENSION FORK",
+      "brakes": "TEKTRO HYDRAULIC DISC, 160 ROTORS — levier : TEKTRO SHORT REACH",
+      "crank": "CRUX 110MM DIRECT MOUNT, NARROW Q FACTOR",
+      "chainring": "DIRECT MOUNT, NARROW WIDE 30T, ALLOY",
+      "bb": "CRUX 24MM EXTERNAL CUP",
+      "chain": "KMC eGLIDE 9 SPEED",
+      "rims": "20 X 28H, DOUBLE WALLED TUBELESS COMPATIBLE",
+      "hubs": "CNC’D 6 BOLT DISC, AL6061, QR SKEWER",
+      "hubsR": "FOUR-BEARING CASSETTE FREEHUB, CNC'D AL6061",
+      "tires": "SCHWALBE ROCKET RON 20x2.25\", 67TPI FOLDING",
+      "headset": "1 1/8” CARTRIDGE BEARING, CONVENTIONAL",
+      "stem": "FORGED AL6061, 35MM REACH, 6-BOLT",
+      "bar": "600MM DOUBLE BUTTED AL6061, 25MM RISE",
+      "grips": "ER LOCK ON KRATON 92MM",
+      "post": "30.9 x 250MM AL6061",
+      "saddle": "ER WING 2, RAILED",
+      "pedals": "ER CNC'D AL6061, PLATFORM, STUDDED, CARTRIDGE BEARING",
+      "accessories": "Collier de selle : QR, 34.9MM"
+     },
+     "id": "5a4f0415d9",
+     "geoId": "bmx-early-rider-charger-1"
+    }
+   ]
+  },
+  {
+   "model": "Charger 12\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "12\""
+     ],
+     "geometry": {
+      "reach": [
+       218
+      ],
+      "headAngle": [
+       70
+      ],
+      "seatAngle": [
+       71
+      ],
+      "seatTube": [
+       130
+      ],
+      "headTube": [
+       80
+      ],
+      "chainstay": [
+       233
+      ]
+     },
+     "sources": [
+      "https://www.earlyrider.com/products/charger-12-incl-brake",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "12\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-early-rider-charger-12-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 330 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "Charger 12\"",
+     "title": "Charger 12 (incl Brake)",
+     "gen": "Charger 12\"",
+     "price": "173,00 USD (prix public, earlyrider.com)",
+     "weight": "3.4 KGS",
+     "source": "https://www.earlyrider.com/products/charger-12-incl-brake",
+     "specs": {
+      "frame": "HAND BRUSHED AL6061, FORGED DROP OUTS",
+      "fork": "HAND BRUSHED AL606I, FORGED DROP OUTS",
+      "brakes": "TEKTRO 837A: 102MM ARMS (Brake upgrade kit purchase) — levier : TEKTRO JL-352RS SHORT REACH (Brake upgrade kit purchase)",
+      "wheels": "12\" PNEUMATIC, SEALED CARTRIDGE, V BRAKE READY",
+      "rims": "20H ANODISED AL6061, BLACK",
+      "hubs": "CNC'D T6 AL6061, CARTRIDGE BEARINGS, AL6061 AXLES",
+      "tires": "VEE SPEEDSTER 12x2.0\" WB 27 TPI",
+      "headset": "1 1/8” CONVENTIONAL, EXTERNAL CUP",
+      "stem": "RITCHEY OS FORGED AL6061, 35MM REACH",
+      "bar": "440MM RITCHEY OS DOUBLE BUTTED AL6061, 18MM RISE",
+      "grips": "ER SOFT TOUCH MUSHROOM, 100MM",
+      "post": "AL6061, 25.4MM",
+      "saddle": "BLACK RIVETTED FAUX LEATHER",
+      "accessories": "Collier de selle : ER BOLT SEAT CLAMP, 28.6MM"
+     },
+     "id": "6e6ce66789",
+     "geoId": "bmx-early-rider-charger-12-1"
+    }
+   ]
+  },
+  {
+   "model": "Charger 16\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 16.25\""
+     ],
+     "geometry": {
+      "reach": [
+       285
+      ],
+      "stack": [
+       397
+      ],
+      "headAngle": [
+       66.5
+      ],
+      "seatAngle": [
+       72
+      ],
+      "topTube": [
+       414
+      ],
+      "seatTube": [
+       210
+      ],
+      "headTube": [
+       90
+      ],
+      "chainstay": [
+       262
+      ],
+      "wheelbase": [
+       750
+      ]
+     },
+     "sources": [
+      "https://www.earlyrider.com/products/charger-16-kids-mountainbike-age-4-6",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "16\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-early-rider-charger-16-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 16.25\"",
+     "title": "Charger 16",
+     "gen": "Charger 16\"",
+     "price": "849,00 USD (prix public, earlyrider.com)",
+     "weight": "7KGS WITHOUT PEDALS",
+     "source": "https://www.earlyrider.com/products/charger-16-kids-mountainbike-age-4-6",
+     "specs": {
+      "frame": "HAND BRUSHED AL6061, FORGED SLIDING DROP OUTS",
+      "fork": "RST F1RST 60MM TRAVEL AIR SUSPENSION FORKS",
+      "brakes": "CRUX HYDRAULIC DISC BRAKE WITH 140MM ROTORS — levier : CRUX HYDRAULIC SHORT REACH",
+      "crank": "CRUX CNC'D AL6061, 90MM",
+      "bb": "CRUX EXTERNAL CUP, 24MM SEALED CARTRIDGE BEARING",
+      "chain": "KMC X9",
+      "rims": "16 x 24H, DOUBLE WALLED AL6061",
+      "hubs": "CARTRIDGE BEARING, CNC'D AL6061",
+      "hubsR": "FOUR-BEARING CASSETTE FREE HUB, CNC'D AL6061",
+      "tires": "KENDA BOOSTER 16x2.2\", 30TPI WB",
+      "headset": "1 1/8” CARTRIDGE BEARING, CONVENTIONAL",
+      "stem": "FORGED AL6061, 35MM REACH, 6-BOLT",
+      "bar": "500MM DOUBLE BUTTED AL6061, 22MM RISE, 19MM GRIP AREA",
+      "grips": "ER 19MM SOFT TOUCH MUSHROOM 100MM",
+      "post": "AL6061, 25.4MM x 195MM",
+      "saddle": "BLACK WING COMBO",
+      "pedals": "RESIN PLATFORM, SEALED CARTRIDGE BEARING",
+      "accessories": "Collier de selle : ER QR, 28.6MM"
+     },
+     "id": "05af46dabf",
+     "geoId": "bmx-early-rider-charger-16-1"
+    }
+   ]
+  },
+  {
+   "model": "Charger 24\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20.25\""
+     ],
+     "geometry": {
+      "reach": [
+       349
+      ],
+      "stack": [
+       539
+      ],
+      "headAngle": [
+       67
+      ],
+      "seatAngle": [
+       73
+      ],
+      "topTube": [
+       514
+      ],
+      "seatTube": [
+       320
+      ],
+      "headTube": [
+       100
+      ],
+      "chainstay": [
+       355
+      ],
+      "wheelbase": [
+       993
+      ]
+     },
+     "sources": [
+      "https://www.earlyrider.com/products/charger-24-kids-mountainbike-age-8-11",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "24\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-early-rider-charger-24-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.25\"",
+     "title": "Charger 24",
+     "gen": "Charger 24\"",
+     "price": "1299,00 USD (prix public, earlyrider.com)",
+     "weight": "11.15KGS W/O PEDALS",
+     "source": "https://www.earlyrider.com/products/charger-24-kids-mountainbike-age-8-11",
+     "specs": {
+      "frame": "HAND BRUSHED AL6061, FORGED SLIDING DROP OUTS",
+      "fork": "RST F1RST 100MM TRAVEL AIR SUSPENSION FORK",
+      "brakes": "TEKTRO HYDRAULIC DISC, 160 ROTORS — levier : TEKTRO SHORT REACH",
+      "crank": "SAMOX 127MM DIRECT MOUNT, NARROW Q FACTOR",
+      "chainring": "DIRECT MOUNT, NARROW WIDE 30T",
+      "bb": "SAMOX 24MM EXTERNAL CUP",
+      "chain": "KMC eGLIDE EPT",
+      "rims": "20 X 28H, DOUBLE WALLED TUBELESS COMPATIBLE",
+      "hubs": "CNC’D 6 BOLT DISC, AL6061, QR SKEWER",
+      "hubsR": "FOUR-BEARING CASSETTE FREEHUB, CNC'D AL6061",
+      "tires": "SCHWALBE ROCKET RON 24x2.25\", 67TPI FOLDING",
+      "headset": "1 1/8” CARTRIDGE BEARING, CONVENTIONAL",
+      "stem": "FORGED AL6061, 35MM REACH, 6-BOLT",
+      "bar": "660MM DOUBLE BUTTED AL6061, 25MM RISE",
+      "grips": "ER LOCK ON KRATON 92MM",
+      "post": "27.2MM x 250MM AL6061",
+      "saddle": "ER WING 2, RAILED",
+      "pedals": "ER CNC'D AL6061, PLATFORM, STUDDED, CARTRIDGE BEARING",
+      "accessories": "Collier de selle : QR, 31.8MM"
+     },
+     "id": "205641944d",
+     "geoId": "bmx-early-rider-charger-24-1"
+    }
+   ]
+  },
+  {
+   "model": "Classic",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.earlyrider.com/products/classic-balance-bike-for-three-year-old"
+     ],
+     "frameOnly": true,
+     "frame": {},
+     "id": "bmx-early-rider-classic-1",
+     "note": "Hauteur d'enjambement : 310 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "Classic",
+     "title": "Classic",
+     "gen": "Classic",
+     "price": "83,00 USD (prix public, earlyrider.com)",
+     "weight": "4.25KGS",
+     "source": "https://www.earlyrider.com/products/classic-balance-bike-for-three-year-old",
+     "specs": {
+      "frame": "LAMINATED GRADE A BIRCH VENEERS, WBP GLUE",
+      "fork": "TRANSVERSE LAMINATED GRADE A BIRCH VENEERS, WBP GLUE",
+      "wheels": "ER 12/14, PNEUMATIC SEALED CARTRIDGE BEARING",
+      "rims": "12\" REAR, 14\" FRONT, 20H ANODISED AL6061, BLACK",
+      "hubs": "CNC’D AL6061, CARTRIDGE BEARING, HOLLOW AL7075 AXLE",
+      "tireF": "14*1.95, INNOVA-2065",
+      "tireR": "12.5*3.0, INNOVA-2065",
+      "stem": "DUAL STEERING SYSTEM (RESTRICTED + UNRESTRICTED)",
+      "bar": "2\" RISER, LAMINATED GRADE A BIRCH, WBP GLUE",
+      "grips": "SOFT TOUCH EVA FOAM",
+      "post": "4 SETTING, LAMINATED GRADE A BIRCH, WBP GLUE",
+      "saddle": "EVA PAD, EMBROIDERED FAUX LEATHER COVER"
+     },
+     "id": "de9bef557b",
+     "geoId": "bmx-early-rider-classic-1"
+    }
+   ]
+  },
+  {
+   "model": "Hellion X24",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 21.25\""
+     ],
+     "geometry": {
+      "reach": [
+       335
+      ],
+      "stack": [
+       552
+      ],
+      "headAngle": [
+       66
+      ],
+      "seatAngle": [
+       70
+      ],
+      "topTube": [
+       537
+      ],
+      "seatTube": [
+       330
+      ],
+      "headTube": [
+       127
+      ],
+      "chainstay": [
+       425
+      ],
+      "wheelbase": [
+       1065
+      ]
+     },
+     "sources": [
+      "https://www.earlyrider.com/products/hellion-x24-factory-second",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "frame": "Aluminium"
+     },
+     "id": "bmx-early-rider-hellion-x24-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 21.25\"",
+     "title": "Hellion X24 - Factory Second",
+     "gen": "Hellion X24",
+     "price": "1439,20 USD (prix public, earlyrider.com)",
+     "weight": "11.5KGS W/O PEDALS",
+     "source": "https://www.earlyrider.com/products/hellion-x24-factory-second",
+     "specs": {
+      "frame": "BUTTED ALLOY FRAME, 100/125MM TRAVEL , DROPPER READY",
+      "fork": "RST FIRST AIR 15 , 120MM TRAVEL, 15MM THRU AXLE, PM DISC MOUNT",
+      "brakes": "SHIMANO DEORE BL-MT6000, 160 MM ROTORS — levier : SHIMANO DEORE BL-M6000",
+      "crank": "SAMOX 150MM DIRECT MOUNT",
+      "chainring": "SAMOX DIRECT MOUNT STEEL 30T",
+      "bb": "SAMOX 24MM EXTERNAL CUP, SEALED CARTRIDGE BEARING",
+      "chain": "KMC X10",
+      "rims": "24 X 28H, DOUBLE WALLED AL6061, TUBELESS COMPATIBLE",
+      "hubs": "CNC’D STRAIGHT PULL AL6061, 15MM THRU AXLE",
+      "hubsR": "CNC'D STRAIGHT PULL AL6061, 12x142 (1.0) THRU AXLE",
+      "tires": "VEE CROWN GEM SKINWALL 24*2.25\" 72 TPI, FOLDING",
+      "headset": "SEMI INTEGRATED, TAPERED 1 1/8” - 1 1/5\" CARTRIDGE BEARING",
+      "stem": "RITCHEY OS FORGED AL6061, 35MM REACH",
+      "bar": "640MM RITCHEY OS DOUBLE BUTTED AL6061, 18MM RISE",
+      "grips": "ER LOCK ON KRATON 115MM",
+      "post": "RITCHEY, 30.9MM x 350MM, AL6061",
+      "saddle": "SDG FLY JR, BLACK",
+      "pedals": "SDG SLATER 90 PEDALS, BLACK",
+      "accessories": "Collier de selle : RITCHEY QR, 34.9MM"
+     },
+     "id": "a682cc1668",
+     "geoId": "bmx-early-rider-hellion-x24-1"
+    }
+   ]
+  },
+  {
+   "model": "Lite",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.earlyrider.com/products/lite-wooden-balance-bike-toddler"
+     ],
+     "frameOnly": true,
+     "frame": {},
+     "id": "bmx-early-rider-lite-1",
+     "note": "Hauteur d'enjambement : 300 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "Lite",
+     "title": "Lite",
+     "gen": "Lite",
+     "price": "76,00 USD (prix public, earlyrider.com)",
+     "weight": "3.25KGS",
+     "source": "https://www.earlyrider.com/products/lite-wooden-balance-bike-toddler",
+     "specs": {
+      "frame": "LAMINATED GRADE A BIRCH VENEERS, WBP GLUE",
+      "fork": "TRANSVERSE LAMINATED GRADE A BIRCH VENEERS, WBP GLUE",
+      "wheels": "ER 12\", PNEUMATIC SEALED CARTRIDGE BEARING",
+      "rims": "20H ANODISED ALUMINIUM, BLACK",
+      "hubs": "CNC’D AL6061, CARTRIDGE BEARING, HOLLOW AL7075 AXLE",
+      "tires": "INNOVA-2603 12.5*1.75",
+      "stem": "DUAL STEERING SYSTEM (RESTRICTED + UNRESTRICTED)",
+      "bar": "2\" RISER, LAMINATED GRADE A BIRCH, WBP GLUE",
+      "grips": "SOFT TOUCH EVA FOAM",
+      "post": "4 SETTING, LAMINATED GRADE A BIRCH, WBP GLUE",
+      "saddle": "EVA PAD, EMBROIDERED FAUX LEATHER COVER"
+     },
+     "id": "d222accb98",
+     "geoId": "bmx-early-rider-lite-1"
+    }
+   ]
+  },
+  {
+   "model": "Seeker",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 17.75\""
+     ],
+     "geometry": {
+      "reach": [
+       323
+      ],
+      "stack": [
+       423
+      ],
+      "headAngle": [
+       67
+      ],
+      "seatAngle": [
+       73
+      ],
+      "topTube": [
+       453
+      ],
+      "seatTube": [
+       270
+      ],
+      "headTube": [
+       92
+      ],
+      "chainstay": [
+       340
+      ],
+      "wheelbase": [
+       870
+      ]
+     },
+     "sources": [
+      "https://www.earlyrider.com/products/seeker-20-kids-trail-bike-6-8",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-early-rider-seeker-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 17.75\"",
+     "title": "Seeker 20",
+     "gen": "Seeker",
+     "price": "749,00 USD (prix public, earlyrider.com)",
+     "weight": "8.8KGS W/O PEDALS",
+     "source": "https://www.earlyrider.com/products/seeker-20-kids-trail-bike-6-8",
+     "specs": {
+      "frame": "HAND BRUSHED AL6061, FORGED SLIDING DROP OUTS",
+      "fork": "HAND BRUSHED AL6061, FORGED DROP OUTS",
+      "brakes": "TEKTRO HYDRAULIC DISC, 160 ROTORS — levier : TEKTRO SHORT REACH",
+      "crank": "CRUX 110MM DIRECT MOUNT, NARROW Q FACTOR",
+      "chainring": "DIRECT MOUNT, NARROW WIDE 30T, ALLOY",
+      "bb": "CRUX 24MM EXTERNAL CUP",
+      "chain": "KMC X8",
+      "rims": "20 X 28H, DOUBLE WALLED TUBELESS COMPATIBLE",
+      "hubs": "CNC’D 6 BOLT DISC, AL6061, QR SKEWER",
+      "hubsR": "FOUR-BEARING CASSETTE FREEHUB, CNC'D AL6061",
+      "tires": "SCHWALBE SMART SAM 20x2.35\", 67TPI WB",
+      "headset": "1 1/8” CARTRIDGE BEARING, CONVENTIONAL",
+      "stem": "FORGED AL6061, 35MM REACH, 6-BOLT",
+      "bar": "560MM DOUBLE BUTTED AL6061, 30MM RISE",
+      "grips": "ER LOCK ON KRATON 92MM",
+      "post": "27.2MM x 250MM AL6061",
+      "saddle": "ER WING 2, RAILED",
+      "pedals": "ER CNC'D AL6061, PLATFORM, STUDDED, CARTRIDGE BEARING",
+      "accessories": "Collier de selle : QR, 31.8MM"
+     },
+     "id": "4b0856d7f4",
+     "geoId": "bmx-early-rider-seeker-1"
+    }
+   ]
+  },
+  {
+   "model": "Seeker 12\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "12\""
+     ],
+     "geometry": {
+      "reach": [
+       218
+      ],
+      "headAngle": [
+       70
+      ],
+      "seatAngle": [
+       71
+      ],
+      "seatTube": [
+       130
+      ],
+      "headTube": [
+       80
+      ],
+      "chainstay": [
+       233
+      ]
+     },
+     "sources": [
+      "https://www.earlyrider.com/products/seeker-12",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "12\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-early-rider-seeker-12-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 330 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "Seeker 12\"",
+     "title": "Seeker 12",
+     "gen": "Seeker 12\"",
+     "price": "219,00 USD (prix public, earlyrider.com)",
+     "weight": "3.4 KGS",
+     "source": "https://www.earlyrider.com/products/seeker-12",
+     "specs": {
+      "frame": "HAND BRUSHED AL6061, BOLT THRU DROP OUTS",
+      "fork": "HAND BRUSHED AL606I, BOLT THRU DROP OUTS",
+      "brakes": "OPTIONAL EXTRA — levier : OPTIONAL EXTRA",
+      "wheels": "12\" PNEUMATIC, SEALED CARTRIDGE, V BRAKE READY",
+      "rims": "20H ANODISED AL6061, BLACK",
+      "hubs": "CNC'D T6 AL6061, CARTRIDGE BEARINGS, AL6061 AXLES",
+      "tires": "KENDA BOOSTER 12 x 2.2\" 27 TPI",
+      "headset": "1 1/8” CONVENTIONAL, EXTERNAL CUP",
+      "stem": "RITCHEY OS FORGED AL6061, 35MM REACH",
+      "bar": "440MM DOUBLE BUTTED AL6061, 19MM GRIP, 35MM RISE",
+      "grips": "ER SOFT TOUCH MUSHROOM, 100MM",
+      "post": "AL6061, 25.4MM",
+      "saddle": "WING COMBO",
+      "accessories": "Collier de selle : ER BOLT SEAT CLAMP, 28.6MM"
+     },
+     "id": "9cba36f0d7",
+     "geoId": "bmx-early-rider-seeker-12-1"
+    }
+   ]
+  },
+  {
+   "model": "Seeker 14\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 13.75\""
+     ],
+     "geometry": {
+      "reach": [
+       248
+      ],
+      "stack": [
+       310
+      ],
+      "headAngle": [
+       67
+      ],
+      "seatAngle": [
+       72
+      ],
+      "topTube": [
+       349
+      ],
+      "seatTube": [
+       185
+      ],
+      "headTube": [
+       78
+      ],
+      "chainstay": [
+       262
+      ],
+      "wheelbase": [
+       662
+      ]
+     },
+     "sources": [
+      "https://www.earlyrider.com/products/seeker-14-kids-trail-bike-age-3-5",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "14\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-early-rider-seeker-14-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 13.75\"",
+     "title": "Seeker 14",
+     "gen": "Seeker 14\"",
+     "price": "549,00 USD (prix public, earlyrider.com)",
+     "weight": "5.9KGS W/O PEDALS",
+     "source": "https://www.earlyrider.com/products/seeker-14-kids-trail-bike-age-3-5",
+     "specs": {
+      "frame": "HAND BRUSHED AL6061, FORGED DROP OUTS",
+      "fork": "HAND BRUSHED AL6061, FORGED DROP OUTS",
+      "brakes": "CRUX HYDRAULIC DISC BRAKES WITH 140MM ROTORS — levier : CRUX HYDRAULIC SHORT REACH",
+      "crank": "CRUX CNC'D AL6061, 80MM",
+      "bb": "CRUX EXTERNAL CUP, 24MM SEALED CARTRIDGE BEARING",
+      "chain": "KMC X9",
+      "rims": "14 x 24H, DOUBLE WALLED AL6061",
+      "hubs": "CNC'D AL6061, SEALED CARTRIDGE BEARING",
+      "hubsR": "CNC'D AL6061, 4 SEALED BEARING CASSETTE FREE HUB,",
+      "tires": "KENDA BOOSTER 14x2.25, 30TPI WB",
+      "headset": "1 1/8” CONVENTIONAL, EXTERNAL CUP",
+      "stem": "FORGED AL6061, 35MM REACH, 6 BOLT",
+      "bar": "440MM DOUBLE BUTTED AL6061, 22MM RISE 19MM GRIP",
+      "grips": "ER 19MM SOFT TOUCH MUSHROOM 100MM",
+      "post": "AL6061, 25.4MM x 150MM",
+      "saddle": "BLACK WING COMBO",
+      "pedals": "RESIN PLATFORM, SEALED CARTRIDGE BEARING",
+      "accessories": "Collier de selle : ER BOLT, 28.6MM"
+     },
+     "id": "6ad6cc7d40",
+     "geoId": "bmx-early-rider-seeker-14-1"
+    }
+   ]
+  },
+  {
+   "model": "Seeker 16\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 15.75\""
+     ],
+     "geometry": {
+      "reach": [
+       285
+      ],
+      "stack": [
+       352
+      ],
+      "headAngle": [
+       67
+      ],
+      "seatAngle": [
+       72
+      ],
+      "topTube": [
+       399
+      ],
+      "seatTube": [
+       210
+      ],
+      "headTube": [
+       90
+      ],
+      "chainstay": [
+       262
+      ],
+      "wheelbase": [
+       750
+      ]
+     },
+     "sources": [
+      "https://www.earlyrider.com/products/seeker-16-kids-trail-bike-age-4-6",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "16\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-early-rider-seeker-16-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 15.75\"",
+     "title": "Seeker 16",
+     "gen": "Seeker 16\"",
+     "price": "599,00 USD (prix public, earlyrider.com)",
+     "weight": "6.3KGS WITHOUT PEDALS",
+     "source": "https://www.earlyrider.com/products/seeker-16-kids-trail-bike-age-4-6",
+     "specs": {
+      "frame": "HAND BRUSHED AL6061, FORGED SLIDING DROP OUTS",
+      "fork": "HAND BRUSHED AL6061, FORGED DROP OUTS",
+      "brakes": "CRUX HYDRAULIC DISC BRAKE WITH 140MM ROTORS — levier : CRUX HYDRAULIC SHORT REACH",
+      "crank": "CRUX CNC'D AL6061, 90MM",
+      "bb": "CRUX EXTERNAL CUP, 24MM SEALED CARTRIDGE BEARING",
+      "chain": "KMC X9",
+      "rims": "16 x 24H, DOUBLE WALLED AL6061",
+      "hubs": "CARTRIDGE BEARING, CNC'D AL6061",
+      "hubsR": "FOUR-BEARING CASSETTE FREE HUB, CNC'D AL6061",
+      "tires": "KENDA BOOSTER 16x2.2\", 30TPI WB",
+      "headset": "1 1/8” CARTRIDGE BEARING, CONVENTIONAL",
+      "stem": "FORGED AL6061, 35MM REACH, 6-BOLT",
+      "bar": "500MM DOUBLE BUTTED AL6061, 22MM RISE, 19MM GRIP",
+      "grips": "ER 19MM SOFT TOUCH MUSHROOM 100MM",
+      "post": "AL6061, 25.4MM x 195MM",
+      "saddle": "BLACK WING COMBO",
+      "pedals": "RESIN PLATFORM, SEALED CARTRIDGE BEARING",
+      "accessories": "Collier de selle : ER QR, 28.6MM"
+     },
+     "id": "8eb259cf04",
+     "geoId": "bmx-early-rider-seeker-16-1"
+    }
+   ]
+  },
+  {
+   "model": "Seeker 24\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20.25\""
+     ],
+     "geometry": {
+      "reach": [
+       362
+      ],
+      "stack": [
+       497
+      ],
+      "headAngle": [
+       67
+      ],
+      "seatAngle": [
+       73
+      ],
+      "topTube": [
+       514
+      ],
+      "seatTube": [
+       320
+      ],
+      "headTube": [
+       92
+      ],
+      "chainstay": [
+       392
+      ],
+      "wheelbase": [
+       992
+      ]
+     },
+     "sources": [
+      "https://www.earlyrider.com/products/seeker-24-kids-trail-bike-age-8-11",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "24\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-early-rider-seeker-24-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.25\"",
+     "title": "Seeker 24",
+     "gen": "Seeker 24\"",
+     "price": "849,00 USD (prix public, earlyrider.com)",
+     "weight": "10.3KGS W/O PEDALS",
+     "source": "https://www.earlyrider.com/products/seeker-24-kids-trail-bike-age-8-11",
+     "specs": {
+      "frame": "HAND BRUSHED AL6061, FORGED SLIDING DROP OUTS",
+      "fork": "HAND BRUSHED AL6061, FORGED DROPOUTS",
+      "brakes": "TEKTRO HYDRAULIC JR , 160MM ROTORS — levier : TEKTRO SHORT REACH",
+      "crank": "SAMOX 127MM DIRECT MOUNT, NQF",
+      "chainring": "SAMOX BLACK DIRECT MOUNT STEEL 30T",
+      "bb": "SAMOX 24MM EXTERNAL CUP, SEALED CARTRIDGE",
+      "chain": "KMC eGLIDE",
+      "rims": "24 X 28H, DOUBLE WALLED AL6061, TUBELESS COMPATIBLE",
+      "hubs": "CNC’D 6 BOLT DISC, AL6061, QR SKEWER",
+      "hubsR": "ER 4 BEARING CASSETTE FREEHUB, CNC'D AL6061",
+      "tires": "SCHWALBE SMART SAM 24x2.35\", 67TPI WB",
+      "headset": "1 1/8” CARTRIDGE BEARING, CONVENTIONAL",
+      "stem": "FORGED AL6061, 35MM REACH",
+      "bar": "640MM DOUBLE BUTTED AL6061, 30MM RISE",
+      "grips": "ER LOCK ON KRATON 115MM",
+      "post": "AL6061, 27.2MM x 350MM",
+      "saddle": "ER WING 2, BLACK",
+      "pedals": "ER WORKS PLATFORM, CNC'D AL6061, STUDDED, CARTRIDGE BEARING",
+      "accessories": "Collier de selle : ER QR, 31.8MM"
+     },
+     "id": "48a7c7f663",
+     "geoId": "bmx-early-rider-seeker-24-1"
+    }
+   ]
+  },
+  {
+   "model": "Super Velio",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "Draisienne",
+   "category": "Draisienne",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.earlyrider.com/products/super-velio-balance-bike-for-1-year-old"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "frame": "Aluminium"
+     },
+     "id": "bmx-early-rider-super-velio-1",
+     "note": "Hauteur d'enjambement : 220 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "Super Velio",
+     "title": "Super Velio",
+     "gen": "Super Velio",
+     "price": "175,00 USD (prix public, earlyrider.com)",
+     "weight": "2.8KG",
+     "source": "https://www.earlyrider.com/products/super-velio-balance-bike-for-1-year-old",
+     "specs": {
+      "frame": "PRESSURE CAST MAGNESIUM ALLOY",
+      "hubs": "6 SPOKE CONVEX HUBS",
+      "tires": "PUNCTURE PROOF EVA FOAM",
+      "headset": "BEARINGS",
+      "saddle": "FOOD SAFE SILICONE"
+     },
+     "id": "d33e177253",
+     "geoId": "bmx-early-rider-super-velio-1"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-09"
+}

@@ -1,0 +1,98 @@
+{
+ "brand": "Fatboy",
+ "models": [
+  {
+   "model": "Mini",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Race",
+   "category": "Race",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.albes.com/products/fatboy-mini-pro-bmx"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-fatboy-mini-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Pro",
+     "title": "Fatboy Mini Pro BMX",
+     "gen": "Mini",
+     "price": "309,95 USD (prix public, albes.com)",
+     "source": "https://www.albes.com/products/fatboy-mini-pro-bmx",
+     "specs": {
+      "frame": "Hi-Ten Steel Fully Tig-Welded",
+      "fork": "1\" Steel Fork",
+      "brakes": "Rear Forged Alloy",
+      "chainring": "Crank: 3 Piece / 25T",
+      "wheels": "10\" Steel 5 Bolt Wheels",
+      "tires": "Blue Gum 6 Ply 10.5. 4.10",
+      "headset": "1\" Sealed Bearings",
+      "post": "25.4 Alloy Seat/Post Combo",
+      "pedals": "BMX Flat Pedals"
+     },
+     "id": "318e0a8b05",
+     "geoId": "bmx-fatboy-mini-1"
+    }
+   ]
+  },
+  {
+   "model": "Stunt",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Race",
+   "category": "Race",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.albes.com/products/fatboy-mini-stunt"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-fatboy-stunt-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Mini",
+     "title": "Fatboy Mini Stunt",
+     "gen": "Stunt",
+     "price": "269,95 USD (prix public, albes.com)",
+     "source": "https://www.albes.com/products/fatboy-mini-stunt",
+     "specs": {
+      "frame": "Hi-Ten Steel Fully Tig-Welded",
+      "fork": "1\" Steel Fork",
+      "brakes": "Rear Forged Alloy",
+      "chainring": "Crank: 1 Piece / 25T",
+      "wheels": "10\" Steel 4 Bolt Wheels",
+      "tires": "Black 6 Ply 10.5. 4.10",
+      "headset": "1\" Sealed Internal",
+      "post": "25.4 Seat/Post Combo",
+      "pedals": "BMX Flat Pedals"
+     },
+     "id": "9b77f510dc",
+     "geoId": "bmx-fatboy-stunt-1"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-09"
+}

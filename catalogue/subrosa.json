@@ -1,0 +1,1622 @@
+{
+ "brand": "Subrosa",
+ "models": [
+  {
+   "model": "Altus",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       508
+      ],
+      "chainstay": [
+       335
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/subrosa-altus-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-subrosa-altus-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20\"",
+     "title": "Subrosa Altus BMX Bike",
+     "gen": "Altus",
+     "price": "429,99 GBP (prix public, sourcebmx.com)",
+     "weight": "26.2lbs (11.9kg)",
+     "source": "https://www.sourcebmx.com/products/subrosa-altus-bmx-bike",
+     "specs": {
+      "frame": "100% Hi-Ten Steel",
+      "fork": "100% Hi-Ten Steel",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "USA Loose Ball",
+      "rims": "Single Wall",
+      "hubs": "10mm Loose Ball",
+      "hubsR": "14mm Sealed Cassette",
+      "tires": "2.35\"",
+      "headset": "Threadless",
+      "stem": "Alloy Top Load",
+      "bar": "MATERIAL: Hi-Ten",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Plastic"
+     },
+     "id": "18731019c1",
+     "geoId": "bmx-subrosa-altus-1"
+    }
+   ]
+  },
+  {
+   "model": "Altus 14\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 14.5\""
+     ],
+     "geometry": {
+      "headAngle": [
+       74
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       368
+      ],
+      "chainstay": [
+       259
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/subrosa-altus-14-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "14\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-subrosa-altus-14-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 14.5\"",
+     "title": "Subrosa Altus 14\" BMX Bike",
+     "gen": "Altus 14\"",
+     "price": "399,99 GBP (prix public, sourcebmx.com)",
+     "weight": "18.78lbs (8.52kg)",
+     "source": "https://www.sourcebmx.com/products/subrosa-altus-14-bmx-bike-1",
+     "specs": {
+      "frame": "1020 Hi-Ten Steel",
+      "fork": "100% Hi-Ten Steel with Tapered Fork Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "USA Loose Ball",
+      "rims": "Single Wall",
+      "hubs": "10mm Loose Ball",
+      "hubsR": "14mm Semi-Sealed Cassette",
+      "tires": "2.25\"",
+      "headset": "Threadless",
+      "bar": "MATERIAL: Hi-Ten",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Plastic"
+     },
+     "id": "4a200df4c0",
+     "geoId": "bmx-subrosa-altus-14-1"
+    }
+   ]
+  },
+  {
+   "model": "Altus 16\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "16\"",
+      "TT 16.5\""
+     ],
+     "geometry": {
+      "headAngle": [
+       71,
+       75
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/subrosa-altus-16-bmx-bike",
+      "https://www.sourcebmx.com/products/subrosa-altus-16-bmx-bike-1",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "16\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-subrosa-altus-16-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 16.5\"",
+     "title": "Subrosa Altus 16\" BMX Bike",
+     "gen": "Altus 16\"",
+     "price": "449,99 GBP (prix public, sourcebmx.com)",
+     "weight": "22.49lbs (10.2kg)",
+     "source": "https://www.sourcebmx.com/products/subrosa-altus-16-bmx-bike-1",
+     "specs": {
+      "frame": "1020 Hi-Ten Steel",
+      "fork": "100% Hi-Ten Steel with Tapered Fork Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "USA Loose Ball",
+      "rims": "Single Wall",
+      "hubs": "10mm Loose Ball",
+      "hubsR": "14mm Semi-Sealed Cassette",
+      "tires": "2.4\"",
+      "headset": "Threadless",
+      "bar": "MATERIAL: Hi-Ten",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Plastic"
+     },
+     "id": "ef8a504ca7",
+     "geoId": "bmx-subrosa-altus-16-1"
+    },
+    {
+     "build": "Altus 16\"",
+     "title": "Subrosa Altus 16\" BMX Bike",
+     "gen": "Altus 16\"",
+     "price": "419,99 GBP (prix public, sourcebmx.com)",
+     "weight": "22.6lbs",
+     "source": "https://www.sourcebmx.com/products/subrosa-altus-16-bmx-bike",
+     "specs": {
+      "frame": "Hi Ten Steel",
+      "fork": "100% 1020 Hi-Ten – 30mm Offset",
+      "brakes": "U-Brake",
+      "crank": "BB : American Looseball",
+      "chainring": "Subrosa Petal 25T Steel",
+      "rims": "Rant Squad 36H Alloy Single Wall",
+      "hubs": "3/8\" Loose Alloy",
+      "hubsR": "14mm Semi Sealed Cassette",
+      "tires": "Rant Squad 16\"x2.3\"",
+      "headset": "1-1/8\" Threadless",
+      "stem": "Rant Alloy Top Load",
+      "bar": "100% 1020 Hi-Ten – 2pc 7\"",
+      "saddle": "Subrosa Mini 1pc Platform",
+      "pedals": "Plastic Mini Platform"
+     },
+     "id": "0039f2f708",
+     "geoId": "bmx-subrosa-altus-16-1"
+    }
+   ]
+  },
+  {
+   "model": "Altus Balance 12\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "12\"",
+      "TT 12.25\""
+     ],
+     "geometry": {
+      "headAngle": [
+       71,
+       74
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/subrosa-altus-balance-bmx-bike",
+      "https://www.sourcebmx.com/products/subrosa-altus-balance-bmx-bike-1",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "12\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-subrosa-altus-balance-12-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 12.25\"",
+     "title": "Subrosa Altus Balance BMX Bike",
+     "gen": "Altus Balance 12\"",
+     "price": "229,99 GBP (prix public, sourcebmx.com)",
+     "weight": "10lbs",
+     "source": "https://www.sourcebmx.com/products/subrosa-altus-balance-bmx-bike-1",
+     "specs": {
+      "frame": "Hi Ten Steel",
+      "fork": "100% 1020 Hi-Ten – 28mm Offset",
+      "rims": "Rant Squad 20H Alloy",
+      "hubs": "3/8\" Loose Alloy",
+      "hubsR": "3/8\" Loose Alloy",
+      "tires": "Rant Squad 12\"x2.2\"",
+      "headset": "1\" Threadless",
+      "stem": "Rant Alloy Front Load",
+      "bar": "100% 1020 Hi-Ten – 2pc 5.0\"",
+      "saddle": "Subrosa mini pc Combo",
+      "chainring": "Braquet N/A"
+     },
+     "id": "2b5c4ac65b",
+     "geoId": "bmx-subrosa-altus-balance-12-1"
+    },
+    {
+     "build": "Altus Balance 12\"",
+     "title": "Subrosa Altus Balance BMX Bike",
+     "gen": "Altus Balance 12\"",
+     "price": "229,99 GBP (prix public, sourcebmx.com)",
+     "weight": "10lbs",
+     "source": "https://www.sourcebmx.com/products/subrosa-altus-balance-bmx-bike",
+     "specs": {
+      "frame": "Hi Ten Steel",
+      "fork": "100% 1020 Hi-Ten – 28mm Offset",
+      "crank": "BB : NA",
+      "rims": "Rant Squad 20H Alloy",
+      "hubs": "3/8\" Loose Alloy",
+      "hubsR": "3/8\" Loose Alloy",
+      "tires": "Rant Squad 12\"x2.2\"",
+      "headset": "1\" Threadless",
+      "stem": "Rant Alloy Front Load",
+      "bar": "100% 1020 Hi-Ten – 2pc 5.0\"",
+      "saddle": "Subrosa mini pc Combo",
+      "chainring": "Braquet N/A"
+     },
+     "id": "e180bbc042",
+     "geoId": "bmx-subrosa-altus-balance-12-1"
+    }
+   ]
+  },
+  {
+   "model": "Letum",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "20\"",
+      "TT 20.75\""
+     ],
+     "geometry": {
+      "headAngle": [
+       71,
+       75
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/subrosa-letum-bmx-bike",
+      "https://www.sourcebmx.com/products/subrosa-letum-bmx-bike-1",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-subrosa-letum-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.75\"",
+     "title": "Subrosa Letum BMX Bike",
+     "gen": "Letum",
+     "price": "749,99 GBP (prix public, sourcebmx.com)",
+     "weight": "28.44lbs (12.9kg)",
+     "source": "https://www.sourcebmx.com/products/subrosa-letum-bmx-bike-1",
+     "specs": {
+      "frame": "100% Chromoly",
+      "fork": "100% Chromoly With Tapered Fork Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Double Wall",
+      "hubs": "Sealed",
+      "hubsR": "Sealed Freecoaster",
+      "tires": "2.4\"",
+      "headset": "Integrated",
+      "bar": "MATERIAL: Chromoly",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "b6722811aa",
+     "geoId": "bmx-subrosa-letum-1"
+    },
+    {
+     "build": "Letum",
+     "title": "Subrosa Letum BMX Bike",
+     "gen": "Letum",
+     "price": "739,99 GBP (prix public, sourcebmx.com)",
+     "weight": "28lbs (12.7kg)",
+     "source": "https://www.sourcebmx.com/products/subrosa-letum-bmx-bike",
+     "specs": {
+      "frame": "100% Chromoly",
+      "fork": "100% Chromoly",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL:",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Double Wall",
+      "hubs": "Sealed",
+      "hubsR": "Sealed Freecoaster",
+      "tires": "2.4\"",
+      "headset": "Integrated",
+      "bar": "MATERIAL:",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "25c9742d47",
+     "geoId": "bmx-subrosa-letum-1"
+    }
+   ]
+  },
+  {
+   "model": "Malum",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 21\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       533
+      ],
+      "chainstay": [
+       335
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/subrosa-malum-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-subrosa-malum-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 21\"",
+     "title": "Subrosa Malum BMX Bike",
+     "gen": "Malum",
+     "price": "769,99 GBP (prix public, sourcebmx.com)",
+     "weight": "26.2lbs (11.9kg)",
+     "source": "https://www.sourcebmx.com/products/subrosa-malum-bmx-bike",
+     "specs": {
+      "frame": "100% Chromoly",
+      "fork": "100% Chromoly",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Double Wall",
+      "hubs": "Sealed",
+      "hubsR": "Sealed Cassette",
+      "tires": "2.4\"",
+      "headset": "Integrated",
+      "stem": "Alloy Top Load",
+      "bar": "MATERIAL: Chromoly",
+      "saddle": "Pivotal Seat",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "1a85d89781",
+     "geoId": "bmx-subrosa-malum-1"
+    }
+   ]
+  },
+  {
+   "model": "Malum 22\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "22\"",
+      "TT 22\""
+     ],
+     "geometry": {
+      "headAngle": [
+       71,
+       74
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/subrosa-malum-22-bmx-bike",
+      "https://www.sourcebmx.com/products/subrosa-malum-22-bmx-bike-1",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "22\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-subrosa-malum-22-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 22\"",
+     "title": "Subrosa Malum 22\" BMX Bike",
+     "gen": "Malum 22\"",
+     "price": "659,99 GBP (prix public, sourcebmx.com)",
+     "weight": "28.44lbs (12.9kg)",
+     "source": "https://www.sourcebmx.com/products/subrosa-malum-22-bmx-bike-1",
+     "specs": {
+      "frame": "100% Chromoly",
+      "fork": "100% Chromoly With Tapered Fork Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Double Wall",
+      "hubs": "Sealed",
+      "hubsR": "Sealed Cassette",
+      "tires": "2.3\"",
+      "headset": "Integrated",
+      "bar": "MATERIAL: Chromoly",
+      "saddle": "Pivotal Seat",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "22f9952431",
+     "geoId": "bmx-subrosa-malum-22-1"
+    },
+    {
+     "build": "Malum 22\"",
+     "title": "Subrosa Malum 22\" BMX Bike",
+     "gen": "Malum 22\"",
+     "price": "769,99 GBP (prix public, sourcebmx.com)",
+     "weight": "28.44lbs (13kg)",
+     "source": "https://www.sourcebmx.com/products/subrosa-malum-22-bmx-bike",
+     "specs": {
+      "frame": "100% Chromoly",
+      "fork": "100% Chromoly",
+      "brakes": "V-Brake",
+      "crank": "MATERIAL:",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Double Wall",
+      "hubs": "Sealed",
+      "hubsR": "Sealed Cassette",
+      "tires": "2.3\"",
+      "headset": "Integrated",
+      "bar": "MATERIAL:",
+      "saddle": "Railed Seat",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "0e0d273fad",
+     "geoId": "bmx-subrosa-malum-22-1"
+    }
+   ]
+  },
+  {
+   "model": "Malum DTT 29\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 23.5\""
+     ],
+     "geometry": {
+      "headAngle": [
+       72
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       597
+      ],
+      "chainstay": [
+       460
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/subrosa-malum-dtt-29-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "29\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-subrosa-malum-dtt-29-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 23.5\"",
+     "title": "Subrosa Malum DTT 29\" BMX Bike",
+     "gen": "Malum DTT 29\"",
+     "price": "799,99 GBP (prix public, sourcebmx.com)",
+     "weight": "31.9lbs (14.5kg)",
+     "source": "https://www.sourcebmx.com/products/subrosa-malum-dtt-29-bmx-bike",
+     "specs": {
+      "frame": "100% Chromoly",
+      "fork": "100% Chromoly",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "32t",
+      "bb": "19mm Mid",
+      "rims": "Double Wall",
+      "hubs": "10mm Sealed",
+      "hubsR": "14mm Sealed Cassette",
+      "tires": "2.35\"",
+      "headset": "1 1/8\"",
+      "stem": "Alloy Top Load",
+      "bar": "MATERIAL: Chromoly",
+      "saddle": "Railed Seat",
+      "pedals": "Plastic"
+     },
+     "id": "6d68b02cc1",
+     "geoId": "bmx-subrosa-malum-dtt-29-1"
+    }
+   ]
+  },
+  {
+   "model": "Rail",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.empirebmx.com/products/subrosa-street-rail"
+     ],
+     "frameOnly": true,
+     "frame": {},
+     "id": "bmx-subrosa-rail-1"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "model": "Salvador",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20.5\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       521
+      ],
+      "chainstay": [
+       335
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/subrosa-salvador-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-subrosa-salvador-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.5\"",
+     "title": "Subrosa Salvador BMX Bike",
+     "gen": "Salvador",
+     "price": "579,99 GBP (prix public, sourcebmx.com)",
+     "weight": "25.9lbs (11.7kg)",
+     "source": "https://www.sourcebmx.com/products/subrosa-salvador-bmx-bike",
+     "specs": {
+      "frame": "Chromoly Top Tube & Down Tube",
+      "fork": "Chromoly Steerer Tube and Hi-Ten Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Single Wall",
+      "hubs": "10mm Sealed",
+      "hubsR": "Sealed Cassette",
+      "tires": "2.35\"",
+      "headset": "Integrated",
+      "stem": "Alloy Top Load",
+      "bar": "MATERIAL: Chromoly",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Plastic"
+     },
+     "id": "a54bf26bcb",
+     "geoId": "bmx-subrosa-salvador-1"
+    }
+   ]
+  },
+  {
+   "model": "Salvador 26\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 22\""
+     ],
+     "geometry": {
+      "headAngle": [
+       72
+      ],
+      "seatAngle": [
+       73
+      ],
+      "topTube": [
+       559
+      ],
+      "chainstay": [
+       406
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/subrosa-salvador-26-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "26\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-subrosa-salvador-26-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 22\"",
+     "title": "Subrosa Salvador 26\" BMX Bike",
+     "gen": "Salvador 26\"",
+     "price": "619,99 GBP (prix public, sourcebmx.com)",
+     "weight": "29.91lbs (13.6kg)",
+     "source": "https://www.sourcebmx.com/products/subrosa-salvador-26-bmx-bike",
+     "specs": {
+      "frame": "Chromoly Top Tube & Down Tube",
+      "fork": "Chromoly Steerer Tube and Hi-Ten Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Single Wall",
+      "hubs": "10mm Sealed",
+      "hubsR": "Sealed Cassette",
+      "tires": "2.35\"",
+      "headset": "Integrated",
+      "bar": "MATERIAL: Chromoly",
+      "saddle": "Railed Seat",
+      "pedals": "Plastic"
+     },
+     "id": "3110b19974",
+     "geoId": "bmx-subrosa-salvador-26-1"
+    }
+   ]
+  },
+  {
+   "model": "Salvador FC",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 21\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       533
+      ],
+      "chainstay": [
+       335
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/subrosa-salvador-fc-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-subrosa-salvador-fc-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 21\"",
+     "title": "Subrosa Salvador FC BMX Bike",
+     "gen": "Salvador FC",
+     "price": "599,99 GBP (prix public, sourcebmx.com)",
+     "weight": "27.6lbs (12.5kg)",
+     "source": "https://www.sourcebmx.com/products/subrosa-salvador-fc-bmx-bike",
+     "specs": {
+      "frame": "Chromoly Top Tube & Down Tube",
+      "fork": "Chromoly Steerer Tube and Hi-Ten Legs",
+      "brakes": "V-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Single Wall",
+      "hubs": "10mm Sealed",
+      "hubsR": "Sealed Freecoaster",
+      "tires": "2.35\"",
+      "headset": "Integrated",
+      "stem": "Alloy Top Load",
+      "bar": "MATERIAL: Chromoly",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Plastic"
+     },
+     "id": "0c4b73f156",
+     "geoId": "bmx-subrosa-salvador-fc-1"
+    }
+   ]
+  },
+  {
+   "model": "Salvador XL",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "20\"",
+      "TT 21\""
+     ],
+     "geometry": {
+      "headAngle": [
+       71,
+       75
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/subrosa-salvador-xl-bmx-bike",
+      "https://www.sourcebmx.com/products/subrosa-salvador-xl-bmx-bike-1",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-subrosa-salvador-xl-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 21\"",
+     "title": "Subrosa Salvador XL BMX Bike",
+     "gen": "Salvador XL",
+     "price": "579,99 GBP (prix public, sourcebmx.com)",
+     "weight": "26.24lbs (11.9kg)",
+     "source": "https://www.sourcebmx.com/products/subrosa-salvador-xl-bmx-bike-1",
+     "specs": {
+      "frame": "Chromoly Front Triangle",
+      "fork": "100% Chromoly With Tapered Fork Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Single Wall",
+      "hubs": "10mm Sealed",
+      "hubsR": "Sealed Freecoaster",
+      "tires": "2.35\"",
+      "headset": "Integrated",
+      "bar": "MATERIAL: Chromoly",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Plastic"
+     },
+     "id": "80aed606a3",
+     "geoId": "bmx-subrosa-salvador-xl-1"
+    },
+    {
+     "build": "Salvador XL",
+     "title": "Subrosa Salvador XL BMX Bike",
+     "gen": "Salvador XL",
+     "price": "579,99 GBP (prix public, sourcebmx.com)",
+     "weight": "25.9lbs",
+     "source": "https://www.sourcebmx.com/products/subrosa-salvador-xl-bmx-bike",
+     "specs": {
+      "frame": "Chromoly Top Tube & Down Tube",
+      "fork": "Chromoly Steerer Tube and Hi-Ten Legs",
+      "brakes": "V-Brake",
+      "crank": "MATERIAL:",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Single Wall",
+      "hubs": "10mm Sealed",
+      "hubsR": "Sealed Cassette",
+      "tires": "2.35\"",
+      "headset": "Integrated",
+      "bar": "MATERIAL:",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "64a36d34dd",
+     "geoId": "bmx-subrosa-salvador-xl-1"
+    }
+   ]
+  },
+  {
+   "model": "Sono",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20.5\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       521
+      ],
+      "chainstay": [
+       335
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/subrosa-sono-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-subrosa-sono-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.5\"",
+     "title": "Subrosa Sono BMX Bike",
+     "gen": "Sono",
+     "price": "459,99 GBP (prix public, sourcebmx.com)",
+     "weight": "26lbs (11.8kg)",
+     "source": "https://www.sourcebmx.com/products/subrosa-sono-bmx-bike",
+     "specs": {
+      "frame": "100% Hi-Ten Steel",
+      "fork": "100% Hi-Ten Steel",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Single Wall",
+      "hubs": "10mm Loose Ball",
+      "hubsR": "14mm Sealed Cassette",
+      "tires": "2.35\"",
+      "headset": "Threadless",
+      "stem": "Alloy Top Load",
+      "bar": "MATERIAL: 100% Hi-Ten Steel",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "d5e378d694",
+     "geoId": "bmx-subrosa-sono-1"
+    }
+   ]
+  },
+  {
+   "model": "Sono XL",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 21\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       533
+      ],
+      "chainstay": [
+       335
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/subrosa-sono-xl-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-subrosa-sono-xl-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 21\"",
+     "title": "Subrosa Sono XL BMX Bike",
+     "gen": "Sono XL",
+     "price": "459,99 GBP (prix public, sourcebmx.com)",
+     "weight": "26.6lbs (12.1kg)",
+     "source": "https://www.sourcebmx.com/products/subrosa-sono-xl-bmx-bike",
+     "specs": {
+      "frame": "100% Hi-Ten Steel",
+      "fork": "Chromoly Steerer Tube and Hi-Ten Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Single Wall",
+      "hubs": "10mm Loose Ball",
+      "hubsR": "Sealed Cassette",
+      "tires": "2.35\"",
+      "headset": "Threadless",
+      "stem": "Alloy Top Load",
+      "bar": "MATERIAL: Hi-Ten",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Plastic"
+     },
+     "id": "1a20779e95",
+     "geoId": "bmx-subrosa-sono-xl-1"
+    }
+   ]
+  },
+  {
+   "model": "Tiro",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20.5\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       521
+      ],
+      "chainstay": [
+       335
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/subrosa-tiro-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-subrosa-tiro-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.5\"",
+     "title": "Subrosa Tiro BMX Bike",
+     "gen": "Tiro",
+     "price": "519,99 GBP (prix public, sourcebmx.com)",
+     "weight": "26.46lbs (12kg)",
+     "source": "https://www.sourcebmx.com/products/subrosa-tiro-bmx-bike",
+     "specs": {
+      "frame": "1020 Hi-Ten Steel",
+      "fork": "Chromoly Steerer Tube and Tapered Hi-Ten Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Single Wall",
+      "hubs": "10mm Loose Ball",
+      "hubsR": "14mm Sealed Cassette",
+      "tires": "2.35\"",
+      "headset": "Integrated",
+      "bar": "MATERIAL: Hi-Ten",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Plastic"
+     },
+     "id": "68683395f0",
+     "geoId": "bmx-subrosa-tiro-1"
+    }
+   ]
+  },
+  {
+   "model": "Tiro 18\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "18\"",
+      "TT 18.5\""
+     ],
+     "geometry": {
+      "headAngle": [
+       71,
+       75
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/subrosa-tiro-18-bmx-bike",
+      "https://www.sourcebmx.com/products/subrosa-tiro-18-bmx-bike-1",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "18\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-subrosa-tiro-18-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 18.5\"",
+     "title": "Subrosa Tiro 18\" BMX Bike",
+     "gen": "Tiro 18\"",
+     "price": "519,99 GBP (prix public, sourcebmx.com)",
+     "weight": "24.18lbs (10.97kg)",
+     "source": "https://www.sourcebmx.com/products/subrosa-tiro-18-bmx-bike-1",
+     "specs": {
+      "frame": "1020 Hi-Ten Steel",
+      "fork": "Chromoly Steerer Tube and Tapered Hi-Ten Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Single Wall",
+      "hubs": "10mm Loose Ball",
+      "hubsR": "14mm Sealed Cassette",
+      "tires": "2.3\"",
+      "headset": "Integrated",
+      "bar": "MATERIAL: Hi-Ten",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Plastic"
+     },
+     "id": "95165204a8",
+     "geoId": "bmx-subrosa-tiro-18-1"
+    },
+    {
+     "build": "Tiro 18\"",
+     "title": "Subrosa Tiro 18\" BMX Bike",
+     "gen": "Tiro 18\"",
+     "price": "469,99 GBP (prix public, sourcebmx.com)",
+     "weight": "24.7lbs",
+     "source": "https://www.sourcebmx.com/products/subrosa-tiro-18-bmx-bike",
+     "specs": {
+      "frame": "100% Hi-Ten Steel",
+      "fork": "Chromoly Steerer Tube and Hi-Ten Legs",
+      "brakes": "V-Brake",
+      "crank": "MATERIAL:",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Single Wall",
+      "hubs": "10mm Loose Ball",
+      "hubsR": "14mm Sealed Cassette",
+      "tires": "2.3\"",
+      "headset": "Integrated",
+      "bar": "MATERIAL:",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "854ee49cba",
+     "geoId": "bmx-subrosa-tiro-18-1"
+    }
+   ]
+  },
+  {
+   "model": "Tiro L",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "20\"",
+      "TT 20.75\""
+     ],
+     "geometry": {
+      "headAngle": [
+       71,
+       75
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/subrosa-tiro-l-bmx-bike",
+      "https://www.sourcebmx.com/products/subrosa-tiro-l-bmx-bike-1",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-subrosa-tiro-l-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.75\"",
+     "title": "Subrosa Tiro L BMX Bike",
+     "gen": "Tiro L",
+     "price": "519,99 GBP (prix public, sourcebmx.com)",
+     "weight": "26.68lbs (12.1kg)",
+     "source": "https://www.sourcebmx.com/products/subrosa-tiro-l-bmx-bike-1",
+     "specs": {
+      "frame": "1020 Hi-Ten Steel",
+      "fork": "Chromoly Steerer Tube and Tapered Hi-Ten Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Single Wall",
+      "hubs": "10mm Loose Ball",
+      "hubsR": "14mm Sealed Cassette",
+      "tires": "2.35\"",
+      "headset": "Integrated",
+      "bar": "MATERIAL: Hi-Ten",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Plastic"
+     },
+     "id": "78e9c176f6",
+     "geoId": "bmx-subrosa-tiro-l-1"
+    },
+    {
+     "build": "Tiro L",
+     "title": "Subrosa Tiro L BMX Bike",
+     "gen": "Tiro L",
+     "price": "479,99 GBP (prix public, sourcebmx.com)",
+     "weight": "26.5lbs",
+     "source": "https://www.sourcebmx.com/products/subrosa-tiro-l-bmx-bike",
+     "specs": {
+      "frame": "Hi Ten Steel",
+      "fork": "Chromoly Steerer Tube – 30mm Offset",
+      "brakes": "Rant Spring Brake V2",
+      "crank": "BB : Sealed Mid",
+      "chainring": "Subrosa Petal 25T Steel",
+      "rims": "Rant Squad 36H Alloy Single Wall",
+      "hubs": "3/8\" Loose Alloy",
+      "hubsR": "14mm Sealed Cassette",
+      "tires": "Rant Squad 2.35\"",
+      "headset": "Rant Bang Ur Headset",
+      "stem": "Rant Trill Top Load",
+      "bar": "100% 1020 Hi-Ten – 2pc 9\"",
+      "saddle": "Subrosa Mid 1pc Platform",
+      "pedals": "Rant Trill Plastic"
+     },
+     "id": "3b2a1f3fa2",
+     "geoId": "bmx-subrosa-tiro-l-1"
+    }
+   ]
+  },
+  {
+   "model": "Tiro XL",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 21\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       533
+      ],
+      "chainstay": [
+       335
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/subrosa-tiro-xl-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-subrosa-tiro-xl-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 21\"",
+     "title": "Subrosa Tiro XL BMX Bike",
+     "gen": "Tiro XL",
+     "price": "479,99 GBP (prix public, sourcebmx.com)",
+     "weight": "26.5lbs (12kg)",
+     "source": "https://www.sourcebmx.com/products/subrosa-tiro-xl-bmx-bike",
+     "specs": {
+      "frame": "1020 Hi-Ten Steel",
+      "fork": "Chromoly Steerer Tube and Hi-Ten Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Single Wall",
+      "hubs": "10mm Loose Ball",
+      "hubsR": "14mm Sealed Cassette",
+      "tires": "2.35\"",
+      "headset": "Integrated",
+      "stem": "Alloy Top Load",
+      "bar": "MATERIAL: Hi-Ten",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Plastic"
+     },
+     "id": "3c2b8df047",
+     "geoId": "bmx-subrosa-tiro-xl-1"
+    }
+   ]
+  },
+  {
+   "model": "Tiro XXL",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 21.25\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       541
+      ],
+      "chainstay": [
+       335
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/subrosa-tiro-xxl-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-subrosa-tiro-xxl-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 21.25\"",
+     "title": "Subrosa Tiro XXL BMX Bike",
+     "gen": "Tiro XXL",
+     "price": "479,99 GBP (prix public, sourcebmx.com)",
+     "weight": "27.12lbs (12kg)",
+     "source": "https://www.sourcebmx.com/products/subrosa-tiro-xxl-bmx-bike",
+     "specs": {
+      "frame": "100% Hi-Ten Steel",
+      "fork": "Chromoly Steerer Tube and Hi-Ten Legs",
+      "brakes": "V-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Single Wall",
+      "hubs": "10mm Loose Ball",
+      "hubsR": "Sealed Cassette",
+      "tires": "2.35\"",
+      "headset": "Integrated",
+      "stem": "Alloy Top Load",
+      "bar": "MATERIAL: Hi-Ten",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Plastic"
+     },
+     "id": "1359a60133",
+     "geoId": "bmx-subrosa-tiro-xxl-1"
+    }
+   ]
+  },
+  {
+   "model": "Wings",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20.25\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       513
+      ],
+      "chainstay": [
+       323
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/subrosa-wings-park-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-subrosa-wings-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.25\"",
+     "title": "Subrosa Wings Park BMX Bike",
+     "gen": "Wings",
+     "price": "519,99 GBP (prix public, sourcebmx.com)",
+     "weight": "25.57lbs (11.6kg)",
+     "source": "https://www.sourcebmx.com/products/subrosa-wings-park-bmx-bike-1",
+     "specs": {
+      "frame": "1020 Hi-Ten Steel",
+      "fork": "Chromoly Steerer Tube and Tapered Hi-Ten Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Avant : has won and competed in some of the biggest contests around the world and is always a crowd and rider favorite. Rim is no longer up and coming, he is here to stay. / Arrière : Single Wall",
+      "hubs": "10mm Loose Ball",
+      "hubsR": "14mm Sealed Cassette",
+      "tires": "2.3\"",
+      "headset": "Integrated",
+      "bar": "MATERIAL: Hi-Ten",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Plastic"
+     },
+     "id": "4e854c3785",
+     "geoId": "bmx-subrosa-wings-1"
+    }
+   ]
+  },
+  {
+   "model": "Wings 18\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 17.5\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       444
+      ],
+      "chainstay": [
+       310
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/subrosa-wings-park-18-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "18\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-subrosa-wings-18-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 17.5\"",
+     "title": "Subrosa Wings Park 18\" BMX Bike",
+     "gen": "Wings 18\"",
+     "price": "519,99 GBP (prix public, sourcebmx.com)",
+     "weight": "24.03lbs (10.9kg)",
+     "source": "https://www.sourcebmx.com/products/subrosa-wings-park-18-bmx-bike-1",
+     "specs": {
+      "frame": "1020 Hi-Ten Steel",
+      "fork": "Chromoly Steerer Tube and Tapered Hi-Ten Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Single Wall",
+      "hubs": "10mm Loose Ball",
+      "hubsR": "14mm Sealed Cassette",
+      "tires": "2.3\"",
+      "headset": "Integrated",
+      "bar": "MATERIAL: Hi-Ten",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Plastic"
+     },
+     "id": "02e8394fc5",
+     "geoId": "bmx-subrosa-wings-18-1"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-09"
+}

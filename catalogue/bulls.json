@@ -1,0 +1,147 @@
+{
+ "brand": "Bulls",
+ "models": [
+  {
+   "model": "Barbar",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2020,
+    2022,
+    2025
+   ],
+   "geo": [
+    {
+     "years": [
+      2025
+     ],
+     "sizes": [
+      "MD"
+     ],
+     "geometry": {
+      "reach": [
+       374
+      ],
+      "stack": [
+       360
+      ],
+      "headAngle": [
+       74.5
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       469
+      ],
+      "seatTube": [
+       320
+      ],
+      "headTube": [
+       100
+      ],
+      "chainstay": [
+       365
+      ],
+      "wheelbase": [
+       883
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/bulls-barbar-2025/"
+     ],
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-bulls-barbar-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2020",
+     "build": "Barbar",
+     "title": "BULLS Barbar 2020",
+     "gen": "Barbar",
+     "price": "432 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/bulls-barbar-2020/",
+     "specs": {
+      "frame": "Alloy",
+      "fork": "Hi-Ten",
+      "brakes": "Tektro 907 U-Brake",
+      "crank": "Shun Shing SS-901-1",
+      "chain": "KMC S1",
+      "cassette": "14T.",
+      "rims": "BF-1",
+      "hubs": "Formula DX 21F",
+      "hubsR": "Formula DX 46R",
+      "tires": "Kenda",
+      "headset": "CH-288TBW",
+      "stem": "In-Tek ITC-7230",
+      "bar": "BMX-317-ENM",
+      "post": "Alloy 25,4 x 160mm",
+      "saddle": "VL-7130",
+      "pedals": "Wellgo 984DU"
+     },
+     "id": "b9870ecc58",
+     "geoId": "bmx-bulls-barbar-1"
+    },
+    {
+     "year": "2022",
+     "build": "Barbar",
+     "title": "BULLS Barbar 2022",
+     "gen": "Barbar",
+     "price": "594 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/bulls-barbar-2022/",
+     "specs": {
+      "frame": "Aluminium",
+      "fork": "Hi-Ten",
+      "brakes": "Felgenbremse",
+      "crank": "one piece 39T",
+      "rims": "20 Zoll",
+      "hubs": "FORMULA DX",
+      "hubsR": "FORMULA DX",
+      "tires": "KENDA K-841",
+      "headset": "Oryg Rotor",
+      "stem": "Aluminium",
+      "bar": "BMX",
+      "post": "BMX",
+      "saddle": "BULLS BMX",
+      "pedals": "wellgo"
+     },
+     "id": "38cdada9cf",
+     "geoId": "bmx-bulls-barbar-1"
+    },
+    {
+     "year": "2025",
+     "build": "Barbar",
+     "title": "BULLS BARBAR 2025",
+     "gen": "Barbar",
+     "price": "594 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/bulls-barbar-2025/",
+     "specs": {
+      "frame": "Hi-Ten steel",
+      "fork": "Hi-Ten BMX",
+      "brakes": "mechanical rim brake",
+      "chain": "KMC S1",
+      "rims": "Bulls BF-1 Kids",
+      "hubs": "FORMULA DX-21F",
+      "hubsR": "FORMULA DX-46R",
+      "tires": "KENDA BMX",
+      "headset": "FSA, TH-848",
+      "stem": "Bulls BMX",
+      "bar": "BMX",
+      "post": "Aluminium support with integrated saddle",
+      "saddle": "BULLS BMX",
+      "pedals": "Bulls BMX Platform Pedals"
+     },
+     "id": "3edaa88ce5",
+     "geoId": "bmx-bulls-barbar-1"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-09"
+}

@@ -1,0 +1,605 @@
+{
+ "brand": "Huffy",
+ "models": [
+  {
+   "model": "Axilus",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2021,
+    2022
+   ],
+   "geo": [
+    {
+     "years": [
+      2021,
+      2022
+     ],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://bikes.fan/huffy-axilus-bmx-race-bike-2021/",
+      "https://bikes.fan/huffy-axilus-bmx-race-bike-2022/"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-huffy-axilus-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2021",
+     "build": "Axilus",
+     "title": "Huffy Axilus BMX Race Bike 2021",
+     "gen": "Axilus",
+     "price": "234 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/huffy-axilus-bmx-race-bike-2021/",
+     "specs": {
+      "brakes": "rim",
+      "bb": "Euro square taper BB provides great performance value and ease of maintenance",
+      "rims": "Adjustable rear V-brake for solid braking on alloy rims wrapped in grippy rubber tires",
+      "tires": "Adjustable rear V-brake for solid braking on alloy rims wrapped in grippy rubber tires"
+     },
+     "id": "bf6aecb9b1",
+     "geoId": "bmx-huffy-axilus-1"
+    },
+    {
+     "year": "2022",
+     "build": "Axilus",
+     "title": "Huffy Axilus BMX Race Bike 2022",
+     "gen": "Axilus",
+     "price": "234 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/huffy-axilus-bmx-race-bike-2022/",
+     "specs": {
+      "brakes": "rim",
+      "bb": "Euro square taper BB provides great performance value and ease of maintenance",
+      "rims": "Adjustable rear V-brake for solid braking on alloy rims wrapped in grippy rubber tires",
+      "tires": "Adjustable rear V-brake for solid braking on alloy rims wrapped in grippy rubber tires"
+     },
+     "id": "18157868bb",
+     "geoId": "bmx-huffy-axilus-1"
+    }
+   ]
+  },
+  {
+   "model": "Enigma",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2021
+   ],
+   "geo": [
+    {
+     "years": [
+      2021
+     ],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://bikes.fan/huffy-enigma-bmx-race-bike-2021/"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-huffy-enigma-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2021",
+     "build": "Enigma",
+     "title": "Huffy Enigma BMX Race Bike 2021",
+     "gen": "Enigma",
+     "price": "289 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/huffy-enigma-bmx-race-bike-2021/",
+     "specs": {
+      "brakes": "rim",
+      "bb": "Euro square taper BB provides great performance value and ease of maintenance",
+      "rims": "Adjustable rear V-brake for solid braking on alloy rims wrapped in grippy rubber tires",
+      "tires": "Adjustable rear V-brake for solid braking on alloy rims wrapped in grippy rubber tires"
+     },
+     "id": "7e6635aac8",
+     "geoId": "bmx-huffy-enigma-1"
+    }
+   ]
+  },
+  {
+   "model": "Exist",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2021
+   ],
+   "geo": [
+    {
+     "years": [
+      2021
+     ],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://bikes.fan/huffy-exist-bmx-race-bike-2021/"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-huffy-exist-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2021",
+     "build": "Exist",
+     "title": "Huffy Exist BMX Race Bike 2021",
+     "gen": "Exist",
+     "price": "189 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/huffy-exist-bmx-race-bike-2021/",
+     "specs": {
+      "brakes": "rim",
+      "bb": "Euro square taper BB provides great performance value and ease of maintenance",
+      "rims": "Adjustable rear V-brake for solid braking on alloy rims wrapped in grippy rubber tires",
+      "tires": "Adjustable rear V-brake for solid braking on alloy rims wrapped in grippy rubber tires"
+     },
+     "id": "af70d22313",
+     "geoId": "bmx-huffy-exist-1"
+    }
+   ]
+  },
+  {
+   "model": "Exist 24\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [
+    2022
+   ],
+   "geo": [
+    {
+     "years": [
+      2022
+     ],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://bikes.fan/huffy-exist-bmx-race-bike-2022/"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "24\""
+     },
+     "id": "bmx-huffy-exist-24-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2022",
+     "build": "Exist 24\"",
+     "title": "Huffy Exist BMX Race Bike 2022",
+     "gen": "Exist 24\"",
+     "price": "229 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/huffy-exist-bmx-race-bike-2022/",
+     "specs": {
+      "brakes": "rim",
+      "bb": "Euro square taper BB provides great performance value and ease of maintenance",
+      "rims": "Adjustable rear V-brake for solid braking on alloy rims wrapped in grippy rubber tires",
+      "tires": "Adjustable rear V-brake for solid braking on alloy rims wrapped in grippy rubber tires"
+     },
+     "id": "7e5338867c",
+     "geoId": "bmx-huffy-exist-24-1"
+    }
+   ]
+  },
+  {
+   "model": "HX",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Race",
+   "category": "Race",
+   "rearSuspension": false,
+   "years": [
+    2022
+   ],
+   "geo": [
+    {
+     "years": [
+      2022
+     ],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://bikes.fan/huffy-hx-pro-bmx-race-bike-2022/"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-huffy-hx-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2022",
+     "build": "Pro",
+     "title": "Huffy HX Pro BMX Race Bike 2022",
+     "gen": "HX",
+     "price": "168 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/huffy-hx-pro-bmx-race-bike-2022/",
+     "specs": {
+      "brakes": "Rim",
+      "bb": "Euro square taper BB provides great performance value and ease of maintenance",
+      "rims": "Adjustable rear V-brake for solid braking on alloy rims wrapped in grippy rubber tires",
+      "tires": "Adjustable rear V-brake for solid braking on alloy rims wrapped in grippy rubber tires"
+     },
+     "id": "acdbe62a21",
+     "geoId": "bmx-huffy-hx-1"
+    }
+   ]
+  },
+  {
+   "model": "HX Comp",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2021,
+    2022
+   ],
+   "geo": [
+    {
+     "years": [
+      2021,
+      2022
+     ],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://bikes.fan/huffy-hx-comp-bmx-race-bike-2021/",
+      "https://bikes.fan/huffy-hx-comp-bmx-race-bike-2022/"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-huffy-hx-comp-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2021",
+     "build": "HX Comp",
+     "title": "Huffy HX Comp BMX Race Bike 2021",
+     "gen": "HX Comp",
+     "price": "149 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/huffy-hx-comp-bmx-race-bike-2021/",
+     "specs": {
+      "brakes": "rim",
+      "bb": "Euro square taper BB provides great performance value and ease of maintenance",
+      "rims": "Adjustable rear V-brake for solid braking on alloy rims wrapped in grippy rubber tires",
+      "tires": "Adjustable rear V-brake for solid braking on alloy rims wrapped in grippy rubber tires"
+     },
+     "id": "304d003f24",
+     "geoId": "bmx-huffy-hx-comp-1"
+    },
+    {
+     "year": "2022",
+     "build": "HX Comp",
+     "title": "Huffy HX Comp BMX Race Bike 2022",
+     "gen": "HX Comp",
+     "price": "164 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/huffy-hx-comp-bmx-race-bike-2022/",
+     "specs": {
+      "brakes": "rim",
+      "bb": "Euro square taper BB provides great performance value and ease of maintenance",
+      "rims": "Adjustable rear V-brake for solid braking on alloy rims wrapped in grippy rubber tires",
+      "tires": "Adjustable rear V-brake for solid braking on alloy rims wrapped in grippy rubber tires"
+     },
+     "id": "f2fef09327",
+     "geoId": "bmx-huffy-hx-comp-1"
+    }
+   ]
+  },
+  {
+   "model": "HX Pro Racer",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Race",
+   "category": "Race",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "20\""
+     ],
+     "geometry": {
+      "headAngle": [
+       74.5
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/huffy-hx-pro-racer-20-bmx-race-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-huffy-hx-pro-racer-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "HX Pro Racer",
+     "title": "Huffy HX Pro Racer 20\" BMX Race Bike",
+     "gen": "HX Pro Racer",
+     "price": "349,99 GBP (prix public, sourcebmx.com)",
+     "weight": "24.25lbs (11kg)",
+     "source": "https://www.sourcebmx.com/products/huffy-hx-pro-racer-20-bmx-race-bike",
+     "specs": {
+      "bb": "TYPE :",
+      "headset": "TYPE :",
+      "accessories": "Rotor (gyro) : TABS :"
+     },
+     "id": "6fd37cf05c",
+     "geoId": "bmx-huffy-hx-pro-racer-1"
+    }
+   ]
+  },
+  {
+   "model": "Revolt",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2021,
+    2022
+   ],
+   "geo": [
+    {
+     "years": [
+      2021,
+      2022
+     ],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://bikes.fan/huffy-revolt-bmx-bike-2021/",
+      "https://bikes.fan/huffy-revolt-bmx-bike-2022/"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-huffy-revolt-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2021",
+     "build": "Revolt",
+     "title": "Huffy Revolt BMX Bike 2021",
+     "gen": "Revolt",
+     "price": "179 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/huffy-revolt-bmx-bike-2021/",
+     "specs": {
+      "rims": "20in"
+     },
+     "id": "7e63393a85",
+     "geoId": "bmx-huffy-revolt-1"
+    },
+    {
+     "year": "2022",
+     "build": "Revolt",
+     "title": "Huffy Revolt BMX Bike 2022",
+     "gen": "Revolt",
+     "price": "194 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/huffy-revolt-bmx-bike-2022/",
+     "specs": {
+      "rims": "20in"
+     },
+     "id": "ef0b88c380",
+     "geoId": "bmx-huffy-revolt-1"
+    }
+   ]
+  },
+  {
+   "model": "Symbol",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2022
+   ],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20\"",
+      "TT 20.75\""
+     ],
+     "geometry": {
+      "topTube": [
+       508,
+       526
+      ]
+     },
+     "sources": [
+      "https://alansbmx.com/products/huffy-symbol-20-7-tt-bmx-bike-abys-blue",
+      "https://www.sourcebmx.com/products/huffy-symbol-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-huffy-symbol-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20\"",
+     "title": "Huffy Symbol BMX Bike",
+     "gen": "Symbol",
+     "price": "219,99 GBP (prix public, sourcebmx.com)",
+     "weight": "28.8lbs (13.1kg)",
+     "source": "https://www.sourcebmx.com/products/huffy-symbol-bmx-bike",
+     "specs": {
+      "frame": "100% Hi-Ten Steel",
+      "fork": "Steel",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Steel",
+      "chainring": "25T",
+      "bb": "USA Sealed",
+      "rims": "Alloy",
+      "hubs": "10mm Loose Ball",
+      "hubsR": "14mm Semi-Sealed Cassette",
+      "tires": "2.125\"",
+      "headset": "Integrated",
+      "stem": "Alloy Top Load",
+      "bar": "MATERIAL: Steel",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Plastic"
+     },
+     "id": "c4c01b37dc",
+     "geoId": "bmx-huffy-symbol-1"
+    },
+    {
+     "build": "TT 20.75\"",
+     "title": "Huffy Symbol 20.7\" TT Bike Charcoal",
+     "gen": "Symbol",
+     "price": "219,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/huffy-symbol-20-7-tt-bmx-bike-charcoal",
+     "specs": {
+      "frame": "and Fork Material: Hi-Ten Steel",
+      "brakes": "Type: U-Brake Rim Brake on rear. Front brake included. — levier : Alloy/Resin ATB type",
+      "bb": "type: 19mm American Loose Ball",
+      "headset": "type: 1-1/8 Semi-Integrated",
+      "post": "size: 25.4mm seat post",
+      "accessories": "Pegs : 2 included (you will need a long 17mm socket or tool like this to fit them) · Collier de selle : 28.6mm with 6mm Allen bolt"
+     },
+     "id": "bbe9c431a8",
+     "geoId": "bmx-huffy-symbol-1"
+    },
+    {
+     "year": "2022",
+     "build": "Symbol",
+     "title": "Huffy Symbol Freestyle BMX Bike 2022",
+     "gen": "Symbol",
+     "price": "229 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/huffy-symbol-freestyle-bmx-bike-2022/",
+     "specs": {
+      "brakes": "rim",
+      "bb": "Euro square taper BB provides great performance value and ease of maintenance",
+      "rims": "Rear U-brake for solid braking on alloy rims wrapped in grippy rubber tires",
+      "tires": "Rear U-brake for solid braking on alloy rims wrapped in grippy rubber tires"
+     },
+     "id": "3771b5402f",
+     "geoId": "bmx-huffy-symbol-1"
+    }
+   ]
+  },
+  {
+   "model": "Symbol 16\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 16.75\""
+     ],
+     "geometry": {
+      "topTube": [
+       425
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/huffy-symbol-16-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "16\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-huffy-symbol-16-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 16.75\"",
+     "title": "Huffy Symbol 16\" BMX Bike",
+     "gen": "Symbol 16\"",
+     "price": "219,99 GBP (prix public, sourcebmx.com)",
+     "weight": "TBC",
+     "source": "https://www.sourcebmx.com/products/huffy-symbol-16-bmx-bike",
+     "specs": {
+      "frame": "100% Hi-Ten Steel",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Steel",
+      "chainring": "25T",
+      "bb": "USA Sealed",
+      "rims": "Single Wall",
+      "hubs": "10mm Loose Ball",
+      "hubsR": "14mm Semi-Sealed Cassette",
+      "tires": "1.95\"",
+      "headset": "1 1/8\" Threadless",
+      "bar": "MATERIAL: Steel",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Plastic"
+     },
+     "id": "e83f29e352",
+     "geoId": "bmx-huffy-symbol-16-1"
+    },
+    {
+     "build": "Symbol 16\"",
+     "title": "Huffy Symbol 16 Inch Bike Candy Red",
+     "gen": "Symbol 16\"",
+     "price": "219,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/huffy-symbol-16-inch-bmx-bike-candy-red",
+     "specs": {
+      "frame": "and Fork Material: Hi-Ten Steel",
+      "brakes": "Type: U-Brake Rim Brakes on rear/caliper front — levier : Alloy/Resin ATB type",
+      "bb": "type: 19mm American Looseball (upgradable to sealed)",
+      "headset": "Integrated",
+      "stem": "Top load",
+      "post": "size: 25.4mm seat post",
+      "saddle": "Lightweight one piece seat & post",
+      "chainring": "Braquet 25/9",
+      "accessories": "Collier de selle : 28.6mm with 6mm Allen bolt Crank: 3 piece 8 spline"
+     },
+     "id": "7d902a13cd",
+     "geoId": "bmx-huffy-symbol-16-1"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-09"
+}

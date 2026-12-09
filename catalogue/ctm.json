@@ -1,0 +1,249 @@
+{
+ "brand": "CTM",
+ "models": [
+  {
+   "model": "POP CrMo",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2024
+   ],
+   "geo": [
+    {
+     "years": [
+      2024
+     ],
+     "sizes": [
+      "20\"",
+      "21\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75,
+       75
+      ],
+      "seatAngle": [
+       71,
+       71
+      ],
+      "topTube": [
+       520,
+       534
+      ],
+      "seatTube": [
+       222,
+       222
+      ],
+      "chainstay": [
+       336,
+       336
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/ctm-pop-crmo-2024/"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-ctm-pop-crmo-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2024",
+     "build": "POP CrMo",
+     "title": "CTM POP CrMo 2024",
+     "gen": "POP CrMo",
+     "price": "584 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/ctm-pop-crmo-2024/",
+     "specs": {
+      "frame": "4131 CrMo, 20.5\", 21\"",
+      "fork": "CRMO unicrown, 20\"",
+      "brakes": "Alhonga U-brake",
+      "crank": "CTM 25T, 170mm CrMo",
+      "chain": "KMC HL1-W/70L",
+      "rims": "CTM GRIT 20\", 36H",
+      "hubsR": "FALCON 36H, 4-bearing, female",
+      "tires": "INNOVA Mimosa 20x2.3\"",
+      "headset": "NECO H52",
+      "stem": "CTM 50/22.2mm",
+      "bar": "CTM CRMO 22.2dia, 730x220mm",
+      "post": "integrated 150mm",
+      "saddle": "CTM BMX",
+      "pedals": "HT-PA09"
+     },
+     "id": "a32c38c8d4",
+     "geoId": "bmx-ctm-pop-crmo-1"
+    }
+   ]
+  },
+  {
+   "model": "Sprig 16\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [
+    2022,
+    2023,
+    2024
+   ],
+   "geo": [
+    {
+     "years": [
+      2022,
+      2023
+     ],
+     "sizes": [
+      "OS"
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       424
+      ],
+      "seatTube": [
+       200
+      ],
+      "chainstay": [
+       286
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/ctm-sprig-16-2022/",
+      "https://bikes.fan/ctm-sprig-2023/"
+     ],
+     "frame": {
+      "wheel": "16\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-ctm-sprig-16-1"
+    },
+    {
+     "years": [
+      2024
+     ],
+     "sizes": [
+      "OS"
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       420
+      ],
+      "seatTube": [
+       200
+      ],
+      "chainstay": [
+       282
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/ctm-sprig-2024/"
+     ],
+     "frame": {
+      "wheel": "16\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-ctm-sprig-16-2"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2022",
+     "build": "Sprig 16\"",
+     "title": "CTM SPRIG 16\" 2022",
+     "gen": "Sprig 16\"",
+     "price": "356 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/ctm-sprig-16-2022/",
+     "specs": {
+      "frame": "Hi-Ten",
+      "fork": "Hi Ten unicorn, 16\"",
+      "brakes": "Alhonga U-brake",
+      "crank": "CTM 25T, 140mm",
+      "chain": "KMC S1/70L",
+      "rims": "CTM 16\", 28H",
+      "hubsR": "CTM 28H",
+      "tires": "INNOVA Mimosa 16x2.10\"",
+      "headset": "NECO H852",
+      "stem": "CTM 40/22.2mm",
+      "bar": "CTM 22.2dia, 600mm",
+      "post": "integrated",
+      "saddle": "CTM kids BMX",
+      "pedals": "VPE-229"
+     },
+     "id": "01a81738e5",
+     "geoId": "bmx-ctm-sprig-16-1"
+    },
+    {
+     "year": "2023",
+     "build": "Sprig 16\"",
+     "title": "CTM SPRIG 2023",
+     "gen": "Sprig 16\"",
+     "price": "378 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/ctm-sprig-2023/",
+     "specs": {
+      "frame": "Hi-Ten",
+      "fork": "Hi Ten unicorn, 16\"",
+      "brakes": "Alhonga U-brake",
+      "crank": "CTM 25T, 140mm",
+      "chain": "KMC S1/70L",
+      "rims": "CTM 16\", 28H",
+      "hubsR": "CTM 28H",
+      "tires": "INNOVA Mimosa 16x2.10\"",
+      "headset": "NECO H852",
+      "stem": "CTM 40/22.2mm",
+      "bar": "CTM 22.2dia, 600mm",
+      "post": "integrated",
+      "saddle": "CTM kids BMX",
+      "pedals": "VPE-229"
+     },
+     "id": "b5a7f76739",
+     "geoId": "bmx-ctm-sprig-16-1"
+    },
+    {
+     "year": "2024",
+     "build": "Sprig 16\"",
+     "title": "CTM SPRIG 2024",
+     "gen": "Sprig 16\"",
+     "price": "378 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/ctm-sprig-2024/",
+     "specs": {
+      "frame": "Hi-Ten",
+      "fork": "Hi Ten unicorn, 16\"",
+      "brakes": "Alhonga U-brake",
+      "crank": "CTM 25T, 140mm",
+      "chain": "KMC S1/70L",
+      "rims": "CTM 16\", 28H",
+      "hubsR": "CTM 28H",
+      "tires": "INNOVA Mimosa 16x2.10\"",
+      "headset": "NECO H852",
+      "stem": "CTM 40/22.2mm",
+      "bar": "CTM 22.2dia, 600mm",
+      "post": "integrated",
+      "saddle": "CTM kids BMX",
+      "pedals": "VPE-229"
+     },
+     "id": "b3ed01df8c",
+     "geoId": "bmx-ctm-sprig-16-2"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-09"
+}
