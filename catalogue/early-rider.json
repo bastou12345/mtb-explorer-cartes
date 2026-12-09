@@ -77,11 +77,18 @@
       ],
       "chainstay": [
        233
+      ],
+      "stemLength": [
+       35
+      ],
+      "barRise": [
+       35
       ]
      },
      "sources": [
       "https://www.earlyrider.com/products/belter-12",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "12\"",
@@ -161,11 +168,18 @@
       ],
       "wheelbase": [
        662
+      ],
+      "stemLength": [
+       35
+      ],
+      "barRise": [
+       35
       ]
      },
      "sources": [
       "https://www.earlyrider.com/products/belter-14-kids-bike-age-3-5",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "14\"",
@@ -248,11 +262,21 @@
       ],
       "wheelbase": [
        750
+      ],
+      "crankLength": [
+       90.0
+      ],
+      "stemLength": [
+       35
+      ],
+      "barRise": [
+       25
       ]
      },
      "sources": [
       "https://www.earlyrider.com/products/belter-16-kids-bike-automatic-age-4-6",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "16\"",
@@ -335,11 +359,21 @@
       ],
       "wheelbase": [
        750
+      ],
+      "crankLength": [
+       90.0
+      ],
+      "stemLength": [
+       35
+      ],
+      "barRise": [
+       35
       ]
      },
      "sources": [
       "https://www.earlyrider.com/products/belter-16-kids-bike-age-4-6",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "16\"",
@@ -422,11 +456,21 @@
       ],
       "wheelbase": [
        870
+      ],
+      "crankLength": [
+       110.0
+      ],
+      "stemLength": [
+       35
+      ],
+      "barRise": [
+       30
       ]
      },
      "sources": [
       "https://www.earlyrider.com/products/belter-20-kids-bike-automatic-age-6-8",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -523,12 +567,25 @@
       "wheelbase": [
        950,
        992
+      ],
+      "crankLength": [
+       150.0,
+       130.0
+      ],
+      "stemLength": [
+       35,
+       35
+      ],
+      "barRise": [
+       null,
+       30
       ]
      },
      "sources": [
       "https://www.earlyrider.com/products/belter-24-kids-bike-age-8-11",
       "https://www.earlyrider.com/products/belter-24my24-25",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "24\"",
@@ -635,11 +692,15 @@
       ],
       "chainstay": [
        233
+      ],
+      "stemLength": [
+       35
       ]
      },
      "sources": [
       "https://www.earlyrider.com/products/big-foot-12-kids-balance-bike",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "12\"",
@@ -689,10 +750,20 @@
    "geo": [
     {
      "years": [],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "stemLength": [
+       60
+      ],
+      "barRise": [
+       20
+      ]
+     },
      "sources": [
-      "https://www.earlyrider.com/products/bonsai-balance-bike-for-two-year-old"
+      "https://www.earlyrider.com/products/bonsai-balance-bike-for-two-year-old",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {},
@@ -770,11 +841,21 @@
       ],
       "wheelbase": [
        899
+      ],
+      "crankLength": [
+       110.0
+      ],
+      "stemLength": [
+       35
+      ],
+      "barRise": [
+       25
       ]
      },
      "sources": [
       "https://www.earlyrider.com/products/charger-20-kids-mountainbike-age-6-8",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -850,11 +931,15 @@
       ],
       "chainstay": [
        233
+      ],
+      "stemLength": [
+       35
       ]
      },
      "sources": [
       "https://www.earlyrider.com/products/charger-12-incl-brake",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "12\"",
@@ -934,11 +1019,21 @@
       ],
       "wheelbase": [
        750
+      ],
+      "crankLength": [
+       90.0
+      ],
+      "stemLength": [
+       35
+      ],
+      "barRise": [
+       22
       ]
      },
      "sources": [
       "https://www.earlyrider.com/products/charger-16-kids-mountainbike-age-4-6",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "16\"",
@@ -1022,11 +1117,21 @@
       ],
       "wheelbase": [
        993
+      ],
+      "crankLength": [
+       127.0
+      ],
+      "stemLength": [
+       35
+      ],
+      "barRise": [
+       25
       ]
      },
      "sources": [
       "https://www.earlyrider.com/products/charger-24-kids-mountainbike-age-8-11",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "24\"",
@@ -1160,11 +1265,18 @@
       ],
       "wheelbase": [
        1065
+      ],
+      "crankLength": [
+       150.0
+      ],
+      "stemLength": [
+       35
       ]
      },
      "sources": [
       "https://www.earlyrider.com/products/hellion-x24-factory-second",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "frame": "Aluminium"
@@ -1296,11 +1408,21 @@
       ],
       "wheelbase": [
        870
+      ],
+      "crankLength": [
+       110.0
+      ],
+      "stemLength": [
+       35
+      ],
+      "barRise": [
+       30
       ]
      },
      "sources": [
       "https://www.earlyrider.com/products/seeker-20-kids-trail-bike-6-8",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -1376,11 +1498,18 @@
       ],
       "chainstay": [
        233
+      ],
+      "stemLength": [
+       35
+      ],
+      "barRise": [
+       35
       ]
      },
      "sources": [
       "https://www.earlyrider.com/products/seeker-12",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "12\"",
@@ -1460,11 +1589,18 @@
       ],
       "wheelbase": [
        662
+      ],
+      "stemLength": [
+       35
+      ],
+      "barRise": [
+       22
       ]
      },
      "sources": [
       "https://www.earlyrider.com/products/seeker-14-kids-trail-bike-age-3-5",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "14\"",
@@ -1548,11 +1684,21 @@
       ],
       "wheelbase": [
        750
+      ],
+      "crankLength": [
+       90.0
+      ],
+      "stemLength": [
+       35
+      ],
+      "barRise": [
+       22
       ]
      },
      "sources": [
       "https://www.earlyrider.com/products/seeker-16-kids-trail-bike-age-4-6",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "16\"",
@@ -1636,11 +1782,21 @@
       ],
       "wheelbase": [
        992
+      ],
+      "crankLength": [
+       127.0
+      ],
+      "stemLength": [
+       35
+      ],
+      "barRise": [
+       30
       ]
      },
      "sources": [
       "https://www.earlyrider.com/products/seeker-24-kids-trail-bike-age-8-11",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "24\"",

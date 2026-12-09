@@ -52,6 +52,30 @@
        364,
        364,
        391
+      ],
+      "crankLength": [
+       140.0,
+       150.0,
+       160.0,
+       175.0,
+       175.0,
+       175.0
+      ],
+      "stemLength": [
+       30,
+       30,
+       48,
+       50,
+       50,
+       50
+      ],
+      "barRise": [
+       64,
+       102,
+       165,
+       203,
+       216,
+       216
       ]
      },
      "sources": [
@@ -61,7 +85,8 @@
       "https://www.sourcebmx.com/products/jet-bmx-accelerator-pro-bmx-race-bike",
       "https://www.sourcebmx.com/products/jet-bmx-accelerator-pro-xl-bmx-race-bike",
       "https://www.sourcebmx.com/products/jet-bmx-accelerator-pro-xxl-bmx-race-bike",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -262,11 +287,24 @@
       ],
       "chainstay": [
        391
+      ],
+      "crankLength": [
+       175.0
+      ],
+      "stemLength": [
+       50
+      ],
+      "barWidth": [
+       698
+      ],
+      "barRise": [
+       165
       ]
      },
      "sources": [
       "https://www.sourcebmx.com/products/jet-bmx-accelerator-24-cruiser-race-bike",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "24\"",
@@ -317,10 +355,17 @@
    "geo": [
     {
      "years": [],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "barRise": [
+       203
+      ]
+     },
      "sources": [
-      "https://www.sourcebmx.com/products/jet-bmx-block-bmx-bike"
+      "https://www.sourcebmx.com/products/jet-bmx-block-bmx-bike",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
@@ -375,11 +420,18 @@
      "geometry": {
       "topTube": [
        521
+      ],
+      "crankLength": [
+       170.0
+      ],
+      "barRise": [
+       203
       ]
      },
      "sources": [
       "https://www.sourcebmx.com/products/jet-bmx-generate-bmx-bike",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -713,11 +765,15 @@
       ],
       "chainstay": [
        273
+      ],
+      "barRise": [
+       165
       ]
      },
      "sources": [
       "https://www.sourcebmx.com/products/jet-bmx-yoof-16-bmx-bike",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "16\"",

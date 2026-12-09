@@ -12,11 +12,18 @@
    "geo": [
     {
      "years": [],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "crankLength": [
+       140.0
+      ]
+     },
      "sources": [
       "https://www.albes.com/products/lynx-16-bmx-black",
-      "https://www.albes.com/products/lynx-16-bmx-blue"
+      "https://www.albes.com/products/lynx-16-bmx-blue",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {

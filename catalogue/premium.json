@@ -25,10 +25,23 @@
       ],
       "seatAngle": [
        71.5
+      ],
+      "crankLength": [
+       175.0
+      ],
+      "stemLength": [
+       50
+      ],
+      "forkOffset": [
+       28
+      ],
+      "barRise": [
+       235
       ]
      },
      "sources": [
-      "https://bikes.fan/premium-la-vida-2021/"
+      "https://bikes.fan/premium-la-vida-2021/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\""
@@ -93,10 +106,17 @@
       ],
       "seatAngle": [
        72
+      ],
+      "stemLength": [
+       50
+      ],
+      "barRise": [
+       222
       ]
      },
      "sources": [
-      "https://bikes.fan/premium-stray-2021/"
+      "https://bikes.fan/premium-stray-2021/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -165,10 +185,27 @@
       "seatAngle": [
        72,
        72
+      ],
+      "crankLength": [
+       175.0,
+       175.0
+      ],
+      "stemLength": [
+       50,
+       50
+      ],
+      "forkOffset": [
+       28,
+       28
+      ],
+      "barRise": [
+       229,
+       229
       ]
      },
      "sources": [
-      "https://bikes.fan/premium-subway-2021/"
+      "https://bikes.fan/premium-subway-2021/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\""

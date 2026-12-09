@@ -55,10 +55,20 @@
    "geo": [
     {
      "years": [],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "barWidth": [
+       810
+      ],
+      "barRise": [
+       140
+      ]
+     },
      "sources": [
-      "https://www.albes.com/products/throne-goon-runner-29-bike"
+      "https://www.albes.com/products/throne-goon-runner-29-bike",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
@@ -105,10 +115,20 @@
    "geo": [
     {
      "years": [],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "barWidth": [
+       810
+      ],
+      "barRise": [
+       140
+      ]
+     },
      "sources": [
-      "https://www.albes.com/products/throne-the-goon-26-bike"
+      "https://www.albes.com/products/throne-the-goon-26-bike",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
@@ -155,10 +175,20 @@
    "geo": [
     {
      "years": [],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "barWidth": [
+       810
+      ],
+      "barRise": [
+       140
+      ]
+     },
      "sources": [
-      "https://www.albes.com/products/throne-cycles-the-goon-29-bike"
+      "https://www.albes.com/products/throne-cycles-the-goon-29-bike",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
@@ -205,10 +235,20 @@
    "geo": [
     {
      "years": [],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "barWidth": [
+       810
+      ],
+      "barRise": [
+       140
+      ]
+     },
      "sources": [
-      "https://www.albes.com/products/throne-cycles-the-goon-29-disc-bike"
+      "https://www.albes.com/products/throne-cycles-the-goon-29-disc-bike",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {

@@ -32,12 +32,21 @@
       "chainstay": [
        335,
        335
+      ],
+      "crankLength": [
+       170.0,
+       170.0
+      ],
+      "stemLength": [
+       50,
+       50
       ]
      },
      "sources": [
       "https://www.sourcebmx.com/products/fly-electron-20-5-bmx-bike",
       "https://www.sourcebmx.com/products/fly-electron-21-bmx-bike",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -130,11 +139,18 @@
       ],
       "chainstay": [
        269
+      ],
+      "crankLength": [
+       140.0
+      ],
+      "stemLength": [
+       40
       ]
      },
      "sources": [
       "https://www.sourcebmx.com/products/fly-neo-16-bmx-bike",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "16\"",
@@ -200,11 +216,18 @@
       ],
       "chainstay": [
        335
+      ],
+      "crankLength": [
+       170.0
+      ],
+      "stemLength": [
+       50
       ]
      },
      "sources": [
       "https://www.sourcebmx.com/products/fly-neutron-bmx-bike",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -270,11 +293,18 @@
       ],
       "chainstay": [
        295
+      ],
+      "crankLength": [
+       152.0
+      ],
+      "stemLength": [
+       40
       ]
      },
      "sources": [
       "https://www.sourcebmx.com/products/fly-nova-18-bmx-bike",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "18\"",
@@ -340,11 +370,18 @@
       ],
       "chainstay": [
        330
+      ],
+      "crankLength": [
+       165.0
+      ],
+      "stemLength": [
+       48
       ]
      },
      "sources": [
       "https://www.sourcebmx.com/products/fly-omega-cst-bmx-bike",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -410,11 +447,18 @@
       ],
       "chainstay": [
        330
+      ],
+      "crankLength": [
+       165.0
+      ],
+      "stemLength": [
+       48
       ]
      },
      "sources": [
       "https://www.sourcebmx.com/products/fly-omega-fc-bmx-bike",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -480,11 +524,18 @@
       ],
       "chainstay": [
        348
+      ],
+      "crankLength": [
+       175.0
+      ],
+      "stemLength": [
+       50
       ]
      },
      "sources": [
       "https://www.sourcebmx.com/products/fly-orion-bmx-bike",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -551,11 +602,18 @@
       ],
       "chainstay": [
        335
+      ],
+      "crankLength": [
+       170.0
+      ],
+      "stemLength": [
+       50
       ]
      },
      "sources": [
       "https://www.sourcebmx.com/products/fly-proton-cst-bmx-bike",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -621,11 +679,18 @@
       ],
       "chainstay": [
        335
+      ],
+      "crankLength": [
+       170.0
+      ],
+      "stemLength": [
+       50
       ]
      },
      "sources": [
       "https://www.sourcebmx.com/products/fly-proton-fc-bmx-bike",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -691,11 +756,18 @@
       ],
       "chainstay": [
        340
+      ],
+      "crankLength": [
+       175.0
+      ],
+      "stemLength": [
+       50
       ]
      },
      "sources": [
       "https://www.sourcebmx.com/products/fly-sion-bmx-bike",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -762,11 +834,18 @@
       ],
       "chainstay": [
        295
+      ],
+      "crankLength": [
+       152.0
+      ],
+      "stemLength": [
+       40
       ]
      },
      "sources": [
       "https://www.sourcebmx.com/products/fly-supernova-18-bmx-bike",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "18\"",

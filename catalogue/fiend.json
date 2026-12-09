@@ -177,11 +177,18 @@
       ],
       "chainstay": [
        324
+      ],
+      "crankLength": [
+       165.0
+      ],
+      "barRise": [
+       229
       ]
      },
      "sources": [
       "https://www.sourcebmx.com/products/fiend-type-a-bmx-bike-2022",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -678,11 +685,18 @@
       ],
       "chainstay": [
        311
+      ],
+      "crankLength": [
+       165.0
+      ],
+      "barRise": [
+       229
       ]
      },
      "sources": [
       "https://www.sourcebmx.com/products/fiend-type-o-negative-bmx-bike-2022",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -748,11 +762,18 @@
       ],
       "chainstay": [
        324
+      ],
+      "crankLength": [
+       165.0
+      ],
+      "barRise": [
+       229
       ]
      },
      "sources": [
       "https://www.sourcebmx.com/products/fiend-type-o-xl-bmx-bike-2022",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",

@@ -201,11 +201,24 @@
    "geo": [
     {
      "years": [],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "crankLength": [
+       170.0
+      ],
+      "forkOffset": [
+       28
+      ],
+      "chainstay": [
+       340
+      ]
+     },
      "sources": [
       "https://www.albes.com/products/eastern-javelin-20-bmx-bike",
-      "https://www.easternbikes.com/products/javelin"
+      "https://www.easternbikes.com/products/javelin",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
@@ -265,11 +278,15 @@
       ],
       "chainstay": [
        340
+      ],
+      "crankLength": [
+       165.0
       ]
      },
      "sources": [
       "https://www.albes.com/products/eastern-bikes-lowdown-bike",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",

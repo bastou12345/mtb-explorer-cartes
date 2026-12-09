@@ -3088,10 +3088,17 @@
       ],
       "bbHeight": [
        299
+      ],
+      "crankLength": [
+       175.0
+      ],
+      "stemLength": [
+       50
       ]
      },
      "sources": [
-      "https://bikes.fan/norco-ares-20-2011/"
+      "https://bikes.fan/norco-ares-20-2011/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -3656,10 +3663,23 @@
       ],
       "bbHeight": [
        309
+      ],
+      "crankLength": [
+       175.0
+      ],
+      "stemLength": [
+       50
+      ],
+      "barWidth": [
+       711
+      ],
+      "barRise": [
+       203
       ]
      },
      "sources": [
-      "https://bikes.fan/norco-brigade-2015/"
+      "https://bikes.fan/norco-brigade-2015/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -3748,10 +3768,17 @@
       ],
       "bbHeight": [
        299
+      ],
+      "crankLength": [
+       175.0
+      ],
+      "stemLength": [
+       50
       ]
      },
      "sources": [
-      "https://bikes.fan/norco-deviant-20-5-2011/"
+      "https://bikes.fan/norco-deviant-20-5-2011/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -4200,10 +4227,23 @@
       ],
       "bbHeight": [
        279
+      ],
+      "crankLength": [
+       152.0
+      ],
+      "stemLength": [
+       50
+      ],
+      "barWidth": [
+       635
+      ],
+      "barRise": [
+       178
       ]
      },
      "sources": [
-      "https://bikes.fan/norco-diesel-18-2012/"
+      "https://bikes.fan/norco-diesel-18-2012/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "18\"",
@@ -4293,10 +4333,17 @@
       ],
       "bbHeight": [
        299
+      ],
+      "crankLength": [
+       175.0
+      ],
+      "stemLength": [
+       50
       ]
      },
      "sources": [
-      "https://bikes.fan/norco-nail-20-5-2011/"
+      "https://bikes.fan/norco-nail-20-5-2011/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -4850,10 +4897,14 @@
       ],
       "bbHeight": [
        280
+      ],
+      "barRise": [
+       178
       ]
      },
      "sources": [
-      "https://bikes.fan/norco-norco-pro-bmx-2008/"
+      "https://bikes.fan/norco-norco-pro-bmx-2008/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -4936,10 +4987,23 @@
       ],
       "bbHeight": [
        280
+      ],
+      "crankLength": [
+       175.0
+      ],
+      "stemLength": [
+       53
+      ],
+      "barWidth": [
+       630
+      ],
+      "barRise": [
+       180
       ]
      },
      "sources": [
-      "https://bikes.fan/norco-pro-bmx-2009/"
+      "https://bikes.fan/norco-pro-bmx-2009/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -5029,10 +5093,20 @@
       ],
       "bbHeight": [
        299
+      ],
+      "crankLength": [
+       175.0
+      ],
+      "barWidth": [
+       737
+      ],
+      "stemLength": [
+       50
       ]
      },
      "sources": [
-      "https://bikes.fan/norco-rev-20-5-2011/"
+      "https://bikes.fan/norco-rev-20-5-2011/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -5512,10 +5586,20 @@
       ],
       "wheelbase": [
        926
+      ],
+      "crankLength": [
+       152.0
+      ],
+      "barWidth": [
+       630
+      ],
+      "barRise": [
+       178
       ]
      },
      "sources": [
-      "https://bikes.fan/norco-rise-20-2012/"
+      "https://bikes.fan/norco-rise-20-2012/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -5571,11 +5655,18 @@
       2008,
       2009
      ],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "crankLength": [
+       140.0
+      ]
+     },
      "sources": [
       "https://bikes.fan/norco-rise-16in-2008/",
-      "https://bikes.fan/norco-rise-16in-2009/"
+      "https://bikes.fan/norco-rise-16in-2009/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
@@ -5687,10 +5778,20 @@
       ],
       "wheelbase": [
        858
+      ],
+      "crankLength": [
+       140.0
+      ],
+      "barWidth": [
+       600
+      ],
+      "barRise": [
+       178
       ]
      },
      "sources": [
-      "https://bikes.fan/norco-rise-18-2012/"
+      "https://bikes.fan/norco-rise-18-2012/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "18\"",
@@ -5825,10 +5926,20 @@
       ],
       "bbHeight": [
        282
+      ],
+      "crankLength": [
+       170.0
+      ],
+      "barWidth": [
+       711
+      ],
+      "barRise": [
+       203
       ]
      },
      "sources": [
-      "https://bikes.fan/norco-rivet-2008/"
+      "https://bikes.fan/norco-rivet-2008/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -6012,10 +6123,23 @@
       ],
       "bbHeight": [
        309
+      ],
+      "stemLength": [
+       50
+      ],
+      "barWidth": [
+       711
+      ],
+      "topTube": [
+       521
+      ],
+      "barRise": [
+       203
       ]
      },
      "sources": [
-      "https://bikes.fan/norco-siege-20-5-2012/"
+      "https://bikes.fan/norco-siege-20-5-2012/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -6265,11 +6389,18 @@
       ],
       "bbHeight": [
        309
+      ],
+      "crankLength": [
+       175.0
+      ],
+      "stemLength": [
+       50
       ]
      },
      "sources": [
       "https://bikes.fan/norco-volt-20-2016/",
-      "https://bikes.fan/norco-volt-20-2017/"
+      "https://bikes.fan/norco-volt-20-2017/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\""
@@ -6900,10 +7031,17 @@
       ],
       "headTube": [
        100
+      ],
+      "stemLength": [
+       80
+      ],
+      "barWidth": [
+       560
       ]
      },
      "sources": [
-      "https://bikes.fan/norco-voltage-alloy-2013/"
+      "https://bikes.fan/norco-voltage-alloy-2013/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -6982,10 +7120,17 @@
       ],
       "wheelbase": [
        927
+      ],
+      "crankLength": [
+       140.0
+      ],
+      "stemLength": [
+       80
       ]
      },
      "sources": [
-      "https://bikes.fan/norco-voltage-aluminum-2015/"
+      "https://bikes.fan/norco-voltage-aluminum-2015/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -7094,6 +7239,11 @@
        1037,
        1071,
        1104
+      ],
+      "forkOffset": [
+       40,
+       40,
+       40
       ]
      },
      "frame": {
@@ -7106,7 +7256,8 @@
      "sources": [
       "https://bikes.fan/norco-rampage-2-2025/",
       "https://bikes.fan/norco-rampage-team-2025/",
-      "https://bikes.fan/norco-rampage-team-framekit-2025/"
+      "https://bikes.fan/norco-rampage-team-framekit-2025/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "id": "bf-norco-rampage-1",
      "note": "Géométrie et équipement d'origine d'après la base bikes.fan (années 2025 ; cote retenue = la plus fréquente d'une année à l'autre)."
@@ -7570,6 +7721,9 @@
       ],
       "wheelbase": [
        952
+      ],
+      "crankLength": [
+       140.0
       ]
      },
      "frame": {
@@ -7585,7 +7739,8 @@
       "https://bikes.fan/norco-rampage-4-1-2022/",
       "https://bikes.fan/norco-rampage-4-1-2023/",
       "https://bikes.fan/norco-rampage-4-2-2023/",
-      "https://bikes.fan/norco-rampage-youth-24-2025/"
+      "https://bikes.fan/norco-rampage-youth-24-2025/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "id": "bf-norco-rampage-24-1",
      "note": "Géométrie et équipement d'origine d'après la base bikes.fan (années 2021, 2022, 2023, 2025 ; cote retenue = la plus fréquente d'une année à l'autre)."

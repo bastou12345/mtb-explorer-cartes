@@ -20,12 +20,22 @@
       2022,
       2023
      ],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "stemLength": [
+       50
+      ],
+      "barWidth": [
+       620
+      ]
+     },
      "sources": [
       "https://bikes.fan/btwin-100-wipe-bmx-2021/",
       "https://bikes.fan/btwin-bmx-wipe-100-20-2022/",
-      "https://bikes.fan/btwin-bmx-wipe-100-20-2023/"
+      "https://bikes.fan/btwin-bmx-wipe-100-20-2023/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
@@ -124,13 +134,20 @@
       2023,
       2024
      ],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "stemLength": [
+       60
+      ]
+     },
      "sources": [
       "https://bikes.fan/btwin-bmx-wipe-500-20-2022/",
       "https://bikes.fan/btwin-bmx-wipe-500-20-2023/",
       "https://bikes.fan/btwin-kids-20-9-14-years-bmx-wipe-500-2024/",
-      "https://bikes.fan/btwin-kids-20-bmx-age-9-14-wipe-500-2024/"
+      "https://bikes.fan/btwin-kids-20-bmx-age-9-14-wipe-500-2024/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
@@ -394,10 +411,20 @@
      "years": [
       2020
      ],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "stemLength": [
+       50
+      ],
+      "barWidth": [
+       620
+      ]
+     },
      "sources": [
-      "https://bikes.fan/btwin-520-wipe-bmx-2020/"
+      "https://bikes.fan/btwin-520-wipe-bmx-2020/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {

@@ -12,11 +12,39 @@
    "geo": [
     {
      "years": [],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "seatAngle": [
+       71.0
+      ],
+      "crankLength": [
+       125.0
+      ],
+      "barWidth": [
+       584
+      ],
+      "barRise": [
+       178
+      ],
+      "chainstay": [
+       286
+      ],
+      "stemLength": [
+       40
+      ],
+      "headAngle": [
+       75.0
+      ],
+      "topTube": [
+       406
+      ]
+     },
      "sources": [
       "https://alansbmx.com/products/division-blitzer-16-inch-bike-black",
-      "https://alansbmx.com/products/division-blitzer-16-inch-bike-metal-purple"
+      "https://alansbmx.com/products/division-blitzer-16-inch-bike-metal-purple",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {

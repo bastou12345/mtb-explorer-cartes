@@ -31,11 +31,21 @@
       ],
       "chainstay": [
        347
+      ],
+      "crankLength": [
+       170.0
+      ],
+      "barWidth": [
+       762
+      ],
+      "barRise": [
+       229
       ]
      },
      "sources": [
       "https://www.sourcebmx.com/products/cult-access-bmx-bike-2022",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -124,12 +134,19 @@
    "geo": [
     {
      "years": [],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "topTube": [
+       527
+      ]
+     },
      "sources": [
       "https://cultcrew.com/products/025-control-black",
       "https://www.albes.com/products/cult-control-bike-1",
-      "https://www.empirebmx.com/products/cult-control"
+      "https://www.empirebmx.com/products/cult-control",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
@@ -164,13 +181,20 @@
    "geo": [
     {
      "years": [],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "topTube": [
+       533
+      ]
+     },
      "sources": [
       "https://cultcrew.com/products/025-devotion-black",
       "https://cultcrew.com/products/025-devotion-clear-coat-raw",
       "https://www.albes.com/products/cult-devotion-bike-1",
-      "https://www.empirebmx.com/products/cult-devotion-20"
+      "https://www.empirebmx.com/products/cult-devotion-20",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
@@ -312,11 +336,21 @@
       ],
       "chainstay": [
        457
+      ],
+      "crankLength": [
+       175.0
+      ],
+      "barWidth": [
+       737
+      ],
+      "barRise": [
+       171
       ]
      },
      "sources": [
       "https://www.sourcebmx.com/products/cult-devotion-29-bmx-bike-2022",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "29\"",
@@ -465,15 +499,22 @@
       2026,
       2027
      ],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "topTube": [
+       337
+      ]
+     },
      "sources": [
       "https://alansbmx.com/products/cult-2027-juvenile-12-inch-bike-black",
       "https://alansbmx.com/products/cult-2027-juvenile-12-inch-bike-pink",
       "https://cultcrew.com/products/025-12-juvenile-black",
       "https://www.albes.com/products/cult-juvenile-12-bike-2025",
       "https://www.albes.com/products/cult-juvenile-12-bike-2027",
-      "https://www.empirebmx.com/products/cult-juvenile-12"
+      "https://www.empirebmx.com/products/cult-juvenile-12",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
@@ -512,14 +553,21 @@
      "years": [
       2027
      ],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "topTube": [
+       368
+      ]
+     },
      "sources": [
       "https://alansbmx.com/products/cult-2027-juvenile-14-inch-bike-black",
       "https://alansbmx.com/products/cult-2027-juvenile-14-inch-bike-silver",
       "https://cultcrew.com/products/025-14-juvenile-black",
       "https://www.albes.com/products/cult-juvenile-14-bike-1",
-      "https://www.empirebmx.com/products/cult-juvenile-14"
+      "https://www.empirebmx.com/products/cult-juvenile-14",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
@@ -558,15 +606,22 @@
      "years": [
       2027
      ],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "topTube": [
+       419
+      ]
+     },
      "sources": [
       "https://alansbmx.com/products/cult-2025-juvenile-16-inch-bike-black",
       "https://alansbmx.com/products/cult-2027-juvenile-16-inch-bike-pink",
       "https://alansbmx.com/products/cult-2027-juvenile-16-inch-bike-silver",
       "https://cultcrew.com/products/025-16-juvenile-black",
       "https://cultcrew.com/products/16-juvenile-silver",
-      "https://www.albes.com/products/cult-juvenile-16-bike-1"
+      "https://www.albes.com/products/cult-juvenile-16-bike-1",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
@@ -605,14 +660,21 @@
      "years": [
       2027
      ],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "topTube": [
+       457
+      ]
+     },
      "sources": [
       "https://alansbmx.com/products/cult-2027-juvenile-18-inch-bike-black",
       "https://cultcrew.com/products/025-18-juvenile-black",
       "https://cultcrew.com/products/18-juvenile-black-copy",
       "https://www.albes.com/products/cult-juvenile-18-bike",
-      "https://www.empirebmx.com/products/cult-juvenile-18"
+      "https://www.empirebmx.com/products/cult-juvenile-18",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {

@@ -40,10 +40,15 @@
       "chainstay": [
        336,
        336
+      ],
+      "crankLength": [
+       170.0,
+       170.0
       ]
      },
      "sources": [
-      "https://bikes.fan/ctm-pop-crmo-2024/"
+      "https://bikes.fan/ctm-pop-crmo-2024/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -117,11 +122,15 @@
       ],
       "chainstay": [
        286
+      ],
+      "crankLength": [
+       140.0
       ]
      },
      "sources": [
       "https://bikes.fan/ctm-sprig-16-2022/",
-      "https://bikes.fan/ctm-sprig-2023/"
+      "https://bikes.fan/ctm-sprig-2023/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "16\"",
@@ -295,6 +304,9 @@
       ],
       "wheelbase": [
        1048
+      ],
+      "crankLength": [
+       165.0
       ]
      },
      "frame": {
@@ -315,7 +327,8 @@
       "https://bikes.fan/ctm-dirtking-xpert-2021/",
       "https://bikes.fan/ctm-dirtking-xpert-2022/",
       "https://bikes.fan/ctm-dirtking-xpert-2024/",
-      "https://bikes.fan/ctm-dirtking-xpert-2025/"
+      "https://bikes.fan/ctm-dirtking-xpert-2025/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "id": "bf-ctm-dirtking-1",
      "note": "Géométrie et équipement d'origine d'après la base bikes.fan (années 2021, 2022, 2023, 2024, 2025 ; cote retenue = la plus fréquente d'une année à l'autre)."

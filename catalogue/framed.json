@@ -37,10 +37,17 @@
    "geo": [
     {
      "years": [],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "crankLength": [
+       175.0
+      ]
+     },
      "sources": [
-      "https://bikes.fan/framed-attack-bmx-20-2021/"
+      "https://bikes.fan/framed-attack-bmx-20-2021/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
@@ -89,10 +96,17 @@
    "geo": [
     {
      "years": [],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "crankLength": [
+       175.0
+      ]
+     },
      "sources": [
-      "https://bikes.fan/framed-attack-xl-bmx-20-2022/"
+      "https://bikes.fan/framed-attack-xl-bmx-20-2022/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
@@ -228,10 +242,23 @@
    "geo": [
     {
      "years": [],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "crankLength": [
+       175.0
+      ],
+      "stemLength": [
+       65
+      ],
+      "barWidth": [
+       720
+      ]
+     },
      "sources": [
-      "https://bikes.fan/framed-getaway-bmx-bike-24-2022/"
+      "https://bikes.fan/framed-getaway-bmx-bike-24-2022/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
@@ -283,10 +310,17 @@
    "geo": [
     {
      "years": [],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "crankLength": [
+       175.0
+      ]
+     },
      "sources": [
-      "https://bikes.fan/framed-impact-20-bmx-20-2021/"
+      "https://bikes.fan/framed-impact-20-bmx-20-2021/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
@@ -387,10 +421,17 @@
    "geo": [
     {
      "years": [],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "crankLength": [
+       175.0
+      ]
+     },
      "sources": [
-      "https://bikes.fan/framed-impact-xl-20-bmx-20-2022/"
+      "https://bikes.fan/framed-impact-xl-20-bmx-20-2022/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
@@ -499,10 +540,17 @@
    "geo": [
     {
      "years": [],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "crankLength": [
+       175.0
+      ]
+     },
      "sources": [
-      "https://bikes.fan/framed-team-bmx-20-2021/"
+      "https://bikes.fan/framed-team-bmx-20-2021/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
@@ -553,11 +601,18 @@
    "geo": [
     {
      "years": [],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "crankLength": [
+       175.0
+      ]
+     },
      "sources": [
       "https://bikes.fan/framed-twenty6er-bmx-26-2021/",
-      "https://bikes.fan/framed-twenty6er-bmx-26-2022/"
+      "https://bikes.fan/framed-twenty6er-bmx-26-2022/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
@@ -612,10 +667,23 @@
      "years": [
       2021
      ],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "crankLength": [
+       175.0
+      ],
+      "barWidth": [
+       724
+      ],
+      "barRise": [
+       203
+      ]
+     },
      "sources": [
-      "https://bikes.fan/framed-twenty9er-bmx-bike-2021/"
+      "https://bikes.fan/framed-twenty9er-bmx-bike-2021/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
@@ -668,10 +736,17 @@
    "geo": [
     {
      "years": [],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "crankLength": [
+       175.0
+      ]
+     },
      "sources": [
-      "https://bikes.fan/framed-verdict-bmx-20-2021/"
+      "https://bikes.fan/framed-verdict-bmx-20-2021/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
@@ -723,11 +798,21 @@
    "geo": [
     {
      "years": [],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "crankLength": [
+       175.0
+      ],
+      "barRise": [
+       222
+      ]
+     },
      "sources": [
       "https://bikes.fan/framed-witness-bmx-20-2021/",
-      "https://bikes.fan/framed-witness-bmx-20-2022/"
+      "https://bikes.fan/framed-witness-bmx-20-2022/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {

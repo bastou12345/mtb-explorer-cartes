@@ -5972,10 +5972,17 @@
      "years": [
       2013
      ],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "crankLength": [
+       114
+      ]
+     },
      "sources": [
-      "https://bikes.fan/trek-jet-20-e-2013/"
+      "https://bikes.fan/trek-jet-20-e-2013/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
@@ -6027,10 +6034,17 @@
      "years": [
       2014
      ],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "crankLength": [
+       114
+      ]
+     },
      "sources": [
-      "https://bikes.fan/trek-jet-20-s-2014/"
+      "https://bikes.fan/trek-jet-20-s-2014/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
@@ -6087,13 +6101,20 @@
       2007,
       2008
      ],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "crankLength": [
+       150.0
+      ]
+     },
      "sources": [
       "https://bikes.fan/trek-kdr-1000-2005/",
       "https://bikes.fan/trek-kdr-1000-2006/",
       "https://bikes.fan/trek-kdr-1000-2007/",
-      "https://bikes.fan/trek-kdr-1000-2008/"
+      "https://bikes.fan/trek-kdr-1000-2008/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
@@ -6221,12 +6242,28 @@
       2008,
       2009
      ],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "crankLength": [
+       165.0
+      ],
+      "stemLength": [
+       60
+      ],
+      "barWidth": [
+       560
+      ],
+      "barRise": [
+       25
+      ]
+     },
      "sources": [
       "https://bikes.fan/trek-kdr-7-2-fx-2007/",
       "https://bikes.fan/trek-kdr-7-2-fx-2008/",
-      "https://bikes.fan/trek-kdr-7-2-fx-2009/"
+      "https://bikes.fan/trek-kdr-7-2-fx-2009/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
@@ -6328,11 +6365,21 @@
       2011,
       2012
      ],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "crankLength": [
+       127
+      ],
+      "stemLength": [
+       65
+      ]
+     },
      "sources": [
       "https://bikes.fan/trek-lara-2011/",
-      "https://bikes.fan/trek-lara-2012/"
+      "https://bikes.fan/trek-lara-2012/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
@@ -6490,11 +6537,18 @@
       2008,
       2009
      ],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "crankLength": [
+       115.0
+      ]
+     },
      "sources": [
       "https://bikes.fan/trek-mt-20-2008/",
-      "https://bikes.fan/trek-mt-20-2009/"
+      "https://bikes.fan/trek-mt-20-2009/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
@@ -6572,11 +6626,21 @@
       2009,
       2010
      ],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "crankLength": [
+       152.0
+      ],
+      "barRise": [
+       40
+      ]
+     },
      "sources": [
       "https://bikes.fan/trek-mt-200-2009/",
-      "https://bikes.fan/trek-mt-200-2010/"
+      "https://bikes.fan/trek-mt-200-2010/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
@@ -6656,12 +6720,22 @@
       2009,
       2010
      ],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "crankLength": [
+       152.0
+      ],
+      "barWidth": [
+       560
+      ]
+     },
      "sources": [
       "https://bikes.fan/trek-mt-220-2008/",
       "https://bikes.fan/trek-mt-220-2009/",
-      "https://bikes.fan/trek-mt-220-2010/"
+      "https://bikes.fan/trek-mt-220-2010/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
@@ -6760,11 +6834,27 @@
       2009,
       2012
      ],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "crankLength": [
+       165.0
+      ],
+      "stemLength": [
+       60
+      ],
+      "barWidth": [
+       560
+      ],
+      "barRise": [
+       25
+      ]
+     },
      "sources": [
       "https://bikes.fan/trek-mt-240-2009/",
-      "https://bikes.fan/trek-mt-240-blue-2012/"
+      "https://bikes.fan/trek-mt-240-blue-2012/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
@@ -6838,10 +6928,23 @@
      "years": [
       2009
      ],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "crankLength": [
+       140.0
+      ],
+      "stemLength": [
+       70
+      ],
+      "barRise": [
+       40
+      ]
+     },
      "sources": [
-      "https://bikes.fan/trek-mt-60-2009/"
+      "https://bikes.fan/trek-mt-60-2009/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
@@ -6974,10 +7077,17 @@
      "years": [
       2014
      ],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "crankLength": [
+       114
+      ]
+     },
      "sources": [
-      "https://bikes.fan/trek-mystic-20-s-2014/"
+      "https://bikes.fan/trek-mystic-20-s-2014/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
@@ -7030,11 +7140,27 @@
       2008,
       2010
      ],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "crankLength": [
+       165.0
+      ],
+      "stemLength": [
+       60
+      ],
+      "barWidth": [
+       560
+      ],
+      "barRise": [
+       25
+      ]
+     },
      "sources": [
       "https://bikes.fan/trek-opie-24-2008/",
-      "https://bikes.fan/trek-opie-24-2010/"
+      "https://bikes.fan/trek-opie-24-2010/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
@@ -7108,10 +7234,17 @@
      "years": [
       2010
      ],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "barRise": [
+       40
+      ]
+     },
      "sources": [
-      "https://bikes.fan/trek-precaliber-20-2010/"
+      "https://bikes.fan/trek-precaliber-20-2010/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
@@ -7163,11 +7296,21 @@
       2008,
       2010
      ],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "stemLength": [
+       60
+      ],
+      "barRise": [
+       25
+      ]
+     },
      "sources": [
       "https://bikes.fan/trek-precaliber-24-2008/",
-      "https://bikes.fan/trek-precaliber-24-2010/"
+      "https://bikes.fan/trek-precaliber-24-2010/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
@@ -7243,11 +7386,18 @@
       2009,
       2010
      ],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "barRise": [
+       40
+      ]
+     },
      "sources": [
       "https://bikes.fan/trek-precaliber-ss-2009/",
-      "https://bikes.fan/trek-precaliber-ss-2010/"
+      "https://bikes.fan/trek-precaliber-ss-2010/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
@@ -7463,13 +7613,20 @@
       2005,
       2006
      ],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "crankLength": [
+       175.0
+      ]
+     },
      "sources": [
       "https://bikes.fan/trek-tr20-2003/",
       "https://bikes.fan/trek-tr20-2004/",
       "https://bikes.fan/trek-tr20-2005/",
-      "https://bikes.fan/trek-tr20-2006/"
+      "https://bikes.fan/trek-tr20-2006/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
@@ -7731,11 +7888,18 @@
       2004,
       2006
      ],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "crankLength": [
+       170.0
+      ]
+     },
      "sources": [
       "https://bikes.fan/trek-tr5-2004/",
-      "https://bikes.fan/trek-tr5-2006/"
+      "https://bikes.fan/trek-tr5-2006/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
