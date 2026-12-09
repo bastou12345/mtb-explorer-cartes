@@ -42312,6 +42312,438 @@
      "geoId": "bmx-specialized-p-20-pro-1"
     }
    ]
+  },
+  {
+   "model": "P.1 20\"",
+   "type": "Dirt jump",
+   "years": [
+    2023,
+    2024
+   ],
+   "rearSuspension": false,
+   "discipline": "Dirt jump",
+   "geo": [
+    {
+     "years": [
+      2023,
+      2024
+     ],
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "bbHeight": [
+       259
+      ],
+      "chainstay": [
+       321
+      ],
+      "headAngle": [
+       68.5
+      ],
+      "headTube": [
+       90
+      ],
+      "reach": [
+       311
+      ],
+      "seatAngle": [
+       72.0
+      ],
+      "seatTube": [
+       265
+      ],
+      "stack": [
+       430
+      ],
+      "topTube": [
+       450
+      ],
+      "wheelbase": [
+       841
+      ]
+     },
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Aluminium",
+      "offset": 40
+     },
+     "gen": "P.1 20\"",
+     "sources": [
+      "https://bikes.fan/specialized-p-1-2023/",
+      "https://bikes.fan/specialized-p-1-2024/"
+     ],
+     "id": "bf-specialized-p-1-20-1",
+     "note": "Géométrie et équipement d'origine d'après la base bikes.fan (années 2023, 2024 ; cote retenue = la plus fréquente d'une année à l'autre)."
+    }
+   ],
+   "builds": [
+    {
+     "build": "Complet",
+     "title": "Specialized P.1 2024",
+     "gen": "P.1 20\"",
+     "year": "2024",
+     "source": "https://bikes.fan/specialized-p-1-2024/",
+     "specs": {
+      "frame": "Specialized P.1, A1 Premium Alloy, 20\", Fully Butted Tubing, Tapered Head Tube, BSA 73mm BB Shell, 12x148TA Sliding Dropouts, Single Speed or Geared Compatible, 52mm CL, Internal cable routing, 30.9 Seat Tube, Dropper Post Compatible",
+      "fork": "Specialized A1 Alloy, 20\" Rigid, Tapered Alloy Steer Tube, 15x110TA, 372mm Axle to Crown",
+      "cassette": "13T SS Cog",
+      "crank": "Specialized P.series, 52mm CL, 115mm Length, 30T",
+      "bb": "BSA 73mm",
+      "chain": "KMC Z1, 1/2x3/32\", Single Speed",
+      "pedals": "Specialized Platform Pedal",
+      "hubs": "Alloy, 6-Bolt, 28H, 15x110 Boost",
+      "hubsR": "Alloy, 6-Bolt, 28H, 12x148 Boost, 11-speed compatiable",
+      "rims": "Specialized P.Series, 20\", 32h, 26mm ID, Disc Brake Only",
+      "spokes": "Stainless, 14g",
+      "tires": "Front: Specialzied Kicker Sport, 20x2.1\", Rear: Specialzied Kicker Sport, 20x2.1\"",
+      "brakes": "Front: Radius CX7, Mechanical Disc, 160mm Rotor, Rear: Radius CX7, Mechanical Disc, 160mm Rotor",
+      "stem": "3D-forged alloy, 31.8mm, 6-degree rise",
+      "bar": "Mini Rise, Alloy Double Butted, 6-degree Backsweep, 600mm Width, 31.8mm , 19mm Bar End Diameter",
+      "grips": "Specialized Trail Grips, 19mm bar end diameter, lock-on",
+      "saddle": "Specialized P.series, Steel Rails",
+      "post": "Specialized, 6061 alloy, 2-bolt clamp, 0mm setback, 30.9mm"
+     },
+     "id": "bf-5f668a2936",
+     "weight": "9.37 kg",
+     "geoId": "bf-specialized-p-1-20-1"
+    }
+   ]
+  },
+  {
+   "model": "P.2 24\"",
+   "type": "Dirt jump",
+   "years": [
+    2023,
+    2024
+   ],
+   "rearSuspension": false,
+   "discipline": "Dirt jump",
+   "geo": [
+    {
+     "years": [
+      2023,
+      2024
+     ],
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "bbHeight": [
+       290
+      ],
+      "chainstay": [
+       362
+      ],
+      "headAngle": [
+       68.5
+      ],
+      "headTube": [
+       95
+      ],
+      "reach": [
+       362
+      ],
+      "seatAngle": [
+       72.0
+      ],
+      "seatTube": [
+       300
+      ],
+      "stack": [
+       525
+      ],
+      "topTube": [
+       532
+      ],
+      "wheelbase": [
+       960
+      ]
+     },
+     "frame": {
+      "wheel": "24\"",
+      "travelF": 100,
+      "frame": "Aluminium",
+      "offset": 40
+     },
+     "gen": "P.2 24\"",
+     "sources": [
+      "https://bikes.fan/specialized-p-2-2023/",
+      "https://bikes.fan/specialized-p-2-2024/"
+     ],
+     "id": "bf-specialized-p-2-24-1",
+     "note": "Géométrie et équipement d'origine d'après la base bikes.fan (années 2023, 2024 ; cote retenue = la plus fréquente d'une année à l'autre)."
+    }
+   ],
+   "builds": [
+    {
+     "build": "Complet",
+     "title": "Specialized P.2 2024",
+     "gen": "P.2 24\"",
+     "year": "2024",
+     "source": "https://bikes.fan/specialized-p-2-2024/",
+     "specs": {
+      "frame": "Specialized P.2, A1 Premium Alloy, 24\", Fully Butted Tubing, Tapered Head Tube, BSA 73mm BB Shell, 12x148TA Sliding Dropouts, Single Speed or Geared Compatible, 52mm CL, Internal cable routing, 30.9 Seat Tube, Dropper Post Compatible",
+      "fork": "Manitou J-Unit Comp 24\", 100mm Travel, DJ Tune, 15x110mm thru-axle, Tapered ST",
+      "cassette": "13T SS Cog",
+      "crank": "Specialized P.series, Forged, 24mm Spindle, 52mm CL, 140mm Length, 30T",
+      "bb": "BSA 73mm",
+      "chain": "KMC Z1, 1/2x3/32\", Single Speed",
+      "pedals": "Specialized Platform Pedal",
+      "hubs": "Alloy, sealed cartridge bearings, 15x110mm thru-axle, 6-bolt, 32h",
+      "hubsR": "Alloy, Single Speed, sealed cartridge bearings, 12x148mm thru-axle, 6-bolt, 32h",
+      "rims": "Specialized P.Series, 24\", 32h, 26mm ID, Disc Brake Only",
+      "spokes": "Stainless, 14g",
+      "tires": "Front: Specialized Kicker Sport, 24x2.1\", Rear: Specialized Kicker Sport, 24x2.1\"",
+      "brakes": "Front: Radius CX7, Mechanical Disc, 160mm Rotor, Rear: Radius CX7, Mechanical Disc, 160mm Rotor",
+      "stem": "Specialized Alloy Trail Stem",
+      "bar": "Specialized P.Series MTB Dirt, 6061 alloy, 9-degree backsweep, 6-degree upsweep, 38mm rise, 750mm width, 31.8mm clamp",
+      "grips": "Specialized Trail Grips, lock-on",
+      "saddle": "Specialized P.series, Steel Rails",
+      "post": "Specialized, 6061 alloy, 2-bolt clamp, 0mm setback, 30.9mm"
+     },
+     "id": "bf-3b7d721f09",
+     "weight": "10.5 kg",
+     "geoId": "bf-specialized-p-2-24-1"
+    }
+   ]
+  },
+  {
+   "model": "P.3",
+   "type": "Dirt jump",
+   "years": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "rearSuspension": false,
+   "discipline": "Dirt jump",
+   "geo": [
+    {
+     "years": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "bbHeight": [
+       318
+      ],
+      "chainstay": [
+       382
+      ],
+      "headAngle": [
+       68.5
+      ],
+      "headTube": [
+       115
+      ],
+      "reach": [
+       420
+      ],
+      "seatAngle": [
+       70.0
+      ],
+      "seatTube": [
+       312
+      ],
+      "stack": [
+       575
+      ],
+      "topTube": [
+       630
+      ],
+      "wheelbase": [
+       1060
+      ]
+     },
+     "frame": {
+      "wheel": "26\"",
+      "travelF": 100,
+      "frame": "Aluminium",
+      "offset": 37
+     },
+     "gen": "P.3",
+     "sources": [
+      "https://bikes.fan/specialized-p-3-2021/",
+      "https://bikes.fan/specialized-p-3-2022/",
+      "https://bikes.fan/specialized-p-3-2024/",
+      "https://bikes.fan/specialized-p-3-2025/",
+      "https://bikes.fan/specialized-p-3-frame-2024/",
+      "https://bikes.fan/specialized-p-3-frameset-2021/",
+      "https://bikes.fan/specialized-p-3-frameset-2022/",
+      "https://bikes.fan/specialized-p-3-rahmen-2023/"
+     ],
+     "id": "bf-specialized-p-3-1",
+     "note": "Géométrie et équipement d'origine d'après la base bikes.fan (années 2021, 2022, 2023, 2024, 2025 ; cote retenue = la plus fréquente d'une année à l'autre)."
+    }
+   ],
+   "builds": [
+    {
+     "build": "Complet",
+     "title": "Specialized P.3 2025",
+     "gen": "P.3",
+     "year": "2025",
+     "source": "https://bikes.fan/specialized-p-3-2025/",
+     "specs": {
+      "frame": "Specialized A1 Premium Aluminum, 26/27.5\" compatible, fully butted tubing, tapered head tube, BSA threaded 73mm BB shell, 12x148 thru-axle sliding dropouts, Single speed or geared compatibile, internal cable routing, 30.9mm seat tube, dropper post compatible",
+      "fork": "2025, Bomber DJ, 26in, Marzocchi, 100mm, Grip, Sweep-Adj, Matte Blk, Neutral/Matte Blk Logo, 15x100mm, 1.5 T, 37mm Rake, N/M OE",
+      "cassette": "13T",
+      "crank": "Specialized P.series, Forged, 24mm Spindle, 52mm CL, 165mm Length, 30T",
+      "bb": "73mm,W/ Ø24MM SPINDLE",
+      "chain": "KMC Z610, single speed, 1/2x3/32\"",
+      "pedals": "Specialized Body Geometry Fitness, Platform, Plastic",
+      "hubs": "Specialized alloy front hub disc, sealed cardridge bearings, 6-bolt, 15x110mm thru-axle, 32h",
+      "hubsR": "Bear Pawl, 6-bolt, 12x148TA, 32h, Single Speed",
+      "rims": "P.Series, 32 Hole, 26mm ID, Disc Brake Only",
+      "spokes": "Stainless, 14g",
+      "tires": "Front: Specialized Kicker Sport, 26x2.1\", Rear: Specialized Kicker Sport, 26x2.1\"",
+      "brakes": "Front: Tektro, mechanical disc, resin pads, 160mm, Rear: SRAM Level T hydraulic disc, 2-Piston Caliper",
+      "stem": "35mm Specialized Alloy Trail Stem",
+      "bar": "Specialized P.Series MTB Dirt, 6061 alloy, 9-degree backsweep, 6-degree upsweep, 38mm rise, 750mm width, 31.8mm clamp",
+      "grips": "Specialized Trail Grips, lock-on",
+      "saddle": "Soder Dirt, steel rails",
+      "post": "Specialized, 6061 alloy, 2-bolt clamp, 0mm setback, 30.9mm"
+     },
+     "id": "bf-4f17ce2256",
+     "geoId": "bf-specialized-p-3-1"
+    },
+    {
+     "build": "Cadre seul",
+     "title": "Specialized P.3 Frame 2024",
+     "gen": "P.3",
+     "year": "2024",
+     "source": "https://bikes.fan/specialized-p-3-frame-2024/",
+     "specs": {
+      "frame": "Specialized P.3, A1 Premium Alloy, 26\", Fully Butted Tubing, Tapered Head Tube, BSA 73mm BB Shell, 12x148TA Sliding Dropouts, Single Speed or Geared Compatible, 52mm CL, Internal cable routing, 30.9 Seat Tube, Dropper Post Compatible, 27.5\" Wheel Compatible",
+      "bb": "BSA, 73mm, threaded"
+     },
+     "id": "bf-4fa4aa2c90",
+     "geoId": "bf-specialized-p-3-1"
+    }
+   ]
+  },
+  {
+   "model": "P.4 27.5\"",
+   "type": "Dirt jump",
+   "years": [
+    2023,
+    2024,
+    2025
+   ],
+   "rearSuspension": false,
+   "discipline": "Dirt jump",
+   "geo": [
+    {
+     "years": [
+      2023,
+      2024
+     ],
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "bbHeight": [
+       318
+      ],
+      "chainstay": [
+       386
+      ],
+      "headAngle": [
+       68.5
+      ],
+      "headTube": [
+       120
+      ],
+      "reach": [
+       446
+      ],
+      "seatAngle": [
+       72.0
+      ],
+      "seatTube": [
+       350
+      ],
+      "stack": [
+       589
+      ],
+      "topTube": [
+       637
+      ],
+      "wheelbase": [
+       1095
+      ]
+     },
+     "frame": {
+      "wheel": "27.5\"",
+      "travelF": 100,
+      "frame": "Aluminium",
+      "offset": 44,
+      "frameWeight": 2.12
+     },
+     "gen": "P.4 27.5\"",
+     "sources": [
+      "https://bikes.fan/specialized-p-4-2023/",
+      "https://bikes.fan/specialized-p-4-frame-2023/",
+      "https://bikes.fan/specialized-p-4-frame-2024/",
+      "https://bikes.fan/specialized-p-4-frameset-2023/",
+      "https://bikes.fan/specialized-p-4-rahmen-2023/"
+     ],
+     "id": "bf-specialized-p-4-27-5-1",
+     "note": "Géométrie et équipement d'origine d'après la base bikes.fan (années 2023, 2024 ; cote retenue = la plus fréquente d'une année à l'autre)."
+    }
+   ],
+   "builds": [
+    {
+     "build": "Complet",
+     "title": "Specialized P.4 2025",
+     "gen": "P.4 27.5\"",
+     "year": "2025",
+     "source": "https://bikes.fan/specialized-p-4-2025/",
+     "specs": {
+      "frame": "Specialized A1 Premium Aluminum, 26/27.5\" compatible, fully butted tubing, tapered head tube, BSA threaded 73mm BB shell, 12x148 thru-axle sliding dropouts, Single speed or geared compatibile, internal cable routing, 30.9mm seat tube, dropper post compatible",
+      "fork": "2025, Bomber Z1, 27.5in, Marzocchi, 100mm, RAIL, Sweep-Adj, Matte Blk, Neutral/Matte Blk Logo, Kabolt 15x110mm, BLK, 1.5 T, 58HT, 44mm Rake, N/M OE",
+      "cassette": "13T",
+      "crank": "Specialized P.series, Forged, 24mm Spindle, 52mm CL, 165mm Length, 30T",
+      "bb": "73mm,W/ Ø24MM SPINDLE",
+      "chain": "KMC Z610, single speed, 1/2x3/32\"",
+      "pedals": "Specialized Body Geometry Fitness, Platform, Plastic",
+      "hubs": "Alloy, sealed cartridge bearings, 15x110mm thru-axle, 28h",
+      "hubsR": "Bear Pawl, 6-bolt, 12x148TA, 32h, Single Speed",
+      "rims": "P.Series, 32 Hole, 26mm ID, Disc Brake Only",
+      "spokes": "Stainless, 14g",
+      "tires": "Front: Specialized Kicker Sport, 27.5x2.1\", Rear: Specialized Kicker Sport, 27.5x2.1\"",
+      "brakes": "Front: Tektro, mechanical disc, resin pads, 160mm, Rear: SRAM Level T hydraulic disc, 2-Piston Caliper",
+      "stem": "35mm Specialized Alloy Trail Stem",
+      "bar": "Specialized P.Series MTB Dirt, 6061 alloy, 9-degree backsweep, 6-degree upsweep, 38mm rise, 750mm width, 31.8mm clamp",
+      "grips": "Specialized Trail Grips, lock-on",
+      "saddle": "Soder Dirt, steel rails",
+      "post": "Specialized, 6061 alloy, 2-bolt clamp, 0mm setback, 30.9mm"
+     },
+     "id": "bf-12637e8625",
+     "geoId": "bf-specialized-p-4-27-5-1"
+    },
+    {
+     "build": "Cadre seul",
+     "title": "Specialized P.4 Frame 2024",
+     "gen": "P.4 27.5\"",
+     "year": "2024",
+     "source": "https://bikes.fan/specialized-p-4-frame-2024/",
+     "specs": {
+      "frame": "Specialized P.4, A1 Premium Alloy, 27.5\", Fully Butted Tubing, Tapered Head Tube, BSA 73mm BB Shell, 12x148TA Sliding Dropouts, Single Speed or Geared Compatible, 52mm CL, Internal cable routing, 30.9 Seat Tube, Dropper Post Compatible, 26\" Wheel Compatible",
+      "bb": "BSA, 73mm, threaded"
+     },
+     "id": "bf-d844886584",
+     "geoId": "bf-specialized-p-4-27-5-1"
+    }
+   ]
   }
  ]
 }
