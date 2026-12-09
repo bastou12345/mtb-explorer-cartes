@@ -8067,6 +8067,197 @@
      "geoId": "bmx-trek-vert-2-1"
     }
    ]
+  },
+  {
+   "model": "Ticket DJ",
+   "type": "Dirt jump",
+   "years": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "rearSuspension": false,
+   "discipline": "Dirt jump",
+   "geo": [
+    {
+     "years": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "sizes": [
+      "L"
+     ],
+     "geometry": {
+      "bbHeight": [
+       320
+      ],
+      "chainstay": [
+       398
+      ],
+      "headAngle": [
+       70.0
+      ],
+      "headTube": [
+       120
+      ],
+      "reach": [
+       412
+      ],
+      "seatAngle": [
+       71.0
+      ],
+      "seatTube": [
+       330
+      ],
+      "stack": [
+       541
+      ],
+      "topTube": [
+       599
+      ],
+      "wheelbase": [
+       1048
+      ]
+     },
+     "frame": {
+      "wheel": "26\"",
+      "offset": 40,
+      "frameWeight": 2.7
+     },
+     "gen": "Ticket DJ",
+     "sources": [
+      "https://bikes.fan/trek-ticket-dj-frameset-2021/",
+      "https://bikes.fan/trek-ticket-dj-frameset-2023/",
+      "https://bikes.fan/trek-ticket-dj-frameset-2025/",
+      "https://bikes.fan/trek-ticket-dj-framset-2021/",
+      "https://bikes.fan/trek-ticket-dj-framset-2022/",
+      "https://bikes.fan/trek-ticket-dj-framset-2023/",
+      "https://bikes.fan/trek-ticket-dj-framset-2024/",
+      "https://bikes.fan/trek-ticket-dj-framset-2025/"
+     ],
+     "id": "bf-trek-ticket-dj-1",
+     "note": "Géométrie et équipement d'origine d'après la base bikes.fan (années 2021, 2022, 2023, 2024, 2025 ; cote retenue = la plus fréquente d'une année à l'autre)."
+    }
+   ],
+   "builds": [
+    {
+     "build": "Cadre seul",
+     "title": "Trek Ticket DJ Frameset 2025",
+     "gen": "Ticket DJ",
+     "year": "2025",
+     "source": "https://bikes.fan/trek-ticket-dj-frameset-2025/",
+     "specs": {
+      "frame": "Alpha Platinum Aluminum, tapered head tube, 73mm threaded BB, ISCG 05, horizontal sliding dropout for geared or singlespeed, 142x12mm thru axle",
+      "bb": "BSA, 73mm, threaded",
+      "headset": "FSA Orbit, semi-cartridge bearing, 1-1/8\" top, 1.5\" bottom"
+     },
+     "id": "bf-ffbebac4e1",
+     "weight": "2.7 kg (cadre)",
+     "geoId": "bf-trek-ticket-dj-1"
+    }
+   ]
+  },
+  {
+   "model": "Ticket S",
+   "type": "Dirt jump",
+   "years": [
+    2021,
+    2022,
+    2024
+   ],
+   "rearSuspension": true,
+   "discipline": "Dirt jump",
+   "geo": [
+    {
+     "years": [
+      2021,
+      2022,
+      2024
+     ],
+     "sizes": [
+      "LG High",
+      "LG Low"
+     ],
+     "geometry": {
+      "bbHeight": [
+       339,
+       330
+      ],
+      "chainstay": [
+       397,
+       399
+      ],
+      "headAngle": [
+       69.3,
+       68.5
+      ],
+      "headTube": [
+       123,
+       123
+      ],
+      "reach": [
+       432,
+       425
+      ],
+      "seatAngle": [
+       75.8,
+       75.0
+      ],
+      "seatTube": [
+       331,
+       331
+      ],
+      "stack": [
+       546,
+       546
+      ],
+      "topTube": [
+       562,
+       564
+      ],
+      "wheelbase": [
+       1082,
+       1084
+      ]
+     },
+     "frame": {
+      "wheel": "26\"",
+      "frameWeight": 3.08
+     },
+     "gen": "Ticket S",
+     "sources": [
+      "https://bikes.fan/trek-ticket-s-frame-set-2022/",
+      "https://bikes.fan/trek-ticket-s-frameset-2021/",
+      "https://bikes.fan/trek-ticket-s-frameset-2022/",
+      "https://bikes.fan/trek-ticket-s-frameset-2024/",
+      "https://bikes.fan/trek-ticket-s-framset-2021/"
+     ],
+     "id": "bf-trek-ticket-s-1",
+     "note": "Géométrie et équipement d'origine d'après la base bikes.fan (années 2021, 2022, 2024 ; cote retenue = la plus fréquente d'une année à l'autre)."
+    }
+   ],
+   "builds": [
+    {
+     "build": "Cadre seul",
+     "title": "Trek Ticket S Frameset 2024",
+     "gen": "Ticket S",
+     "year": "2024",
+     "source": "https://bikes.fan/trek-ticket-s-frameset-2024/",
+     "specs": {
+      "frame": "Alpha Platinum Aluminum, tapered head tube, alloy rocker link, press fit BB, ISCG 05, Mino Link, 100mm travel",
+      "shock": "Fox Performance Float SV, 3-position damper, 6.5x1.5''",
+      "headset": "FSA Orbit, sealed cartridge bearing, 1-1/8'' top, 1.5'' bottom"
+     },
+     "id": "bf-ffedf02ae0",
+     "weight": "3.08 kg (cadre)",
+     "geoId": "bf-trek-ticket-s-1"
+    }
+   ]
   }
  ]
 }

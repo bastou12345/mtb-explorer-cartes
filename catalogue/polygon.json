@@ -2308,6 +2308,272 @@
      "geoId": "bmx-polygon-rudge-3-1"
     }
    ]
+  },
+  {
+   "model": "Trid",
+   "type": "Dirt jump",
+   "years": [
+    2021,
+    2022,
+    2023,
+    2024
+   ],
+   "rearSuspension": false,
+   "discipline": "Dirt jump",
+   "geo": [
+    {
+     "years": [
+      2021,
+      2022,
+      2023,
+      2024
+     ],
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "bbHeight": [
+       327
+      ],
+      "chainstay": [
+       385
+      ],
+      "headAngle": [
+       70.0
+      ],
+      "headTube": [
+       120
+      ],
+      "reach": [
+       416
+      ],
+      "seatAngle": [
+       72.0
+      ],
+      "stack": [
+       584
+      ],
+      "topTube": [
+       600
+      ],
+      "wheelbase": [
+       1047
+      ]
+     },
+     "frame": {
+      "wheel": "26\"",
+      "travelF": 100,
+      "frame": "Aluminium",
+      "offset": 36
+     },
+     "gen": "Trid",
+     "sources": [
+      "https://bikes.fan/polygon-trid-2022/",
+      "https://bikes.fan/polygon-trid-2023/",
+      "https://bikes.fan/polygon-trid-2024/",
+      "https://bikes.fan/polygon-trid-frameset-2021/"
+     ],
+     "id": "bf-polygon-trid-1",
+     "note": "Géométrie et équipement d'origine d'après la base bikes.fan (années 2021, 2022, 2023, 2024 ; cote retenue = la plus fréquente d'une année à l'autre)."
+    }
+   ],
+   "builds": [
+    {
+     "build": "Complet",
+     "title": "Polygon Trid 2024",
+     "gen": "Trid",
+     "year": "2024",
+     "source": "https://bikes.fan/polygon-trid-2024/",
+     "specs": {
+      "frame": "AL6 Dirt Jump, 135mm O.L.D. 100mm Travel, Is Mount 160mm, Horizontal Dropouts",
+      "fork": "X-Fusion Slant DJ 26\" Air, Rebound & Compression Adjuster, Tapered, 15x100 Thru-Axle",
+      "cassette": "Cog 2.3x14T",
+      "crank": "Samox TAF15-D32A 32T, 170mm",
+      "bb": "Samox Integrated BSA BB",
+      "chain": "KMC HL-1 Half Link, Single Speed",
+      "pedals": "Nylon Flat Platform",
+      "rims": "Alloy Double Wall Rim & Hub, Thru Axle & Track Nut Hub, 25mm Inner Width, 15 Engagement Points",
+      "tires": "VeeTire Speedster (Two Six DJ), 26x2.25\", Skin Wall",
+      "brakes": "Shimano BR-Mt201 Hydraulic Disc, Rotor F: 180mm R: 160mm",
+      "stem": "Polygon Alloy, 40mm",
+      "bar": "Polygon Alloy, 750mm",
+      "headset": "Internal Sealed Bearing, ZS 44/28.6 | ZS 56/40",
+      "saddle": "Polygon Pivotal Saddle",
+      "post": "Alloy, Pivotal, 30.9x200mm"
+     },
+     "id": "bf-c36ff1f3e6",
+     "weight": "11.9 kg",
+     "geoId": "bf-polygon-trid-1"
+    },
+    {
+     "build": "Cadre seul",
+     "title": "Polygon Trid CR Frameset 2024",
+     "gen": "Trid",
+     "year": "2024",
+     "source": "https://bikes.fan/polygon-trid-cr-frameset-2024/",
+     "specs": {
+      "frame": "ALX Chromoly Frame",
+      "fork": "For 100mm TRAVEL (NOT INCLUDED)",
+      "bb": "BSA Threaded 68mm (NOT INCLUDED)"
+     },
+     "id": "bf-2105913ffd",
+     "geoId": "bf-polygon-trid-1"
+    }
+   ]
+  },
+  {
+   "model": "Trid ZZ",
+   "type": "Dirt jump",
+   "years": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "rearSuspension": true,
+   "discipline": "Dirt jump",
+   "geo": [
+    {
+     "years": [
+      2021,
+      2022,
+      2023,
+      2025
+     ],
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "bbHeight": [
+       331
+      ],
+      "chainstay": [
+       398
+      ],
+      "headAngle": [
+       69.0
+      ],
+      "headTube": [
+       120
+      ],
+      "reach": [
+       423
+      ],
+      "seatAngle": [
+       75.0
+      ],
+      "seatTube": [
+       330
+      ],
+      "stack": [
+       556
+      ],
+      "topTube": [
+       573
+      ],
+      "wheelbase": [
+       1077
+      ]
+     },
+     "frame": {
+      "wheel": "26\"",
+      "travelF": 100,
+      "travelR": 100,
+      "frame": "Aluminium",
+      "offset": 40,
+      "frameWeight": 2.1
+     },
+     "gen": "Trid ZZ",
+     "sources": [
+      "https://bikes.fan/polygon-trid-zz-2022/",
+      "https://bikes.fan/polygon-trid-zz-2023/",
+      "https://bikes.fan/polygon-trid-zz-frameset-2021/",
+      "https://bikes.fan/polygon-trid-zz-frameset-2022/",
+      "https://bikes.fan/polygon-trid-zz-slopestyle-2025/"
+     ],
+     "id": "bf-polygon-trid-zz-1",
+     "note": "Géométrie et équipement d'origine d'après la base bikes.fan (années 2021, 2022, 2023, 2025 ; cote retenue = la plus fréquente d'une année à l'autre)."
+    }
+   ],
+   "builds": [
+    {
+     "build": "Slopestyle",
+     "title": "Polygon Trid ZZ Slopestyle 2025",
+     "gen": "Trid ZZ",
+     "year": "2025",
+     "source": "https://bikes.fan/polygon-trid-zz-slopestyle-2025/",
+     "specs": {
+      "frame": "AL6 Alloy Slopestyle, 100mm Travel, Internal Routing, Tapered Headtube, 12x142mm Thru Axle, Down Tube Shifter Mount Adapter",
+      "fork": "Rockshox Pike DJ, 100mm Travel, Solo Air, Charger Damper, Rebound Adjuster, Tapered Steerer, 15x100mm w/ Maxle Ultimate Axle",
+      "shock": "Rockshox Deluxe Select, E2E: 190mm",
+      "derailleur": "SRAM GX DH",
+      "shifter": "SRAM GX DH, 7-Speed",
+      "cassette": "SRAM PG-720, 11-25T, 7-Speed",
+      "crank": "Samox TAF 15-D32A 32T, 170mm",
+      "chain": "KMC X11",
+      "pedals": "Alloy Flat",
+      "hubsR": "Double Wall Alloy Rims/ Alloy Hubs 32H 6-Bolt / Stainless Steel Spokes / 15x100/12x142mm Thru Axle / 21 Engagement Points",
+      "tires": "VeeTire XCV (Two Six DJ), 26x2.25\"",
+      "brakes": "Front: Shimano BR-MT501, 160mm F/R Rotors, Rear: Shimano BR-MT501, 160mm F/R Rotors",
+      "stem": "Alloy, 40mm, 31.8mm",
+      "bar": "Alloy, 750mm, 31.8mm",
+      "headset": "Internal Sealed Bearing, ZS 44/28.6 | ZS 56/40",
+      "saddle": "Pivotal Saddle",
+      "post": "Alloy, Pivotal, 30.9x200mm"
+     },
+     "id": "bf-591c940a4b",
+     "geoId": "bf-polygon-trid-zz-1"
+    },
+    {
+     "build": "Complet",
+     "title": "Polygon Trid ZZ 2023",
+     "gen": "Trid ZZ",
+     "year": "2023",
+     "source": "https://bikes.fan/polygon-trid-zz-2023/",
+     "specs": {
+      "frame": "AL6 Alloy Slopestyle, 100mm Travel, Internal Routing, Tapereed Headtube, 12x142mm Thru Axle, Down Tube Shifter Mount Adapter",
+      "fork": "Rockshox Pike DJ, 100mm Travel, Solo Air, Charger Damper, Rebound Adjuster, Tapered Steerer, 15x100mm w/ Maxle Ultimate Axle",
+      "shock": "Rockshox Monarch R, Solo Air, Rapid Recovery, Rebound Adjuster, E2E 190x51mm, M8x22 Hardware",
+      "derailleur": "SRAM GX DH",
+      "shifter": "SRAM GX DH, 7-Speed",
+      "cassette": "SRAM PG-720, 11-25T, 7-Speed",
+      "crank": "Samox TAF 15-D32A 32T, 170mm",
+      "bb": "BSA Threaded 73mm, ISCG05 Mount",
+      "chain": "KMC X11",
+      "pedals": "Alloy Flat",
+      "rims": "Double Wall Alloy Rims/ Alloy Hubs 32H 6-Bolt / Stainless Steel Spokes / 15x100/12x142mm Thru Axle / 21 Engagement Points",
+      "tires": "VeeTire XCV (Two Six DJ), 26x2.25\"",
+      "brakes": "Shimano BR-MT501, 160mm F/R Rotors",
+      "stem": "Alloy, 40mm, 31.8mm",
+      "bar": "Alloy, 750mm, 31.8mm",
+      "headset": "Internal Sealed Bearing, ZS 44/28.6 | ZS 56/40",
+      "saddle": "Pivotal Saddle",
+      "post": "Alloy, Pivotal, 30.9x200mm"
+     },
+     "id": "bf-23443a8fb1",
+     "weight": "14.9 kg",
+     "geoId": "bf-polygon-trid-zz-1"
+    },
+    {
+     "build": "Cadre seul",
+     "title": "Polygon TRID ZZ Frameset 2022",
+     "gen": "Trid ZZ",
+     "year": "2022",
+     "source": "https://bikes.fan/polygon-trid-zz-frameset-2022/",
+     "specs": {
+      "frame": "AL6 SLOPE STYLE, 100mm TRAVEL, FOR THRU AXLE 12x142mm O.L.D.",
+      "fork": "FOR 100mm TRAVEL (NOT INCLUDED)",
+      "shock": "ROCKSHOX MONARCH R, 7.5”X2.00”(190X51mm), M8X22mm",
+      "bb": "BSA THREADED 73mm (NOT INCLUDED)",
+      "tires": "26\"x2.35\" max (NOT INCLUDED)",
+      "post": "30.9mm (NOT INCLUDED)"
+     },
+     "id": "bf-714b01db0d",
+     "weight": "2.1 kg (cadre)",
+     "geoId": "bf-polygon-trid-zz-1"
+    }
+   ]
   }
  ]
 }

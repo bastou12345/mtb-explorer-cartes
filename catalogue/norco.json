@@ -7022,6 +7022,719 @@
      "geoId": "bmx-norco-voltage-aluminum-1"
     }
    ]
+  },
+  {
+   "model": "Rampage",
+   "type": "Dirt jump",
+   "years": [
+    2021,
+    2022,
+    2023,
+    2025
+   ],
+   "rearSuspension": false,
+   "discipline": "Dirt jump",
+   "geo": [
+    {
+     "years": [
+      2025
+     ],
+     "sizes": [
+      "Short",
+      "M",
+      "Long"
+     ],
+     "geometry": {
+      "bbHeight": [
+       328,
+       328,
+       328
+      ],
+      "chainstay": [
+       379,
+       379,
+       379
+      ],
+      "headAngle": [
+       68.5,
+       68.5,
+       68.5
+      ],
+      "headTube": [
+       105,
+       115,
+       125
+      ],
+      "reach": [
+       405,
+       435,
+       465
+      ],
+      "seatAngle": [
+       75.0,
+       75.0,
+       75.0
+      ],
+      "seatTube": [
+       300,
+       300,
+       300
+      ],
+      "stack": [
+       554,
+       564,
+       573
+      ],
+      "topTube": [
+       554,
+       586,
+       619
+      ],
+      "wheelbase": [
+       1037,
+       1071,
+       1104
+      ]
+     },
+     "frame": {
+      "wheel": "26\"",
+      "travelF": 100,
+      "frame": "Aluminium",
+      "offset": 40
+     },
+     "gen": "Rampage",
+     "sources": [
+      "https://bikes.fan/norco-rampage-2-2025/",
+      "https://bikes.fan/norco-rampage-team-2025/",
+      "https://bikes.fan/norco-rampage-team-framekit-2025/"
+     ],
+     "id": "bf-norco-rampage-1",
+     "note": "Géométrie et équipement d'origine d'après la base bikes.fan (années 2025 ; cote retenue = la plus fréquente d'une année à l'autre)."
+    },
+    {
+     "years": [
+      2021,
+      2022,
+      2023
+     ],
+     "sizes": [
+      "S",
+      "M",
+      "L"
+     ],
+     "geometry": {
+      "bbHeight": [
+       322,
+       322,
+       322
+      ],
+      "chainstay": [
+       391,
+       391,
+       391
+      ],
+      "headAngle": [
+       69.0,
+       69.0,
+       69.0
+      ],
+      "headTube": [
+       110,
+       115,
+       120
+      ],
+      "reach": [
+       382,
+       407,
+       432
+      ],
+      "seatAngle": [
+       73.0,
+       73.0,
+       73.0
+      ],
+      "seatTube": [
+       300,
+       300,
+       300
+      ],
+      "stack": [
+       561,
+       566,
+       571
+      ],
+      "topTube": [
+       553,
+       579,
+       606
+      ],
+      "wheelbase": [
+       1020,
+       1047,
+       1074
+      ]
+     },
+     "frame": {
+      "wheel": "26\"",
+      "travelF": 100,
+      "frame": "Aluminium",
+      "offset": 40
+     },
+     "gen": "Rampage",
+     "sources": [
+      "https://bikes.fan/norco-rampage-1-2021/",
+      "https://bikes.fan/norco-rampage-1-2022/",
+      "https://bikes.fan/norco-rampage-1-26-2022/",
+      "https://bikes.fan/norco-rampage-2-2022/",
+      "https://bikes.fan/norco-rampage-2-2023/",
+      "https://bikes.fan/norco-rampage-team-2023/",
+      "https://bikes.fan/norco-rampage-team-frame-2021/",
+      "https://bikes.fan/norco-rampage-team-frame-2022/"
+     ],
+     "id": "bf-norco-rampage-2",
+     "note": "Géométrie et équipement d'origine d'après la base bikes.fan (années 2021, 2022, 2023 ; cote retenue = la plus fréquente d'une année à l'autre)."
+    }
+   ],
+   "builds": [
+    {
+     "build": "2",
+     "title": "Norco Rampage 2 2025",
+     "gen": "Rampage",
+     "year": "2025",
+     "source": "https://bikes.fan/norco-rampage-2-2025/",
+     "specs": {
+      "frame": "Aluminum DJ 26\"",
+      "fork": "RST Dirt ,100 mm, 9x100mm",
+      "cassette": "Single speed, 14T",
+      "crank": "Prowheel Forged 3pc, 30T, 165mm",
+      "bb": "Sealed Cartridge, ISIS 73mm",
+      "chain": "KMC Z1, 1/2 x 3/32\"",
+      "pedals": "FP 870ZP resin BMX flat pedal with metal pins",
+      "hubs": "KT sealed bearing, 3/8\" nutted axle, 32H, 6 bolt",
+      "hubsR": "KT sealed bearing, 3/8\" nutted axle, 32H, 14T SS sproket, 6 bolt",
+      "rims": "XD-115 DW, 32h, F/R-26\"",
+      "tires": "Front: Kenda K-Rad, 26x2.30\", Wire Bead, Rear: Kenda K-Rad, 26x2.30\", Wire Bead",
+      "brakes": "Front: Tektro MD-280, Mechanical, Resin pads, Rear: Tektro MD-280, Mechanical, Resin pads ; leviers : Tektro Alloy",
+      "stem": "Norco, 45mm Length, 31.8 Clamp",
+      "bar": "Norco Alloy, 760mm, 30mm rise",
+      "grips": "Norco w/small flange, 130mm length",
+      "headset": "Tapered 1-1/8\"- 1.5\",(ZS44/28.6 | ZS56/40)",
+      "saddle": "Norco One Piece",
+      "post": "Integrated w/saddle, 27.2mm ID, 200mm Length"
+     },
+     "id": "bf-c8121775ac",
+     "weight": "13.29 kg",
+     "geoId": "bf-norco-rampage-1"
+    },
+    {
+     "build": "Team",
+     "title": "Norco Rampage Team 2025",
+     "gen": "Rampage",
+     "year": "2025",
+     "source": "https://bikes.fan/norco-rampage-team-2025/",
+     "specs": {
+      "frame": "Aluminum DJ 26\"",
+      "fork": "Rockshox Pike DJ, 100mm, 40mm offset, 15x100mm",
+      "cassette": "Single speed, 14T",
+      "crank": "Truvativ Descendant, 30T, 165mm",
+      "bb": "SRAM DUB, BSA 73mm, MTB",
+      "chain": "KMC Z1, 1/2 x 3/32\"",
+      "pedals": "Title Connect pedal",
+      "hubs": "KT sealed bearing, 15x100, 32H, 6 bolt",
+      "hubsR": "KT sealed bearing, 3/8\" nutted axle, 32H, 14T SS sproket, 6 bolt",
+      "rims": "Alex DP 25, 32h, F/R-26\"",
+      "tires": "Front: Maxxis Ikon, 3C Maxx Speed, 26\"x 2.35, Folding, Rear: Maxxis Ikon, 3C Maxx Speed, 26\"x 2.35, Folding",
+      "brakes": "Front: Tektro MD-280, Mechanical, Resin pads (not pictured), Rear: Shimano Sora BR-R317, Mechanical, Resin Pads ; leviers : Title rear brake lever",
+      "stem": "Title ST1, 35mm length, 31.8 clamp",
+      "bar": "Title AH1, 800mm, 38mm rise",
+      "grips": "Norco Single lock on, 135mm length, Dual Density",
+      "headset": "Tapered 1-1/8\"- 1.5\",(ZS44/28.6 | ZS56/40)",
+      "saddle": "Title JS1",
+      "post": "Title AP1, 27.2mm, 300 Length"
+     },
+     "id": "bf-4192bac351",
+     "weight": "12.11 kg",
+     "geoId": "bf-norco-rampage-1"
+    },
+    {
+     "build": "Cadre seul",
+     "title": "Norco Rampage Team Framekit 2025",
+     "gen": "Rampage",
+     "year": "2025",
+     "source": "https://bikes.fan/norco-rampage-team-framekit-2025/",
+     "specs": {
+      "frame": "Aluminum DJ 26\", ZS44/28.6 | ZS56/40, BSA 73mm, 27.2 Seatpost, IS mount",
+      "bb": "BSA, 73mm, threaded",
+      "post": "Norco Alloy QR, 31.8mm ID"
+     },
+     "id": "bf-274ee3968f",
+     "geoId": "bf-norco-rampage-1"
+    },
+    {
+     "build": "1",
+     "title": "Norco Rampage 1 2022",
+     "gen": "Rampage",
+     "year": "2022",
+     "source": "https://bikes.fan/norco-rampage-1-2022/",
+     "specs": {
+      "frame": "X6 Aluminum DJ 26\"",
+      "fork": "Manitou Circus Comp, 100mm Travel",
+      "cassette": "14T Single Speed",
+      "crank": "Forged Aluminum, 2 Piece, 30T, 170mm",
+      "chain": "KMC Z1, Black",
+      "pedals": "Resin flat with metal pins",
+      "hubs": "Novatec Sealed Bearing 15x100mm, 6 Bolt",
+      "hubsR": "Novatec Sealed Bearing Single Speed Cassette, 14T, 135mm, 6 Bolt",
+      "rims": "Alex MUS 30, 26\", 32H",
+      "tires": "Front: Maxxis DHT folding 2.3, Rear: Maxxis DHT folding 2.3",
+      "brakes": "Front: Tektro MD-280 Mechanical, Rear: Tektro MD-280 Mechanical ; leviers : Tektro Hydro Rear, Cable Front",
+      "stem": "Alloy, 45mm Length, 31.8mm Clamp",
+      "bar": "X6 Alloy, 785mm, 30mm Rise",
+      "grips": "Norco, Small Flange",
+      "headset": "FSA Sealed Bearing, Tapered",
+      "saddle": "Norco/Pivotal thick padded, grip cover",
+      "post": "Pivotal Stealth II, 6061 Aluminum, 27.2 x 200mm"
+     },
+     "id": "bf-eb54b67b86",
+     "geoId": "bf-norco-rampage-2"
+    }
+   ]
+  },
+  {
+   "model": "Rampage 20\"",
+   "type": "Dirt jump",
+   "years": [
+    2021,
+    2022,
+    2023,
+    2025
+   ],
+   "rearSuspension": false,
+   "discipline": "Dirt jump",
+   "geo": [
+    {
+     "years": [
+      2021,
+      2022,
+      2023,
+      2025
+     ],
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "bbHeight": [
+       245
+      ],
+      "chainstay": [
+       310
+      ],
+      "headAngle": [
+       69.0
+      ],
+      "headTube": [
+       90
+      ],
+      "reach": [
+       332
+      ],
+      "seatAngle": [
+       73.0
+      ],
+      "seatTube": [
+       230
+      ],
+      "stack": [
+       435
+      ],
+      "topTube": [
+       465
+      ],
+      "wheelbase": [
+       845
+      ]
+     },
+     "frame": {
+      "wheel": "20\"",
+      "travelF": 80,
+      "frame": "Aluminium",
+      "offset": 40
+     },
+     "gen": "Rampage 20\"",
+     "sources": [
+      "https://bikes.fan/norco-rampage-1-20-2021/",
+      "https://bikes.fan/norco-rampage-2-1-2022/",
+      "https://bikes.fan/norco-rampage-2-1-2023/",
+      "https://bikes.fan/norco-rampage-2-2-2022/",
+      "https://bikes.fan/norco-rampage-2-20-2021/",
+      "https://bikes.fan/norco-rampage-youth-20-2025/"
+     ],
+     "id": "bf-norco-rampage-20-1",
+     "note": "Géométrie et équipement d'origine d'après la base bikes.fan (années 2021, 2022, 2023, 2025 ; cote retenue = la plus fréquente d'une année à l'autre)."
+    }
+   ],
+   "builds": [
+    {
+     "build": "Complet",
+     "title": "Norco Rampage Youth 20 2025",
+     "gen": "Rampage 20\"",
+     "year": "2025",
+     "source": "https://bikes.fan/norco-rampage-youth-20-2025/",
+     "specs": {
+      "frame": "Aluminum DJ 20\"",
+      "fork": "SR Suntour XCM Jr Air, 80mm, 9x100mm",
+      "cassette": "Single speed, 13T",
+      "crank": "Prowheel 3pc, 30T, 127mm",
+      "bb": "Square Taper, 73mm, 122.5mm axle",
+      "chain": "KMC Z1 natural black 1/2 x 3/32\" single speed chain",
+      "pedals": "FM Composite Jr Flat Pedal",
+      "hubs": "KT sealed bearing, 3/8\" nutted axle, 32H, 6 bolt",
+      "hubsR": "KT sealed bearing, 3/8\" nutted axle, 32H, 13T SS sproket, 6 bolt",
+      "rims": "XD-181 DW, 32h, F/R-20\", 24.7mm ID",
+      "tires": "Front: Kenda K-Rad, 20x2.35\", Wire Bead, Rear: Kenda K-Rad, 20x2.35\", Wire Bead",
+      "brakes": "Front: Tektro MD-280, Mechanical, Resin pads, Rear: Tektro HD-M286, Hydraulic, Resin pads ; leviers : Tektro Alloy",
+      "stem": "Norco, 40mm Length, 31.8 Clamp",
+      "bar": "Norco 6061 alloy, 640mm, 30mm rise",
+      "grips": "Norco JR Single lock on, 92mm length",
+      "headset": "Tapered 1-1/8\"- 1.5\",(ZS44/28.6 | ZS56/40)",
+      "saddle": "Norco One Piece",
+      "post": "Integrated w/saddle, 27.2mm ID, 200mm Length"
+     },
+     "id": "bf-2bdad359bf",
+     "weight": "10.4 kg",
+     "geoId": "bf-norco-rampage-20-1"
+    },
+    {
+     "build": "2.1",
+     "title": "Norco Rampage 2.1 2023",
+     "gen": "Rampage 20\"",
+     "year": "2023",
+     "source": "https://bikes.fan/norco-rampage-2-1-2023/",
+     "specs": {
+      "frame": "X6 Aluminum DJ 20\"",
+      "fork": "Manitou Kids DJ, 100mm Travel",
+      "cassette": "12T Single Speed",
+      "crank": "Forged Aluminum 2 Piece, 30T Narrow Wide, 127mm",
+      "chain": "KMC Z1, Black",
+      "pedals": "SDG Composite Jr. Flat",
+      "hubs": "Novatec Sealed Bearing, 15x100mm, 6 Bolt",
+      "hubsR": "Novatec Sealed Bearing, Single Speed Cassette, 6 Bolt",
+      "rims": "Alex DP17, 20\", Double Wall",
+      "tires": "Front: Maxxis Grifter 2.3\" Skinwall, Folding, Rear: Maxxis Grifter 2.3\" Skinwall, Folding",
+      "brakes": "Front: Tektro MD-280 Mechanical Disc, Rear: Tektro MD-280 Mechanical Disc ; leviers : Tektro Hydro Rear, Cable Front",
+      "stem": "Alloy, 35mm Length, 31.8mm Clamp",
+      "bar": "SDG Kids Alloy, 640mm, 25mm Rise",
+      "grips": "SDG Slater Jr. 19mm ID, Lock-On",
+      "headset": "Sealed Bearing, Tapered",
+      "saddle": "SDG Fly Jr.",
+      "post": "Alloy 27.2mm"
+     },
+     "id": "bf-ce209b147b",
+     "geoId": "bf-norco-rampage-20-1"
+    },
+    {
+     "build": "2.2",
+     "title": "Norco Rampage 2.2 2022",
+     "gen": "Rampage 20\"",
+     "year": "2022",
+     "source": "https://bikes.fan/norco-rampage-2-2-2022/",
+     "specs": {
+      "frame": "X6 Aluminum DJ 20\"",
+      "fork": "SR Suntour XCM Jr Air, 80mm Travel, Alloy Stanchions",
+      "cassette": "13T Freewheel",
+      "crank": "Alloy, 30T Narrow Wide, 127mm",
+      "bb": "Square Taper, BSA Threaded",
+      "chain": "KMC Z1, Black",
+      "pedals": "Composite Jr. Flat",
+      "hubs": "Nutted Alloy, 6 Bolt",
+      "hubsR": "Nutted Alloy, Freewheel, 6 Bolt",
+      "rims": "Aluminum MD16, 20\", Double Wall",
+      "tires": "Front: Kenda K-905 2.3\" Skinwall, Rear: Kenda K-905 2.3\" Skinwall",
+      "brakes": "Front: Tektro MD-280 Mechanical Disc, Rear: Tektro MD-280 Mechanical Disc ; leviers : Tektro Alloy",
+      "stem": "Alloy, 35mm Length, 31.8mm Clamp",
+      "bar": "6061 Butted Aluminum, 640mm, 25mm Rise",
+      "grips": "Norco Jr, Lock-On",
+      "headset": "Sealed Bearing, Tapered",
+      "saddle": "Norco One-Piece",
+      "post": "Integrated with Saddle"
+     },
+     "id": "bf-c92e29cb4a",
+     "geoId": "bf-norco-rampage-20-1"
+    },
+    {
+     "build": "1",
+     "title": "Norco Rampage 1 20 2021",
+     "gen": "Rampage 20\"",
+     "year": "2021",
+     "source": "https://bikes.fan/norco-rampage-1-20-2021/",
+     "specs": {
+      "frame": "Aluminum DJ 20\"",
+      "fork": "Manitou Machetti J-Unit 20\" 100mm Travel, Boost, 15mm axle",
+      "crank": "Alloy Forged 2 piece 127mm, 30T narrow wide ring",
+      "chain": "KMC Z1 black 1/2 x 3/32\"",
+      "pedals": "SDG Composite Jr Flat with steel pins",
+      "hubs": "Novatec 15x100mm, sealed bearing",
+      "hubsR": "Novatec alloy sealed bearing, 12T single speed cassette",
+      "rims": "Alex DP 17, double wall, 20\"",
+      "tires": "Maxxis Grifter 20x2.3 skinwall, folding",
+      "brakes": "Tektro MD-280 Mechanical disc, 160mm",
+      "stem": "Alloy 35mm",
+      "bar": "SDG Kids 19mm Alloy, 640mm, 25mm rise, 31.8mm bar bore",
+      "grips": "SDG Jr.",
+      "headset": "FSA No 42 ACB",
+      "saddle": "SDG Fly Jr",
+      "post": "Alloy 27.2mm"
+     },
+     "id": "bf-89406aad79",
+     "geoId": "bf-norco-rampage-20-1"
+    },
+    {
+     "build": "2",
+     "title": "Norco Rampage 2 20 2021",
+     "gen": "Rampage 20\"",
+     "year": "2021",
+     "source": "https://bikes.fan/norco-rampage-2-20-2021/",
+     "specs": {
+      "frame": "Aluminum DJ 20\"",
+      "fork": "SR Suntour XCM Jr Air 20\" 80mm Travel, alloy stanchions",
+      "crank": "JY 140mm 3 piece direct mount narrow/wide 30T ring",
+      "bb": "Square taper, threaded",
+      "chain": "KMC Z1 black 1/2 x 3/32\"",
+      "pedals": "VP Jr Flat with steel pins",
+      "hubs": "Norco alloy disc, flange nuts",
+      "hubsR": "Norco Joytech Alloy Disc, freewheel",
+      "rims": "Alex DP 17, double wall, 20\"",
+      "tires": "Kenda K-Rad 20x2.3\", skinwall",
+      "brakes": "Tektro MD-280 Mechanical disc, 160mm",
+      "stem": "Alloy 35mm",
+      "bar": "Norco 6061 DB alloy 640mm, 25mm rise",
+      "grips": "Norco Jr.115mm, lock on",
+      "headset": "FSA No 42 ACB",
+      "saddle": "Norco One Piece",
+      "post": "Integrated w/saddle"
+     },
+     "id": "bf-a878bac977",
+     "geoId": "bf-norco-rampage-20-1"
+    }
+   ]
+  },
+  {
+   "model": "Rampage 24\"",
+   "type": "Dirt jump",
+   "years": [
+    2021,
+    2022,
+    2023,
+    2025
+   ],
+   "rearSuspension": false,
+   "discipline": "Dirt jump",
+   "geo": [
+    {
+     "years": [
+      2021,
+      2022,
+      2023,
+      2025
+     ],
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "bbHeight": [
+       263
+      ],
+      "chainstay": [
+       362
+      ],
+      "headAngle": [
+       69.0
+      ],
+      "headTube": [
+       100
+      ],
+      "reach": [
+       347
+      ],
+      "seatAngle": [
+       73.0
+      ],
+      "seatTube": [
+       290
+      ],
+      "stack": [
+       551
+      ],
+      "topTube": [
+       518
+      ],
+      "wheelbase": [
+       952
+      ]
+     },
+     "frame": {
+      "wheel": "24\"",
+      "travelF": 80,
+      "frame": "Aluminium",
+      "offset": 40
+     },
+     "gen": "Rampage 24\"",
+     "sources": [
+      "https://bikes.fan/norco-rampage-1-24-2021/",
+      "https://bikes.fan/norco-rampage-2-24-2021/",
+      "https://bikes.fan/norco-rampage-4-1-2022/",
+      "https://bikes.fan/norco-rampage-4-1-2023/",
+      "https://bikes.fan/norco-rampage-4-2-2023/",
+      "https://bikes.fan/norco-rampage-youth-24-2025/"
+     ],
+     "id": "bf-norco-rampage-24-1",
+     "note": "Géométrie et équipement d'origine d'après la base bikes.fan (années 2021, 2022, 2023, 2025 ; cote retenue = la plus fréquente d'une année à l'autre)."
+    }
+   ],
+   "builds": [
+    {
+     "build": "Complet",
+     "title": "Norco Rampage Youth 24 2025",
+     "gen": "Rampage 24\"",
+     "year": "2025",
+     "source": "https://bikes.fan/norco-rampage-youth-24-2025/",
+     "specs": {
+      "frame": "Aluminum DJ 24\"",
+      "fork": "RST Dirt ,80 mm, 9x100mm",
+      "cassette": "Single speed, 14T",
+      "crank": "Prowheel 3pc, 30T, 140mm",
+      "bb": "Sealed Cartridge, ISIS 73mm",
+      "chain": "KMC Z1, 1/2 x 3/32\"",
+      "pedals": "VP Jr Flat Pedal",
+      "hubs": "KT sealed bearing, 3/8\" nutted axle, 32H, 6 bolt",
+      "hubsR": "KT sealed bearing, 3/8\" nutted axle, 32H, 14T SS sproket, 6 bolt",
+      "rims": "XD-181 DW, 32h, F/R-24\", 24.7mm ID",
+      "tires": "Front: Kenda K-Rad, 24x2.30\", Wire Bead, Rear: Kenda K-Rad, 24x2.30\", Wire Bead",
+      "brakes": "Front: Tektro MD-280, Mechanical, Resin pads, Rear: Tektro MD-280, Mechanical, Resin pads ; leviers : Tektro Alloy",
+      "stem": "Norco, 45mm Length, 31.8 Clamp",
+      "bar": "Norco Alloy, 760mm, 45mm rise",
+      "grips": "Norco w/small flange, 130mm length",
+      "headset": "Tapered 1-1/8\"- 1.5\",(ZS44/28.6 | ZS56/40)",
+      "saddle": "Norco One Piece",
+      "post": "Integrated w/saddle, 27.2mm ID, 200mm Length"
+     },
+     "id": "bf-ca8b54e42a",
+     "weight": "12.18 kg",
+     "geoId": "bf-norco-rampage-24-1"
+    },
+    {
+     "build": "4.1",
+     "title": "Norco Rampage 4.1 2023",
+     "gen": "Rampage 24\"",
+     "year": "2023",
+     "source": "https://bikes.fan/norco-rampage-4-1-2023/",
+     "specs": {
+      "frame": "X6 Aluminum DJ 24\"",
+      "fork": "Manitou Kids DJ, 100mm Travel",
+      "cassette": "14T Single Speed",
+      "crank": "Alloy Two Piece, 30T Narrow Wide, 140mm",
+      "chain": "KMC Z1, Black",
+      "pedals": "SDG Composite Jr.",
+      "hubs": "Novatec Sealed Bearing, 15x100mm, 6 Bolt",
+      "hubsR": "Novatec Sealed Bearing Nutted, Single Speed Cassette, 135mm, 6 Bolt",
+      "rims": "Alex MUS 30, 24\", 32H, 23.5mm ID",
+      "tires": "Front: Schwalbe Billy Bonkers 2.25\", Rear: Schwalbe Billy Bonkers 2.25\"",
+      "brakes": "Front: Tektro MD-280 Mechanical Disc, Rear: Tektro MD-280 Mechanical Disc ; leviers : Tektro Hydro Rear, Cable Front",
+      "stem": "Alloy, 35mm Length, 31.8mm Clamp",
+      "bar": "SDG Kids Alloy, 640mm, 25mm Rise",
+      "grips": "SDG Jr.",
+      "headset": "FSA Sealed Bearing Tapered",
+      "saddle": "SDG Fly Jr.",
+      "post": "Alloy 27.2mm"
+     },
+     "id": "bf-9042c8be57",
+     "geoId": "bf-norco-rampage-24-1"
+    },
+    {
+     "build": "4.2",
+     "title": "Norco Rampage 4.2 2023",
+     "gen": "Rampage 24\"",
+     "year": "2023",
+     "source": "https://bikes.fan/norco-rampage-4-2-2023/",
+     "specs": {
+      "frame": "X6 Aluminum DJ 24\"",
+      "fork": "RST Dirt, 80mm Travel",
+      "cassette": "14T Freewheel",
+      "crank": "Alloy 3 Piece, 30T Narrow Wide, 140mm",
+      "bb": "Square Taper Cartridge, BSA Threaded",
+      "chain": "KMC Z1, Black",
+      "pedals": "VP Jr. Flat",
+      "hubs": "Norco Nutted Alloy, 6-Bolt",
+      "hubsR": "Norco Nutted Alloy, Freewheel, 6 Bolt",
+      "rims": "Alex MUS 30, 24\", 32H, 23.5mm ID",
+      "tires": "Front: Kenda Small Block 8 2.1\", Skinwall, Rear: Kenda Small Block 8 2.1\", Skinwall",
+      "brakes": "Front: Tektro MD-280 Mechanical Disc, Rear: Tektro MD-280 Mechanical Disc ; leviers : Tektro Alloy",
+      "stem": "Alloy 35mm Reach, 31.8mm Clamp",
+      "bar": "6061 Butted Alloy, 680mm, 25mm Rise",
+      "grips": "Norco Jr, 115mm, Lock-On",
+      "headset": "Sealed Bearing, Tapered",
+      "saddle": "Norco One Piece",
+      "post": "Integrated with Saddle"
+     },
+     "id": "bf-f36c24920e",
+     "geoId": "bf-norco-rampage-24-1"
+    },
+    {
+     "build": "1",
+     "title": "Norco Rampage 1 24 2021",
+     "gen": "Rampage 24\"",
+     "year": "2021",
+     "source": "https://bikes.fan/norco-rampage-1-24-2021/",
+     "specs": {
+      "frame": "Aluminum DJ 24\"",
+      "fork": "Manitou Machetti J-Unit 24\" 100mm Travel, Boost, 15mm axle",
+      "crank": "2 Piece Samox, 140mm",
+      "chain": "KMC Z1 black 1/2 x 3/32\"",
+      "pedals": "SDG Composite Jr Flat with steel pins",
+      "hubs": "Novatec 15x100mm sealed bearing",
+      "hubsR": "Novatec alloy sealed bearing, 14T single speed cassette",
+      "rims": "Alex MUS 30, 24\"",
+      "tires": "Schwalbe Table Top, 24x2.25\"",
+      "brakes": "Tektro MD-280 Mechanical disc, 160mm",
+      "stem": "Alloy 35mm",
+      "bar": "SDG Kids 19mm Alloy, 640mm, 25mm rise, 31.8mm bar bore",
+      "grips": "SDG Jr.",
+      "headset": "FSA No 42 ACB",
+      "saddle": "SDG Fly Jr",
+      "post": "Alloy 27.2mm"
+     },
+     "id": "bf-199e350a12",
+     "geoId": "bf-norco-rampage-24-1"
+    },
+    {
+     "build": "2",
+     "title": "Norco Rampage 2 24 2021",
+     "gen": "Rampage 24\"",
+     "year": "2021",
+     "source": "https://bikes.fan/norco-rampage-2-24-2021/",
+     "specs": {
+      "frame": "Aluminum DJ 24\"",
+      "fork": "RST Dirt 80mm Travel",
+      "crank": "JY 140mm 3 piece direct mount narrow/wide 30T ring",
+      "bb": "Square taper threaded",
+      "chain": "KMC Z1 black 1/2 x 3/32\"",
+      "pedals": "VP Jr Flat with steel pins",
+      "hubs": "Norco alloy disc, flange nuts",
+      "hubsR": "Norco Joytech Alloy Disc, freewheel",
+      "rims": "Alex MUS 30, 24\"",
+      "tires": "Kenda K-Rad, 24x2.3\" Skinwall",
+      "brakes": "Tektro MD-280 Mechanical disc, 160mm",
+      "stem": "Alloy 35mm",
+      "bar": "Norco 6061 DB alloy 640mm, 25mm rise",
+      "grips": "Norco Jr.115mm, lock on",
+      "headset": "FSA No 42 ACB",
+      "saddle": "Norco One Piece",
+      "post": "Integrated w/saddle 27.2mm"
+     },
+     "id": "bf-2b22b666ba",
+     "geoId": "bf-norco-rampage-24-1"
+    }
+   ]
   }
  ]
 }

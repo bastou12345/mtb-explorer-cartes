@@ -243,6 +243,158 @@
      "geoId": "bmx-ctm-sprig-16-2"
     }
    ]
+  },
+  {
+   "model": "Dirtking",
+   "type": "Dirt jump",
+   "years": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "rearSuspension": false,
+   "discipline": "Dirt jump",
+   "geo": [
+    {
+     "years": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "bbHeight": [
+       323
+      ],
+      "chainstay": [
+       385
+      ],
+      "headAngle": [
+       69.5
+      ],
+      "headTube": [
+       115
+      ],
+      "reach": [
+       416
+      ],
+      "seatAngle": [
+       72.5
+      ],
+      "seatTube": [
+       315
+      ],
+      "topTube": [
+       595
+      ],
+      "wheelbase": [
+       1048
+      ]
+     },
+     "frame": {
+      "wheel": "26\"",
+      "travelF": 100,
+      "frame": "Aluminium",
+      "offset": 40
+     },
+     "gen": "Dirtking",
+     "sources": [
+      "https://bikes.fan/ctm-dirtking-2021/",
+      "https://bikes.fan/ctm-dirtking-2024/",
+      "https://bikes.fan/ctm-dirtking-2025/",
+      "https://bikes.fan/ctm-dirtking-pro-2021/",
+      "https://bikes.fan/ctm-dirtking-pro-2022/",
+      "https://bikes.fan/ctm-dirtking-pro-2023/",
+      "https://bikes.fan/ctm-dirtking-pro-2025/",
+      "https://bikes.fan/ctm-dirtking-xpert-2021/",
+      "https://bikes.fan/ctm-dirtking-xpert-2022/",
+      "https://bikes.fan/ctm-dirtking-xpert-2024/",
+      "https://bikes.fan/ctm-dirtking-xpert-2025/"
+     ],
+     "id": "bf-ctm-dirtking-1",
+     "note": "Géométrie et équipement d'origine d'après la base bikes.fan (années 2021, 2022, 2023, 2024, 2025 ; cote retenue = la plus fréquente d'une année à l'autre)."
+    }
+   ],
+   "builds": [
+    {
+     "build": "Complet",
+     "title": "CTM DIRTKING 2025",
+     "gen": "Dirtking",
+     "year": "2025",
+     "source": "https://bikes.fan/ctm-dirtking-2025/",
+     "specs": {
+      "frame": "ALU 6061, 12",
+      "fork": "RST DIRT-T/D",
+      "crank": "Prowheel Charm 30T",
+      "chain": "KMC Z1e",
+      "pedals": "HT-PA09",
+      "hubs": "Novatec D041DSE 36H/ D236DSE 36H",
+      "hubsR": "Novatec D041DSE 36H/ D236DSE 36H",
+      "rims": "CTM DIRT 26\", SEE, 36H",
+      "brakes": "Hayes mechanical disc brake",
+      "bar": "RACE FACE CHESTER, 35mm, 35mm riser, 780mm",
+      "headset": "NECO H384/B",
+      "saddle": "CTM Pivotal",
+      "post": "SP AL181, 31.6"
+     },
+     "id": "bf-78cc117ee3",
+     "geoId": "bf-ctm-dirtking-1"
+    },
+    {
+     "build": "Pro",
+     "title": "CTM DIRTKING Pro 2025",
+     "gen": "Dirtking",
+     "year": "2025",
+     "source": "https://bikes.fan/ctm-dirtking-pro-2025/",
+     "specs": {
+      "frame": "ALU 6061, 12",
+      "fork": "Rock Shox PIKE DJ ULT, SA, 15x100, SA, 100mm, 26\"",
+      "crank": "FSA Comet Heavy Duty 1X, 32T, 165mm",
+      "chain": "KMC Z1e",
+      "pedals": "HT-PA12",
+      "hubs": "Novatec - D791SB 15 36H/NOVATEC D236SBT 36H",
+      "hubsR": "Novatec - D791SB 15 36H/NOVATEC D236SBT 36H",
+      "rims": "CTM DIRT 26\", SEE, 36H",
+      "brakes": "SRAM Level T",
+      "bar": "FSA Comet, 35dia, 800mm",
+      "headset": "FSA SX Pro",
+      "saddle": "CTM Pivotal",
+      "post": "SP AL181, 31.6"
+     },
+     "id": "bf-9d385775d5",
+     "geoId": "bf-ctm-dirtking-1"
+    },
+    {
+     "build": "Xpert",
+     "title": "CTM DIRTKING Xpert 2025",
+     "gen": "Dirtking",
+     "year": "2025",
+     "source": "https://bikes.fan/ctm-dirtking-xpert-2025/",
+     "specs": {
+      "frame": "ALU 6061, 12",
+      "fork": "MANITOU Circus Expert, 20x110 TA, 100mm, 26\"",
+      "crank": "Prowheel Suolo 32T",
+      "chain": "KMC Z1e",
+      "pedals": "HT-PA12",
+      "hubs": "Novatec- DH41SB-20 36H/NOVATEC D236SBT 36H",
+      "hubsR": "Novatec- DH41SB-20 36H/NOVATEC D236SBT 36H",
+      "rims": "CTM DIRT 26\", SEE, 36H",
+      "brakes": "Shimano MT410 / SMRT26S",
+      "bar": "FSA Comet, 35dia, 800mm",
+      "headset": "NECO H384/B",
+      "saddle": "CTM Pivotal",
+      "post": "SP AL181, 31.6"
+     },
+     "id": "bf-bd50f9ccfe",
+     "geoId": "bf-ctm-dirtking-1"
+    }
+   ]
   }
  ],
  "updated": "2026-12-09"
