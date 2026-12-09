@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "tutorials": [
     {
       "id": "premiers-pas",
@@ -32,9 +32,9 @@
     },
     {
       "id": "import",
-      "video": "import.mp4?v=6",
-      "poster": "import.jpg?v=6",
-      "sec": 62
+      "video": "import.mp4?v=7",
+      "poster": "import.jpg?v=7",
+      "sec": 66
     },
     {
       "id": "pisteur",
@@ -74,6 +74,54 @@
       "video": "calendrier.mp4?v=5",
       "poster": "calendrier.jpg?v=5",
       "sec": 80
+    },
+    {
+      "id": "param-aide",
+      "video": "param-aide.mp4?v=1",
+      "poster": "param-aide.jpg?v=1",
+      "sec": 50
+    },
+    {
+      "id": "param-apparence",
+      "video": "param-apparence.mp4?v=1",
+      "poster": "param-apparence.jpg?v=1",
+      "sec": 47
+    },
+    {
+      "id": "param-appli",
+      "video": "param-appli.mp4?v=1",
+      "poster": "param-appli.jpg?v=1",
+      "sec": 45
+    },
+    {
+      "id": "param-carte",
+      "video": "param-carte.mp4?v=1",
+      "poster": "param-carte.jpg?v=1",
+      "sec": 56
+    },
+    {
+      "id": "param-compte",
+      "video": "param-compte.mp4?v=1",
+      "poster": "param-compte.jpg?v=1",
+      "sec": 43
+    },
+    {
+      "id": "param-confidentialite",
+      "video": "param-confidentialite.mp4?v=1",
+      "poster": "param-confidentialite.jpg?v=1",
+      "sec": 36
+    },
+    {
+      "id": "param-donnees",
+      "video": "param-donnees.mp4?v=1",
+      "poster": "param-donnees.jpg?v=1",
+      "sec": 34
+    },
+    {
+      "id": "param-parcours",
+      "video": "param-parcours.mp4?v=1",
+      "poster": "param-parcours.jpg?v=1",
+      "sec": 43
     }
   ],
   "exercises": {
