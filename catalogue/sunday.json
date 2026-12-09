@@ -1089,6 +1089,9 @@
       ],
       "barWidth": [
        737
+      ],
+      "chainstay": [
+       337
       ]
      },
      "sources": [
@@ -1535,6 +1538,10 @@
       "barWidth": [
        null,
        724
+      ],
+      "chainstay": [
+       null,
+       335
       ]
      },
      "sources": [
@@ -1921,6 +1928,10 @@
       "barWidth": [
        724,
        737
+      ],
+      "chainstay": [
+       null,
+       335
       ]
      },
      "sources": [
@@ -3760,6 +3771,9 @@
       ],
       "barWidth": [
        533
+      ],
+      "chainstay": [
+       259
       ]
      },
      "sources": [
