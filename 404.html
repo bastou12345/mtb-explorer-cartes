@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>MTB Explorer</title>
+<script>
+// Adresse mal recopiée (majuscule ajoutée par l'iPhone, ** ou ponctuation collées au lien, sous-adresse de l'appli…) :
+// on renvoie directement vers la version web de l'appli au lieu d'afficher une erreur 404.
+(function () {
+  var base = '/mtb-explorer-cartes/';
+  var p = decodeURIComponent(location.pathname || '');
+  var low = p.toLowerCase();
+  if (low.indexOf('/mtb-explorer-cartes') !== 0) return;
+  var rest = low.slice(base.length);
+  if (rest === '' || /^app\b/.test(rest) || /^[^a-z0-9]*$/.test(rest)) {
+    location.replace(base + 'app/' + (location.hash || ''));
+  }
+})();
+</script>
+<style>
+  html,body{margin:0;height:100%;background:#0E0F11;color:#EDE6DA;font-family:-apple-system,system-ui,sans-serif}
+  main{max-width:520px;margin:0 auto;padding:48px 24px;text-align:center}
+  h1{font-size:22px;color:#C9965A}
+  a.btn{display:inline-block;margin-top:18px;padding:14px 22px;border-radius:12px;background:#C9965A;color:#0E0F11;font-weight:700;text-decoration:none}
+  p{line-height:1.5}
+</style>
+</head>
+<body>
+<main>
+  <h1>MTB Explorer</h1>
+  <p>Cette adresse n'existe pas. La version web de l'appli est ici :</p>
+  <a class="btn" href="/mtb-explorer-cartes/app/">Ouvrir MTB Explorer</a>
+  <p style="opacity:.7;font-size:14px;margin-top:24px">https://bastou12345.github.io/mtb-explorer-cartes/app/</p>
+</main>
+</body>
+</html>
