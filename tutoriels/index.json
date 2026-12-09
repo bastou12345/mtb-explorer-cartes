@@ -85,19 +85,21 @@
       "id": "param-apparence",
       "video": "param-apparence.mp4?v=1",
       "poster": "param-apparence.jpg?v=1",
-      "sec": 47
+      "sec": 47,
+      "hidden": true
     },
     {
       "id": "param-appli",
-      "video": "param-appli.mp4?v=1",
-      "poster": "param-appli.jpg?v=1",
-      "sec": 45
+      "video": "param-appli.mp4?v=2",
+      "poster": "param-appli.jpg?v=2",
+      "sec": 71
     },
     {
       "id": "param-carte",
       "video": "param-carte.mp4?v=1",
       "poster": "param-carte.jpg?v=1",
-      "sec": 56
+      "sec": 56,
+      "hidden": true
     },
     {
       "id": "param-compte",
