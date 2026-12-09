@@ -18150,7 +18150,228 @@
      "id": "cat-specialized-hotrock-2021"
     }
    ],
-   "builds": [],
+   "builds": [
+    {
+     "id": "vp4683e7f7",
+     "year": "2021",
+     "build": "Hotrock 20",
+     "title": "Hotrock 20",
+     "gen": "Hotrock",
+     "source": "https://velopedia.com/bikes/specialized/2021/hotrock-20-900004356/",
+     "specs": {
+      "frame": "Specialized A1 Premium Aluminum, single-butted, unisex frame, replaceable derailleur hanger (Aluminum)",
+      "fork": "SR Suntour XCT-JR, coil spring w/ preload adjust, 1-1/8\" steerer, quick-release, V-brake & post-mount disc compatible, 40mm of travel",
+      "shifter": "Shimano Tourney, grip shift, 7-speed",
+      "derailleur": "Shimano Tourney RD-TX800, 8-speed",
+      "crank": "Forged alloy, square taper, 127mm w/ chainguard; chainrings: Steel, 30T",
+      "cassette": "SunRace, 7-Speed, 11-34t",
+      "chain": "KMC HV500",
+      "pedals": "Nylon platform w/ reflectors",
+      "brakes": "(F) V-brake w/ tool-less reach adjust brake lever / (R) V-brake w/ tool-less reach adjust brake lever",
+      "bar": "Double-butted alloy, 5-degree backsweep, 25.4mm",
+      "stem": "20-degree rise, 25.4mm",
+      "saddle": "Specialized Kids' Henge",
+      "post": "Alloy, single-bolt, 27.2MM",
+      "hubs": "(F) Alloy, loose ball bearings, bolt type, 32h / (R) Shimano Tourney, 7-speed freehub, 32h",
+      "rims": "20\" alloy, 16mm depth, 21mm internal width",
+      "spokes": "Stainless, 14g",
+      "tireF": "Renegade, 26 TPI, wire bead, 20x2.1\"",
+      "tireR": "Renegade, 26 TPI, wire bead, 20x2.1\""
+     },
+     "price": "450 USD (prix public d’origine, archive Velopedia)"
+    },
+    {
+     "id": "vpf2745067",
+     "year": "2021",
+     "build": "Hotrock 24",
+     "title": "Hotrock 24",
+     "gen": "Hotrock",
+     "source": "https://velopedia.com/bikes/specialized/2021/hotrock-24-900004353/",
+     "specs": {
+      "frame": "Specialized A1 Premium Aluminum, single-butted, unisex frame, replaceable derailleur hanger (Aluminum)",
+      "fork": "SR Suntour XCT-JR, coil spring w/ preload adjust, 1-1/8\" steerer, quick-release, V-brake & post-mount disc compatible, 40mm offset, 50mm of travel",
+      "shifter": "Shimano Tourney, grip shift, 8-speed",
+      "derailleur": "Shimano Tourney RD-TX800, 8-speed",
+      "crank": "Forged alloy, square taper, 152mm w/ chainguard; chainrings: Steel, 30T",
+      "cassette": "SunRace, 8-speed, 11-34t",
+      "chain": "KMC HV500",
+      "pedals": "Nylon platform w/ reflectors",
+      "brakes": "(F) V-brake w/ tool-less reach adjust brake lever / (R) V-brake w/ tool-less reach adjust brake lever",
+      "bar": "Double-butted alloy, 5-degree backsweep, 25.4mm",
+      "stem": "20-degree rise, 25.4mm",
+      "saddle": "Specialized Kids' Henge",
+      "post": "Alloy, single-bolt, 27.2MM",
+      "hubs": "(F) Alloy, loose ball bearings, bolt type, 32h / (R) Shimano Tourney, 8-/9-speed freehub, 32h",
+      "rims": "24\" alloy, 16mm depth, 21mm internal width, 32h",
+      "spokes": "Stainless, 14g",
+      "tireF": "Renegade, 26 TPI, wire bead, 24x2.1\"",
+      "tireR": "Renegade, 26 TPI, wire bead, 24x2.1\""
+     },
+     "price": "500 USD (prix public d’origine, archive Velopedia)"
+    },
+    {
+     "id": "vpeded8ec8",
+     "year": "2017",
+     "build": "Hotrock 24 XC Disc",
+     "title": "Hotrock 24 XC Disc",
+     "gen": "Hotrock",
+     "source": "https://velopedia.com/bikes/specialized/2017/hotrock-24-xc-disc-900004589/",
+     "specs": {
+      "frame": "Specialized A1 Premium Aluminum, double-butted, formed down tube/top tube, externally relieved head tube, forged dropouts w/replaceable hanger, disc mount (Aluminum)",
+      "fork": "SR Suntour, coil spring w/preload adjust, 63mm of travel, 1-1/8\"\" steel steerer, 9mm axle",
+      "shifter": "Shimano RapidFire Plus, 8-speed",
+      "derailleur": "Shimano Acera, Shadow design",
+      "crank": "SR Suntour XCT-JR, replaceable outer ring, 42/32/22T w/chainguard",
+      "bb": "Square taper, cartridge bearings, 68mm",
+      "cassette": "Sunrace, 8-speed, 11-34t",
+      "chain": "KMC X8, 8-speed w/reusable MissingLink",
+      "pedals": "Platform",
+      "brakes": "(F) Tektro Auriga, hydraulic disc, resin pads, 160mm rotor / (R) Tektro Auriga, hydraulic disc, resin pads, 160mm rotor",
+      "bar": "Specialized, 8-degree backsweep, 4-degree upsweep, 25mm rise, 620mm width, 25.4mm",
+      "stem": "Forged alloy, 20 degree rise, 4 bolt, 25.4mm clamp diameter",
+      "saddle": "Specialized Youth, steel rails",
+      "post": "Alloy, single bolt, 27.2mm",
+      "hubs": "(F) Specialized disc, loose ball bearings, 9mm QR, 32h / (R) Specialized disc, 6-bolt disc mount, loose ball bearings, for Shimano 8-/9-speed cassettes, QR, 32h",
+      "rims": "24\"\", aluminum double-wall, 32h",
+      "spokes": "Stainless, 14g",
+      "tireF": "Specialized Fast Trak LK Sport, 60TPI, wire bead, 24x1.8\"\"",
+      "tireR": "Specialized Fast Trak LK Sport, 60TPI, wire bead, 24x1.8\"\""
+     }
+    },
+    {
+     "id": "vpf48c799a",
+     "year": "2017",
+     "build": "Hotrock 24 XC Pro",
+     "title": "Hotrock 24 XC Pro",
+     "gen": "Hotrock",
+     "source": "https://velopedia.com/bikes/specialized/2017/hotrock-24-xc-pro-900004219/",
+     "specs": {
+      "frame": "Specialized A1 Premium Aluminum, double-butted, formed down tube/top tube, externally relieved head tube, forged dropouts w/replaceable hanger, disc mount (Aluminum)",
+      "fork": "Custom SR Suntour XCR-AIR, custom Multi-Circuit Damping, air spring, 63mm of travel, preload adjust, 1-1/8\"\" steerer, mag lowers, Hi-Ten 28mm stanchions, disc mount",
+      "shifter": "Shimano Deore, RapidFire, I-spec, 10-speed",
+      "derailleur": "Shimano Deore XT, Shadow Plus, GS cage, 10-speed",
+      "crank": "Custom SRAM S-1255, 2 pc., 10-speed XC double; chainrings: 36/22T",
+      "bb": "SRAM GXP, 73mm",
+      "cassette": "Sunrace, 10-speed, 11-36t",
+      "chain": "KMC X10L, 10-speed w/reusable MissingLink",
+      "pedals": "Alloy platform",
+      "brakes": "(F) Shimano Deore, hydraulic disc, resin pads, 160mm rotor / (R) Shimano Deore, hydraulic disc, resin pads, 160mm rotor",
+      "bar": "Specialized flat bar, carbon, 8-degree backsweep, 640mm width, 31.8mm",
+      "stem": "Syntace F109, 6-degree rise, 31.8mm clamp",
+      "saddle": "Specialized Youth, steel rails",
+      "post": "S-Works FACT carbon, 20mm offset, 27.2mm",
+      "hubs": "(F) Specialized Stout XC Pro, Hi Lo disc, alloy, sealed cartridge bearings, QR, 24h / (R) Specialized Stout XC Pro, Hi Lo disc, alloy, sealed cartridge bearings, QR, 28h",
+      "rims": "24\"\" disc, alloy double-wall, sleeve joint, 23mm inner width",
+      "spokes": "Stainless, 14g",
+      "tireF": "Fast Trak LK Sport, 24x1.8\"\", 60TPI, wire bead",
+      "tireR": "Fast Trak LK Sport, 24x1.8\"\", 60TPI, wire bead"
+     }
+    },
+    {
+     "id": "vpddc8c54b",
+     "year": "2015",
+     "build": "Hotrock 12 Coaster Boys",
+     "title": "Hotrock 12 Coaster Boys",
+     "gen": "Hotrock",
+     "source": "https://velopedia.com/bikes/specialized/2015/hotrock-12-coaster-boys-1370651/",
+     "specs": {
+      "frame": "Specialized A1 Premium Aluminum, 12\" singlespeed coaster, formed tubes, horizontal dropouts (Aluminum)",
+      "fork": "Hi-Ten steel, 1\" threaded steerer, 3/8\" axle dropouts",
+      "crank": "Hi-Ten steel, OPC, 26t",
+      "bb": "Steel, OPC Ball retainer type",
+      "chain": "KMC HV410, 1/2\"x1/8\"",
+      "pedals": "Composite platform, ball bearings, 1/2\"",
+      "brakes": "Coaster brake",
+      "headset": "1\" threaded, loose ball, w/ lock nut",
+      "bar": "Kid's riser, steel, 10-degree backsweep, 4-degree upsweep, 55mm rise, 22.2mm",
+      "stem": "Quill, alloy, 22.2 x 125mm",
+      "saddle": "Specialized Kids, integrated handle, 25.4mm integrated steel seatpost",
+      "hubs": "Steel, 3/8\" axle, 16h, Steel, coaster brake, nutted axle, 16h",
+      "rims": "12\", alloy single wall, pin joint, 16h",
+      "spokes": "Stainless, 14g, w/ brass nipple",
+      "tireF": "Specialized Rhythm Lite, 30TPI, wire bead, 12x2.0\""
+     },
+     "price": "210 USD (prix public d’origine, archive Velopedia)"
+    },
+    {
+     "id": "vpefc3f016",
+     "year": "2015",
+     "build": "Hotrock 12 Coaster Girls",
+     "title": "Hotrock 12 Coaster Girls",
+     "gen": "Hotrock",
+     "source": "https://velopedia.com/bikes/specialized/2015/hotrock-12-coaster-girls-1130695/",
+     "specs": {
+      "frame": "Specialized A1 Premium Aluminum, 12\" singlespeed coaster, formed tubes, horizontal dropouts (Aluminum)",
+      "fork": "Hi-Ten steel, 1\" threaded steerer, 3/8\" axle dropouts",
+      "crank": "Hi-Ten steel, OPC, 26t",
+      "bb": "Steel, OPC Ball retainer type",
+      "chain": "KMC HV410, 1/2\"x1/8\"",
+      "pedals": "Composite platform, ball bearings, 1/2\"",
+      "brakes": "Coaster brake",
+      "headset": "1\" threaded, loose ball, w/ lock nut",
+      "bar": "Kid's riser, steel, 10-degree backsweep, 4-degree upsweep, 55mm rise, 22.2mm",
+      "stem": "Quill, alloy, 22.2 x 125mm",
+      "saddle": "Specialized Kids, integrated handle, 25.4mm integrated steel seatpost",
+      "hubs": "Steel, 3/8\" axle, 16h, Steel, coaster brake, nutted axle, 16h",
+      "rims": "12\", alloy single wall, pin joint, 16h",
+      "spokes": "Stainless, 14g, w/ brass nipple",
+      "tireF": "Specialized Rhythm Lite, 30TPI, wire bead, 12x2.0\""
+     },
+     "price": "210 USD (prix public d’origine, archive Velopedia)"
+    },
+    {
+     "id": "vp30ff88e5",
+     "year": "2015",
+     "build": "Hotrock 16 Coaster Boys",
+     "title": "Hotrock 16 Coaster Boys",
+     "gen": "Hotrock",
+     "source": "https://velopedia.com/bikes/specialized/2015/hotrock-16-coaster-boys-1083109/",
+     "specs": {
+      "frame": "Specialized A1 Premium Aluminum, 16\" singlespeed coaster, formed tubes w/ kickstand mount, horizontal dropouts (Aluminum)",
+      "fork": "Hi-Ten steel, 1-1/8\" threaded steerer, 3/8\" axle dropouts",
+      "crank": "Hi-Ten steel, OPC, 26t",
+      "bb": "Steel, OPC Ball retainer type",
+      "chain": "KMC HV410, 1/2\"x1/8\"",
+      "pedals": "Composite platform, ball bearings, 1/2\"",
+      "brakes": "Coaster brake",
+      "headset": "Ahead, 1/8\" sealed cartridge bearings",
+      "bar": "BMX, steel, 10-degree backsweep, 4-degree upsweep, 115mm rise, 22.2mm",
+      "stem": "Ahead, alloy, 1-1/8\"",
+      "saddle": "Specialized Kids, integrated handle, 25.4mm integrated steel seatpost",
+      "hubs": "Steel, 3/8\" axle, 28h, Steel, coaster brake, nutted axle, 28h",
+      "rims": "16\", alloy single wall, pin joint, 28h",
+      "spokes": "Stainless, 14g, w/ brass nipple",
+      "tireF": "Specialized Rhythm Lite, 30TPI, wire bead, 16x2.0\""
+     },
+     "price": "240 USD (prix public d’origine, archive Velopedia)"
+    },
+    {
+     "id": "vpe02378d8",
+     "year": "2015",
+     "build": "Hotrock 16 Coaster Girls",
+     "title": "Hotrock 16 Coaster Girls",
+     "gen": "Hotrock",
+     "source": "https://velopedia.com/bikes/specialized/2015/hotrock-16-coaster-girls-1095337/",
+     "specs": {
+      "frame": "Specialized A1 Premium Aluminum, 16\" singlespeed coaster, formed tubes w/ kickstand mount, horizontal dropouts (Aluminum)",
+      "fork": "Hi-Ten steel, 1-1/8\" threaded steerer, 3/8\" axle dropouts",
+      "crank": "Hi-Ten steel, OPC, 26t",
+      "bb": "Steel, OPC Ball retainer type",
+      "chain": "KMC HV410, 1/2\"x1/8\"",
+      "pedals": "Composite platform, ball bearings, 1/2\"",
+      "brakes": "Coaster brake",
+      "headset": "Ahead, 1/8\" sealed cartridge bearings",
+      "bar": "BMX, steel, 10-degree backsweep, 4-degree upsweep, 115mm rise, 22.2mm",
+      "stem": "Ahead, alloy, 1-1/8\"",
+      "saddle": "Specialized Kids, integrated handle, 25.4mm integrated steel seatpost",
+      "hubs": "Steel, 3/8\" axle, 28h, Steel, coaster brake, nutted axle, 28h",
+      "rims": "16\", alloy single wall, pin joint, 28h",
+      "spokes": "Stainless, 14g, w/ brass nipple",
+      "tireF": "Specialized Rhythm Lite, 30TPI, wire bead, 16x2.0\""
+     },
+     "price": "240 USD (prix public d’origine, archive Velopedia)"
+    }
+   ],
    "years": [
     2021
    ]
@@ -18209,7 +18430,180 @@
      "id": "cat-specialized-hotwalk-2021"
     }
    ],
-   "builds": [],
+   "builds": [
+    {
+     "id": "vp95ccfb93",
+     "year": "2023",
+     "build": "Hotwalk",
+     "title": "Hotwalk",
+     "gen": "Hotwalk",
+     "source": "https://velopedia.com/bikes/specialized/2023/hotwalk-900004101/",
+     "specs": {
+      "frame": "Specialized A1 Premium Aluminum, 1\" threaded headset (Aluminum)",
+      "fork": "Formed steel tubes, 95mm Spacing",
+      "bar": "Steel, 400mm width, 20mm rise, 8-degree backsweep",
+      "stem": "Die Cast Aluminum, 35mm length, 22.2 clamp diameter",
+      "saddle": "Hotwalk Integrated Saddle/Seatpost",
+      "post": "Steel, 22.2mm",
+      "hubs": "(F) Bolt-on, 95mm spacing, loose ball bearings, 16h / (R) Bolt-on, 95mm spacing, loose ball bearings, 16h",
+      "rims": "12\" alloy, 16mm depth, 21mm internal width",
+      "spokes": "Stainless, 14g",
+      "tireF": "Rhythm Lite Airless, 12x2.3",
+      "tireR": "Rhythm Lite Airless, 12x2.3"
+     },
+     "price": "224 USD (prix public d’origine, archive Velopedia)"
+    },
+    {
+     "id": "vpe37baea5",
+     "year": "2023",
+     "build": "Hotwalk Carbon",
+     "title": "Hotwalk Carbon",
+     "gen": "Hotwalk",
+     "source": "https://velopedia.com/bikes/specialized/2023/hotwalk-carbon-900004103/",
+     "specs": {
+      "frame": "Hotwalk Fact 9r Carbon, 95mm Spacing (Carbon Fiber)",
+      "fork": "Hotwalk Fact 9r Carbon, 95mm Spacing",
+      "bar": "Carbon, 400mm width, 0mm rise, 5 degree backsweep, 15mm bar diameter",
+      "stem": "3D Forged Aluminum, 35mm length, 6 degree rise, 25.4mm clamp diameter",
+      "saddle": "Hotwalk Carbon Integrated Saddle/Seatpost",
+      "post": "Aluminum, 22.2mm",
+      "hubs": "(F) Specialized sealed cartridge bearing hubs / (R) Specialized sealed cartridge bearing hubs",
+      "rims": "Fact Carbon 12\" Rims, 16mm depth, 21mm internal width",
+      "spokes": "Included w/WHEEL",
+      "tireF": "Rhythm Lite, Hotwalk Carbon lightweight casing, 12x2.0\"",
+      "tireR": "Rhythm Lite, Hotwalk Carbon lightweight casing, 12x2.0\""
+     },
+     "price": "1000 USD (prix public d’origine, archive Velopedia)"
+    },
+    {
+     "id": "vp7d6482a0",
+     "year": "2022",
+     "build": "Hotwalk",
+     "title": "Hotwalk",
+     "gen": "Hotwalk",
+     "source": "https://velopedia.com/bikes/specialized/2022/hotwalk-900004189/",
+     "specs": {
+      "frame": "Specialized A1 Premium Aluminum, 1\" threaded headset (Aluminum)",
+      "fork": "Formed steel tubes, 95mm Spacing",
+      "bar": "Steel, 400mm width, 20mm rise, 8-degree backsweep",
+      "stem": "Die Cast Aluminum, 35mm length, 22.2 clamp diameter",
+      "saddle": "Hotwalk Integrated Saddle/Seatpost",
+      "post": "Steel, 22.2mm",
+      "hubs": "(F) Bolt-on, 95mm spacing, loose ball bearings, 16h / (R) Bolt-on, 95mm spacing, loose ball bearings, 16h",
+      "rims": "12\" alloy, 16mm depth, 21mm internal width",
+      "spokes": "Stainless, 14g",
+      "tireF": "Rhythm Lite Airless, 12x2.3",
+      "tireR": "Rhythm Lite Airless, 12x2.3"
+     },
+     "price": "224 USD (prix public d’origine, archive Velopedia)"
+    },
+    {
+     "id": "vp497c66ee",
+     "year": "2022",
+     "build": "Hotwalk Carbon",
+     "title": "Hotwalk Carbon",
+     "gen": "Hotwalk",
+     "source": "https://velopedia.com/bikes/specialized/2022/hotwalk-carbon-900004188/",
+     "specs": {
+      "frame": "Hotwalk Fact 9r Carbon, 95mm Spacing (Carbon Fiber)",
+      "fork": "Hotwalk Fact 9r Carbon, 95mm Spacing",
+      "bar": "Carbon, 400mm width, 0mm rise, 5 degree backsweep, 15mm bar diameter",
+      "stem": "3D Forged Aluminum, 35mm length, 6 degree rise, 25.4mm clamp diameter",
+      "saddle": "Hotwalk Carbon Integrated Saddle/Seatpost",
+      "post": "Aluminum, 22.2mm",
+      "hubs": "(F) Specialized sealed cartridge bearing hubs / (R) Specialized sealed cartridge bearing hubs",
+      "rims": "Fact Carbon 12\" Rims, 16mm depth, 21mm internal width",
+      "tireF": "Rhythm Lite, Hotwalk Carbon lightweight casing, 12x2.0\"",
+      "tireR": "Rhythm Lite, Hotwalk Carbon lightweight casing, 12x2.0\""
+     },
+     "price": "1000 USD (prix public d’origine, archive Velopedia)"
+    },
+    {
+     "id": "vp6d186fd3",
+     "year": "2020",
+     "build": "Hotwalk – Sagan Collection",
+     "title": "Hotwalk – Sagan Collection",
+     "gen": "Hotwalk",
+     "source": "https://velopedia.com/bikes/specialized/2020/hotwalk-sagan-collection-900004498/",
+     "specs": {
+      "frame": "Specialized A1 Premium Aluminum, 1\" threaded headset (Aluminum)",
+      "fork": "Formed steel tubes, 95mm Spacing",
+      "bar": "Steel, 400mm width, 20mm rise, 8-degree backsweep",
+      "stem": "Die Cast Aluminum, 35mm length, 22.2 clamp diameter",
+      "saddle": "Hotwalk Integrated Saddle/Seatpost",
+      "post": "Steel, 22.2mm",
+      "hubs": "(F) Bolt-on, 95mm spacing, loose ball bearings, 16h / (R) Bolt-on, 95mm spacing, loose ball bearings, 16h",
+      "rims": "12\" alloy, 16mm depth, 21mm internal width",
+      "spokes": "Stainless, 14g",
+      "tireF": "Rhythm Lite Airless, 12x2.3\"",
+      "tireR": "Rhythm Lite Airless, 12x2.3\""
+     },
+     "price": "200 USD (prix public d’origine, archive Velopedia)"
+    },
+    {
+     "id": "vp35f3ee3f",
+     "year": "2019",
+     "build": "Hotwalk Boy's",
+     "title": "Hotwalk Boy's",
+     "gen": "Hotwalk",
+     "source": "https://velopedia.com/bikes/specialized/2019/hotwalk-boys-900004509/",
+     "specs": {
+      "frame": "Specialized A1 Premium Aluminum, 1\" threaded headset (Aluminum)",
+      "fork": "Hi-Ten steel, 1\" threaded steerer, 3/8\" axle dropouts",
+      "bar": "Steel, 400mm, 10-degree backsweep, 22.2mm",
+      "saddle": "Specialized Kids'",
+      "post": "Steel, 22.2mm",
+      "hubs": "(F) Bolt-on, 95mm spacing, loose ball bearings, 16h / (R) Bolt-on, 95mm spacing, loose ball bearings, 16h",
+      "rims": "12\" alloy, 16mm depth, 21mm internal width",
+      "spokes": "Stainless, 14g",
+      "tireF": "Rhythm Lite, 30 TPI, wire bead, 12x2.0\"",
+      "tireR": "Rhythm Lite, 30 TPI, wire bead, 12x2.0\""
+     },
+     "price": "175 USD (prix public d’origine, archive Velopedia)"
+    },
+    {
+     "id": "vp0cc2f112",
+     "year": "2019",
+     "build": "Hotwalk Girl's",
+     "title": "Hotwalk Girl's",
+     "gen": "Hotwalk",
+     "source": "https://velopedia.com/bikes/specialized/2019/hotwalk-girls-900004510/",
+     "specs": {
+      "frame": "Specialized A1 Premium Aluminum, 1\" threaded headset (Aluminum)",
+      "fork": "Hi-Ten steel, 1\" threaded steerer, 3/8\" axle dropouts",
+      "bar": "Steel, 400mm, 10-degree backsweep, 22.2mm",
+      "saddle": "Specialized Kids'",
+      "post": "Steel, 22.2mm",
+      "hubs": "(F) Bolt-on, 95mm spacing, loose ball bearings, 16h / (R) Bolt-on, 95mm spacing, loose ball bearings, 16h",
+      "rims": "12\" alloy, 16mm depth, 21mm internal width",
+      "spokes": "Stainless, 14g",
+      "tireF": "Rhythm Lite, 30 TPI, wire bead, 12x2.0\"",
+      "tireR": "Rhythm Lite, 30 TPI, wire bead, 12x2.0\""
+     },
+     "price": "175 USD (prix public d’origine, archive Velopedia)"
+    },
+    {
+     "id": "vp32d377a3",
+     "year": "2015",
+     "build": "Hotwalk Boys",
+     "title": "Hotwalk Boys",
+     "gen": "Hotwalk",
+     "source": "https://velopedia.com/bikes/specialized/2015/hotwalk-boys-1076147/",
+     "specs": {
+      "frame": "Specialized A1 Premium Aluminum, 12\" walking bike, formed tubes, horizontal dropouts (Aluminum)",
+      "fork": "Hi-Ten steel, 1\" threaded steerer, 3/8\" axle dropouts",
+      "headset": "1\" threaded, loose ball, w/ lock nut",
+      "bar": "Kid's flat, steel, 10-degree backsweep, 4-degree upsweep, 22.2mm",
+      "stem": "Quill, alloy, 22.2 x 125mm",
+      "saddle": "Specialized Kids, 22.2mm integrated steel seatpost",
+      "hubs": "Steel, 3/8\" axle, 16h",
+      "rims": "12\", alloy single wall, pin joint, 16h",
+      "spokes": "Stainless, 14g, w/ brass nipple",
+      "tireF": "Specialized Rhythm Lite, 30TPI, wire bead, 12x2.0\""
+     },
+     "price": "175 USD (prix public d’origine, archive Velopedia)"
+    }
+   ],
    "years": [
     2021
    ]
@@ -20172,31 +20566,62 @@
    "type": "Freeride / Dirt",
    "geo": [
     {
+     "id": "vp-specialized-p-slope-d89da2",
      "years": [
-      2014
+      2017,
+      2018,
+      2020
      ],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "22.5\" TT"
+     ],
+     "geometry": {
+      "seatTube": [
+       355
+      ],
+      "topTube": [
+       541
+      ],
+      "headTube": [
+       123
+      ],
+      "headAngle": [
+       69.5
+      ],
+      "seatAngle": [
+       78.5
+      ],
+      "chainstay": [
+       389
+      ],
+      "wheelbase": [
+       1070
+      ],
+      "bbHeight": [
+       322
+      ],
+      "reach": [
+       423
+      ],
+      "stack": [
+       580
+      ]
+     },
      "frame": {
+      "frame": "Aluminium",
+      "offset": 45,
       "travelR": 85,
       "shockSize": "200 × 50 mm",
       "bb": "BB30",
-      "seatpostDia": "27,2",
-      "frame": "Aluminium"
+      "seatpostDia": "27,2"
      },
      "sources": [
-      "https://www.specialized.com/fr/fr/pslope-bearclaw-ten/p/64687",
-      "Cadre : valeurs relevées dans l’équipement d’origine publié par le fabricant"
-     ],
-     "frameOnly": true,
-     "note": "Géométrie pas encore publiée en clair par le fabricant pour ce modèle : seule la fiche cadre est remplie.",
-     "id": "cat-specialized-p-slope-cadre-b0af",
-     "derived": [
-      "bb",
-      "frame",
-      "seatpostDia",
-      "shockSize",
-      "travelR"
+      "https://velopedia.com/bikes/specialized/2014/p-slope-9255399/",
+      "https://velopedia.com/bikes/specialized/2015/p-slope-1069755/",
+      "https://velopedia.com/bikes/specialized/2017/p-slope-900004586/",
+      "https://velopedia.com/bikes/specialized/2018/p-slope-900004562/",
+      "https://velopedia.com/bikes/specialized/2020/p-slope-900004499/",
+      "Cadre : valeurs relevées dans l’équipement d’origine (unanimes sur les versions de ce cadre)"
      ]
     }
    ],
@@ -20218,7 +20643,10 @@
     }
    ],
    "years": [
-    2014
+    2014,
+    2017,
+    2018,
+    2020
    ]
   },
   {
@@ -20365,7 +20793,234 @@
      "id": "cat-specialized-riprock-2026"
     }
    ],
-   "builds": [],
+   "builds": [
+    {
+     "id": "vpa444a5f4",
+     "year": "2024",
+     "build": "Riprock 20",
+     "title": "Riprock 20",
+     "gen": "Riprock",
+     "source": "https://velopedia.com/bikes/specialized/2024/riprock-20-900004087/",
+     "specs": {
+      "frame": "A1 Premium Butted Alloy, unisex frame, internal cable routing, 148mm thru-axle, 30.9mm dropper post ready, replaceable derailleur hanger compatible (Aluminum)",
+      "fork": "A1 Premium Butted Alloy, Alloy steerer, 15x110 mm, W/Mini Fender",
+      "shifter": "Shifter, Microshift, SL-M6285-SR, Rear, Mountain, Handle BAR Mount, Short Reach Shifter for 19mm BAR, W/ Gear Display, 8 SP, W Grey Rubber PAD Lever, Shimano not Compatible",
+      "derailleur": "Derailleur, Microshift, RD-M5185S, Rear, Short Cage, W/ Clutch",
+      "crank": "Forged Alloy, 115mm length, narrow Q-factor, w/ chainguard; chainrings: 40T",
+      "bb": "Square-tapered, 68mm",
+      "cassette": "microSHIFT CS-H083, 11-38T, 8-speed",
+      "chain": "KMC X8 w/ Missing Link™",
+      "pedals": "Nylon platform w/ reflectors",
+      "brakes": "(F) Promax DSK-926, Hydraulic Disc Brake, 160mm Rotor, Adjustable Reach / (R) Promax DSK-926, Hydraulic Disc Brake, 160mm Rotor, Adjustable Reach",
+      "bar": "Mini Rise, Alloy Double Butted, 6-degree Backsweep, 600mm Width, 31.8mm , 19mm Bar End Diameter",
+      "stem": "Stout 3D-forged alloy, 31.8mm, 6-degree rise",
+      "saddle": "Kids Bridge Saddle, 130mm",
+      "post": "Specialized, 6061 alloy, 2-bolt clamp, 0mm setback, 30.9mm",
+      "hubs": "(F) Alloy, 6-Bolt, 28H, 15x110 Boost / (R) Alloy, 6-Bolt, 28H, 12x148 Boost, 11-speed compatiable",
+      "rims": "Alloy, 16mm depth, 25mm internal width, 28H",
+      "spokes": "Stainless, 14g",
+      "tireF": "Ground Control Sport, 20x2.35\"",
+      "tireR": "Ground Control Sport, 20x2.35\""
+     },
+     "price": "599 USD (prix public d’origine, archive Velopedia)"
+    },
+    {
+     "id": "vp12577dc3",
+     "year": "2024",
+     "build": "Riprock 24",
+     "title": "Riprock 24",
+     "gen": "Riprock",
+     "source": "https://velopedia.com/bikes/specialized/2024/riprock-24-900004088/",
+     "specs": {
+      "frame": "A1 Premium Butted Alloy, unisex frame, internal cable routing, 148mm thru-axle, 30.9mm dropper post ready, replaceable derailleur hanger compatible (Aluminum)",
+      "fork": "A1 Premium Butted Alloy, Alloy steerer, 15x110 mm, W/Mini Fender",
+      "shifter": "microSHIFT Advent Quick Trigger SL-M6190, 9-Speed, short reach triggers for easy operation",
+      "derailleur": "microSHIFT Advent, RD-M6195M, w/ clutch",
+      "crank": "Forged Alloy, 115mm length, narrow Q-factor, w/ chainguard; chainrings: 40T",
+      "bb": "Square-tapered, 68mm",
+      "cassette": "microSHIFT Advent CS-H094, 11-42T, 9-speed",
+      "chain": "KMC X9EPT, 9-speed, anti-corrosion coating w/ reusable Missing Link™",
+      "pedals": "Nylon platform w/ reflectors",
+      "brakes": "(F) Promax DSK-926, Hydraulic Disc Brake, 160mm Rotor, Adjustable Reach / (R) Promax DSK-926, Hydraulic Disc Brake, 160mm Rotor, Adjustable Reach",
+      "bar": "Double-butted alloy, 9-degree backsweep, 31.8mm",
+      "stem": "Stout 3D-forged alloy, 31.8mm, 6-degree rise",
+      "saddle": "Kids Bridge Saddle, 130mm",
+      "post": "Specialized, 6061 alloy, 2-bolt clamp, 0mm setback, 30.9mm",
+      "hubs": "(F) Alloy, 6-Bolt, 28H, 15x110 Boost / (R) Alloy, 6-Bolt, 28H, 12x148 Boost, 11-speed compatiable",
+      "rims": "Alloy, 16mm depth, 25mm internal width, 28H",
+      "spokes": "Stainless, 14g",
+      "tireF": "Ground Control Sport, 24x2.35\"",
+      "tireR": "Ground Control Sport, 24x2.35\""
+     },
+     "price": "699 USD (prix public d’origine, archive Velopedia)"
+    },
+    {
+     "id": "vp7bcaf7e6",
+     "year": "2023",
+     "build": "Riprock 20",
+     "title": "Riprock 20",
+     "gen": "Riprock",
+     "source": "https://velopedia.com/bikes/specialized/2023/riprock-20-900004078/",
+     "specs": {
+      "frame": "A1 Premium Butted Alloy, unisex frame, internal cable routing, 148mm thru-axle, 30.9mm dropper post ready, replaceable derailleur hanger compatible (Aluminum)",
+      "fork": "A1 Premium Butted Alloy, Alloy steerer, 15x110 mm, W/Mini Fender",
+      "shifter": "microSHIFT Advent SL-M6190, 9-speed , short reach triggers for easy operation",
+      "derailleur": "MicroSHIFT Advent 9 Speed, W/O Clutch",
+      "crank": "Forged Alloy, 115mm length, narrow Q-factor, w/ chainguard; chainrings: 30T, chainguard",
+      "bb": "Square-tapered, 68mm",
+      "cassette": "microSHIFT Advent, 9-speed, 11-42t",
+      "chain": "KMC X9EPT, 9-speed, anti-corrosion coating w/ reusable Missing Link™",
+      "pedals": "Nylon platform w/ reflectors",
+      "brakes": "(F) C-STAR Hydraulic Disc Brake, 160mm rotor, adjustable reach / (R) C-STAR Hydraulic Disc Brake, 160mm rotor, adjustable reach",
+      "bar": "Mini Rise, Alloy Double Butted, 6-degree Backsweep, 600mm Width, 31.8mm , 19mm Bar End Diameter",
+      "stem": "Stout 3D-forged alloy, 31.8mm, 6-degree rise",
+      "saddle": "Kids Bridge Saddle, 130mm",
+      "post": "Specialized, 6061 alloy, 2-bolt clamp, 0mm setback, 30.9mm",
+      "hubs": "(F) Alloy, 6-Bolt, 28H, 15x110 Boost / (R) Alloy, 6-Bolt, 28H, 12x148 Boost, 11-speed compatiable",
+      "rims": "Alloy, 16mm depth, 25mm internal width, 28H",
+      "spokes": "Stainless, 14g",
+      "tireF": "Ground Control Sport, 20x2.35\"",
+      "tireR": "Ground Control Sport, 20x2.35\""
+     },
+     "price": "599 USD (prix public d’origine, archive Velopedia)"
+    },
+    {
+     "id": "vpc7d18c46",
+     "year": "2023",
+     "build": "Riprock 24",
+     "title": "Riprock 24",
+     "gen": "Riprock",
+     "source": "https://velopedia.com/bikes/specialized/2023/riprock-24-900004107/",
+     "specs": {
+      "frame": "A1 Premium Butted Alloy, unisex frame, internal cable routing, 148mm thru-axle, 30.9mm dropper post ready, replaceable derailleur hanger compatible (Aluminum)",
+      "fork": "A1 Premium Butted Alloy, Alloy steerer, 15x110 mm, W/Mini Fender",
+      "shifter": "microSHIFT Advent SL-M6190, 9-speed , short reach triggers for easy operation",
+      "derailleur": "microSHIFT Advent, 1x9 w/ clutch",
+      "crank": "Forged Alloy, 140mm length, narrow Q-factor, w/ chainguard; chainrings: 30T, chainguard",
+      "bb": "Square-tapered, 68mm",
+      "cassette": "microSHIFT Advent, 9-speed, 11-42t",
+      "chain": "KMC X9EPT, 9-speed, anti-corrosion coating w/ reusable Missing Link™",
+      "pedals": "Nylon platform w/ reflectors",
+      "brakes": "(F) C-STAR Hydraulic Disc Brake, 160mm rotor, adjustable reach / (R) C-STAR Hydraulic Disc Brake, 160mm rotor, adjustable reach",
+      "bar": "Double-butted alloy, 9-degree backsweep, 31.8mm",
+      "stem": "Stout 3D-forged alloy, 31.8mm, 6-degree rise",
+      "saddle": "Kids Bridge Saddle, 130mm",
+      "post": "Specialized, 6061 alloy, 2-bolt clamp, 0mm setback, 30.9mm",
+      "hubs": "(F) Alloy, 6-Bolt, 28H, 15x110 Boost / (R) Alloy, 6-Bolt, 28H, 12x148 Boost, 11-speed compatiable",
+      "rims": "Alloy, 16mm depth, 25mm internal width, 28H",
+      "spokes": "Stainless, 14g",
+      "tireF": "Ground Control Sport, 24x2.35\"",
+      "tireR": "Ground Control Sport, 24x2.35\""
+     },
+     "price": "699 USD (prix public d’origine, archive Velopedia)"
+    },
+    {
+     "id": "vp6d418f88",
+     "year": "2023",
+     "build": "Riprock Coaster 20",
+     "title": "Riprock Coaster 20",
+     "gen": "Riprock",
+     "source": "https://velopedia.com/bikes/specialized/2023/riprock-coaster-20-900004102/",
+     "specs": {
+      "frame": "Specialized A1 Premium Aluminum (Aluminum)",
+      "fork": "Hi-Ten steel",
+      "crank": "Hi-Ten steel, 114mm; chainrings: Steel, 36T",
+      "bb": "Feimin FP-B701, 68MM",
+      "chain": "KMC Z510, single-speed, anti-drop, 1/2\"x1/8\"",
+      "pedals": "Nylon platform w/ reflectors",
+      "brakes": "(R) V-brake w/ tool-less reach adjust brake lever",
+      "bar": "BMX, steel, 10-degree backsweep, 4-degree upsweep, 130mm rise, 560mm width, 22.2mm",
+      "stem": "Die Cast Aluminum, 37mm length, 10 degree, 22.2 clamp diameter",
+      "saddle": "Specialized Kids' Henge",
+      "post": "Steel, 25.4mm",
+      "hubs": "(F) Steel, bolt-on, 100mm spacing, loose ball bearings, 36h / (R) Coaster brake, bolt-on, loose ball bearings, 110mm spacing, 18T cog, 36h",
+      "rims": "20\" alloy, 16mm depth, 21mm internal width",
+      "spokes": "Stainless, 14g",
+      "tireF": "Rhythm Lite, 30 TPI, wire bead, 20x2.3\"",
+      "tireR": "Rhythm Lite, 30 TPI, wire bead, 20x2.3\""
+     },
+     "price": "399 USD (prix public d’origine, archive Velopedia)"
+    },
+    {
+     "id": "vpec2e4b12",
+     "year": "2022",
+     "build": "Riprock Coaster 12",
+     "title": "Riprock Coaster 12",
+     "gen": "Riprock",
+     "source": "https://velopedia.com/bikes/specialized/2022/riprock-coaster-12-900004226/",
+     "specs": {
+      "frame": "Specialized A1 Premium Aluminum (Aluminum)",
+      "fork": "Hi-Ten steel",
+      "crank": "Hi-Ten steel, 76mm; chainrings: Steel, 26T",
+      "bb": "Feimin FP-B701, 68MM",
+      "chain": "KMC Z510, single-speed, anti-drop, 1/2\"x1/8\"",
+      "pedals": "Nylon platform w/ reflectors",
+      "bar": "BMX, steel, 10-degree backsweep, 4-degree upsweep, 65mm rise, 470mm width, 22.2mm",
+      "stem": "Die Cast Aluminum, 35mm length, 22.2 clamp diameter",
+      "saddle": "Specialized Kids'",
+      "post": "Steel, 22.2mm",
+      "hubs": "(F) Bolt-on, 95mm spacing, loose ball bearings, 16h / (R) Coaster brake, bolt-on, loose ball bearings, 110mm spacing, 16T cog, 16h",
+      "rims": "12\" alloy, 16mm depth, 21mm internal width",
+      "spokes": "Stainless, 14g",
+      "tireF": "Rhythm Lite, 30 TPI, wire bead, 12x2.3\"",
+      "tireR": "Rhythm Lite, 30 TPI, wire bead, 12x2.3\""
+     },
+     "price": "274 USD (prix public d’origine, archive Velopedia)"
+    },
+    {
+     "id": "vpa88e3e3f",
+     "year": "2022",
+     "build": "Riprock Coaster 16",
+     "title": "Riprock Coaster 16",
+     "gen": "Riprock",
+     "source": "https://velopedia.com/bikes/specialized/2022/riprock-coaster-16-900004195/",
+     "specs": {
+      "frame": "Specialized A1 Premium Aluminum (Aluminum)",
+      "fork": "Hi-Ten steel",
+      "crank": "Hi-Ten steel, 89mm; chainrings: Steel, 26T",
+      "bb": "Feimin FP-B701, 68MM",
+      "chain": "KMC Z510, single-speed, anti-drop, 1/2\"x1/8\"",
+      "pedals": "Nylon platform w/ reflectors",
+      "bar": "BMX, steel, 10-degree backsweep, 4-degree upsweep, 115mm rise, 520mm width, 22.2mm",
+      "stem": "Die Cast Aluminum, 37mm length, 10 degree, 22.2 clamp diameter",
+      "saddle": "Specialized Kids' Henge",
+      "post": "Steel, 22.2mm",
+      "hubs": "(F) Steel, bolt-on, 100mm spacing, loose ball bearings, 28h / (R) Coaster brake, bolt-on, loose ball bearings, 110mm spacing, 16T cog, 28h",
+      "rims": "16\" alloy, 16mm depth, 21mm internal width, 28h",
+      "spokes": "Stainless, 14g",
+      "tireF": "Rhythm Lite, 30 TPI, wire bead, 16x2.3\"",
+      "tireR": "Rhythm Lite, 30 TPI, wire bead, 16x2.3\""
+     },
+     "price": "300 USD (prix public d’origine, archive Velopedia)"
+    },
+    {
+     "id": "vp380d6901",
+     "year": "2022",
+     "build": "Riprock Coaster 20",
+     "title": "Riprock Coaster 20",
+     "gen": "Riprock",
+     "source": "https://velopedia.com/bikes/specialized/2022/riprock-coaster-20-900004184/",
+     "specs": {
+      "frame": "Specialized A1 Premium Aluminum (Aluminum)",
+      "fork": "Hi-Ten steel",
+      "crank": "Hi-Ten steel, 114mm; chainrings: Steel, 36T",
+      "bb": "Feimin FP-B701, 68MM",
+      "chain": "KMC Z510, single-speed, anti-drop, 1/2\"x1/8\"",
+      "pedals": "Nylon platform w/ reflectors",
+      "brakes": "(R) V-brake w/ tool-less reach adjust brake lever",
+      "bar": "BMX, steel, 10-degree backsweep, 4-degree upsweep, 130mm rise, 560mm width, 22.2mm",
+      "stem": "Die Cast Aluminum, 37mm length, 10 degree, 22.2 clamp diameter",
+      "saddle": "Specialized Kids' Henge",
+      "post": "Steel, 25.4mm",
+      "hubs": "(F) Steel, bolt-on, 100mm spacing, loose ball bearings, 36h / (R) Coaster brake, bolt-on, loose ball bearings, 110mm spacing, 18T cog, 36h",
+      "rims": "20\" alloy, 16mm depth, 21mm internal width",
+      "spokes": "Stainless, 14g",
+      "tireF": "Rhythm Lite, 30 TPI, wire bead, 20x2.3\"",
+      "tireR": "Rhythm Lite, 30 TPI, wire bead, 20x2.3\""
+     },
+     "price": "325 USD (prix public d’origine, archive Velopedia)"
+    }
+   ],
    "years": [
     2021,
     2022,
@@ -41271,7 +41926,213 @@
      "id": "cat-specialized-turbo-tero-2024"
     }
    ],
-   "builds": [],
+   "builds": [
+    {
+     "id": "vpb6177dfd",
+     "year": "2023",
+     "build": "Turbo Tero 3.0",
+     "title": "Turbo Tero 3.0",
+     "gen": "Turbo Tero",
+     "source": "https://velopedia.com/bikes/specialized/2023/turbo-tero-3-0-900003951/",
+     "specs": {
+      "frame": "E5 Aluminum, bottom bracket motor mount, fully integrated &lockable downtube battery, internal cable routing, lock and front rack mount (Aluminum)",
+      "fork": "SR Suntour XCM32, 110mm travel, lockout",
+      "shifter": "Shimano Alivio, 9-speed w/ Optical Gear Display",
+      "derailleur": "Shimano Alivio, SGS, 9-speed",
+      "crank": "Custom alloy forged crankarms; chainrings: 40T",
+      "cassette": "Shimano CS-HG400, 9-speed, 11-36t",
+      "chain": "KMC e9T, 9-speed w/ Missing Link™",
+      "pedals": "Specialized Body Geometry Fitness, platform, plastic",
+      "brakes": "(F) Shimano BR-MT200, hydraulic disc, 180mm / (R) Shimano BR-MT200, hydraulic disc, 180mm",
+      "bar": "Specialized Trail, 6061 alloy, 8-degree backsweep, 6-degree upsweep, 27mm rise, 31.8mm clamp, S 720mm, M-XL 750mm",
+      "stem": "Stout 3D-forged alloy, 31.8mm, 6-degree rise",
+      "saddle": "Bridge Sport, Steel rails, 155mm",
+      "post": "Specialized, 6061 alloy, 2-bolt clamp, 0mm setback, 30.9mm",
+      "hubs": "(F) Shimano MT400, Centerlock, 15x100mm, 32h / (R) Shimano MT400-B, Centerlock, 12x148 Boost, 32h",
+      "rims": "Stout XC 29, 25mm internal width, disc-specific",
+      "spokes": "DT Swiss Industry",
+      "tireF": "Ground Control, 2Bliss Ready, 29x2.35\"",
+      "tireR": "Ground Control, 2Bliss Ready, 29x2.35\""
+     },
+     "price": "2749 USD (prix public d’origine, archive Velopedia)"
+    },
+    {
+     "id": "vpd29b1d37",
+     "year": "2023",
+     "build": "Turbo Tero 3.0 Step-Through",
+     "title": "Turbo Tero 3.0 Step-Through",
+     "gen": "Turbo Tero",
+     "source": "https://velopedia.com/bikes/specialized/2023/turbo-tero-3-0-step-through-900003952/",
+     "specs": {
+      "frame": "E5 Aluminum, mid-drive motor, fully integrated & lockable downtube battery, internal cable routing, wheel lock mount, and front rack compatible (Aluminum)",
+      "fork": "SR Suntour XCM32, 110mm travel, lockout",
+      "shifter": "Shimano Alivio, 9-speed w/ Optical Gear Display",
+      "derailleur": "Shimano Alivio, SGS, 9-speed",
+      "crank": "Custom alloy forged crankarms; chainrings: 40 Teeth with Chain Retention Technology",
+      "cassette": "Shimano CS-HG400, 9-speed, 11-36t",
+      "chain": "KMC e9T, 9-speed w/ Missing Link™",
+      "pedals": "Specialized, platform",
+      "brakes": "(F) Shimano BR-MT200, hydraulic disc, 180mm / (R) Shimano BR-MT200, hydraulic disc, 180mm",
+      "bar": "Specialized Trail, 6061 alloy, 8-degree backsweep, 6-degree upsweep, 27mm rise, 31.8mm clamp, S 720mm, M-XL 750mm",
+      "stem": "Stout 3D-forged alloy, 31.8mm, 6-degree rise",
+      "saddle": "Bridge Sport, Steel rails, 155mm",
+      "post": "Specialized, 6061 alloy, 2-bolt clamp, 0mm setback, 30.9mm",
+      "hubs": "(F) Shimano MT400, Centerlock, 15x100mm, 32h / (R) Shimano MT400-B, Centerlock, 12x148 Boost, 32h",
+      "rims": "29\", 25mm internal width, disc-specific",
+      "spokes": "DT Swiss Industry",
+      "tireF": "Ground Control, 2Bliss Ready, 29x2.35\"",
+      "tireR": "Ground Control, 2Bliss Ready, 29x2.35\""
+     },
+     "price": "2749 USD (prix public d’origine, archive Velopedia)"
+    },
+    {
+     "id": "vp494a02f2",
+     "year": "2023",
+     "build": "Turbo Tero 5.0",
+     "title": "Turbo Tero 5.0",
+     "gen": "Turbo Tero",
+     "source": "https://velopedia.com/bikes/specialized/2023/turbo-tero-5-0-900003997/",
+     "specs": {
+      "frame": "E5 Aluminum, bottom bracket motor mount, fully integrated &lockable downtube battery, internal cable routing, lock and front rack mount (Aluminum)",
+      "fork": "Rockshox Recon Silver RL, 110mm travel, Motion-Control",
+      "shifter": "SRAM S700, single-click lever",
+      "derailleur": "SRAM GX, long cage, 11-speed",
+      "crank": "Custom alloy forged crankarms; chainrings: 40T",
+      "cassette": "SRAM PG-1130, 11-speed, 11-42t",
+      "chain": "KMC e11T, 11-speed w/ Missing Link™",
+      "pedals": "Specialized Body Geometry Fitness, platform, plastic",
+      "brakes": "(F) SRAM G2 RS, 4-piston caliper, hydraulic disc, 200mm / (R) SRAM G2 RS, 4-piston caliper, hydraulic disc, 180mm",
+      "bar": "Specialized Trail, 6061 alloy, 8-degree backsweep, 6-degree upsweep, 27mm rise, 31.8mm clamp, S 720mm, M-XL 750mm",
+      "stem": "Stout 3D-forged alloy, 31.8mm, 6-degree rise",
+      "saddle": "Bridge Sport, Steel rails, 155mm",
+      "post": "TranzX Dropper, 30.9mm, S: 100mm, M-XL: 120mm",
+      "hubs": "(F) Specialized alloy front hub disc, sealed cardridge bearings, 6-bolt, 15x110mm thru-axle, 32h / (R) Alloy, sealed cartridge bearings, 12x148mm thru-axle, 32h",
+      "rims": "Stout XC 29, 25mm internal width, disc-specific",
+      "spokes": "DT Swiss Industry",
+      "tireF": "Ground Control, 2Bliss Ready, 29x2.35\"",
+      "tireR": "Ground Control, 2Bliss Ready, 29x2.35\""
+     },
+     "price": "4500 USD (prix public d’origine, archive Velopedia)"
+    },
+    {
+     "id": "vpd3de5c09",
+     "year": "2023",
+     "build": "Turbo Tero X 5.0",
+     "title": "Turbo Tero X 5.0",
+     "gen": "Turbo Tero",
+     "source": "https://velopedia.com/bikes/specialized/2023/turbo-tero-x-5-0-900003998/",
+     "specs": {
+      "frame": "E5 Aluminum, full suspension, mullet style for M-XL, bottom bracket motor mount, fully integrated & lockable downtube battery, internal cable routing, lock and front rack mount (Aluminum)",
+      "fork": "RockShox 35 Silver TK, lockout, 130mm, fender mounts",
+      "shock": "RockShox Deluxe Select R, rebound adjust, 45x190mm",
+      "shifter": "SRAM GX Eagle, trigger, 12-speed, single click",
+      "derailleur": "SRAM GX Eagle, 12-speed",
+      "crank": "Praxis forged M30, custom offset; chainrings: Sram X-Sync Eagle, 104BCD, 38T, EMTB specific, steel",
+      "cassette": "SRAM NX Eagle PG-1230, 12-speed, 11-50t",
+      "chain": "SRAM NX Eagle, 12-speed",
+      "pedals": "Specialized Commuter w/ grip tape & reflectors",
+      "brakes": "(F) Sram Code R, 4-piston caliper, hydraulic, 200mm rotor / (R) Sram Code R, 4-piston caliper, hydraulic, 180mm rotor",
+      "bar": "Specialized Trail, Alloy, 8-degree backsweep, 6-degree upsweep, 27mm rise, 31.8mm clamp, S: 720mm, M-XL: 750mm",
+      "stem": "Specialized Stealth Stem, alloy, 14 deg, 31.8mm, 75mm length, integrated TCD mount",
+      "saddle": "Bridge Sport, Steel rails, 155mm",
+      "post": "TranzX dropper, infinite adjustable, two-bolt head, bottom mount cable routing, Handlebar remote, 34.9mm, S: 150mm, M: 170mm, L/XL: 200mm",
+      "hubs": "(F) Specialized alloy, disc, sealed cardridge bearings, 6-bolt, 15x110mm thru-axle, 28h / (R) Specialized alloy, disc, sealed cartridge bearings, 6-bolt, 12x148mm thru-axle, 28h, HG Freehub",
+      "rims": "Roval Traverse, hookless alloy, 30mm inner width, tubeless ready",
+      "spokes": "DT Swiss Industry",
+      "tireF": "Ground Control Grid T7, 2Bliss ready, S: 27.5x2.35, M-XL: 29x2.35",
+      "tireR": "Ground Control Grid T7, 2Bliss Ready, 27.5x2.35"
+     },
+     "price": "5499 USD (prix public d’origine, archive Velopedia)"
+    },
+    {
+     "id": "vp6a52f34e",
+     "year": "2023",
+     "build": "Turbo Tero X 6.0",
+     "title": "Turbo Tero X 6.0",
+     "gen": "Turbo Tero",
+     "source": "https://velopedia.com/bikes/specialized/2023/turbo-tero-x-6-0-900003950/",
+     "specs": {
+      "frame": "E5 Aluminum, full suspension, mullet style for M-XL, bottom bracket motor mount, fully integrated & lockable downtube battery, internal cable routing, lock and front rack mount (Aluminum)",
+      "fork": "RockShox Lyrik Select+, 130mm, fender mounts",
+      "shock": "RockShox Deluxe Select+, lockout, rebound adjust, 45x190mm",
+      "shifter": "SRAM XO1 Eagle trigger, 12-speed, single click",
+      "derailleur": "Sram X01 Eagle, 12-speed",
+      "crank": "Praxis forged M30, custom offset; chainrings: Sram X-Sync Eagle, 104BCD, 38T, EMTB specific, steel",
+      "cassette": "SRAM XG-1275 Eagle, 12-speed, 10-50t",
+      "chain": "SRAM GX Eagle, 12-speed",
+      "pedals": "Specialized Commuter w/ grip tape & reflectors",
+      "brakes": "(F) Sram Code RSC, 4-piston caliper, multiple adjustment options, hydraulic, 200mm rotor / (R) Sram Code RSC, 4-piston caliper, multiple adjustment options, hydraulic, 180mm rotor",
+      "bar": "Specialized Trail, Alloy, 8-degree backsweep, 6-degree upsweep, 27mm rise, 31.8mm clamp, S: 720mm, M-XL: 750mm",
+      "stem": "Specialized Stealth Stem, alloy, 14 deg, 31.8mm, 75mm length, integrated TCD mount",
+      "saddle": "Bridge Sport, Steel rails, 155mm",
+      "post": "X-Fusion Manic, infinite adjustable, two-bolt head, bottom mount cable routing, Handlebar remote, 34.9mm, S: 150mm, M: 170mm, L/XL: 190mm",
+      "hubs": "(F) Specialized alloy, disc, sealed cardridge bearings, 6-bolt, 15x110mm thru-axle, 28h / (R) Specialized alloy, disc, sealed cartridge bearings, 6-bolt, 12x148mm thru-axle, 28h, HG Freehub",
+      "rims": "Roval Traverse, hookless alloy, 30mm inner width, tubeless ready",
+      "spokes": "DT Swiss Industry",
+      "tireF": "Ground Control Grid T7, 2Bliss ready, S: 27.5x2.35, M-XL: 29x2.35",
+      "tireR": "Ground Control Grid T7, 2Bliss Ready, 27.5x2.35"
+     },
+     "price": "6499 USD (prix public d’origine, archive Velopedia)"
+    },
+    {
+     "id": "vpcdd2a889",
+     "year": "2022",
+     "build": "Turbo Tero 3.0",
+     "title": "Turbo Tero 3.0",
+     "gen": "Turbo Tero",
+     "source": "https://velopedia.com/bikes/specialized/2022/turbo-tero-3-0-900003929/",
+     "specs": {
+      "frame": "E5 Aluminum, bottom bracket motor mount, fully integrated &lockable downtube battery, internal cable routing, lock and front rack mount (Aluminum)",
+      "fork": "SR Suntour XCM32, 110mm travel, lockout",
+      "shifter": "Shimano Alivio, 9-speed w/ Optical Gear Display",
+      "derailleur": "Shimano Alivio, SGS, 9-speed",
+      "crank": "Custom alloy forged crankarms; chainrings: Praxis, 36T, 104BCD",
+      "cassette": "Shimano CS-HG400, 9-speed, 11-36t",
+      "chain": "KMC e9T, 9-speed w/ Missing Link™",
+      "pedals": "Specialized platform pedal",
+      "brakes": "(F) Shimano BR-MT200, hydraulic disc, 180mm / (R) Shimano BR-MT200, hydraulic disc, 180mm",
+      "bar": "Specialized Trail, 6061 alloy, 8-degree backsweep, 6-degree upsweep, 27mm rise, 31.8mm clamp, S 720mm, M-XL 750mm",
+      "stem": "Stout 3D-forged alloy, 31.8mm, 6-degree rise",
+      "saddle": "Rivo Sport, steel rails, 155mm",
+      "post": "Specialized, 6061 alloy, 2-bolt clamp, 0mm setback, 30.9mm",
+      "hubs": "(F) Shimano MT400, Centerlock, 15x100mm, 32h / (R) Shimano MT400-B, Centerlock, 12x148 Boost, 32h",
+      "rims": "29\", 25mm internal width, disc-specific",
+      "spokes": "DT Swiss Industry",
+      "tireF": "Ground Control,2Bliss Ready, 29X2.35",
+      "tireR": "Ground Control,2Bliss Ready, 29X2.35"
+     },
+     "price": "2749 USD (prix public d’origine, archive Velopedia)"
+    },
+    {
+     "id": "vpf22daba2",
+     "year": "2022",
+     "build": "Turbo Tero 5.0",
+     "title": "Turbo Tero 5.0",
+     "gen": "Turbo Tero",
+     "source": "https://velopedia.com/bikes/specialized/2022/turbo-tero-5-0-900003920/",
+     "specs": {
+      "frame": "E5 Aluminum, bottom bracket motor mount, fully integrated &lockable downtube battery, internal cable routing, lock and front rack mount (Aluminum)",
+      "fork": "Rockshox Recon Silver RL, 110mm travel, 29\", 110x15mm Boost Axle",
+      "shifter": "SRAM S700, single-click lever",
+      "derailleur": "SRAM GX, long cage, 11-speed",
+      "crank": "Custom alloy forged crankarms; chainrings: Praxis, 36T, 104BCD",
+      "cassette": "SRAM PG-1130, 11-speed, 11-42t",
+      "chain": "KMC e11T, 11-speed w/ Missing Link™",
+      "pedals": "Specialized platform pedal",
+      "brakes": "(F) SRAM G2 RS, 4-piston caliper, hydraulic disc, 200mm / (R) SRAM G2 RS, 4-piston caliper, hydraulic disc, 180mm",
+      "bar": "Specialized Trail, 6061 alloy, 8-degree backsweep, 6-degree upsweep, 27mm rise, 31.8mm clamp, S 720mm, M-XL 750mm",
+      "stem": "Stout 3D-forged alloy, 31.8mm, 6-degree rise",
+      "saddle": "Rivo Sport, steel rails, 155mm",
+      "post": "TranzX Dropper, 30.9mm, S: 100mm, M-XL: 120mm",
+      "hubs": "(F) Specialized alloy front hub disc, sealed cardridge bearings, 6-bolt, 15x110mm thru-axle, 32h / (R) Specialized alloy rear hub disc, sealed cardridge bearings, 6-bolt, 12x148mm thru-axle, 32h",
+      "rims": "29\", 25mm internal width, disc-specific",
+      "spokes": "DT Swiss Industry",
+      "tireF": "Ground Control,2Bliss Ready, 29X2.35",
+      "tireR": "Ground Control,2Bliss Ready, 29X2.35"
+     },
+     "price": "4499 USD (prix public d’origine, archive Velopedia)"
+    }
+   ],
    "years": [
     2022,
     2024
