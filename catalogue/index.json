@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "brands": {
   "Amflow": {
    "file": "amflow.json",
@@ -57,12 +57,33 @@
    "withBuilds": 13,
    "builds": 118
   },
+  "Crupi": {
+   "file": "crupi.json",
+   "models": 10,
+   "withGeo": 10,
+   "withBuilds": 10,
+   "builds": 43
+  },
   "Cube": {
    "file": "cube.json",
    "models": 14,
    "withGeo": 14,
    "withBuilds": 1,
    "builds": 16
+  },
+  "DK": {
+   "file": "dk.json",
+   "models": 7,
+   "withGeo": 7,
+   "withBuilds": 7,
+   "builds": 16
+  },
+  "DMR": {
+   "file": "dmr.json",
+   "models": 5,
+   "withGeo": 5,
+   "withBuilds": 5,
+   "builds": 5
   },
   "Evil": {
    "file": "evil.json",
@@ -87,10 +108,10 @@
   },
   "GT": {
    "file": "gt.json",
-   "models": 14,
-   "withGeo": 5,
-   "withBuilds": 12,
-   "builds": 27
+   "models": 22,
+   "withGeo": 22,
+   "withBuilds": 20,
+   "builds": 42
   },
   "Ghost": {
    "file": "ghost.json",
@@ -183,6 +204,13 @@
    "withBuilds": 12,
    "builds": 32
   },
+  "Mongoose": {
+   "file": "mongoose.json",
+   "models": 2,
+   "withGeo": 2,
+   "withBuilds": 2,
+   "builds": 6
+  },
   "Nicolai": {
    "file": "nicolai.json",
    "models": 4,
@@ -260,6 +288,13 @@
    "withBuilds": 3,
    "builds": 8
   },
+  "Radio": {
+   "file": "radio.json",
+   "models": 12,
+   "withGeo": 12,
+   "withBuilds": 12,
+   "builds": 29
+  },
   "Radon": {
    "file": "radon.json",
    "models": 7,
@@ -273,6 +308,13 @@
    "withGeo": 6,
    "withBuilds": 6,
    "builds": 21
+  },
+  "Redline": {
+   "file": "redline.json",
+   "models": 3,
+   "withGeo": 3,
+   "withBuilds": 3,
+   "builds": 4
   },
   "Revel": {
    "file": "revel.json",
@@ -343,6 +385,13 @@
    "withGeo": 17,
    "withBuilds": 1,
    "builds": 16
+  },
+  "Verde": {
+   "file": "verde.json",
+   "models": 1,
+   "withGeo": 1,
+   "withBuilds": 1,
+   "builds": 1
   },
   "Vitus": {
    "file": "vitus.json",
