@@ -1,0 +1,821 @@
+{
+ "brand": "Jet BMX",
+ "models": [
+  {
+   "model": "Accelerator",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Race",
+   "category": "Race",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "Mini",
+      "Junior",
+      "Expert",
+      "Pro",
+      "Pro XL",
+      "Pro XXL"
+     ],
+     "geometry": {
+      "headAngle": [
+       73,
+       73,
+       73,
+       74,
+       74,
+       73
+      ],
+      "seatAngle": [
+       71,
+       71,
+       71,
+       71,
+       71,
+       71
+      ],
+      "topTube": [
+       444,
+       470,
+       502,
+       528,
+       540,
+       552
+      ],
+      "chainstay": [
+       343,
+       343,
+       347,
+       364,
+       364,
+       391
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/jet-bmx-accelerator-expert-bmx-race-bike",
+      "https://www.sourcebmx.com/products/jet-bmx-accelerator-junior-bmx-race-bike",
+      "https://www.sourcebmx.com/products/jet-bmx-accelerator-mini-bmx-race-bike",
+      "https://www.sourcebmx.com/products/jet-bmx-accelerator-pro-bmx-race-bike",
+      "https://www.sourcebmx.com/products/jet-bmx-accelerator-pro-xl-bmx-race-bike",
+      "https://www.sourcebmx.com/products/jet-bmx-accelerator-pro-xxl-bmx-race-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-jet-bmx-accelerator-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "Pro XL",
+     "title": "Jet BMX Accelerator Pro XL BMX Race Bike",
+     "gen": "Accelerator",
+     "price": "389,99 GBP (prix public, sourcebmx.com)",
+     "weight": "21.2lbs",
+     "source": "https://www.sourcebmx.com/products/jet-bmx-accelerator-pro-xl-bmx-race-bike",
+     "specs": {
+      "frame": "6061 Aluminum",
+      "fork": "Hi Tensile Steel",
+      "brakes": "Alloy V-Brake",
+      "crank": "Crmo 175mm tubular",
+      "chainring": "44t Spider",
+      "bb": "Sealed Euro",
+      "rims": "36 hole Double Wall",
+      "hubs": "Sealed Bearing 10mm",
+      "hubsR": "Sealed 10mm with 16t Freewheel",
+      "tires": "Arisun 1.75”",
+      "headset": "Integrated 1-1/8”",
+      "stem": "Alloy 50mm top load",
+      "bar": "Crmo 8.5” Rise",
+      "saddle": "Nylon Platform",
+      "pedals": "Nylon Platform"
+     },
+     "id": "5e582f8978",
+     "geoId": "bmx-jet-bmx-accelerator-1"
+    },
+    {
+     "build": "Pro",
+     "title": "Jet BMX Accelerator Pro BMX Race Bike",
+     "gen": "Accelerator",
+     "price": "389,99 GBP (prix public, sourcebmx.com)",
+     "weight": "21.1lbs",
+     "source": "https://www.sourcebmx.com/products/jet-bmx-accelerator-pro-bmx-race-bike",
+     "specs": {
+      "frame": "6061 Aluminum",
+      "fork": "Hi Tensile Steel",
+      "brakes": "Alloy V-Brake",
+      "crank": "Crmo 175mm tubular",
+      "chainring": "44t Spider",
+      "bb": "Sealed Euro",
+      "rims": "36 hole Double Wall",
+      "hubs": "Sealed Bearing 10mm",
+      "hubsR": "Sealed 10mm with 16t Freewheel",
+      "tires": "Arisun 1.75”",
+      "headset": "Integrated 1-1/8”",
+      "stem": "Alloy 50mm top load",
+      "bar": "Crmo 8” Rise",
+      "saddle": "Nylon Platform",
+      "pedals": "Nylon Platform"
+     },
+     "id": "5c6be2d108",
+     "geoId": "bmx-jet-bmx-accelerator-1"
+    },
+    {
+     "build": "Expert",
+     "title": "Jet BMX Accelerator Expert BMX Race Bike",
+     "gen": "Accelerator",
+     "price": "389,99 GBP (prix public, sourcebmx.com)",
+     "weight": "19.11lbs",
+     "source": "https://www.sourcebmx.com/products/jet-bmx-accelerator-expert-bmx-race-bike",
+     "specs": {
+      "frame": "6061 Aluminum",
+      "fork": "Hi Tensile Steel",
+      "brakes": "Alloy V-Brake",
+      "crank": "Alloy 160mm with 4bolt Spider",
+      "chainring": "42t Spider",
+      "bb": "Sealed Square Taper Euro",
+      "rims": "32 hole Double Wall 1-3/8”",
+      "hubs": "Sealed Bearing 10mm",
+      "hubsR": "Sealed 10mm with 16t Freewheel",
+      "tires": "Arisun 1-3/8”",
+      "headset": "Integrated 1-1/8”",
+      "stem": "Alloy 48mm reach",
+      "bar": "Aluminum Expert 6.5” Rise",
+      "saddle": "Mini Combo seat/post 22.2mm",
+      "pedals": "Nylon Platform"
+     },
+     "id": "2a72c435db",
+     "geoId": "bmx-jet-bmx-accelerator-1"
+    },
+    {
+     "build": "Junior",
+     "title": "Jet BMX Accelerator Junior BMX Race Bike",
+     "gen": "Accelerator",
+     "price": "379,99 GBP (prix public, sourcebmx.com)",
+     "weight": "17.81lbs",
+     "source": "https://www.sourcebmx.com/products/jet-bmx-accelerator-junior-bmx-race-bike",
+     "specs": {
+      "frame": "6061 Aluminum",
+      "fork": "Hi Tensile Steel",
+      "brakes": "Alloy V-Brake",
+      "crank": "Alloy 150mm with 4bolt Spider",
+      "chainring": "40t Spider",
+      "bb": "Sealed Square Taper Euro",
+      "rims": "28 hole Double Wall 1-1/8”",
+      "hubs": "Sealed Bearing 10mm",
+      "hubsR": "Sealed 10mm with 16t Freewheel",
+      "tires": "Arisun 1-1/8",
+      "headset": "1 1/8” Aheadset",
+      "stem": "Alloy 30mm reach",
+      "bar": "Aluminum Junior 4” Rise",
+      "saddle": "Mini Combo seat/post 22.2mm",
+      "pedals": "Nylon Junior Platform"
+     },
+     "id": "50795434d8",
+     "geoId": "bmx-jet-bmx-accelerator-1"
+    },
+    {
+     "build": "Mini",
+     "title": "Jet BMX Accelerator Mini BMX Race Bike",
+     "gen": "Accelerator",
+     "price": "349,99 GBP (prix public, sourcebmx.com)",
+     "weight": "18.3lbs (8.3kg)",
+     "source": "https://www.sourcebmx.com/products/jet-bmx-accelerator-mini-bmx-race-bike",
+     "specs": {
+      "frame": "6061 Aluminum",
+      "fork": "Hi Tensile Steel",
+      "brakes": "Alloy V-Brake",
+      "crank": "Alloy 140mm with 4bolt Spider",
+      "chainring": "39t Spider",
+      "bb": "Sealed Square Taper Euro",
+      "rims": "28 hole Double Wall 1-1/8”",
+      "hubs": "Sealed Bearing 10mm",
+      "hubsR": "Sealed 10mm with 16t Freewheel",
+      "tires": "Arisun 1-1/8”",
+      "headset": "1 1/8” Aheadset",
+      "stem": "Alloy 30mm reach",
+      "bar": "Aluminum Mini 2.5” Rise",
+      "saddle": "Mini Combo seat/post 22.2mm",
+      "pedals": "Nylon Mini Platform"
+     },
+     "id": "201000e5f3",
+     "geoId": "bmx-jet-bmx-accelerator-1"
+    },
+    {
+     "build": "Pro XXL",
+     "title": "Jet BMX Accelerator Pro XXL BMX Race Bike",
+     "gen": "Accelerator",
+     "price": "399,99 GBP (prix public, sourcebmx.com)",
+     "weight": "TBC",
+     "source": "https://www.sourcebmx.com/products/jet-bmx-accelerator-pro-xxl-bmx-race-bike",
+     "specs": {
+      "frame": "6061 Aluminum",
+      "fork": "Hi-Ten Steel",
+      "brakes": "Alloy V-Brake",
+      "crank": "Crmo 175mm tubular",
+      "chainring": "44t Spider",
+      "bb": "Sealed Euro",
+      "rims": "36 hole Double Wall",
+      "hubs": "Sealed Bearing 10mm",
+      "hubsR": "Sealed 10mm with 16t Freewheel",
+      "tires": "Arisun 1.75”",
+      "headset": "Integrated 1-1/8”",
+      "stem": "Alloy 50mm top load",
+      "bar": "Crmo 8.5” Rise",
+      "saddle": "GEARING : 44/16",
+      "pedals": "Nylon Platform"
+     },
+     "id": "83fc4acf76",
+     "geoId": "bmx-jet-bmx-accelerator-1"
+    }
+   ]
+  },
+  {
+   "model": "Accelerator Cruiser 24\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Race",
+   "category": "Cruiser",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "Cruiser"
+     ],
+     "geometry": {
+      "headAngle": [
+       73
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       552
+      ],
+      "chainstay": [
+       391
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/jet-bmx-accelerator-24-cruiser-race-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "24\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-jet-bmx-accelerator-24-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "Cruiser",
+     "title": "Jet BMX Accelerator 24\" Cruiser Race Bike",
+     "gen": "Accelerator 24\"",
+     "price": "419,99 GBP (prix public, sourcebmx.com)",
+     "weight": "TBC",
+     "source": "https://www.sourcebmx.com/products/jet-bmx-accelerator-24-cruiser-race-bike",
+     "specs": {
+      "frame": "6061 Aluminum",
+      "fork": "Hi-Ten Steel",
+      "brakes": "Alloy V-Brake",
+      "crank": "Crmo 175mm tubular",
+      "chainring": "42T Spider",
+      "bb": "Sealed Euro",
+      "rims": "24 x 1.75\"",
+      "hubs": "Sealed Bearing 10mm",
+      "hubsR": "Sealed 10mm with 18t Freewheel",
+      "tires": "Arisun XLR8, 24 in x 1.75 in, wire bead",
+      "headset": "Integrated 1-1/8”",
+      "stem": "Alloy 50mm top load",
+      "bar": "Hi-Ten steel, 27.5 in width, 6.5 in rise, with cross bar",
+      "saddle": "GEARING : 42/18",
+      "pedals": "Nylon Platform"
+     },
+     "id": "dac2de4444",
+     "geoId": "bmx-jet-bmx-accelerator-24-1"
+    }
+   ]
+  },
+  {
+   "model": "Block",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.sourcebmx.com/products/jet-bmx-block-bmx-bike"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-jet-bmx-block-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Block",
+     "title": "Jet BMX Block BMX Bike",
+     "gen": "Block",
+     "price": "299,99 GBP (prix public, sourcebmx.com)",
+     "weight": "25.4lbs",
+     "source": "https://www.sourcebmx.com/products/jet-bmx-block-bmx-bike",
+     "specs": {
+      "frame": "Hi Ten Steel",
+      "brakes": "U-Brake",
+      "crank": "BB : Sealed Mid",
+      "chainring": "25t Steel",
+      "rims": "Single Wall Alloy",
+      "hubs": "Looseball",
+      "hubsR": "14mm Sealed 9t Cassette Hub",
+      "tires": "Innova Street 2.25\"",
+      "headset": "1 1/8 Aheadset",
+      "stem": "Alloy Top Load",
+      "bar": "8\" Hi Ten Steel",
+      "saddle": "Padded Combo",
+      "pedals": "Platform Plastic"
+     },
+     "id": "642b1266af",
+     "geoId": "bmx-jet-bmx-block-1"
+    }
+   ]
+  },
+  {
+   "model": "Generate",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20.5\""
+     ],
+     "geometry": {
+      "topTube": [
+       521
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/jet-bmx-generate-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-jet-bmx-generate-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.5\"",
+     "title": "Jet BMX Generate BMX Bike",
+     "gen": "Generate",
+     "price": "379,99 GBP (prix public, sourcebmx.com)",
+     "weight": "25.54lbs",
+     "source": "https://www.sourcebmx.com/products/jet-bmx-generate-bmx-bike",
+     "specs": {
+      "frame": "Hi Ten Steel",
+      "brakes": "U-Brake",
+      "crank": "3pc Chromoly 170mm",
+      "chainring": "25t Steel",
+      "bb": "Sealed Mid",
+      "rims": "Single Wall Alloy",
+      "hubs": "Sealed",
+      "hubsR": "9t Sealed Cassette Hub",
+      "tires": "Innova Street 2.25\"",
+      "headset": "Sealed Aheadset",
+      "stem": "Alloy Top Load",
+      "bar": "8\" Hi Ten Steel",
+      "saddle": "Padded Combo",
+      "pedals": "Platform Plastic"
+     },
+     "id": "5054b778dd",
+     "geoId": "bmx-jet-bmx-generate-1"
+    }
+   ]
+  },
+  {
+   "model": "Gladiator Cruiser 24\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Race",
+   "category": "Cruiser",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "Cruiser"
+     ],
+     "geometry": {
+      "headAngle": [
+       74.5
+      ],
+      "seatAngle": [
+       70
+      ],
+      "topTube": [
+       552
+      ],
+      "chainstay": [
+       375
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/jet-gladiator-24-cruiser-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "24\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-jet-bmx-gladiator-24-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "Cruiser",
+     "title": "Jet Gladiator 24\" Cruiser BMX Bike",
+     "gen": "Gladiator 24\"",
+     "price": "369,99 GBP (prix public, sourcebmx.com)",
+     "weight": "28lbs (13kg)",
+     "source": "https://www.sourcebmx.com/products/jet-gladiator-24-cruiser-bmx-bike",
+     "specs": {
+      "frame": "1020 Hi-Ten Steel",
+      "fork": "100% Hi-Ten Steel",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Single Wall",
+      "hubs": "Loose Ball",
+      "hubsR": "Sealed Cassette",
+      "tires": "2.3\"",
+      "headset": "Integrated",
+      "bar": "MATERIAL: Hi-Ten",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Plastic"
+     },
+     "id": "2968a5e7b0",
+     "geoId": "bmx-jet-bmx-gladiator-24-1"
+    }
+   ]
+  },
+  {
+   "model": "Wolf",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       508
+      ],
+      "chainstay": [
+       349
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/jet-bmx-wolf-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-jet-bmx-wolf-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20\"",
+     "title": "Jet BMX Wolf BMX Bike",
+     "gen": "Wolf",
+     "price": "299,99 GBP (prix public, sourcebmx.com)",
+     "weight": "26lbs (11.8kg)",
+     "source": "https://www.sourcebmx.com/products/jet-bmx-wolf-bmx-bike",
+     "specs": {
+      "frame": "100% Hi-Ten Steel",
+      "fork": "100% Hi-Ten Steel with Tapered Fork Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "USA Loose Ball",
+      "rims": "Single Wall",
+      "hubs": "10mm Loose Ball",
+      "hubsR": "14mm Sealed Cassette",
+      "tires": "2.4\"",
+      "headset": "1 1/8\"",
+      "stem": "Alloy Top Load",
+      "bar": "MATERIAL: Hi-Ten",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "676ab4fbdc",
+     "geoId": "bmx-jet-bmx-wolf-1"
+    }
+   ]
+  },
+  {
+   "model": "Yoof",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 18.5\""
+     ],
+     "geometry": {
+      "headAngle": [
+       74.5
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       470
+      ],
+      "chainstay": [
+       330
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/jet-bmx-yoof-20-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-jet-bmx-yoof-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 18.5\"",
+     "title": "Jet BMX Yoof 20\" BMX Bike",
+     "gen": "Yoof",
+     "price": "249,99 GBP (prix public, sourcebmx.com)",
+     "weight": "24.7lbs",
+     "source": "https://www.sourcebmx.com/products/jet-bmx-yoof-20-bmx-bike",
+     "specs": {
+      "frame": "100% Hi-Ten Steel",
+      "fork": "100% Hi-Ten Steel",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Steel",
+      "chainring": "25t",
+      "bb": "USA Loose Ball",
+      "rims": "Single Wall",
+      "hubs": "Loose Ball",
+      "hubsR": "Sealed Cassette",
+      "tires": "2.2\"",
+      "headset": "Integrated",
+      "stem": "Alloy Top Load",
+      "bar": "MATERIAL: Steel",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Plastic"
+     },
+     "id": "ba911355a6",
+     "geoId": "bmx-jet-bmx-yoof-1"
+    }
+   ]
+  },
+  {
+   "model": "Yoof 14\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 14.5\""
+     ],
+     "geometry": {
+      "topTube": [
+       371
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/jet-bmx-yoof-14-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "14\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-jet-bmx-yoof-14-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 14.5\"",
+     "title": "Jet BMX Yoof 14\" BMX Bike",
+     "gen": "Yoof 14\"",
+     "price": "239,99 GBP (prix public, sourcebmx.com)",
+     "weight": "18.9lbs (8.6kg)",
+     "source": "https://www.sourcebmx.com/products/jet-bmx-yoof-14-bmx-bike",
+     "specs": {
+      "frame": "100% Hi-Ten Steel",
+      "fork": "100% Hi-Ten Steel",
+      "brakes": "Caliper",
+      "crank": "MATERIAL:",
+      "chainring": "25t",
+      "bb": "USA Loose Ball",
+      "rims": "Single Wall",
+      "hubs": "10mm Loose Ball",
+      "hubsR": "Sealed Cassette",
+      "tires": "2.0\"",
+      "headset": "Threadless",
+      "bar": "MATERIAL: Hi-Ten",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Plastic"
+     },
+     "id": "37827daca8",
+     "geoId": "bmx-jet-bmx-yoof-14-1"
+    }
+   ]
+  },
+  {
+   "model": "Yoof 16\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 16\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75.5
+      ],
+      "seatAngle": [
+       75.3
+      ],
+      "topTube": [
+       406
+      ],
+      "chainstay": [
+       273
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/jet-bmx-yoof-16-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "16\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-jet-bmx-yoof-16-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 16\"",
+     "title": "Jet BMX Yoof 16\" BMX Bike",
+     "gen": "Yoof 16\"",
+     "price": "249,99 GBP (prix public, sourcebmx.com)",
+     "weight": "21lbs",
+     "source": "https://www.sourcebmx.com/products/jet-bmx-yoof-16-bmx-bike",
+     "specs": {
+      "frame": "Hi Ten Steel",
+      "fork": "Hi Ten Steel",
+      "brakes": "U-Brake",
+      "crank": "1pc Forged",
+      "chainring": "25t Steel",
+      "bb": "Looseball USA",
+      "rims": "Single Wall Alloy",
+      "hubs": "Looseball 10mm",
+      "hubsR": "9t Semi Sealed Cassette",
+      "tires": "Innova 2.2\"",
+      "headset": "Aheadset Looseball",
+      "stem": "Alloy Top Load",
+      "bar": "6.5\" Hi Ten Steel",
+      "saddle": "JR Padded Seat & Post combo",
+      "pedals": "Plastic Jr Platform"
+     },
+     "id": "d150a12dd5",
+     "geoId": "bmx-jet-bmx-yoof-16-1"
+    }
+   ]
+  },
+  {
+   "model": "Yoof 18\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 18\""
+     ],
+     "geometry": {
+      "topTube": [
+       457
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/jet-bmx-yoof-18-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "18\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-jet-bmx-yoof-18-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 18\"",
+     "title": "Jet BMX Yoof 18\" BMX Bike",
+     "gen": "Yoof 18\"",
+     "price": "259,99 GBP (prix public, sourcebmx.com)",
+     "weight": "21.83lbs (10kg)",
+     "source": "https://www.sourcebmx.com/products/jet-bmx-yoof-18-bmx-bike",
+     "specs": {
+      "frame": "100% Hi-Ten Steel",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Alloy",
+      "chainring": "25t",
+      "bb": "USA Loose Ball",
+      "rims": "Single Wall",
+      "hubs": "10mm Loose Ball",
+      "hubsR": "Sealed Cassette",
+      "tires": "2.2\"",
+      "headset": "Threadless",
+      "bar": "MATERIAL: Hi-Ten",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Plastic"
+     },
+     "id": "4fdb6ef217",
+     "geoId": "bmx-jet-bmx-yoof-18-1"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-09"
+}

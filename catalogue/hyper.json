@@ -1,0 +1,404 @@
+{
+ "brand": "Hyper",
+ "models": [
+  {
+   "model": "Indy Custom",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://alansbmx.com/products/hyper-indy-custom-bmx-bike-blue"
+     ],
+     "frameOnly": true,
+     "frame": {},
+     "id": "bmx-hyper-indy-custom-1"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "model": "Jet Fuel",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.hyperbicycles.com/products/20in-hyper-bmx-for-kids-jet-fuel"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-hyper-jet-fuel-1",
+     "note": "Taille du pilote conseillée : 4'2\" - 5'0\"."
+    }
+   ],
+   "builds": [
+    {
+     "build": "Jet Fuel",
+     "title": "20\" Hyper BMX Jet Fuel Bike for kids",
+     "gen": "Jet Fuel",
+     "price": "219,99 USD (prix public, hyperbicycles.com)",
+     "source": "https://www.hyperbicycles.com/products/20in-hyper-bmx-for-kids-jet-fuel",
+     "specs": {
+      "frame": "Heavy duty steel",
+      "brakes": "Front caliper and v-brakes",
+      "rotors": "for 360-degree handle bar rotation",
+      "wheels": "48 spoked",
+      "color": "Custom Jet Fuel paint"
+     },
+     "id": "9e70ef9df4",
+     "geoId": "bmx-hyper-jet-fuel-1"
+    }
+   ]
+  },
+  {
+   "model": "Jet Fuel 18\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.hyperbicycles.com/products/18in-hyper-jet-fuel-bmx-dtc"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "18\""
+     },
+     "id": "bmx-hyper-jet-fuel-18-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Jet Fuel 18\"",
+     "title": "18in Hyper Jet Fuel BMX Bike",
+     "gen": "Jet Fuel 18\"",
+     "price": "179,99 USD (prix public, hyperbicycles.com)",
+     "source": "https://www.hyperbicycles.com/products/18in-hyper-jet-fuel-bmx-dtc",
+     "specs": {
+      "frame": "Features: · Jet Fuel finish on frame, forks, and handlebars · Front and rear caliper brakes · Platform BMX pedals · 28-spoke alloy rims · Multi-surface tires · 36T front sprocket · Peg set included · Rider max weight : 220 lbs"
+     },
+     "id": "df5d95596c",
+     "geoId": "bmx-hyper-jet-fuel-18-1"
+    }
+   ]
+  },
+  {
+   "model": "Jet Fuel 26\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.hyperbicycles.com/products/26in-hyper-jet-fuel-bmx-dtc"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "26\""
+     },
+     "id": "bmx-hyper-jet-fuel-26-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Jet Fuel 26\"",
+     "title": "26in Hyper Jet Fuel BMX",
+     "gen": "Jet Fuel 26\"",
+     "price": "329,99 USD (prix public, hyperbicycles.com)",
+     "source": "https://www.hyperbicycles.com/products/26in-hyper-jet-fuel-bmx-dtc",
+     "specs": {
+      "frame": "Features: · Jet Fuel finish on frame, forks, handlebars, and 3 piece cranks · Micro drive front and rear sprockets · Gold anodized parts · Platform BMX pedals · Front caliper and rear U-brakes · 48-spoke alloy rims · Multi-surface tires · Rider max weight : 220 lbs"
+     },
+     "id": "9188ef7f4c",
+     "geoId": "bmx-hyper-jet-fuel-26-1"
+    }
+   ]
+  },
+  {
+   "model": "Jet Fuel 29\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.hyperbicycles.com/products/29in-hyper-jet-fuel-bmx-dtc"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "29\""
+     },
+     "id": "bmx-hyper-jet-fuel-29-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Jet Fuel 29\"",
+     "title": "29in Hyper Jet Fuel BMX",
+     "gen": "Jet Fuel 29\"",
+     "price": "349,99 USD (prix public, hyperbicycles.com)",
+     "source": "https://www.hyperbicycles.com/products/29in-hyper-jet-fuel-bmx-dtc",
+     "specs": {
+      "frame": "Features: · Jet Fuel finish on frame, forks, handlebars, and 3 piece cranks · Micro drive front and rear sprockets · Gold anodized parts · Platform BMX pedals · Front caliper and rear linear pull brakes · 48-spoke alloy rims · Multi-surface tires · Rider max weight : 220 lbs"
+     },
+     "id": "9490427223",
+     "geoId": "bmx-hyper-jet-fuel-29-1"
+    }
+   ]
+  },
+  {
+   "model": "Metro",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.hyperbicycles.com/products/20in-hyper-metro-bmx-bike-blue"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-hyper-metro-1",
+     "note": "Taille du pilote conseillée : 4 ft 2 in to 5 ft 0 in."
+    }
+   ],
+   "builds": [
+    {
+     "build": "Metro",
+     "title": "20in Hyper Metro BMX Bike - Blue",
+     "gen": "Metro",
+     "price": "128,00 USD (prix public, hyperbicycles.com)",
+     "source": "https://www.hyperbicycles.com/products/20in-hyper-metro-bmx-bike-blue",
+     "specs": {
+      "frame": "Features · 20-inch wheels · Blue BMX design · Front caliper brake and rear U-brake · BMX-style platform pedals · Recommended rider height: 4 ft 2 in to 5 ft 0 in"
+     },
+     "id": "33761953f1",
+     "geoId": "bmx-hyper-metro-1"
+    }
+   ]
+  },
+  {
+   "model": "Metro 18\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.hyperbicycles.com/products/18in-hyper-metro-bmx-bike-blue"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "18\""
+     },
+     "id": "bmx-hyper-metro-18-1"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "model": "Nitro Circus MotoBike 16\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.hyperbicycles.com/products/16in-nitro-circus-motobike"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "16\""
+     },
+     "id": "bmx-hyper-nitro-circus-motobike-16-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Nitro Circus MotoBike 16\"",
+     "title": "16in Nitro Circus MotoBike",
+     "gen": "Nitro Circus MotoBike 16\"",
+     "price": "148,00 USD (prix public, hyperbicycles.com)",
+     "source": "https://www.hyperbicycles.com/products/16in-nitro-circus-motobike",
+     "specs": {
+      "frame": "Features: · Authentic Nitro Circus graphics · 16in durable steel suspension frame · Front caliper and rear coaster brake · Comes equipped with training wheels · 20 spoke steel wheels · Integrated foam paddle seat · Single speed · Adult assembly required · Max weight 100lbs"
+     },
+     "id": "afa1de8f4b",
+     "geoId": "bmx-hyper-nitro-circus-motobike-16-1"
+    }
+   ]
+  },
+  {
+   "model": "Nitro Circus RWilly Jet Fuel",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.hyperbicycles.com/products/20in-hyper-nitro-circus-rwilly-jet-fuel-bmx-dtc"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-hyper-nitro-circus-rwilly-jet-fuel-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Nitro Circus RWilly Jet Fuel",
+     "title": "20in Hyper Nitro Circus RWilly Jet Fuel BMX",
+     "gen": "Nitro Circus RWilly Jet Fuel",
+     "price": "249,99 USD (prix public, hyperbicycles.com)",
+     "source": "https://www.hyperbicycles.com/products/20in-hyper-nitro-circus-rwilly-jet-fuel-bmx-dtc",
+     "specs": {
+      "frame": "Features: · Custom Jet Fuel finish · 3 piece cranks · Thread-less top-load stem · Integrated seat post clamp · Micro-drive front and rear sprockets · Front caliper and rear linear pull brakes · 48 spoke alloy rims · Multi-surface tires · Rider max weight : 220 lbs"
+     },
+     "id": "7fe11cd4e6",
+     "geoId": "bmx-hyper-nitro-circus-rwilly-jet-fuel-1"
+    }
+   ]
+  },
+  {
+   "model": "Pro LM",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.hyperbicycles.com/products/20in-hyper-bmx-pro-lm-bike"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-hyper-pro-lm-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Pro LM",
+     "title": "20in Hyper BMX Pro LM Bike",
+     "gen": "Pro LM",
+     "price": "349,99 USD (prix public, hyperbicycles.com)",
+     "source": "https://www.hyperbicycles.com/products/20in-hyper-bmx-pro-lm-bike",
+     "specs": {
+      "frame": "Custom Gloss Black paint · 3-piece cranks · Thread-less top-load stem · Integrated seat post clamp · Hi-Ten steel construction · Micro-drive front and rear sprockets · Rear U-brakes · 48 spoke alloy rims · Multi-surface tires · SNAFU Seat · Designed by Professional Bike Riders"
+     },
+     "id": "ec52bced36",
+     "geoId": "bmx-hyper-pro-lm-1"
+    }
+   ]
+  },
+  {
+   "model": "Speedbike 12\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.hyperbicycles.com/products/12in-hyper-speedbike-red"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "12\""
+     },
+     "id": "bmx-hyper-speedbike-12-1",
+     "note": "Taille du pilote conseillée : 2 ft 0 in to 3 ft 2 in."
+    }
+   ],
+   "builds": [
+    {
+     "build": "Speedbike 12\"",
+     "title": "12in Hyper Speedbike - Red",
+     "gen": "Speedbike 12\"",
+     "price": "114,00 USD (prix public, hyperbicycles.com)",
+     "source": "https://www.hyperbicycles.com/products/12in-hyper-speedbike-red",
+     "specs": {
+      "frame": "Features · Red finish with Hyper graphics · 12-inch wheels · Single-speed design · Superbike-inspired fenders and saddle · Training wheels included · Recommended for children ages 2 to 4 · Recommended rider height: 2 ft 0 in to 3 ft 2 in · Maximum rider weight: 75 lb"
+     },
+     "id": "7aeaa58924",
+     "geoId": "bmx-hyper-speedbike-12-1"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-09"
+}

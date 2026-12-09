@@ -1,0 +1,203 @@
+{
+ "brand": "Tribal",
+ "models": [
+  {
+   "model": "Clan V2",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20.5\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75.5
+      ],
+      "topTube": [
+       518
+      ]
+     },
+     "sources": [
+      "https://alansbmx.com/products/tribal-bikes-clan-v2-bmx-bike-raspberry",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-tribal-clan-v2-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.5\"",
+     "title": "Tribal Bikes Clan V2  20.4\" TT Bike Raspberry",
+     "gen": "Clan V2",
+     "price": "259,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/tribal-bikes-clan-v2-bmx-bike-raspberry",
+     "specs": {
+      "frame": "top tub size = 20.4\"",
+      "post": "diameter = 25.4mm"
+     },
+     "id": "975cda04b3",
+     "geoId": "bmx-tribal-clan-v2-1"
+    }
+   ]
+  },
+  {
+   "model": "Dragon",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20.75\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75.5
+      ],
+      "topTube": [
+       525
+      ]
+     },
+     "sources": [
+      "https://alansbmx.com/products/tribal-bikes-dragon-20-65-tt-bike-matt-black-blue",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-tribal-dragon-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.75\"",
+     "title": "Tribal Bikes Dragon 20.65\" TT Bike Matt Black / Blue",
+     "gen": "Dragon",
+     "price": "419,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/tribal-bikes-dragon-20-65-tt-bike-matt-black-blue",
+     "specs": {
+      "frame": "Top Tube Length = 20.65\"",
+      "post": "Diameter = 25.4mm",
+      "accessories": "Pegs : NOT included · Rotor (gyro) : ready"
+     },
+     "id": "e7f8896083",
+     "geoId": "bmx-tribal-dragon-1"
+    }
+   ]
+  },
+  {
+   "model": "Trap V2",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20.5\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75.5
+      ],
+      "topTube": [
+       521
+      ]
+     },
+     "sources": [
+      "https://alansbmx.com/products/tribal-bikes-trap-v2-bmx-bike-neon-yellow",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-tribal-trap-v2-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.5\"",
+     "title": "Tribal Bikes Trap V2 20.5\" TT Bike Neon Yellow",
+     "gen": "Trap V2",
+     "price": "349,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/tribal-bikes-trap-v2-bmx-bike-neon-yellow",
+     "specs": {
+      "frame": "top tube size = 20.5\"",
+      "post": "diameter = 25.4mm"
+     },
+     "id": "4b0d19ed01",
+     "geoId": "bmx-tribal-trap-v2-1"
+    }
+   ]
+  },
+  {
+   "model": "Warrior",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20.75\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75.5
+      ],
+      "topTube": [
+       525
+      ]
+     },
+     "sources": [
+      "https://alansbmx.com/products/tribal-bikes-warrior-bike-metallic-matt-blue",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-tribal-warrior-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.75\"",
+     "title": "Tribal Bikes Warrior 20.65\" TT Bike Metallic Matt Blue",
+     "gen": "Warrior",
+     "price": "379,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/tribal-bikes-warrior-bike-metallic-matt-blue",
+     "specs": {
+      "frame": "Top Tube Length = 20.65\"",
+      "post": "Diameter = 25.4mm"
+     },
+     "id": "1cce253938",
+     "geoId": "bmx-tribal-warrior-1"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-09"
+}

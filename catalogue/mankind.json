@@ -1,0 +1,1016 @@
+{
+ "brand": "Mankind",
+ "models": [
+  {
+   "model": "International",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20.5\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75.25
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       523
+      ],
+      "chainstay": [
+       333
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/mankind-international-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-mankind-international-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.5\"",
+     "title": "Mankind International BMX Bike",
+     "gen": "International",
+     "price": "1089,99 GBP (prix public, sourcebmx.com)",
+     "weight": "26.24lbs (12kg)",
+     "source": "https://www.sourcebmx.com/products/mankind-international-bmx-bike",
+     "specs": {
+      "frame": "100% Chromoly",
+      "fork": "100% Chromoly With Tapered Fork Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "28T",
+      "bb": "19mm Mid",
+      "rims": "Double Wall",
+      "hubs": "Sealed",
+      "hubsR": "14mm Sealed Cassette",
+      "tires": "2.3\"",
+      "headset": "Integrated",
+      "stem": "Alloy Front Load",
+      "bar": "MATERIAL: Chromoly",
+      "saddle": "Pivotal Seat",
+      "pedals": "Plastic"
+     },
+     "id": "29cf21a05d",
+     "geoId": "bmx-mankind-international-1"
+    }
+   ]
+  },
+  {
+   "model": "Libertad",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20.5\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       521
+      ],
+      "chainstay": [
+       337
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/mankind-libertad-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-mankind-libertad-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.5\"",
+     "title": "Mankind Libertad BMX Bike",
+     "gen": "Libertad",
+     "price": "729,99 GBP (prix public, sourcebmx.com)",
+     "weight": "25.79lbs (12kg)",
+     "source": "https://www.sourcebmx.com/products/mankind-libertad-bmx-bike",
+     "specs": {
+      "frame": "100% Chromoly",
+      "fork": "100% Chromoly With Tapered Fork Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Double Wall",
+      "hubs": "Sealed",
+      "hubsR": "Sealed Cassette",
+      "tires": "2.3\"",
+      "headset": "Integrated",
+      "stem": "Alloy Top Load",
+      "bar": "MATERIAL: Chromoly",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Plastic"
+     },
+     "id": "fa91ac07b0",
+     "geoId": "bmx-mankind-libertad-1"
+    }
+   ]
+  },
+  {
+   "model": "Libertad XL",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "20\""
+     ],
+     "geometry": {
+      "headAngle": [
+       71
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/mankind-libertad-xl-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-mankind-libertad-xl-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "Libertad XL",
+     "title": "Mankind Libertad XL BMX Bike",
+     "gen": "Libertad XL",
+     "price": "739,99 GBP (prix public, sourcebmx.com)",
+     "weight": "25.79lbs (12kg)",
+     "source": "https://www.sourcebmx.com/products/mankind-libertad-xl-bmx-bike",
+     "specs": {
+      "frame": "100% Chromoly",
+      "fork": "100% Chromoly",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL:",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Double Wall",
+      "hubs": "Sealed",
+      "hubsR": "14mm Sealed Cassette",
+      "tires": "2.4\"",
+      "headset": "Integrated",
+      "bar": "MATERIAL:",
+      "saddle": "Pivotal Seat",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "c88a0ea99a",
+     "geoId": "bmx-mankind-libertad-xl-1"
+    }
+   ]
+  },
+  {
+   "model": "NXS",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20.5\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       521
+      ],
+      "chainstay": [
+       337
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/mankind-nxs-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-mankind-nxs-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.5\"",
+     "title": "Mankind NXS BMX Bike",
+     "gen": "NXS",
+     "price": "519,99 GBP (prix public, sourcebmx.com)",
+     "weight": "23.58lbs",
+     "source": "https://www.sourcebmx.com/products/mankind-nxs-bmx-bike",
+     "specs": {
+      "frame": "1020 Hi-Ten Steel Frame - Top & Down Tube Gusset",
+      "fork": "1020 Hi-Ten Steel - 1-PC Steerer, Tapered Legs, 28mm offset",
+      "brakes": "Alloy U-brake",
+      "crank": "Chromoly – 8 Spline - 3-Piece - 170mm - 19mm",
+      "chainring": "Mankind Control Steel 25t",
+      "bb": "Mid BB Sealed - 19mm",
+      "rims": "6061 Alloy - Single Wall 36H",
+      "hubs": "Alloy - Loose Ball - 3/8” axle",
+      "hubsR": "Mankind Control Cassette Hub – Sealed - 14mm axle - 9t Driver",
+      "tires": "Park/Street Tire LP 60 PSI - 2.3”",
+      "headset": "Mankind Control Sealed Integrated",
+      "stem": "Mankind Control Top Load Stem - Alloy - 50mm reach",
+      "bar": "1020 Hi-Ten Steel",
+      "saddle": "Mankind NXS Mid Seat/Post Combo",
+      "pedals": "Plastic Platform"
+     },
+     "id": "7437aee583",
+     "geoId": "bmx-mankind-nxs-1"
+    }
+   ]
+  },
+  {
+   "model": "NXS 18\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 18\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       457
+      ],
+      "chainstay": [
+       311
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/mankind-nxs-18-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "18\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-mankind-nxs-18-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 18\"",
+     "title": "Mankind NXS 18\" BMX Bike",
+     "gen": "NXS 18\"",
+     "price": "519,99 GBP (prix public, sourcebmx.com)",
+     "weight": "22.04lbs",
+     "source": "https://www.sourcebmx.com/products/mankind-nxs-18-bmx-bike",
+     "specs": {
+      "frame": "1020 Hi-Ten Steel",
+      "fork": "1020 Hi-Ten Steel - 1-PC Steerer, Tapered Legs, 28mm offset",
+      "brakes": "Alloy U-brake",
+      "crank": "3-piece Chromoly – 8 Spline - 155mm - 19mm",
+      "chainring": "Mankind Control Steel 25t",
+      "bb": "Mid BB Sealed - 19mm",
+      "rims": "6061 Alloy - Single Wall 36H",
+      "hubs": "Alloy - Loose Ball - 3/8” axle",
+      "hubsR": "Mankind Control Cassette Hub – Sealed - 14mm axle - 9t Driver",
+      "tires": "Park/Street Tire LP 60 PSI - 2.1”",
+      "headset": "Mankind Control Sealed Integrated",
+      "stem": "Mankind Control Top Load Stem - Alloy - 40mm reach",
+      "bar": "1020 Hi-Ten Steel, 7.75” Rise, Back: 10°/ Up: 3°, Width: 26.0”",
+      "saddle": "Mankind NXS Mid Seat/Post Combo",
+      "pedals": "Platform plastic"
+     },
+     "id": "c245075750",
+     "geoId": "bmx-mankind-nxs-18-1"
+    }
+   ]
+  },
+  {
+   "model": "NXS JR",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       508
+      ],
+      "chainstay": [
+       337
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/mankind-nxs-jr-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-mankind-nxs-jr-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20\"",
+     "title": "Mankind NXS JR BMX Bike",
+     "gen": "NXS JR",
+     "price": "519,99 GBP (prix public, sourcebmx.com)",
+     "weight": "23.59lbs (11kg)",
+     "source": "https://www.sourcebmx.com/products/mankind-nxs-jr-bmx-bike",
+     "specs": {
+      "frame": "1020 Hi-Ten Steel",
+      "fork": "100% Hi-Ten Steel with Tapered Fork Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Single Wall",
+      "hubs": "10mm Loose Ball",
+      "hubsR": "14mm Sealed Cassette",
+      "tires": "2.3\"",
+      "headset": "Integrated",
+      "stem": "Alloy Top Load",
+      "bar": "MATERIAL: Hi-Ten",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Plastic"
+     },
+     "id": "3d7e969491",
+     "geoId": "bmx-mankind-nxs-jr-1"
+    }
+   ]
+  },
+  {
+   "model": "NXS XL",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 21\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       533
+      ],
+      "chainstay": [
+       337
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/mankind-nxs-xl-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-mankind-nxs-xl-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 21\"",
+     "title": "Mankind NXS XL BMX Bike",
+     "gen": "NXS XL",
+     "price": "519,99 GBP (prix public, sourcebmx.com)",
+     "weight": "23.59lbs (11kg)",
+     "source": "https://www.sourcebmx.com/products/mankind-nxs-xl-bmx-bike",
+     "specs": {
+      "frame": "1020 Hi-Ten Steel",
+      "fork": "100% Hi-Ten Steel with Tapered Fork Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Single Wall",
+      "hubs": "10mm Loose Ball",
+      "hubsR": "14mm Sealed Cassette",
+      "tires": "2.3\"",
+      "headset": "Integrated",
+      "stem": "Alloy Top Load",
+      "bar": "MATERIAL: Hi-Ten",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Plastic"
+     },
+     "id": "f66a3d44d3",
+     "geoId": "bmx-mankind-nxs-xl-1"
+    }
+   ]
+  },
+  {
+   "model": "NXS XS",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 18.5\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       470
+      ],
+      "chainstay": [
+       337
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/mankind-nxs-xs-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-mankind-nxs-xs-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 18.5\"",
+     "title": "Mankind NXS XS BMX Bike",
+     "gen": "NXS XS",
+     "price": "519,99 GBP (prix public, sourcebmx.com)",
+     "weight": "23.59lbs (11kg)",
+     "source": "https://www.sourcebmx.com/products/mankind-nxs-xs-bmx-bike",
+     "specs": {
+      "frame": "100% Hi-Ten Steel",
+      "fork": "100% Hi-Ten Steel with Tapered Fork Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Single Wall",
+      "hubs": "10mm Loose Ball",
+      "hubsR": "Sealed Cassette",
+      "tires": "2.3\"",
+      "headset": "Integrated",
+      "stem": "Alloy Top Load",
+      "bar": "MATERIAL: Hi-Ten",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Plastic"
+     },
+     "id": "c6d1004b10",
+     "geoId": "bmx-mankind-nxs-xs-1"
+    }
+   ]
+  },
+  {
+   "model": "Planet",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "20\""
+     ],
+     "geometry": {
+      "headAngle": [
+       71
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/mankind-planet-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-mankind-planet-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "Planet",
+     "title": "Mankind Planet BMX Bike",
+     "gen": "Planet",
+     "price": "489,99 GBP (prix public, sourcebmx.com)",
+     "weight": "10lbs (4.5kg)",
+     "source": "https://www.sourcebmx.com/products/mankind-planet-bmx-bike",
+     "specs": {
+      "frame": "100% Hi-Ten Steel",
+      "fork": "100% Hi-Ten Steel with Tapered Fork Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL:",
+      "chainring": "25t",
+      "bb": "USA Loose Ball",
+      "rims": "Single Wall",
+      "hubs": "10mm Loose Ball",
+      "hubsR": "Sealed Cassette",
+      "tires": "2.3\"",
+      "headset": "Threadless",
+      "bar": "MATERIAL:",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Plastic"
+     },
+     "id": "b71b49155c",
+     "geoId": "bmx-mankind-planet-1"
+    }
+   ]
+  },
+  {
+   "model": "Planet 14\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 14.5\""
+     ],
+     "geometry": {
+      "headAngle": [
+       74
+      ],
+      "seatAngle": [
+       70
+      ],
+      "topTube": [
+       368
+      ],
+      "chainstay": [
+       267
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/mankind-planet-14-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "14\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-mankind-planet-14-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 14.5\"",
+     "title": "Mankind Planet 14\" BMX Bike",
+     "gen": "Planet 14\"",
+     "price": "449,99 GBP (prix public, sourcebmx.com)",
+     "weight": "17lbs (7.7kg)",
+     "source": "https://www.sourcebmx.com/products/mankind-planet-14-bmx-bike",
+     "specs": {
+      "frame": "100% Hi-Ten Steel",
+      "fork": "100% Hi-Ten Steel",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Alloy",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Single Wall",
+      "hubs": "10mm Loose Ball",
+      "hubsR": "14mm Sealed Cassette",
+      "tires": "2.0\"",
+      "headset": "Threadless",
+      "stem": "Alloy Top Load",
+      "bar": "MATERIAL: Hi-Ten",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Plastic"
+     },
+     "id": "6545bbb7b6",
+     "geoId": "bmx-mankind-planet-14-1"
+    }
+   ]
+  },
+  {
+   "model": "Planet 16\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "16\""
+     ],
+     "geometry": {
+      "headAngle": [
+       71
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/mankind-planet-16-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "16\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-mankind-planet-16-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "Planet 16\"",
+     "title": "Mankind Planet 16\" BMX Bike",
+     "gen": "Planet 16\"",
+     "price": "469,99 GBP (prix public, sourcebmx.com)",
+     "weight": "19.62lbs (9kg)",
+     "source": "https://www.sourcebmx.com/products/mankind-planet-16-bmx-bike",
+     "specs": {
+      "frame": "100% Hi-Ten Steel",
+      "fork": "100% Hi-Ten Steel with Tapered Fork Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL:",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Single Wall",
+      "hubs": "10mm Loose Ball",
+      "hubsR": "14mm Sealed Cassette",
+      "tires": "2.1\"",
+      "headset": "Integrated",
+      "bar": "MATERIAL:",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Plastic"
+     },
+     "id": "706ff4219b",
+     "geoId": "bmx-mankind-planet-16-1"
+    }
+   ]
+  },
+  {
+   "model": "Sunchaser",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 21\""
+     ],
+     "geometry": {
+      "headAngle": [
+       74.5
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       533
+      ],
+      "chainstay": [
+       349
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/mankind-sunchaser-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-mankind-sunchaser-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 21\"",
+     "title": "Mankind Sunchaser BMX Bike",
+     "gen": "Sunchaser",
+     "price": "799,99 GBP (prix public, sourcebmx.com)",
+     "weight": "26.24lbs (12kg)",
+     "source": "https://www.sourcebmx.com/products/mankind-sunchaser-bmx-bike",
+     "specs": {
+      "frame": "100% Chromoly",
+      "fork": "100% Chromoly With Tapered Fork Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "28t",
+      "bb": "19mm Mid",
+      "rims": "Double Wall",
+      "hubs": "Sealed",
+      "hubsR": "14mm Sealed Cassette",
+      "tires": "2.3\"",
+      "headset": "Integrated",
+      "stem": "Alloy Top Load",
+      "bar": "MATERIAL: Chromoly",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Plastic"
+     },
+     "id": "6aff20e6c6",
+     "geoId": "bmx-mankind-sunchaser-1"
+    }
+   ]
+  },
+  {
+   "model": "Sureshot",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20.5\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       521
+      ],
+      "chainstay": [
+       337
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/mankind-sureshot-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier (chromoly + hi-ten)"
+     },
+     "id": "bmx-mankind-sureshot-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.5\"",
+     "title": "Mankind Sureshot BMX Bike",
+     "gen": "Sureshot",
+     "price": "629,99 GBP (prix public, sourcebmx.com)",
+     "weight": "24.91lbs",
+     "source": "https://www.sourcebmx.com/products/mankind-sureshot-bmx-bike",
+     "specs": {
+      "frame": "1020 Hi-Ten Steel Frame – TT & DT 100% Chromoly",
+      "fork": "1020 Hi-Ten Steel - 2-PC Chromoly Steerer, Tapered Legs, 28mm offset",
+      "brakes": "Alloy U-brake",
+      "crank": "3-piece Chromoly – 8 Spline - 170mm - 19mm",
+      "chainring": "Mankind Control Alloy 25t",
+      "bb": "Mid BB Sealed - 19mm",
+      "rims": "Alloy - Double Wall 36H",
+      "hubs": "Mankind Control Sealed – Male 3/8” Axle",
+      "hubsR": "Mankind Control Cassette Hub – Sealed - 14mm axle - 9t Driver",
+      "tires": "Shadow Strada Nuova LP 2.30”",
+      "headset": "Mankind Control Sealed Integrated",
+      "stem": "Mankind Advance Stem - Alloy - 50mm reach",
+      "bar": "1020 Hi-Ten Steel - 8.9” Rise, Back: 12°/ Up: 2°, Width: 29.0”",
+      "saddle": "Mankind Control Mid Seat/Post Combo debossed",
+      "pedals": "Mankind Control Plastic"
+     },
+     "id": "d478d82e55",
+     "geoId": "bmx-mankind-sureshot-1"
+    }
+   ]
+  },
+  {
+   "model": "Sureshot XL",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "20\""
+     ],
+     "geometry": {
+      "headAngle": [
+       71
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/mankind-sureshot-xl-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier (chromoly + hi-ten)"
+     },
+     "id": "bmx-mankind-sureshot-xl-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "Sureshot XL",
+     "title": "Mankind Sureshot XL BMX Bike",
+     "gen": "Sureshot XL",
+     "price": "629,99 GBP (prix public, sourcebmx.com)",
+     "weight": "24.91lbs",
+     "source": "https://www.sourcebmx.com/products/mankind-sureshot-xl-bmx-bike",
+     "specs": {
+      "frame": "1020 Hi-Ten Steel Frame – TT & DT 100% Chromoly",
+      "fork": "1020 Hi-Ten Steel - 2-PC Chromoly Steerer, Tapered Legs, 28mm offset",
+      "brakes": "Alloy U-brake",
+      "crank": "BB : Mid BB Sealed - 19mm",
+      "chainring": "Mankind Control Alloy 25t",
+      "rims": "Alloy - Double Wall 36H",
+      "hubs": "Mankind Control Sealed – Male 3/8” Axle",
+      "hubsR": "Mankind Control Cassette Hub – Sealed - 14mm axle - 9t Driver",
+      "tires": "Shadow Strada Nuova LP 2.30”",
+      "headset": "Mankind Control Sealed Integrated",
+      "stem": "Mankind Advance Stem - Alloy - 50mm reach",
+      "bar": "1020 Hi-Ten Steel - 8.9” Rise, Back: 12°/ Up: 2°, Width: 29.0”",
+      "saddle": "Mankind Control Mid Seat/Post Combo debossed",
+      "pedals": "Mankind Control Plastic"
+     },
+     "id": "6c4da48c62",
+     "geoId": "bmx-mankind-sureshot-xl-1"
+    }
+   ]
+  },
+  {
+   "model": "Thunder",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 21\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       533
+      ],
+      "chainstay": [
+       343
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/mankind-thunder-bmx-bike",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-mankind-thunder-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 21\"",
+     "title": "Mankind Thunder BMX Bike",
+     "gen": "Thunder",
+     "price": "1119,99 GBP (prix public, sourcebmx.com)",
+     "weight": "24.91lbs",
+     "source": "https://www.sourcebmx.com/products/mankind-thunder-bmx-bike",
+     "specs": {
+      "frame": "100% Chromoly Frame",
+      "fork": "100% Chromoly - 1-PC Steerer, Tapered Legs, 28mm offset",
+      "brakes": "Alloy U-brake",
+      "crank": "Mankind INTL Chromoly – 48 Spline - 3-Piece - 170mm – 19mm",
+      "chainring": "Mankind Sunchaser Alloy 25t",
+      "bb": "Mankind Epoch Mid BB Sealed - 19mm",
+      "rims": "Mankind Vision Rim - Alloy - Double Wall 36H",
+      "hubs": "Mankind Vision Front Hub - Sealed - Female Axle -2xHub Guards",
+      "hubsR": "Mankind Vision Freecoaster Hub – Sealed - 14mm axle - 9t -2xHG",
+      "tires": "Shadow Strada Nuova LP 2.30”",
+      "headset": "Mankind Epoch Sealed Integrated",
+      "stem": "Mankind Sunchaser Stem - Alloy - 50mm reach",
+      "bar": "100% Chromoly - 8.9” Rise, Back: 12°/ Up: 2°, Width: 29.0”",
+      "saddle": "Mankind Control Mid Seat/Post Combo debossed",
+      "pedals": "Mankind Control Plastic"
+     },
+     "id": "189014b138",
+     "geoId": "bmx-mankind-thunder-1"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-09"
+}

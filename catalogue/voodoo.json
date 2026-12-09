@@ -1,0 +1,94 @@
+{
+ "brand": "Voodoo",
+ "models": [
+  {
+   "model": "Malice",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2021
+   ],
+   "geo": [
+    {
+     "years": [
+      2021
+     ],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://bikes.fan/voodoo-malice-bmx-bike-20-wheel-2021/"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-voodoo-malice-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2021",
+     "build": "Malice",
+     "title": "Voodoo Malice BMX Bike 20″ Wheel 2021",
+     "gen": "Malice",
+     "price": "299 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/voodoo-malice-bmx-bike-20-wheel-2021/",
+     "specs": {
+      "rims": "Aluminium double wall"
+     },
+     "id": "5a656640a1",
+     "geoId": "bmx-voodoo-malice-1"
+    }
+   ]
+  },
+  {
+   "model": "Zaka",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2020
+   ],
+   "geo": [
+    {
+     "years": [
+      2020
+     ],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://bikes.fan/voodoo-zaka-bmx-bike-2020/"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-voodoo-zaka-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2020",
+     "build": "Zaka",
+     "title": "Voodoo Zaka BMX Bike 2020",
+     "gen": "Zaka",
+     "price": "208 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/voodoo-zaka-bmx-bike-2020/",
+     "specs": {
+      "frame": "Steel",
+      "rims": "Aluminium double wall"
+     },
+     "id": "cfe44062eb",
+     "geoId": "bmx-voodoo-zaka-1"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-09"
+}

@@ -1,0 +1,68 @@
+{
+ "brand": "Supercross",
+ "models": [
+  {
+   "model": "Vision F1 Custom",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Race",
+   "category": "Race",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://alansbmx.com/products/supercross-bmx-vision-f1-custom-race-bike-pro-xxl-desert-fury"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-supercross-vision-f1-custom-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Pro XXL",
+     "title": "Supercross BMX Vision F1 Custom Race Bike Pro XXL Desert Fury",
+     "gen": "Vision F1 Custom",
+     "price": "2199,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/supercross-bmx-vision-f1-custom-race-bike-pro-xxl-desert-fury",
+     "specs": {
+      "headset": "Type",
+      "post": "Size"
+     },
+     "id": "78929da639",
+     "geoId": "bmx-supercross-vision-f1-custom-1"
+    }
+   ]
+  },
+  {
+   "model": "Vision RSX Custom",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Race",
+   "category": "Race",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://alansbmx.com/products/supercross-bmx-vision-rsx-custom-pro-xxxl-race-bike-jet-fuel"
+     ],
+     "frameOnly": true,
+     "frame": {},
+     "id": "bmx-supercross-vision-rsx-custom-1"
+    }
+   ],
+   "builds": []
+  }
+ ],
+ "updated": "2026-12-09"
+}

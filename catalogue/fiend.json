@@ -1,0 +1,947 @@
+{
+ "brand": "Fiend",
+ "models": [
+  {
+   "model": "Garrett",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://fiendbmx.com/products/fiend-garrett-complete"
+     ],
+     "frameOnly": true,
+     "frame": {},
+     "id": "bmx-fiend-garrett-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Garrett",
+     "title": "Fiend Garrett Complete",
+     "gen": "Garrett",
+     "price": "1199,99 USD (prix public, fiendbmx.com)",
+     "source": "https://fiendbmx.com/products/fiend-garrett-complete",
+     "specs": {
+      "frame": "Fiend Reynolds Full Chromoly Frame · Fiend Invest Chromoly Fork. 26mm offset. · Fiend 9.25\" Team Chromoly Handlebar · Fiend Palmere Grips · Mission Top Load Stem · Mission Impulse Nylon Pedals · Fiend OEM 165mm 8S Chromoly Crank w/ Sealed Mid BB · Mission Nexus 25T Sprocket w/410 Chain · Mission RHD FC Rear Wheel & Mission 3/8\" Sealed Front Wheel · Fiend Process Pivotal Seat & Pivotal Post · Innova 2.40” Tires (tread pattern may vary from shown)"
+     },
+     "id": "b227081f83",
+     "geoId": "bmx-fiend-garrett-1"
+    }
+   ]
+  },
+  {
+   "model": "Lew",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://fiendbmx.com/products/fiend-lew-complete"
+     ],
+     "frameOnly": true,
+     "frame": {},
+     "id": "bmx-fiend-lew-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Lew",
+     "title": "Fiend Lew Complete",
+     "gen": "Lew",
+     "price": "1199,99 USD (prix public, fiendbmx.com)",
+     "source": "https://fiendbmx.com/products/fiend-lew-complete",
+     "specs": {
+      "frame": "Fiend Mills Full Chromoly Frame · Fiend Invest Full Chromoly Fork. 26mm offset · Fiend 9.25\" Team Chromoly Handlebar · Fiend Palmere Grips · Fiend Crown Top Load Stem · Mission Impulse Nylon Pedals · 165mm Chromoly Crank w/ Sealed Mid BB · Mission Nexus 25T Sprocket w/410 Chain · Mission RHD FC Rear Wheel & Mission 3/8\" Sealed Front Wheel · Fiend Process Pivotal Seat & Fiend Pivotal Post · Innova 2.40” Tires(tread pattern may vary from shown)"
+     },
+     "id": "9956b2248a",
+     "geoId": "bmx-fiend-lew-1"
+    }
+   ]
+  },
+  {
+   "model": "Type 26\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [
+    2022
+   ],
+   "geo": [
+    {
+     "years": [
+      2022
+     ],
+     "sizes": [
+      "TT 22.75\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       578
+      ],
+      "chainstay": [
+       413
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/fiend-type-26-bmx-bike-2022",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "26\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-fiend-type-26-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "year": "2022",
+     "build": "TT 22.75\"",
+     "title": "Fiend Type 26\" BMX Bike 2022",
+     "gen": "Type 26\"",
+     "price": "529,99 GBP (prix public, sourcebmx.com)",
+     "weight": "32lbs (14.5kg)",
+     "source": "https://www.sourcebmx.com/products/fiend-type-26-bmx-bike-2022",
+     "specs": {
+      "frame": "Chromoly Down Tube",
+      "fork": "Chromoly Steerer Tube and Hi-Ten Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Mission X7 Rims",
+      "hubs": "Loose Ball",
+      "hubsR": "Sealed Cassette",
+      "tires": "2.2\"",
+      "headset": "Integrated",
+      "bar": "MATERIAL:",
+      "saddle": "Combo Seat/Post",
+      "pedals": "TBC"
+     },
+     "id": "6f67719f9f",
+     "geoId": "bmx-fiend-type-26-1"
+    }
+   ]
+  },
+  {
+   "model": "Type A",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2022
+   ],
+   "geo": [
+    {
+     "years": [
+      2022
+     ],
+     "sizes": [
+      "TT 21\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       533
+      ],
+      "chainstay": [
+       324
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/fiend-type-a-bmx-bike-2022",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-fiend-type-a-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "year": "2022",
+     "build": "TT 21\"",
+     "title": "Fiend Type A BMX Bike 2022",
+     "gen": "Type A",
+     "price": "649,99 GBP (prix public, sourcebmx.com)",
+     "weight": "25.1lbs",
+     "source": "https://www.sourcebmx.com/products/fiend-type-a-bmx-bike-2022",
+     "specs": {
+      "frame": "Fiend Embryo Full Chromoly Frame",
+      "fork": "Fiend Embryo Full Chromoly Fork w/1pc Steerer Tube & Tapered Legs",
+      "brakes": "U-Brake",
+      "crank": "165MM Chromoly Crank",
+      "chainring": "25t",
+      "bb": "Sealed Mid Bottom Bracket",
+      "rims": "Mission Mylar Rims",
+      "hubs": "Mission Echo Sealed Front Hub",
+      "hubsR": "Mission React Sealed Cassette Hub w/9T Driver",
+      "tires": "Innova 2.40” Street",
+      "headset": "Integrated",
+      "stem": "Fiend Matrix Top Load Stem",
+      "bar": "Fiend Embryo Chromoly 9\" Rise Handlebar",
+      "saddle": "Fiend Waxed Canvas Pivotal Seat",
+      "pedals": "TBC"
+     },
+     "id": "27f7d564f6",
+     "geoId": "bmx-fiend-type-a-1"
+    }
+   ]
+  },
+  {
+   "model": "Type A Positive",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2022
+   ],
+   "geo": [
+    {
+     "years": [
+      2022
+     ],
+     "sizes": [
+      "TT 21\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       533
+      ],
+      "chainstay": [
+       324
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/fiend-type-a-positive-bmx-bike-2022",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-fiend-type-a-positive-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "year": "2022",
+     "build": "TT 21\"",
+     "title": "Fiend Type A Positive BMX Bike 2022",
+     "gen": "Type A Positive",
+     "price": "719,99 GBP (prix public, sourcebmx.com)",
+     "weight": "27.1lbs (12.3kg)",
+     "source": "https://www.sourcebmx.com/products/fiend-type-a-positive-bmx-bike-2022",
+     "specs": {
+      "frame": "100% Chromoly",
+      "fork": "100% Chromoly With Tapered Fork Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Double Wall",
+      "hubs": "Sealed",
+      "hubsR": "Sealed Freecoaster",
+      "tires": "2.4\"",
+      "headset": "Integrated",
+      "stem": "Alloy Top Load",
+      "bar": "MATERIAL: Chromoly",
+      "saddle": "Pivotal Seat",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "e19828ca5a",
+     "geoId": "bmx-fiend-type-a-positive-1"
+    }
+   ]
+  },
+  {
+   "model": "Type B",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2022
+   ],
+   "geo": [
+    {
+     "years": [
+      2022
+     ],
+     "sizes": [
+      "TT 20.75\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       527
+      ],
+      "chainstay": [
+       324
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/fiend-type-b-bmx-bike-2022",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-fiend-type-b-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "year": "2022",
+     "build": "TT 20.75\"",
+     "title": "Fiend Type B BMX Bike 2022",
+     "gen": "Type B",
+     "price": "539,99 GBP (prix public, sourcebmx.com)",
+     "weight": "24.7lbs (11.2kg)",
+     "source": "https://www.sourcebmx.com/products/fiend-type-b-bmx-bike-2022",
+     "specs": {
+      "frame": "Chromoly Top Tube & Down Tube",
+      "fork": "100% Chromoly With Tapered Fork Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Double Wall",
+      "hubs": "Sealed",
+      "hubsR": "Sealed Cassette",
+      "tires": "2.4\"",
+      "headset": "Integrated",
+      "stem": "Alloy Top Load",
+      "bar": "MATERIAL: Chromoly",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Plastic"
+     },
+     "id": "77308c24c3",
+     "geoId": "bmx-fiend-type-b-1"
+    }
+   ]
+  },
+  {
+   "model": "Type B Positive",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2022
+   ],
+   "geo": [
+    {
+     "years": [
+      2022
+     ],
+     "sizes": [
+      "TT 20.75\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       527
+      ],
+      "chainstay": [
+       324
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/fiend-type-b-positive-bmx-bike-2022",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-fiend-type-b-positive-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "year": "2022",
+     "build": "TT 20.75\"",
+     "title": "Fiend Type B Positive BMX Bike 2022",
+     "gen": "Type B Positive",
+     "price": "599,99 GBP (prix public, sourcebmx.com)",
+     "weight": "25.6lbs (11.6kg)",
+     "source": "https://www.sourcebmx.com/products/fiend-type-b-positive-bmx-bike-2022",
+     "specs": {
+      "frame": "Chromoly Top Tube & Down Tube",
+      "fork": "100% Chromoly With Tapered Fork Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Double Wall",
+      "hubs": "Sealed",
+      "hubsR": "Sealed Freecoaster",
+      "tires": "2.4\"",
+      "headset": "Integrated",
+      "stem": "Alloy Top Load",
+      "bar": "MATERIAL: Chromoly",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "7a3c7e92bd",
+     "geoId": "bmx-fiend-type-b-positive-1"
+    }
+   ]
+  },
+  {
+   "model": "Type CV",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2022
+   ],
+   "geo": [
+    {
+     "years": [
+      2022
+     ],
+     "sizes": [
+      "TT 20.75\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       527
+      ],
+      "chainstay": [
+       330
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/fiend-type-cv-bmx-bike-2022",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-fiend-type-cv-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "year": "2022",
+     "build": "TT 20.75\"",
+     "title": "Fiend Type CV BMX Bike 2022",
+     "gen": "Type CV",
+     "price": "799,99 GBP (prix public, sourcebmx.com)",
+     "weight": "25.25lbs (11.5kg)",
+     "source": "https://www.sourcebmx.com/products/fiend-type-cv-bmx-bike-2022",
+     "specs": {
+      "frame": "100% Chromoly",
+      "fork": "100% Chromoly With Tapered Fork Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Double Wall",
+      "hubs": "Sealed",
+      "hubsR": "Sealed Freecoaster",
+      "tires": "2.4\"",
+      "headset": "Integrated",
+      "stem": "Alloy Front Load",
+      "bar": "MATERIAL: Chromoly",
+      "saddle": "Pivotal Seat",
+      "pedals": "Plastic"
+     },
+     "id": "491a923223",
+     "geoId": "bmx-fiend-type-cv-1"
+    }
+   ]
+  },
+  {
+   "model": "Type O",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "20\""
+     ],
+     "geometry": {
+      "headAngle": [
+       71
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/fiend-type-o-bmx-bike-2022",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-fiend-type-o-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "Type O",
+     "title": "Fiend Type O BMX Bike",
+     "gen": "Type O",
+     "price": "469,99 GBP (prix public, sourcebmx.com)",
+     "weight": "24.8lbs",
+     "source": "https://www.sourcebmx.com/products/fiend-type-o-bmx-bike-2022",
+     "specs": {
+      "frame": "Chromoly Top Tube & Down Tube",
+      "fork": "100% Chromoly With Tapered Fork Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL:",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Single Wall",
+      "hubs": "10mm Loose Ball",
+      "hubsR": "14mm Sealed Cassette",
+      "tires": "2.4\"",
+      "headset": "1 1/8\"",
+      "bar": "MATERIAL:",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "6cc89a7278",
+     "geoId": "bmx-fiend-type-o-1"
+    }
+   ]
+  },
+  {
+   "model": "Type O 18\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 18\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       457
+      ],
+      "chainstay": [
+       311
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/fiend-type-o-bmx-bike-18-bmx-bike-2022",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "18\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-fiend-type-o-18-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 18\"",
+     "title": "Fiend Type O BMX Bike 18\" BMX Bike",
+     "gen": "Type O 18\"",
+     "price": "399,99 GBP (prix public, sourcebmx.com)",
+     "weight": "24.9lbs (11.3kg)",
+     "source": "https://www.sourcebmx.com/products/fiend-type-o-bmx-bike-18-bmx-bike-2022",
+     "specs": {
+      "frame": "1020 Hi-Ten Steel",
+      "fork": "Chromoly Steerer Tube and Tapered Hi-Ten Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Single Wall",
+      "hubs": "Loose Ball",
+      "hubsR": "Sealed Cassette",
+      "tires": "2.4\"",
+      "headset": "Integrated",
+      "stem": "Alloy Top Load",
+      "bar": "MATERIAL: Hi-Ten",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Plastic"
+     },
+     "id": "3441ce4641",
+     "geoId": "bmx-fiend-type-o-18-1"
+    }
+   ]
+  },
+  {
+   "model": "Type O Negative",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20.25\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       514
+      ],
+      "chainstay": [
+       311
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/fiend-type-o-negative-bmx-bike-2022",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-fiend-type-o-negative-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.25\"",
+     "title": "Fiend Type O Negative BMX Bike",
+     "gen": "Type O Negative",
+     "price": "419,99 GBP (prix public, sourcebmx.com)",
+     "weight": "25.9lbs",
+     "source": "https://www.sourcebmx.com/products/fiend-type-o-negative-bmx-bike-2022",
+     "specs": {
+      "frame": "Steel",
+      "fork": "Fiend Embryo Fork w/Tapered Legs",
+      "brakes": "U-Brake",
+      "crank": "165MM Chromoly Crank",
+      "chainring": "25t",
+      "bb": "Sealed Mid Bottom Bracket",
+      "rims": "Mission X7 Rims",
+      "hubs": "Mission Echo Unsealed Front Hub",
+      "hubsR": "Mission Combat Cassette hub w/Sealed 9T Driver (RHD)",
+      "tires": "Innova 2.40” Street",
+      "headset": "Integrated",
+      "stem": "Fiend Crown Top Load Stem",
+      "bar": "Fiend Embryo 9\" Rise Handlebar",
+      "saddle": "Fiend 1pc. Seat/Post Combo",
+      "pedals": "TBC"
+     },
+     "id": "f605205ca9",
+     "geoId": "bmx-fiend-type-o-negative-1"
+    }
+   ]
+  },
+  {
+   "model": "Type O XL",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 21\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       533
+      ],
+      "chainstay": [
+       324
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/fiend-type-o-xl-bmx-bike-2022",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-fiend-type-o-xl-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 21\"",
+     "title": "Fiend Type O XL BMX Bike",
+     "gen": "Type O XL",
+     "price": "469,99 GBP (prix public, sourcebmx.com)",
+     "weight": "25lbs",
+     "source": "https://www.sourcebmx.com/products/fiend-type-o-xl-bmx-bike-2022",
+     "specs": {
+      "frame": "Fiend Embryo Frame w/Chromoly Top & Down Tubes",
+      "fork": "Fiend Embryo Fork w/Chromoly Steerer Tube & Tapered Legs",
+      "brakes": "U-Brake",
+      "crank": "165MM Chromoly Crank",
+      "chainring": "25t",
+      "bb": "Sealed Mid Bottom Bracket",
+      "rims": "Mission X7 Rims",
+      "hubs": "Mission Echo Unsealed Front Hub",
+      "hubsR": "Mission Combat Cassette hub w/Sealed 9T Driver (RHD)",
+      "tires": "Innova 2.40” Street",
+      "headset": "Integrated",
+      "stem": "Fiend Crown Top Load Stem",
+      "bar": "Fiend Embryo 9\" Rise Handlebar",
+      "saddle": "Fiend 1pc. Seat/Post Combo",
+      "pedals": "TBC"
+     },
+     "id": "16b7103fb9",
+     "geoId": "bmx-fiend-type-o-xl-1"
+    }
+   ]
+  },
+  {
+   "model": "Type O+",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2022
+   ],
+   "geo": [
+    {
+     "years": [
+      2022
+     ],
+     "sizes": [
+      "TT 21\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       533
+      ],
+      "chainstay": [
+       324
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/fiend-type-o-bmx-bike-2023",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-fiend-type-o-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "year": "2022",
+     "build": "TT 21\"",
+     "title": "Fiend Type O+ BMX Bike 2022",
+     "gen": "Type O+",
+     "price": "519,99 GBP (prix public, sourcebmx.com)",
+     "weight": "26.01lbs (11.8kg)",
+     "source": "https://www.sourcebmx.com/products/fiend-type-o-bmx-bike-2023",
+     "specs": {
+      "frame": "Chromoly Top Tube & Down Tube",
+      "fork": "Chromoly Steerer Tube and Tapered Hi-Ten Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Single Wall",
+      "hubs": "Loose Ball",
+      "hubsR": "Sealed Freecoaster",
+      "tires": "2.4\"",
+      "headset": "Integrated",
+      "stem": "Alloy Top Load",
+      "bar": "MATERIAL: Aluminium",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Plastic"
+     },
+     "id": "aa3f8bee20",
+     "geoId": "bmx-fiend-type-o-1"
+    }
+   ]
+  },
+  {
+   "model": "Type R",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2022
+   ],
+   "geo": [
+    {
+     "years": [
+      2022
+     ],
+     "sizes": [
+      "TT 20.75\""
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       527
+      ],
+      "chainstay": [
+       330
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/fiend-type-r-bmx-bike-2022",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-fiend-type-r-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "year": "2022",
+     "build": "TT 20.75\"",
+     "title": "Fiend Type R BMX Bike 2022",
+     "gen": "Type R",
+     "price": "799,99 GBP (prix public, sourcebmx.com)",
+     "weight": "25.25lbs (11.5kg)",
+     "source": "https://www.sourcebmx.com/products/fiend-type-r-bmx-bike-2022",
+     "specs": {
+      "frame": "100% Chromoly",
+      "fork": "100% Chromoly With Tapered Fork Legs",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "25t",
+      "bb": "19mm Mid",
+      "rims": "Double Wall",
+      "hubs": "Sealed",
+      "hubsR": "Sealed Freecoaster",
+      "tires": "2.5\"",
+      "headset": "Integrated",
+      "stem": "Alloy Front Load",
+      "bar": "MATERIAL: Chromoly",
+      "saddle": "Pivotal Seat",
+      "pedals": "Plastic"
+     },
+     "id": "9e7b917229",
+     "geoId": "bmx-fiend-type-r-1"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-09"
+}

@@ -1,0 +1,31 @@
+{
+ "brand": "Black Ops",
+ "models": [
+  {
+   "model": "SpecOp 24\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.albes.com/products/black-ops-specop-24-bike"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "24\""
+     },
+     "id": "bmx-black-ops-specop-24-1"
+    }
+   ],
+   "builds": []
+  }
+ ],
+ "updated": "2026-12-09"
+}

@@ -1,0 +1,60 @@
+{
+ "brand": "Stranger",
+ "models": [
+  {
+   "model": "Creeper 26\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.sourcebmx.com/products/stranger-creeper-26-bmx-bike"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "26\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-stranger-creeper-26-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Creeper 26\"",
+     "title": "Stranger Creeper 26\" BMX Bike",
+     "gen": "Creeper 26\"",
+     "price": "849,99 GBP (prix public, sourcebmx.com)",
+     "weight": "28lbs",
+     "source": "https://www.sourcebmx.com/products/stranger-creeper-26-bmx-bike",
+     "specs": {
+      "frame": "Full Chromoly",
+      "fork": "100% chromoly",
+      "brakes": "U Brake",
+      "crank": "Stranger Crux Chromoly 170mm 3pc cranks",
+      "chainring": "Primo 28t Omniguard",
+      "bb": "TBC",
+      "rims": "Double walled 26\" Crux Rim",
+      "hubs": "Sealed",
+      "hubsR": "Sealed with 13t freewheel",
+      "tires": "TBC",
+      "headset": "TBC",
+      "stem": "TBC",
+      "bar": "4pc 8\" rise chromoly bars",
+      "saddle": "TBC",
+      "pedals": "TBC"
+     },
+     "id": "24374fb035",
+     "geoId": "bmx-stranger-creeper-26-1"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-09"
+}

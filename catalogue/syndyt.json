@@ -1,0 +1,106 @@
+{
+ "brand": "Syndyt",
+ "models": [
+  {
+   "model": "SYP 120 Push 12\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "Draisienne",
+   "category": "Draisienne",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.albes.com/products/syp-120-12-push-bike"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "12\""
+     },
+     "id": "bmx-syndyt-syp-120-push-12-1"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "model": "SYR 120 Electric Balance 12\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "Draisienne",
+   "category": "Draisienne",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.albes.com/products/syndyt-syr-120-12-e-balance-bike"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "12\""
+     },
+     "id": "bmx-syndyt-syr-120-electric-balance-12-1"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "model": "SYR 160 Electric Balance 16\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "Draisienne",
+   "category": "Draisienne",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.albes.com/products/syndyt-syr-160-16-electric-balance-bike"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "16\""
+     },
+     "id": "bmx-syndyt-syr-160-electric-balance-16-1"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "model": "SYR 200 Electric Balance",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "Draisienne",
+   "category": "Draisienne",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.albes.com/products/syndyt-syr-160-16-electric-balance-bike-copy"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-syndyt-syr-200-electric-balance-1"
+    }
+   ],
+   "builds": []
+  }
+ ],
+ "updated": "2026-12-09"
+}

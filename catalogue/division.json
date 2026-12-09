@@ -1,0 +1,64 @@
+{
+ "brand": "Division",
+ "models": [
+  {
+   "model": "Blitzer 16\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://alansbmx.com/products/division-blitzer-16-inch-bike-black",
+      "https://alansbmx.com/products/division-blitzer-16-inch-bike-metal-purple"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "16\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-division-blitzer-16-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Blitzer 16\"",
+     "title": "Division Blitzer 16 Inch Bike Black",
+     "gen": "Blitzer 16\"",
+     "price": "399,99 GBP (prix public, alansbmx.com)",
+     "weight": "10.0 kg.",
+     "source": "https://alansbmx.com/products/division-blitzer-16-inch-bike-black",
+     "specs": {
+      "frame": "Division 16” Hi-Ten, 16” TT, 11.25” CS, 75 degree HT, 71 degree ST",
+      "fork": "Division 18” Hi-Ten tapered legs, 1-1/8” steer tube.",
+      "crank": "3 Piece 125mm. Perfect length for this size of rider.",
+      "chainring": "Division 25T.",
+      "bb": "Sealed MID. Pretty much maintence free, this is the same system as used on a £2000 bike.",
+      "chain": "KMC.",
+      "rims": "16” Alloy Single wall 36H.",
+      "hubs": "Division Alloy Sealed Bearing 3/8” axle. Sealed bearings - adjustment/rattle free!",
+      "spokes": "Black Stainless.",
+      "tires": "Family F641 16 x2.3”. New wider size.",
+      "headset": "1/1/8” external.",
+      "stem": "Division Top Load Forged Alloy 40mm reach. This shorter reach suits this size of rider better (20\" bikes typically use a 53mm reach stem).",
+      "bar": "Division Hi-Ten 7” rise 23” wide.",
+      "grips": "Division.",
+      "post": "Steel 25.4mm.",
+      "saddle": "Division railed. Railed systems give you more adjustability and help size the bike better for smaller riders. Easily upgradable though to a one-piece or pivotal system when you are ready.",
+      "pedals": "Plastic.",
+      "color": "Gloss Black or Metal Purple"
+     },
+     "id": "3e311839bf",
+     "geoId": "bmx-division-blitzer-16-1"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-09"
+}

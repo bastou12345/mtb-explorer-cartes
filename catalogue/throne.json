@@ -1,0 +1,249 @@
+{
+ "brand": "Throne",
+ "models": [
+  {
+   "model": "Goon 24\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.albes.com/products/throne-goon-24-bike"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "24\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-throne-goon-24-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Goon 24\"",
+     "title": "Throne Goon 24\" Bike",
+     "gen": "Goon 24\"",
+     "price": "649,00 USD (prix public, albes.com)",
+     "source": "https://www.albes.com/products/throne-goon-24-bike",
+     "specs": {
+      "frame": "Tig Welded Alloy 6061-T6 Fork: 1 1/8\" Cr-Mo Fork Headset: 1 1/8\" Throne Sealed Bearing Saddle: 215mm L / 120mm W Handlebars: 810mm Wide Alloy BMX / 140mm Tall Chainring Crank: Throne Alloy 3pc 33T Bottom Bracket: Sealed Bearings 68mm Wheels: 24 \" Double Wall Hubs: Throne HEX 16T Fixed/ Flip Flop",
+      "brakes": "Mechanical Disc Brakes Pedals: Alloy BMX Pedals",
+      "wheels": "Double Wall w/ Sealed Hubs",
+      "wheelsR": "Double Wall 16T w/ Sealed Hub",
+      "tires": "24\" x2.10 Maxxis"
+     },
+     "id": "787fdcd323",
+     "geoId": "bmx-throne-goon-24-1"
+    }
+   ]
+  },
+  {
+   "model": "Goon Runner 29\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.albes.com/products/throne-goon-runner-29-bike"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "29\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-throne-goon-runner-29-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Goon Runner 29\"",
+     "title": "Throne Goon Runner 29\" Bike",
+     "gen": "Goon Runner 29\"",
+     "price": "1199,95 USD (prix public, albes.com)",
+     "source": "https://www.albes.com/products/throne-goon-runner-29-bike",
+     "specs": {
+      "frame": "Tig Welded Alloy 6061-T6",
+      "fork": "1 1/8\" Cr-Mo Fork",
+      "brakes": "Hydraulic Brakes",
+      "chainring": "Crank: Throne Alloy 3pc 33T",
+      "bb": "Sealed Bearings 68mm",
+      "wheels": "29\" Double Wall",
+      "hubsR": "120 Teeth Engagement Hub",
+      "tires": "29\" x 2.5 Maxxis",
+      "headset": "1 1/8\" Throne Sealed Bearing",
+      "bar": "810mm Wide Alloy BMX / 140mm Tall",
+      "saddle": "Suede 215mm L / 120mm W",
+      "pedals": "Alloy BMX Pedals"
+     },
+     "id": "0488fc021b",
+     "geoId": "bmx-throne-goon-runner-29-1"
+    }
+   ]
+  },
+  {
+   "model": "The Goon 26\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.albes.com/products/throne-the-goon-26-bike"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "26\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-throne-the-goon-26-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "The Goon 26\"",
+     "title": "Throne The Goon 26\" Bike",
+     "gen": "The Goon 26\"",
+     "price": "749,95 USD (prix public, albes.com)",
+     "source": "https://www.albes.com/products/throne-the-goon-26-bike",
+     "specs": {
+      "frame": "Tig Welded Alloy 6061-T6",
+      "fork": "1 1/8\" Cr-Mo Fork",
+      "brakes": "Mechanical Brakes",
+      "chainring": "Crank: Throne Alloy 3pc 33T",
+      "bb": "Sealed Bearings 68mm",
+      "wheels": "26\" Double Wall",
+      "hubsR": "120 Click",
+      "tires": "26\" x2.50 Maxxis",
+      "headset": "1 1/8\" Throne Sealed Bearing",
+      "bar": "810mm Wide Alloy BMX / 140mm Tall",
+      "saddle": "215mm L / 120mm W",
+      "pedals": "Alloy BMX Pedals"
+     },
+     "id": "2a148d83f8",
+     "geoId": "bmx-throne-the-goon-26-1"
+    }
+   ]
+  },
+  {
+   "model": "The Goon 29\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.albes.com/products/throne-cycles-the-goon-29-bike"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "29\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-throne-the-goon-29-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "The Goon 29\"",
+     "title": "Throne Cycles The Goon 29\" Bike",
+     "gen": "The Goon 29\"",
+     "price": "775,00 USD (prix public, albes.com)",
+     "source": "https://www.albes.com/products/throne-cycles-the-goon-29-bike",
+     "specs": {
+      "frame": "Tig Welded Alloy 6061-T6",
+      "fork": "1 1/8\" Cr-Mo Fork",
+      "brakes": "Mechanical Brakes",
+      "chainring": "Crank: Throne Alloy 3pc 33T",
+      "bb": "Sealed Bearings 68mm",
+      "wheels": "29\" Double Wall",
+      "hubsR": "120 Click",
+      "tires": "29\" x2.50 Maxxis",
+      "headset": "1 1/8\" Throne Sealed Bearing",
+      "bar": "810mm Wide Alloy BMX / 140mm Tall",
+      "saddle": "215mm L / 120mm W",
+      "pedals": "Alloy BMX Pedals"
+     },
+     "id": "378c1b7082",
+     "geoId": "bmx-throne-the-goon-29-1"
+    }
+   ]
+  },
+  {
+   "model": "The Goon Disc 29\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.albes.com/products/throne-cycles-the-goon-29-disc-bike"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "29\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-throne-the-goon-disc-29-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "The Goon Disc 29\"",
+     "title": "Throne Cycles The Goon 29\" Disc Bike",
+     "gen": "The Goon Disc 29\"",
+     "price": "795,00 USD (prix public, albes.com)",
+     "source": "https://www.albes.com/products/throne-cycles-the-goon-29-disc-bike",
+     "specs": {
+      "frame": "Tig Welded Alloy 6061-T6",
+      "fork": "1 1/8\" Cr-Mo Fork",
+      "brakes": "Hydraulic Brakes",
+      "chainring": "Crank: Throne Alloy 3pc 33T",
+      "bb": "Sealed Bearings 68mm",
+      "wheels": "29\" Double Wall",
+      "hubsR": "120 Click",
+      "tires": "29\" x2.50 Maxxis",
+      "headset": "1 1/8\" Throne Sealed Bearing",
+      "bar": "810mm Wide Alloy BMX / 140mm Tall",
+      "saddle": "215mm L / 120mm W",
+      "pedals": "Alloy BMX Pedals"
+     },
+     "id": "5e78d49cc2",
+     "geoId": "bmx-throne-the-goon-disc-29-1"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-09"
+}

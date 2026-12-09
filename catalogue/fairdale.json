@@ -1,0 +1,756 @@
+{
+ "brand": "Fairdale",
+ "models": [
+  {
+   "model": "Big Macaroni 24\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [
+    2022
+   ],
+   "geo": [
+    {
+     "years": [
+      2022
+     ],
+     "sizes": [
+      "TT 20.75\""
+     ],
+     "geometry": {
+      "headAngle": [
+       70
+      ],
+      "seatAngle": [
+       72
+      ],
+      "topTube": [
+       528
+      ],
+      "chainstay": [
+       418
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/fairdale-big-macaroni-24-bike-2022",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "24\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-fairdale-big-macaroni-24-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "year": "2022",
+     "build": "TT 20.75\"",
+     "title": "Fairdale Big Macaroni 24\" Bike 2022",
+     "gen": "Big Macaroni 24\"",
+     "price": "399,99 GBP (prix public, sourcebmx.com)",
+     "weight": "29lbs",
+     "source": "https://www.sourcebmx.com/products/fairdale-big-macaroni-24-bike-2022",
+     "specs": {
+      "frame": "100% Hi-Ten Steel",
+      "fork": "100% Hi-Ten Steel",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL:",
+      "chainring": "25t",
+      "bb": "USA Loose Ball",
+      "rims": "Single Wall",
+      "hubs": "10mm Loose Ball",
+      "hubsR": "Sealed Cassette",
+      "tires": "2.4\"",
+      "headset": "Integrated",
+      "bar": "MATERIAL: Hi-Ten",
+      "saddle": "Railed Seat",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "6525fa876b",
+     "geoId": "bmx-fairdale-big-macaroni-24-1"
+    }
+   ]
+  },
+  {
+   "model": "Express 26\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [
+    2022
+   ],
+   "geo": [
+    {
+     "years": [
+      2022
+     ],
+     "sizes": [
+      "TT 21.25\""
+     ],
+     "geometry": {
+      "reach": [
+       368
+      ],
+      "stack": [
+       554
+      ],
+      "headAngle": [
+       71
+      ],
+      "seatAngle": [
+       73
+      ],
+      "topTube": [
+       537
+      ],
+      "headTube": [
+       130
+      ],
+      "chainstay": [
+       430
+      ],
+      "wheelbase": [
+       1018
+      ]
+     },
+     "sources": [
+      "https://www.empirebmx.com/products/fairdale-express-2022",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "26\"",
+      "frame": "Acier hi-ten",
+      "offset": 50
+     },
+     "id": "bmx-fairdale-express-26-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "year": "2022",
+     "build": "TT 21.25\"",
+     "title": "Fairdale Express 2022",
+     "gen": "Express 26\"",
+     "price": "499,95 USD (prix public, empirebmx.com)",
+     "source": "https://www.empirebmx.com/products/fairdale-express-2022",
+     "specs": {
+      "frame": "1020 Steel, with Rack and Fender mounts",
+      "fork": "1020 Steel, 1 1/8”",
+      "brakes": "Aluminum, Dual Pivot, w/ Quick Release — levier : Aluminum, Short Pull",
+      "crank": "FSA Tempo 1x (S/M=170mm, M/L=175mm)",
+      "bb": "FSA",
+      "chain": "KMC S1",
+      "cassette": "16t Freewheel",
+      "rims": "700c, 36-Hole, Schrader Valve, Aluminum",
+      "hubs": "36H 3/8” Axle, Aluminum Shell, Looseball",
+      "hubsR": "36H 3/8” Axle, Aluminum Shell, Looseball",
+      "tires": "Continental Tour Ride, 700c x 42mm",
+      "headset": "FSA, Sealed Integrated, 45º/45º",
+      "stem": "70mm, Forged Aluminum",
+      "bar": "Fairdale Archer v3, Aluminum",
+      "grips": "Fairdale Swan",
+      "post": "Micro adjust, 27.2mm",
+      "saddle": "Fairdale Logo Saddle",
+      "pedals": "Odyssey Twisted PC",
+      "accessories": "Collier de selle : Fairdale, 30mm"
+     },
+     "id": "8cae8a9688",
+     "geoId": "bmx-fairdale-express-26-1"
+    }
+   ]
+  },
+  {
+   "model": "Hareraiser 26\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 24.5\""
+     ],
+     "geometry": {
+      "headAngle": [
+       73.5
+      ],
+      "seatAngle": [
+       70.5
+      ],
+      "topTube": [
+       625
+      ],
+      "chainstay": [
+       379
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/fairdale-hareraiser-rigid-fork-bike-matte-black-26",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "26\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-fairdale-hareraiser-26-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 24.5\"",
+     "title": "Fairdale Hareraiser (Rigid Fork) Bike - Matte Black - 26\"",
+     "gen": "Hareraiser 26\"",
+     "price": "959,99 GBP (prix public, sourcebmx.com)",
+     "weight": "TBC",
+     "source": "https://www.sourcebmx.com/products/fairdale-hareraiser-rigid-fork-bike-matte-black-26",
+     "specs": {
+      "frame": "Chromoly",
+      "fork": "100% Chromoly",
+      "brakes": "Mechanical Disc Brake",
+      "crank": "MATERIAL: Chromoly",
+      "chainring": "28t",
+      "bb": "Euro",
+      "rims": "Alloy",
+      "hubs": "15mm Sealed",
+      "hubsR": "10mm Sealed Cassette",
+      "tires": "2.3\"",
+      "headset": "Integrated",
+      "stem": "Alloy Front Load",
+      "bar": "MATERIAL: Chromoly",
+      "saddle": "Pivotal Seat",
+      "pedals": "Nylon/Fiberglass"
+     },
+     "id": "5c2ac74125",
+     "geoId": "bmx-fairdale-hareraiser-26-1"
+    },
+    {
+     "build": "Hareraiser 26\"",
+     "title": "Fairdale Hareraiser 26\" -  matte black",
+     "gen": "Hareraiser 26\"",
+     "price": "1099,95 USD (prix public, empirebmx.com)",
+     "source": "https://www.empirebmx.com/products/fairdale-hareraiser-26-matte-black",
+     "specs": {
+      "frame": "100% 4130 chromoly DJ frame, 3/8\" Dropout, Threaded 73mm BB, Disc Mount",
+      "fork": "Fairdale Hareraiser Chromoly, 100mm spacing with 15mm thru axle",
+      "brakes": "Mechanical Disc — levier : Odyssey Monolever",
+      "crank": "19mm 8-Spline, 170mm",
+      "bb": "Euro",
+      "chain": "KMC Z1eHX",
+      "cassette": "12T",
+      "rims": "26\" 32H",
+      "hubs": "Sealed 15mm Thru Axle",
+      "hubsR": "Sealed Cassette, 3/8\" Axle, Disc",
+      "tires": "Maxxis DTH 2.3\"",
+      "headset": "FSA Orbit Sealed",
+      "stem": "Sunday Freeze, 48mm Front Load",
+      "bar": "Fairdale MX-4",
+      "grips": "Fairdale Swan",
+      "post": "Pivotal 27.2mm",
+      "saddle": "Odyssey Big Stitch, Pivotal",
+      "pedals": "Odyssey Twisted Pro PC",
+      "accessories": "Collier de selle : Fairdale 30mm"
+     },
+     "id": "d9db6addc6",
+     "geoId": "bmx-fairdale-hareraiser-26-1"
+    }
+   ]
+  },
+  {
+   "model": "Hareraiser FX 26\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.empirebmx.com/products/fairdale-hareraiser-fx-26-matte-classic-white",
+      "https://www.empirebmx.com/products/fairdale-hareraiser-fx-26-sm-md-matte-black",
+      "https://www.sourcebmx.com/products/fairdale-hareraiser-fx-suspension-fork-bike-matte-black-26"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "26\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-fairdale-hareraiser-fx-26-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Hareraiser FX 26\"",
+     "title": "Fairdale Hareraiser FX 26\" -  classic white",
+     "gen": "Hareraiser FX 26\"",
+     "price": "1349,95 USD (prix public, empirebmx.com)",
+     "source": "https://www.empirebmx.com/products/fairdale-hareraiser-fx-26-matte-classic-white",
+     "specs": {
+      "frame": "100% 4130 chromoly DJ frame, 3/8\" Dropout, Threaded 73mm BB, Disc Mount",
+      "fork": "Manitou Circus Expert, 100mm, 20mm Thru-Axle",
+      "brakes": "Hydraulic — levier : Hydraulic",
+      "crank": "19mm 48-Spline, 170mm",
+      "bb": "Euro BB, 19mm",
+      "chain": "KMC Z1eHX",
+      "cassette": "12T",
+      "rims": "26\", 32-Hole, Double Wall, Aluminum",
+      "hubs": "Sealed 20mm Thru Axle",
+      "hubsR": "Sealed Cassette, 3/8\" Axle, Disc",
+      "tires": "Maxxis DTH, 26\" x 2.3\"",
+      "headset": "FSA Orbit Sealed, Integrated",
+      "stem": "DJ 50mm, Aluminum",
+      "bar": "2\" rise, 30\" wide, 31.8mm clamp, Aluminum",
+      "grips": "Lock-on",
+      "post": "Pivotal, 27.2mm",
+      "saddle": "Odyssey Big Stitch, Pivotal",
+      "pedals": "Odyssey Twisted Pro PC",
+      "accessories": "Collier de selle : Fairdale, 30mm"
+     },
+     "id": "29a8bbb370",
+     "geoId": "bmx-fairdale-hareraiser-fx-26-1"
+    }
+   ]
+  },
+  {
+   "model": "Hareraiser FX Jump 26\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.albes.com/products/fairdale-hareraiser-fx-dirt-jump-bike"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "26\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-fairdale-hareraiser-fx-jump-26-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Hareraiser FX Jump 26\"",
+     "title": "Fairdale Hareraiser FX Dirt Jump Bike",
+     "gen": "Hareraiser FX Jump 26\"",
+     "price": "1255,00 USD (prix public, albes.com)",
+     "source": "https://www.albes.com/products/fairdale-hareraiser-fx-dirt-jump-bike",
+     "specs": {
+      "frame": "100% 4130 chromoly DJ frame, 3/8\" Dropout, Threaded 73mm BB, Disc Mount Fork: Manitou Circus Expert, 100mm, 20mm Thru-Axle Handlebar: 2\" rise, 30\" wide, 31.8mm bore, Aluminum Stem: 50mm Headset: FSA Orbit Sealed Brake Lever: Hydraulic Brakes: Hydraulic Grips: Lock-on Saddle: Odyssey Big Stitch, Pivo"
+     },
+     "id": "9fed6b4941",
+     "geoId": "bmx-fairdale-hareraiser-fx-jump-26-1"
+    }
+   ]
+  },
+  {
+   "model": "Hareraiser Jump 26\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.albes.com/products/fairdale-hareraiser-dirt-jump-bike"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "26\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-fairdale-hareraiser-jump-26-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Hareraiser Jump 26\"",
+     "title": "Fairdale Hareraiser Dirt Jump Bike",
+     "gen": "Hareraiser Jump 26\"",
+     "price": "985,00 USD (prix public, albes.com)",
+     "source": "https://www.albes.com/products/fairdale-hareraiser-dirt-jump-bike",
+     "specs": {
+      "frame": "100% 4130 chromoly DJ frame, 3/8\" Dropout, Threaded 73mm BB, Disc Mount",
+      "fork": "Fairdale Hareraiser Chromoly, 15mm Thru-Axle",
+      "brakes": "Mechanical Disc — levier : Odyssey Monolever",
+      "crank": "19mm 8-Spline, 170mm",
+      "bb": "Euro",
+      "chain": "KMC Z1eHX",
+      "cassette": "12T",
+      "rims": "26\" 32H",
+      "hubs": "Sealed 15mm Thru Axle",
+      "hubsR": "Sealed Cassette, 3/8\" Axle, Disc",
+      "tires": "Maxxis DTH 2.3\"",
+      "headset": "FSA Orbit Sealed",
+      "stem": "Sunday Freeze, 48mm Front Load",
+      "bar": "Fairdale MX-4",
+      "grips": "Fairdale Swan",
+      "post": "Pivotal 27.2mm",
+      "saddle": "Odyssey Big Stitch, Pivotal",
+      "pedals": "Odyssey Twisted Pro PC",
+      "accessories": "Collier de selle : Fairdale 30mm"
+     },
+     "id": "45574bc91a",
+     "geoId": "bmx-fairdale-hareraiser-jump-26-1"
+    }
+   ]
+  },
+  {
+   "model": "Macaroni",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2022
+   ],
+   "geo": [
+    {
+     "years": [
+      2022
+     ],
+     "sizes": [
+      "TT 16.75\""
+     ],
+     "geometry": {
+      "headAngle": [
+       69
+      ],
+      "seatAngle": [
+       72
+      ],
+      "topTube": [
+       425
+      ],
+      "chainstay": [
+       357
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/fairdale-macaroni-bike-2022",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-fairdale-macaroni-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "year": "2022",
+     "build": "TT 16.75\"",
+     "title": "Fairdale Macaroni Bike 2022",
+     "gen": "Macaroni",
+     "price": "349,99 GBP (prix public, sourcebmx.com)",
+     "weight": "24.98lbs (11kg)",
+     "source": "https://www.sourcebmx.com/products/fairdale-macaroni-bike-2022",
+     "specs": {
+      "frame": "1020 Hi-Ten Steel",
+      "fork": "100% Hi-Ten Steel",
+      "brakes": "U-Brake",
+      "crank": "MATERIAL:",
+      "chainring": "25t",
+      "bb": "USA Loose Ball",
+      "rims": "Avant : REAR HUB: 14mm Loose Ball Cassette / Arrière : Single Wall",
+      "hubs": "10mm Loose Ball",
+      "tires": "2.4\"",
+      "headset": "Integrated",
+      "bar": "MATERIAL: Hi-Ten",
+      "saddle": "Combo Seat/Post",
+      "pedals": "Plastic"
+     },
+     "id": "efc0301233",
+     "geoId": "bmx-fairdale-macaroni-1"
+    }
+   ]
+  },
+  {
+   "model": "Macaroni 24\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [
+    2025
+   ],
+   "geo": [
+    {
+     "years": [
+      2025
+     ],
+     "sizes": [
+      "TT 20.75\""
+     ],
+     "geometry": {
+      "reach": [
+       359
+      ],
+      "stack": [
+       525
+      ],
+      "headAngle": [
+       70
+      ],
+      "seatAngle": [
+       72
+      ],
+      "topTube": [
+       529
+      ],
+      "seatTube": [
+       375
+      ],
+      "headTube": [
+       140
+      ],
+      "chainstay": [
+       418
+      ],
+      "wheelbase": [
+       978
+      ]
+     },
+     "sources": [
+      "https://www.empirebmx.com/products/fairdale-macaroni-24-2025",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "24\"",
+      "frame": "Acier hi-ten",
+      "offset": 34
+     },
+     "id": "bmx-fairdale-macaroni-24-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "year": "2025",
+     "build": "TT 20.75\"",
+     "title": "Fairdale Macaroni 24\" 2025",
+     "gen": "Macaroni 24\"",
+     "price": "509,95 USD (prix public, empirebmx.com)",
+     "source": "https://www.empirebmx.com/products/fairdale-macaroni-24-2025",
+     "specs": {
+      "frame": "1020 Steel with 1-1/8” Integrated Head Tube",
+      "fork": "1020 Steel 1-1/8” Steerer Tube",
+      "brakes": "Odyssey Springfield U-brake — levier : Odyssey Springfield",
+      "crank": "1-Piece, 152mm",
+      "bb": "Looseball, American",
+      "chain": "KMC S1",
+      "cassette": "11t Cassette Driver",
+      "rims": "Sunday Lightning, 36H, 24\"",
+      "hubs": "36H, 3/8” Axle , Aluminum Shell, Looseball",
+      "hubsR": "36H, 14mm Axle, Aluminum Shell, Looseball Cassette",
+      "tires": "Odyssey Path Pro, 24 x 2.20\"",
+      "headset": "FSA, Sealed Integrated",
+      "stem": "Sunday Freeze, Front Load",
+      "bar": "Fairdale Macaroni 24, 1020 Steel",
+      "grips": "Fairdale Swan",
+      "post": "Steel, 25.4mm",
+      "saddle": "Junior",
+      "pedals": "Wellgo",
+      "accessories": "Collier de selle : Fairdale 28.6mm"
+     },
+     "id": "fdc5762f92",
+     "geoId": "bmx-fairdale-macaroni-24-1"
+    },
+    {
+     "build": "Macaroni 24\"",
+     "title": "Fairdale Macaroni 24\" Bike",
+     "gen": "Macaroni 24\"",
+     "price": "455,00 USD (prix public, albes.com)",
+     "source": "https://www.albes.com/products/fairdale-macaroni-24-bike",
+     "specs": {
+      "frame": "1020 Steel with 1-1/8” Integrated Head Tube",
+      "fork": "1020 Steel 1-1/8” Steerer Tube",
+      "brakes": "Odyssey Springfield U-brake — levier : Odyssey Springfield",
+      "crank": "1-Piece, 152mm",
+      "bb": "Looseball, American",
+      "chain": "KMC S1",
+      "cassette": "11t Cassette Driver",
+      "rims": "Sunday Lightning, 36H, 24\"",
+      "hubs": "36H, 3/8” Axle , Aluminum Shell, Looseball",
+      "hubsR": "36H, 14mm Axle, Aluminum Shell, Looseball Cassette",
+      "tires": "Odyssey Path Pro, 24 x 2.20\"",
+      "headset": "FSA, Sealed Integrated",
+      "stem": "Sunday Freeze, Front Load",
+      "bar": "Fairdale Macaroni 24, 1020 Steel",
+      "grips": "Fairdale Swan",
+      "post": "Steel, 25.4mm",
+      "saddle": "Junior",
+      "pedals": "Wellgo",
+      "accessories": "Collier de selle : Fairdale 28.6mm"
+     },
+     "id": "3858566a79",
+     "geoId": "bmx-fairdale-macaroni-24-1"
+    }
+   ]
+  },
+  {
+   "model": "Taj 26\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.empirebmx.com/products/fairdale-taj-gloss-white",
+      "https://www.empirebmx.com/products/fairdale-taj-matte-fire-engine-red"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "26\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-fairdale-taj-26-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Taj 26\"",
+     "title": "Fairdale Taj matte fire engine red",
+     "gen": "Taj 26\"",
+     "price": "599,95 USD (prix public, empirebmx.com)",
+     "source": "https://www.empirebmx.com/products/fairdale-taj-matte-fire-engine-red",
+     "specs": {
+      "frame": "100% Track Certified Chromoly",
+      "fork": "100% Chromoly. One-piece machined Steerer Tube",
+      "brakes": "Odyssey Springfield, Front and Rear — levier : Odyssey Monolever, Left and Right",
+      "crank": "Chromoly 3-Piece, Chromoly, 175mm",
+      "bb": "Mid, 19mm, Press-fit, Sealed",
+      "chain": "KMC S1",
+      "cassette": "14t Freewheel",
+      "rims": "Double wall, 36-Hole, Aluminum",
+      "hubs": "36-Hole, 3/8” Axle, Aluminum Shell, Sealed Bearing",
+      "hubsR": "36-Hole, 3/8” Axle, Aluminum Shell, Sealed Bearing Cassette",
+      "tires": "Maxxis Ardent Race, 27.5 x 2.2”",
+      "headset": "FSA Sealed Integrated, 45º/45º",
+      "stem": "Sunday Freeze, Top-Load, 48mm Reach",
+      "bar": "Fairdale MX-6 Bar, 100% Chromoly Steel",
+      "grips": "Fairdale Swan",
+      "post": "27.2mm",
+      "saddle": "Fairdale Taj, Railed",
+      "pedals": "Odyssey Twisted PC",
+      "accessories": "Collier de selle : Fairdale, 30mm"
+     },
+     "id": "b10c79a1a6",
+     "geoId": "bmx-fairdale-taj-26-1"
+    }
+   ]
+  },
+  {
+   "model": "X Toy Machine Macaroni",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2022
+   ],
+   "geo": [
+    {
+     "years": [
+      2022
+     ],
+     "sizes": [
+      "TT 17.25\""
+     ],
+     "geometry": {
+      "headAngle": [
+       69
+      ],
+      "seatAngle": [
+       72
+      ],
+      "topTube": [
+       439
+      ],
+      "chainstay": [
+       356
+      ]
+     },
+     "sources": [
+      "https://www.sourcebmx.com/products/fairdale-x-toy-machine-macaroni-bike-2022",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-fairdale-x-toy-machine-macaroni-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "year": "2022",
+     "build": "TT 17.25\"",
+     "title": "Fairdale x Toy Machine Macaroni Bike 2022",
+     "gen": "X Toy Machine Macaroni",
+     "price": "369,99 GBP (prix public, sourcebmx.com)",
+     "weight": "TBC",
+     "source": "https://www.sourcebmx.com/products/fairdale-x-toy-machine-macaroni-bike-2022",
+     "specs": {
+      "frame": "1020 Steel",
+      "fork": "1020 Steel 1-1/8” Steerer tube",
+      "brakes": "Odyssey Springfield U-brake",
+      "crank": "1-Piece, 115mm",
+      "chainring": "25t Steel",
+      "bb": "Looseball, American",
+      "rims": "P-7X, 36-H, Aluminum, Single Wall, Pinned Joint",
+      "hubs": "36H, 3/8” Axle , Aluminum Shell, Looseball",
+      "hubsR": "36H, 14mm Axle, Aluminum Shell, Looseball Cassette",
+      "tires": "Sunday Current, 20 x 2.40\"",
+      "headset": "FSA, Sealed Integrated",
+      "stem": "Sunday Freeze, Front Load",
+      "bar": "Fairdale Macaroni, 1020 Steel",
+      "saddle": "Fairdale x Toy Machine",
+      "pedals": "Wellgo, Junior"
+     },
+     "id": "e2deb888c5",
+     "geoId": "bmx-fairdale-x-toy-machine-macaroni-1"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-09"
+}

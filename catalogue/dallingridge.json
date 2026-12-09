@@ -1,0 +1,94 @@
+{
+ "brand": "Dallingridge",
+ "models": [
+  {
+   "model": "DRB Creed 25-9t Single Speed",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2021
+   ],
+   "geo": [
+    {
+     "years": [
+      2021
+     ],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://bikes.fan/dallingridge-drb-creed-20in-freestyle-bmx-25-9t-single-speed-2021/"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-dallingridge-drb-creed-25-9t-single-speed-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2021",
+     "build": "DRB Creed 25-9t Single Speed",
+     "title": "DALLINGRIDGE DRB Creed 20in Freestyle BMX 25-9t Single Speed 2021",
+     "gen": "DRB Creed 25-9t Single Speed",
+     "price": "297 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/dallingridge-drb-creed-20in-freestyle-bmx-25-9t-single-speed-2021/",
+     "specs": {
+      "fork": "without suspension",
+      "rims": "20\""
+     },
+     "id": "9b9c15667a",
+     "geoId": "bmx-dallingridge-drb-creed-25-9t-single-speed-1"
+    }
+   ]
+  },
+  {
+   "model": "DRB Creed MAG , Single Speed, 2x Stunt Pegs",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2021
+   ],
+   "geo": [
+    {
+     "years": [
+      2021
+     ],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://bikes.fan/dallingridge-drb-creed-mag-20-freestyle-bmx-single-speed-2x-stunt-pegs-2021/"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-dallingridge-drb-creed-mag-single-speed-2x-stunt-pegs-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2021",
+     "build": "DRB Creed MAG , Single Speed, 2x Stunt Pegs",
+     "title": "DALLINGRIDGE DRB Creed MAG 20\" Freestyle BMX, Single Speed, 2x Stunt Pegs 2021",
+     "gen": "DRB Creed MAG , Single Speed, 2x Stunt Pegs",
+     "price": "297 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/dallingridge-drb-creed-mag-20-freestyle-bmx-single-speed-2x-stunt-pegs-2021/",
+     "specs": {
+      "fork": "without suspension",
+      "rims": "20\""
+     },
+     "id": "01fe6a232e",
+     "geoId": "bmx-dallingridge-drb-creed-mag-single-speed-2x-stunt-pegs-1"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-09"
+}

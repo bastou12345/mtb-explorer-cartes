@@ -1,0 +1,515 @@
+{
+ "brand": "Elite BMX",
+ "models": [
+  {
+   "model": "Bandit 24\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.elitebmxbikes.com/products/bandit-24"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "24\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-elite-bmx-bandit-24-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Bandit 24\"",
+     "title": "Bandit - Black Red 24\"",
+     "gen": "Bandit 24\"",
+     "price": "359,00 USD (prix public, elitebmxbikes.com)",
+     "weight": "28 .8lbs",
+     "source": "https://www.elitebmxbikes.com/products/bandit-24",
+     "specs": {
+      "frame": "Hi-tensile steel (24\" Toptube)",
+      "fork": "Hi-tensile steel 1 1/8",
+      "brakes": "Alloy Cease V-brake — levier : Alloy Tektro",
+      "crank": "170 mm Chromoly 3-pc",
+      "chainring": "33T",
+      "bb": "48T Spline",
+      "cassette": "16T Flip Flop",
+      "wheels": "Double Wall w/ Sealed Hubs",
+      "wheelsR": "Double Wall 9T w/ Sealed Hub",
+      "hubs": "F 3/8 & R 14mm",
+      "tires": "24 x 2.2”",
+      "headset": "1 1/8\" standard sealed",
+      "stem": "Alloy (50 mm reach) top load",
+      "bar": "Hi-tensile steel (8.75\" Rise)",
+      "pedals": "9/16 \" T hreads P lastic Platform"
+     },
+     "id": "e2c30f2c83",
+     "geoId": "bmx-elite-bmx-bandit-24-1"
+    }
+   ]
+  },
+  {
+   "model": "Bandit 26\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.albes.com/products/elite-bandit-26-bike",
+      "https://www.elitebmxbikes.com/products/bandit",
+      "https://www.elitebmxbikes.com/products/bandit-1",
+      "https://www.elitebmxbikes.com/products/bandit-2"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "26\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-elite-bmx-bandit-26-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Bandit 26\"",
+     "title": "Bandit - White Red 26\"",
+     "gen": "Bandit 26\"",
+     "price": "369,00 USD (prix public, elitebmxbikes.com)",
+     "weight": "34.8lbs",
+     "source": "https://www.elitebmxbikes.com/products/bandit",
+     "specs": {
+      "frame": "Hi-tensile steel (26.5\" Toptube)",
+      "fork": "Hi-tensile steel 1 1/8",
+      "brakes": "Alloy Cease U-brake — levier : Alloy Stealth",
+      "crank": "170 mm Chromoly 3-pc",
+      "chainring": "25T",
+      "bb": "Unsealed American 19 mm",
+      "cassette": "16T Flip Flop Hub",
+      "wheels": "Double Wall w/ Sealed Hubs",
+      "wheelsR": "Double Wall 9T w/ Sealed Hub",
+      "hubs": "F 3/8 & R 14mm",
+      "tires": "26 x 2.2”",
+      "headset": "1 1/8\" standard unsealed",
+      "stem": "Alloy (50 mm reach) top load",
+      "bar": "Hi-tensile steel (8.75\" Rise)",
+      "pedals": "9/16 \" T hreads P lastic Platform"
+     },
+     "id": "d078d8cb4a",
+     "geoId": "bmx-elite-bmx-bandit-26-1"
+    }
+   ]
+  },
+  {
+   "model": "Bandit 29\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.albes.com/products/elite-bandit-29-bike",
+      "https://www.elitebmxbikes.com/products/bandit-b",
+      "https://www.elitebmxbikes.com/products/bandit-black-purple-29-copy",
+      "https://www.elitebmxbikes.com/products/bandit-black-yellow-29-copy"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "29\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-elite-bmx-bandit-29-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Bandit 29\"",
+     "title": "Bandit - White Blue 29\"",
+     "gen": "Bandit 29\"",
+     "price": "399,00 USD (prix public, elitebmxbikes.com)",
+     "weight": "34.8lbs",
+     "source": "https://www.elitebmxbikes.com/products/bandit-black-purple-29-copy",
+     "specs": {
+      "frame": "Hi-tensile steel (29\" Toptube)",
+      "fork": "Hi-tensile steel 1 1/8",
+      "brakes": "Alloy Cease U-brake — levier : Alloy Stealth",
+      "crank": "170 mm Chromoly 3-pc",
+      "chainring": "25T",
+      "bb": "Unsealed American 19 mm",
+      "cassette": "16T Flip Flop",
+      "wheels": "Double Wall w/ Sealed Hubs",
+      "wheelsR": "Double Wall 9T w/ Sealed Hub",
+      "hubs": "F 3/8 & R 14mm",
+      "tires": "29 x 2.4\"",
+      "headset": "1 1/8\" standard unsealed",
+      "stem": "Alloy (50 mm reach) top load",
+      "bar": "Hi-tensile steel (8.75\" Rise)",
+      "pedals": "9/16 \" T hreads P lastic Platform"
+     },
+     "id": "8d389cf3f7",
+     "geoId": "bmx-elite-bmx-bandit-29-1"
+    }
+   ]
+  },
+  {
+   "model": "Destro",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.albes.com/products/elite-bmx-destro-bike-2020",
+      "https://www.elitebmxbikes.com/products/copy-of-destro-neo-chrome-1",
+      "https://www.elitebmxbikes.com/products/copy-of-pre-order-6-3-6-12-destro-white-chrome",
+      "https://www.elitebmxbikes.com/products/destro-black-camo-1",
+      "https://www.elitebmxbikes.com/products/destro-black-matte",
+      "https://www.elitebmxbikes.com/products/destro-chrome-camo"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-elite-bmx-destro-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Destro",
+     "title": "Destro - Black Camo",
+     "gen": "Destro",
+     "price": "359,00 USD (prix public, elitebmxbikes.com)",
+     "weight": "26.2 lbs",
+     "source": "https://www.elitebmxbikes.com/products/destro-black-camo-1",
+     "specs": {
+      "frame": "Hi-tensile steel (20\" Toptube)",
+      "fork": "Cr-Mo",
+      "brakes": "Tektro Alloy U-brake — levier : Tektro Alloy",
+      "crank": "3-Piece Cr-Mo Crank x 170mm",
+      "chainring": "25T",
+      "bb": "Sealed 48T Spline",
+      "cassette": "9T",
+      "hubs": "14mm",
+      "tires": "20 x 2.4\"",
+      "headset": "1 1/8\" Integrated sealed",
+      "stem": "Alloy (50mm reach)",
+      "bar": "4 Piece Cr-MO (8.75\" Rise)",
+      "pedals": "Hi-Density Plastic Platform"
+     },
+     "id": "89733eaa60",
+     "geoId": "bmx-elite-bmx-destro-1"
+    }
+   ]
+  },
+  {
+   "model": "Outlaw 26\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.albes.com/products/elite-outlaw-26-bike-2021",
+      "https://www.elitebmxbikes.com/products/outlaw-black-combat",
+      "https://www.elitebmxbikes.com/products/outlaw-white-combat"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "26\"",
+      "frame": "Acier (chromoly + hi-ten)"
+     },
+     "id": "bmx-elite-bmx-outlaw-26-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Outlaw 26\"",
+     "title": "Outlaw - White Chrome",
+     "gen": "Outlaw 26\"",
+     "price": "549,00 USD (prix public, elitebmxbikes.com)",
+     "weight": "41 lbs",
+     "source": "https://www.elitebmxbikes.com/products/outlaw-white-combat",
+     "specs": {
+      "frame": "Hi-ten / Cr-Mo 4130",
+      "fork": "Cr-Mo",
+      "brakes": "Tektro Alloy U-brake — levier : Tektro Alloy",
+      "crank": "3-Piece Cr-Mo Crank x 170mm",
+      "chainring": "25T",
+      "bb": "Sealed 48T Spline",
+      "cassette": "9T",
+      "wheels": "Double Wall w/ Sealed Hubs",
+      "wheelsR": "Double Wall 9T w/ Sealed Hub",
+      "tires": "26x2.4\"",
+      "headset": "1 1/8\" Integrated sealed",
+      "stem": "Alloy (50mm reach)",
+      "bar": "2 Piece Cr-MO (8.75\" Rise)",
+      "pedals": "Hi-Density Plastic Platform"
+     },
+     "id": "81b9b44ad8",
+     "geoId": "bmx-elite-bmx-outlaw-26-1"
+    }
+   ]
+  },
+  {
+   "model": "PEE WEE 16\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.albes.com/products/elite-bmx-pee-wee-16-bike-2020",
+      "https://www.elitebmxbikes.com/products/pee-wee-16-black-combat",
+      "https://www.elitebmxbikes.com/products/pee-wee-16-blue-royalty",
+      "https://www.elitebmxbikes.com/products/pee-wee-16-sky-chrome",
+      "https://www.elitebmxbikes.com/products/pee-wee-16-white-chrome"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "16\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-elite-bmx-pee-wee-16-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "PEE WEE 16\"",
+     "title": "Pee Wee 16\" - White Crimson",
+     "gen": "PEE WEE 16\"",
+     "price": "259,00 USD (prix public, elitebmxbikes.com)",
+     "weight": "19.2 lbs",
+     "source": "https://www.elitebmxbikes.com/products/pee-wee-16-white-chrome",
+     "specs": {
+      "frame": "Hi-tensile steel",
+      "fork": "Hi-tensile steel 1 1/8",
+      "brakes": "Alloy Cease U-brake — levier : Alloy Stealth",
+      "crank": "170 mm Chromoly 1-pc",
+      "chainring": "25T",
+      "bb": "Unsealed American 19 mm",
+      "cassette": "9T",
+      "wheels": "Double Wall w/ Sealed Hubs",
+      "wheelsR": "Double Wall 9T w/ Sealed Hub",
+      "hubs": "F 3/8 & R 14mm",
+      "tires": "16 x 2.40\"",
+      "headset": "1 1/8\" standard unsealed",
+      "stem": "Alloy (50 mm reach) top load",
+      "bar": "hi-tensile steel (6\" Rise) 4 piece",
+      "pedals": "1/2 \" T hreads P lastic Platform",
+      "accessories": "Pegs : Pair Included"
+     },
+     "id": "cf599f3324",
+     "geoId": "bmx-elite-bmx-pee-wee-16-1"
+    }
+   ]
+  },
+  {
+   "model": "PEE WEE 18\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.albes.com/products/elite-bmx-pee-wee-18-bike-2020",
+      "https://www.elitebmxbikes.com/products/pee-wee-18-asphalt-grape-copy",
+      "https://www.elitebmxbikes.com/products/pee-wee-18-black-matt",
+      "https://www.elitebmxbikes.com/products/pee-wee-18-black-matte-copy",
+      "https://www.elitebmxbikes.com/products/pee-wee-18-blue-royale"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "18\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-elite-bmx-pee-wee-18-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "PEE WEE 18\"",
+     "title": "PEE WEE 18\" - Royal Blue",
+     "gen": "PEE WEE 18\"",
+     "price": "349,00 USD (prix public, elitebmxbikes.com)",
+     "weight": "27 lbs",
+     "source": "https://www.elitebmxbikes.com/products/pee-wee-18-blue-royale",
+     "specs": {
+      "frame": "Hi-tensile steel (\" Toptube)",
+      "fork": "Cr-Mo",
+      "brakes": "Tektro Alloy U-brake — levier : Tektro Alloy",
+      "crank": "3-Piece Cr-Mo Crank x 170mm",
+      "chainring": "25T",
+      "bb": "Sealed 48T Spline",
+      "cassette": "9T",
+      "wheels": "Double Wall w/ Sealed Hubs",
+      "wheelsR": "Double Wall 9T w/ Sealed Hub",
+      "tires": "18x2.4\"",
+      "headset": "1 1/8\" Integrated sealed",
+      "stem": "Alloy (50mm reach)",
+      "bar": "4 Piece Cr-MO (8.75\" Rise)",
+      "pedals": "Hi-Density Plastic Platform"
+     },
+     "id": "b4383b5dcb",
+     "geoId": "bmx-elite-bmx-pee-wee-18-1"
+    }
+   ]
+  },
+  {
+   "model": "Pee Wee Naruto 18\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.albes.com/products/elite-bmx-pee-wee-naruto-18-bike"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "18\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-elite-bmx-pee-wee-naruto-18-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Pee Wee Naruto 18\"",
+     "title": "Elite BMX Pee Wee Naruto 18\" Bike",
+     "gen": "Pee Wee Naruto 18\"",
+     "price": "279,95 USD (prix public, albes.com)",
+     "weight": "27 lbs",
+     "source": "https://www.albes.com/products/elite-bmx-pee-wee-naruto-18-bike",
+     "specs": {
+      "frame": "Hi-tensile steel (\" Toptube)",
+      "fork": "Hi-tensile steel",
+      "brakes": "Tektro Alloy U-brake — levier : Tektro Alloy",
+      "crank": "170 mm Chromoly 3-pc",
+      "chainring": "25T",
+      "bb": "Unsealed American 19 mm",
+      "cassette": "9T",
+      "wheels": "Double Wall w/ Sealed Hubs",
+      "wheelsR": "Double Wall 9T w/ Sealed Hub",
+      "tires": "18x2.4\"",
+      "headset": "1 1/8\" Integrated sealed",
+      "stem": "Alloy (50mm reach)",
+      "bar": "4 Piece Cr-MO (8.75\" Rise)",
+      "pedals": "Hi-Density Plastic Platform"
+     },
+     "id": "518e12a903",
+     "geoId": "bmx-elite-bmx-pee-wee-naruto-18-1"
+    }
+   ]
+  },
+  {
+   "model": "Stealth",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.albes.com/products/elite-bmx-stealth-bike-2021",
+      "https://www.elitebmxbikes.com/products/copy-of-elite-bmx-stealth-black-blue",
+      "https://www.elitebmxbikes.com/products/copy-of-elite-bmx-stealth-red",
+      "https://www.elitebmxbikes.com/products/elite-bmx-stealth-black",
+      "https://www.elitebmxbikes.com/products/elite-bmx-stealth-black-gum",
+      "https://www.elitebmxbikes.com/products/elite-bmx-stealth-gunmetal-grey"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-elite-bmx-stealth-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Stealth",
+     "title": "Stealth - White Blue",
+     "gen": "Stealth",
+     "price": "289,00 USD (prix public, elitebmxbikes.com)",
+     "weight": "29.2 lbs",
+     "source": "https://www.elitebmxbikes.com/products/stealth-black-red-copy",
+     "specs": {
+      "frame": "Hi-tensile steel (20\" Toptube)",
+      "fork": "Hi-tensile steel 1 1/8",
+      "brakes": "Alloy Cease U-brake — levier : Alloy Stealth",
+      "crank": "170 mm Chromoly 3-pc",
+      "chainring": "25T",
+      "bb": "Unsealed American 19 mm",
+      "cassette": "9T",
+      "wheels": "Double Wall w/ Sealed Hubs",
+      "wheelsR": "Double Wall 9T w/ Sealed Hub",
+      "hubs": "F 3/8 & R 14mm",
+      "tires": "20 x 2.4\"",
+      "headset": "1 1/8\" standard unsealed",
+      "stem": "Alloy (50 mm reach) top load",
+      "bar": "Hi-tensile steel (8.75\" Rise)",
+      "pedals": "9/16 \" T hreads P lastic Platform",
+      "accessories": "Pegs : Pair Included"
+     },
+     "id": "f0216e7408",
+     "geoId": "bmx-elite-bmx-stealth-1"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-09"
+}

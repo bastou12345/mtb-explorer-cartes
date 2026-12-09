@@ -1,0 +1,486 @@
+{
+ "brand": "Chase",
+ "models": [
+  {
+   "model": "Edge",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Race",
+   "category": "Race",
+   "rearSuspension": false,
+   "years": [
+    2027
+   ],
+   "geo": [
+    {
+     "years": [
+      2027
+     ],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://alansbmx.com/products/chase-2027-edge-expert-race-bike-carbon-fork-gold-sand-dark-grey",
+      "https://alansbmx.com/products/chase-2027-edge-expert-race-bike-cr-mo-fork-black-dark-grey",
+      "https://alansbmx.com/products/chase-2027-edge-expert-xl-race-bike-carbon-fork-dark-midnight",
+      "https://alansbmx.com/products/chase-2027-edge-expert-xl-race-bike-carbon-fork-gold-sand-dark-grey",
+      "https://alansbmx.com/products/chase-2027-edge-expert-xl-race-bike-cr-mo-fork-black-dark-grey",
+      "https://alansbmx.com/products/chase-2027-edge-junior-race-bike-carbon-fork-gold-sand-dark-grey"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-chase-edge-1",
+     "note": "Taille du pilote conseillée : (based on Chase size chart): 110cm - 125cm ; (based on Chase size chart): 122cm - 135cm ; (based on Chase size chart): 132cm - 146cm ; (based on Chase size char."
+    }
+   ],
+   "builds": [
+    {
+     "year": "2027",
+     "build": "Junior · fourche chromoly",
+     "title": "Chase 2027 Edge Junior Race Bike Cr-Mo Fork Black / Dark Grey",
+     "gen": "Edge",
+     "price": "649,99 GBP (prix public, alansbmx.com)",
+     "weight": "7.95Kg without pedal",
+     "source": "https://alansbmx.com/products/chase-2027-edge-junior-race-bike-cr-mo-fork-black-dark-grey",
+     "specs": {
+      "frame": "Chase Edge Junior 18.75\" NEW Top Tube With Closed Drop Out, Integrated Chain tensioner system",
+      "fork": "Chase Edge Full Cr-mo Fork, Tapered",
+      "brakes": "Shimano Hydraulic BL-MT200(R) / BR-MT200(R) ISO 140mm",
+      "crank": "Chase Edge Alloy 145mm, 113mm squared axle BB",
+      "chainring": "Insight 37T 5 Bolts BCD 110mm",
+      "rims": "Chase Edge Alloy 451 Double Wall 24H 20\"x1-1/8\" Presta Valve Front and Rear",
+      "hubs": "28H, Sealed Bearing, 3/8\" Bolts Front, ISO 28H, Sealed Bearing, 3/8\" Bolts, Steel Cassette Body with 3 Pawls at Triple Angle Engagement for 24T Ratchets Rear, 16T cog",
+      "tires": "Vee Rubber SpeedSter 20\"x1-1/8\" Wire Bead Front and Rear",
+      "headset": "Integrated Sealed Bearing",
+      "stem": "Chase Edge 40mm Alloy",
+      "bar": "Chase Edge 4.25″ Alloy",
+      "saddle": "Mini Combo Alloy Post/Nylon Seat"
+     },
+     "id": "f2198cc94e",
+     "geoId": "bmx-chase-edge-1"
+    },
+    {
+     "year": "2027",
+     "build": "Junior · fourche carbone",
+     "title": "Chase 2027 Edge Junior Race Bike Carbon Fork Gold Sand / Dark Grey",
+     "gen": "Edge",
+     "price": "899,99 GBP (prix public, alansbmx.com)",
+     "weight": "7.95Kg without pedal",
+     "source": "https://alansbmx.com/products/chase-2027-edge-junior-race-bike-carbon-fork-gold-sand-dark-grey",
+     "specs": {
+      "frame": "Chase Edge Junior 18.75\" NEW Top Tube With Closed Drop Out, Integrated Chain tensioner system",
+      "fork": "Ikon Mini/Junior Full Carbon, 1\" Steer Tube",
+      "brakes": "Shimano Hydraulic BL-MT200(R) / BR-MT200(R) ISO 140mm",
+      "crank": "Chase Edge Alloy 145mm, 113mm squared axle BB",
+      "chainring": "Insight 37T 5 Bolts BCD 110mm",
+      "rims": "Chase Edge Alloy 451 Double Wall 24H 20\"x1-1/8\" Presta Valve Front and Rear",
+      "hubs": "28H, Sealed Bearing, 3/8\" Bolts Front, ISO 28H, Sealed Bearing, 3/8\" Bolts, Steel Cassette Body with 3 Pawls at Triple Angle Engagement for 24T Ratchets Rear, 16T cog",
+      "tires": "Vee Rubber SpeedSter 20\"x1-1/8\" Wire Bead Front and Rear",
+      "headset": "Integrated Sealed Bearing",
+      "stem": "Chase Edge 40mm Alloy",
+      "bar": "Chase Edge 4.25″ Alloy",
+      "saddle": "Mini Combo Alloy Post/Nylon Seat"
+     },
+     "id": "379d3524c5",
+     "geoId": "bmx-chase-edge-1"
+    },
+    {
+     "year": "2027",
+     "build": "Expert · fourche chromoly",
+     "title": "Chase 2027 Edge Expert Race Bike Cr-Mo Fork Black / Dark Grey",
+     "gen": "Edge",
+     "price": "649,99 GBP (prix public, alansbmx.com)",
+     "weight": "8.47Kg without pedal",
+     "source": "https://alansbmx.com/products/chase-2027-edge-expert-race-bike-cr-mo-fork-black-dark-grey",
+     "specs": {
+      "frame": "Chase Edge Expert 19.75\" NEW Top Tube With Closed Drop Out, Integrated Chain tensioner system",
+      "fork": "Chase Edge Full Cr-mo Fork, 1-1/8\" Steer Tube, Tapered legs",
+      "brakes": "Shimano Hydraulic BL-MT200(R) / BR-MT200(R) ISO 140mm",
+      "crank": "Chase Edge Alloy 155mm, 113mm squared axle BB",
+      "chainring": "Insight 39T 5 Bolts BCD 110mm",
+      "rims": "Chase Edge Alloy 451 Double Wall 24H 20\"x1-3/8\" Presta Valve Front and Rear",
+      "hubs": "28H, Sealed Bearing, 3/8\" Bolts Front, ISO 28H, Sealed Bearing, 3/8\" Bolts, Steel Cassette Body with 3 Pawls at Triple Angle Engagement for 24T Ratchets Rear, 16T cog",
+      "tires": "Vee Rubber SpeedSter 20\"x1-3/8\" Wire Bead Front and Rear",
+      "headset": "Integrated Sealed Bearing",
+      "stem": "Chase Edge 50mm Alloy",
+      "bar": "Chase Edge 5.75″ Alloy",
+      "saddle": "Mini Combo Alloy Post/Nylon Seat"
+     },
+     "id": "9838405e9b",
+     "geoId": "bmx-chase-edge-1"
+    },
+    {
+     "year": "2027",
+     "build": "Expert · fourche carbone",
+     "title": "Chase 2027 Edge Expert Race Bike Carbon Fork Gold Sand / Dark Grey",
+     "gen": "Edge",
+     "price": "899,99 GBP (prix public, alansbmx.com)",
+     "weight": "8.47Kg without pedal",
+     "source": "https://alansbmx.com/products/chase-2027-edge-expert-race-bike-carbon-fork-gold-sand-dark-grey",
+     "specs": {
+      "frame": "Chase Edge Expert 19.75\" NEW Top Tube With Closed Drop Out, Integrated Chain tensioner system",
+      "fork": "Ikon Pro Full Carbon, 1-1/8\" Steer Tube",
+      "brakes": "Shimano Hydraulic BL-MT200(R) / BR-MT200(R) ISO 140mm",
+      "crank": "Chase Edge Alloy 155mm, 113mm squared axle BB",
+      "chainring": "Insight 39T 5 Bolts BCD 110mm",
+      "rims": "Chase Edge Alloy 451 Double Wall 24H 20\"x1-3/8\" Presta Valve Front and Rear",
+      "hubs": "28H, Sealed Bearing, 3/8\" Bolts Front, ISO 28H, Sealed Bearing, 3/8\" Bolts, Steel Cassette Body with 3 Pawls at Triple Angle Engagement for 24T Ratchets Rear, 16T cog",
+      "tires": "Vee Rubber SpeedSter 20\"x1-3/8\" Wire Bead Front and Rear",
+      "headset": "Integrated Sealed Bearing",
+      "stem": "Chase Edge 50mm Alloy",
+      "bar": "Chase Edge 5.75″ Alloy",
+      "saddle": "Mini Combo Alloy Post/Nylon Seat"
+     },
+     "id": "15b44f500f",
+     "geoId": "bmx-chase-edge-1"
+    },
+    {
+     "year": "2027",
+     "build": "Expert XL · fourche chromoly",
+     "title": "Chase 2027 Edge Expert XL Race Bike Cr-Mo Fork Black / Dark Grey",
+     "gen": "Edge",
+     "price": "699,99 GBP (prix public, alansbmx.com)",
+     "weight": "8.85Kg without pedal",
+     "source": "https://alansbmx.com/products/chase-2027-edge-expert-xl-race-bike-cr-mo-fork-black-dark-grey",
+     "specs": {
+      "frame": "Chase Edge ExpertXL 20\" NEW Top Tube With Closed Drop Out, Integrated Chain tensioner system",
+      "fork": "Chase Edge Full Cr-mo, 1-1/8\" Steer Tube With Tapered Blades",
+      "brakes": "Shimano Hydraulic BL-MT200(R) / BR-MT200(R) ISO 140mm",
+      "crank": "Chase Edge 2 Pieces Alloy 160mm",
+      "chainring": "Insight 39T 4 Bolts BCD 104mm",
+      "rims": "Chase Edge Alloy 406 Double Wall 36H 20\"x1.50\" Presta Valve Front and Rear",
+      "hubs": "36H, Sealed Bearing, 3/8\" Bolts Front, ISO 36H, Sealed Bearing, 3/8\" Bolts, Steel Cassette Body with 3 Pawls at Triple Angle Engagement for 24T Ratchets Rear, 16T cog",
+      "tires": "Vee Rubber SpeedSter 20″x1.50″ Front and 20″x1.40″ Rear",
+      "headset": "Integrated Sealed Bearing",
+      "stem": "Chase Edge 50mm Alloy",
+      "bar": "Chase Edge 6.5″ Chromo",
+      "saddle": "Expert/Pro Combo Alloy Post/Nylon Seat"
+     },
+     "id": "208b2237ac",
+     "geoId": "bmx-chase-edge-1"
+    },
+    {
+     "year": "2027",
+     "build": "Expert XL · fourche carbone",
+     "title": "Chase 2027 Edge Expert XL Race Bike Carbon Fork Dark Midnight",
+     "gen": "Edge",
+     "price": "899,99 GBP (prix public, alansbmx.com)",
+     "weight": "8.85Kg without pedal",
+     "source": "https://alansbmx.com/products/chase-2027-edge-expert-xl-race-bike-carbon-fork-dark-midnight",
+     "specs": {
+      "frame": "Chase Edge ExpertXL 20\" NEW Top Tube With Closed Drop Out, Integrated Chain tensioner system",
+      "fork": "Ikon Pro Carbon, 1-1/8\" Steer Tube Alloy",
+      "brakes": "Shimano Hydraulic BL-MT200(R) / BR-MT200(R) ISO 140mm",
+      "crank": "Chase Edge 2 Pieces Alloy 160mm",
+      "chainring": "Insight 39T 4 Bolts BCD 104mm",
+      "rims": "Chase Edge Alloy 406 Double Wall 36H 20\"x1.50\" Presta Valve Front and Rear",
+      "hubs": "36H, Sealed Bearing, 3/8\" Bolts Front, ISO 36H, Sealed Bearing, 3/8\" Bolts, Steel Cassette Body with 3 Pawls at Triple Angle Engagement for 24T Ratchets Rear, 16T cog",
+      "tires": "Vee Rubber SpeedSter 20″x1.50″ Front and 20″x1.40″ Rear",
+      "headset": "Integrated Sealed Bearing",
+      "stem": "Chase Edge 50mm Alloy",
+      "bar": "Chase Edge 6.5″ Chromo",
+      "saddle": "Expert/Pro Combo Alloy Post/Nylon Seat"
+     },
+     "id": "3927a2ed66",
+     "geoId": "bmx-chase-edge-1"
+    },
+    {
+     "year": "2027",
+     "build": "Pro · fourche chromoly",
+     "title": "Chase 2027 Edge Pro Race Bike Cr-Mo Fork Black / Dark Grey",
+     "gen": "Edge",
+     "price": "699,99 GBP (prix public, alansbmx.com)",
+     "weight": "9.37Kg without pedal",
+     "source": "https://alansbmx.com/products/chase-2027-edge-pro-race-bike-cr-mo-fork-black-dark-grey",
+     "specs": {
+      "frame": "Chase Edge Pro 20.5″ New Top Tube, Triple Butted Hydroformed 6061 T6 Alloy, Enclosed rear dropouts, Integrated Chain tensioner system",
+      "fork": "Chase Edge Full Cr-mo Fork, Tapered",
+      "brakes": "Shimano Hydraulic BL-MT200(R) / BR-MT200(R) ISO 140mm",
+      "crank": "Chase Edge 2 Pieces Alloy 170mm",
+      "chainring": "Insight 42T 4 Bolts BCD 104mm",
+      "rims": "Chase Edge Alloy 406 Double Wall 36H 20\"x1.50\" Presta Valve Front and Rear",
+      "hubs": "36H, Sealed Bearing, 3/8\" Bolts Front, ISO 36H, Sealed Bearing, 3/8\" Bolts, Steel Cassette Body with 3 Pawls at Triple Angle Engagement for 24T Ratchets Rear, 16T cog",
+      "tires": "Vee Rubber SpeedSter 20″x1.60″ Front and 20″x1.50″ Rear",
+      "headset": "Integrated Sealed Bearing",
+      "stem": "Chase Edge 1-1/8\" Steer Tube, Length 50mm, 6061 T6 Alloy",
+      "bar": "Chase Edge Cr-mo 7.5\"",
+      "saddle": "Expert/Pro Combo Alloy Post/Nylon Seat"
+     },
+     "id": "b4969a4211",
+     "geoId": "bmx-chase-edge-1"
+    },
+    {
+     "year": "2027",
+     "build": "Pro · fourche carbone",
+     "title": "Chase 2027 Edge Pro Race Bike Carbon Fork Gold Sand / Dark Grey",
+     "gen": "Edge",
+     "price": "899,99 GBP (prix public, alansbmx.com)",
+     "weight": "9.37Kg without pedal",
+     "source": "https://alansbmx.com/products/chase-2027-edge-pro-race-bike-carbon-fork-gold-sand-dark-grey",
+     "specs": {
+      "frame": "Chase Edge Pro 20.5″ New Top Tube, Triple Butted Hydroformed 6061 T6 Alloy, Enclosed rear dropouts, Integrated Chain tensioner system",
+      "fork": "Ikon Pro Carbon, 1-1/8\" Steer Tube Alloy",
+      "brakes": "Shimano Hydraulic BL-MT200(R) / BR-MT200(R) ISO 140mm",
+      "crank": "Chase Edge 2 Pieces Alloy 170mm",
+      "chainring": "Insight 42T 4 Bolts BCD 104mm",
+      "rims": "Chase Edge Alloy 406 Double Wall 36H 20\"x1.50\" Presta Valve Front and Rear",
+      "hubs": "36H, Sealed Bearing, 3/8\" Bolts Front, ISO 36H, Sealed Bearing, 3/8\" Bolts, Steel Cassette Body with 3 Pawls at Triple Angle Engagement for 24T Ratchets Rear, 16T cog",
+      "tires": "Vee Rubber SpeedSter 20″x1.60″ Front and 20″x1.50″ Rear",
+      "headset": "Integrated Sealed Bearing",
+      "stem": "Chase Edge 1-1/8\" Steer Tube, Length 50mm, 6061 T6 Alloy",
+      "bar": "Chase Edge Cr-mo 7.5\"",
+      "saddle": "Expert/Pro Combo Alloy Post/Nylon Seat"
+     },
+     "id": "b11a0c047f",
+     "geoId": "bmx-chase-edge-1"
+    },
+    {
+     "year": "2027",
+     "build": "Pro XL · fourche chromoly",
+     "title": "Chase 2027 Edge Pro XL Race Bike Cr-Mo Fork Black / Dark Grey",
+     "gen": "Edge",
+     "price": "699,99 GBP (prix public, alansbmx.com)",
+     "weight": "9.41Kg without pedal",
+     "source": "https://alansbmx.com/products/chase-2027-edge-pro-xl-race-bike-cr-mo-fork-black-dark-grey",
+     "specs": {
+      "frame": "Chase Edge Pro XL 21″ New Top Tube, Triple Butted Hydroformed 6061 T6 Alloy, Enclosed rear dropouts, Integrated Chain tensioner system",
+      "fork": "Chase Edge Full Cr-mo Fork, Tapered",
+      "brakes": "Shimano Hydraulic BL-MT200(R) / BR-MT200(R) ISO 140mm",
+      "crank": "Chase Edge 2 Pieces Alloy 175mm",
+      "chainring": "Insight 43T 4 Bolts BCD 104mm",
+      "rims": "Chase Edge Alloy 406 Double Wall 36H 20\"x1.50\" Presta Valve Front and Rear",
+      "hubs": "36H, Sealed Bearing, 3/8\" Bolts Front, ISO 36H, Sealed Bearing, 3/8\" Bolts, Steel Cassette Body with 3 Pawls at Triple Angle Engagement for 24T Ratchets Rear, 16T cog",
+      "tires": "Vee Rubber SpeedSter 20″x1.75″ Front and 20″x1.60″ Rear",
+      "headset": "Integrated Sealed Bearing",
+      "stem": "Chase Edge 1-1/8\" Steer Tube, Length 50mm, 6061 T6 Alloy",
+      "bar": "Chase Edge Cr-mo 8\"",
+      "saddle": "Expert/Pro Combo Alloy Post/Nylon Seat"
+     },
+     "id": "40f1136c7c",
+     "geoId": "bmx-chase-edge-1"
+    },
+    {
+     "year": "2027",
+     "build": "Pro XL · fourche carbone",
+     "title": "Chase 2027 Edge Pro XL Race Bike Carbon Fork Gold Sand / Dark Grey",
+     "gen": "Edge",
+     "price": "899,99 GBP (prix public, alansbmx.com)",
+     "weight": "9.41Kg without pedal",
+     "source": "https://alansbmx.com/products/chase-2027-edge-pro-xl-race-bike-carbon-fork-gold-sand-dark-grey",
+     "specs": {
+      "frame": "Chase Edge Pro XL 21″ New Top Tube, Triple Butted Hydroformed 6061 T6 Alloy, Enclosed rear dropouts, Integrated Chain tensioner system",
+      "fork": "Ikon Pro Carbon, 1-1/8\" Steer Tube Alloy",
+      "brakes": "Shimano Hydraulic BL-MT200(R) / BR-MT200(R) ISO 140mm",
+      "crank": "Chase Edge 2 Pieces Alloy 175mm",
+      "chainring": "Insight 43T 4 Bolts BCD 104mm",
+      "rims": "Chase Edge Alloy 406 Double Wall 36H 20\"x1.50\" Presta Valve Front and Rear",
+      "hubs": "36H, Sealed Bearing, 3/8\" Bolts Front, ISO 36H, Sealed Bearing, 3/8\" Bolts, Steel Cassette Body with 3 Pawls at Triple Angle Engagement for 24T Ratchets Rear, 16T cog",
+      "tires": "Vee Rubber SpeedSter 20″x1.75″ Front and 20″x1.60″ Rear",
+      "headset": "Integrated Sealed Bearing",
+      "stem": "Chase Edge 1-1/8\" Steer Tube, Length 50mm, 6061 T6 Alloy",
+      "bar": "Chase Edge Cr-mo 8\"",
+      "saddle": "Expert/Pro Combo Alloy Post/Nylon Seat"
+     },
+     "id": "38a08a34be",
+     "geoId": "bmx-chase-edge-1"
+    },
+    {
+     "year": "2027",
+     "build": "Pro XXL · fourche chromoly",
+     "title": "Chase 2027 Edge Pro XXL Race Bike Cr-Mo Fork Black / Dark Grey",
+     "gen": "Edge",
+     "price": "699,99 GBP (prix public, alansbmx.com)",
+     "weight": "9.43Kg without pedal",
+     "source": "https://alansbmx.com/products/chase-2027-edge-pro-xxl-race-bike-cr-mo-fork-black-dark-grey",
+     "specs": {
+      "frame": "Chase Edge Pro XXL 21.5″ New Top Tube, Triple Butted Hydroformed 6061 T6 Alloy, Enclosed rear dropouts, Integrated Chain tensioner system",
+      "fork": "Chase Edge Full Cr-mo Fork, Tapered",
+      "brakes": "Shimano Hydraulic BL-MT200(R) / BR-MT200(R) ISO 140mm",
+      "crank": "Chase Edge 2 Pieces Alloy 175mm",
+      "chainring": "Insight 43T 4 Bolts BCD 104mm",
+      "rims": "Chase Edge Alloy 406 Double Wall 36H 20\"x1.50\" Presta Valve Front and Rear",
+      "hubs": "36H, Sealed Bearing, 3/8\" Bolts Front, ISO 36H, Sealed Bearing, 3/8\" Bolts, Steel Cassette Body with 3 Pawls at Triple Angle Engagement for 24T Ratchets Rear, 16T cog",
+      "tires": "Vee Rubber SpeedSter 20″x1.75″ Front and 20″x1.60″ Rear",
+      "headset": "Integrated Sealed Bearing",
+      "stem": "Chase Edge 1-1/8\" Steer Tube, Length 50mm, 6061 T6 Alloy",
+      "bar": "Chase Edge Cr-mo 8.5\"",
+      "saddle": "Expert/Pro Combo Alloy Post/Nylon Seat"
+     },
+     "id": "3152d0e53e",
+     "geoId": "bmx-chase-edge-1"
+    },
+    {
+     "year": "2027",
+     "build": "Pro XXL · fourche carbone",
+     "title": "Chase 2027 Edge Pro XXL Race Bike Carbon Fork Gold Sand / Dark Grey",
+     "gen": "Edge",
+     "price": "899,99 GBP (prix public, alansbmx.com)",
+     "weight": "9.43Kg without pedal",
+     "source": "https://alansbmx.com/products/chase-2027-edge-pro-xxl-race-bike-carbon-fork-gold-sand-dark-grey",
+     "specs": {
+      "frame": "Chase Edge Pro XXL 21.5″ New Top Tube, Triple Butted Hydroformed 6061 T6 Alloy, Enclosed rear dropouts, Integrated Chain tensioner system",
+      "fork": "Ikon Pro Carbon, 1-1/8\" Steer Tube Alloy",
+      "brakes": "Shimano Hydraulic BL-MT200(R) / BR-MT200(R) ISO 140mm",
+      "crank": "Chase Edge 2 Pieces Alloy 175mm",
+      "chainring": "Insight 43T 4 Bolts BCD 104mm",
+      "rims": "Chase Edge Alloy 406 Double Wall 36H 20\"x1.50\" Presta Valve Front and Rear",
+      "hubs": "36H, Sealed Bearing, 3/8\" Bolts Front, ISO 36H, Sealed Bearing, 3/8\" Bolts, Steel Cassette Body with 3 Pawls at Triple Angle Engagement for 24T Ratchets Rear, 16T cog",
+      "tires": "Vee Rubber SpeedSter 20″x1.75″ Front and 20″x1.60″ Rear",
+      "headset": "Integrated Sealed Bearing",
+      "stem": "Chase Edge 1-1/8\" Steer Tube, Length 50mm, 6061 T6 Alloy",
+      "bar": "Chase Edge Cr-mo 8.5\"",
+      "saddle": "Expert/Pro Combo Alloy Post/Nylon Seat"
+     },
+     "id": "8bbd03549c",
+     "geoId": "bmx-chase-edge-1"
+    },
+    {
+     "year": "2027",
+     "build": "Mini · fourche chromoly",
+     "title": "Chase 2027 Edge Mini Race Bike Cr-Mo Fork Black / Dark Grey",
+     "gen": "Edge",
+     "price": "649,99 GBP (prix public, alansbmx.com)",
+     "weight": "7.59Kg without pedal",
+     "source": "https://alansbmx.com/products/chase-2027-edge-mini-race-bike-cr-mo-fork-black-dark-grey",
+     "specs": {
+      "frame": "Chase Edge Mini 17.25\" NEW Top Tube 6061 T6 Alloy, Closed Drop Out",
+      "fork": "Chase Edge Full Cr-mo, 1\" Steer Tube With Tapered Blades",
+      "brakes": "Adaptor 140mm Setup, With Mechanical Disc Brake Caliper And 140mm Rotor",
+      "crank": "Chase Edge 3 Piece Crank 140mm Alloy Arm With Laser Etched Logo, Cr-mo Chain Ring Bolts / Nuts",
+      "chainring": "Insight 36T 5 Bolt 110mm 1/2\"x3/32\" 3mm Alloy",
+      "rims": "Chase Edge Alloy 451 Double Wall 20\"x1-1/8\" Presta Valve, 24H Front and 28H Rear",
+      "hubs": "28H, Sealed Bearing, 3/8\" Bolts Front, ISO 28H, Sealed Bearing, 3/8\" Bolts, Steel Cassette Body with 3 Pawls at Triple Angle Engagement for 24T Ratchets Rear",
+      "tires": "Vee Rubber SpeedSter 20\"x1-1/8\" Wire Bead",
+      "headset": "Integrated Sealed Bearing",
+      "stem": "Chase Edge 40mm Alloy",
+      "bar": "Chase Edge 2.25″ Alloy"
+     },
+     "id": "aded8c68ac",
+     "geoId": "bmx-chase-edge-1"
+    },
+    {
+     "year": "2027",
+     "build": "Mini · fourche carbone",
+     "title": "Chase 2027 Edge Mini Race Bike Carbon Fork Gold Sand / Dark Grey",
+     "gen": "Edge",
+     "price": "899,99 GBP (prix public, alansbmx.com)",
+     "weight": "7.59Kg without pedal",
+     "source": "https://alansbmx.com/products/chase-2027-edge-mini-race-bike-carbon-fork-gold-sand-dark-grey",
+     "specs": {
+      "frame": "Chase Edge Mini 17.25\" NEW Top Tube 6061 T6 Alloy, Closed Drop Out",
+      "fork": "Ikon Mini/Junior Full Carbon, 1\" Steer Tube",
+      "brakes": "Adaptor 140mm Setup, With Mechanical Disc Brake Caliper And 140mm Rotor",
+      "crank": "Chase Edge 3 Piece Crank 140mm Alloy Arm With Laser Etched Logo, Cr-mo Chain Ring Bolts / Nuts",
+      "chainring": "Insight 36T 5 Bolt 110mm 1/2\"x3/32\" 3mm Alloy",
+      "rims": "Chase Edge Alloy 451 Double Wall 20\"x1-1/8\" Presta Valve, 24H Front and 28H Rear",
+      "hubs": "28H, Sealed Bearing, 3/8\" Bolts Front, ISO 28H, Sealed Bearing, 3/8\" Bolts, Steel Cassette Body with 3 Pawls at Triple Angle Engagement for 24T Ratchets Rear",
+      "tires": "Vee Rubber SpeedSter 20\"x1-1/8\" Wire Bead",
+      "headset": "Integrated Sealed Bearing",
+      "stem": "Chase Edge 40mm Alloy",
+      "bar": "Chase Edge 2.25″ Alloy"
+     },
+     "id": "e46f0e6ef7",
+     "geoId": "bmx-chase-edge-1"
+    }
+   ]
+  },
+  {
+   "model": "Edge 18\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [
+    2026,
+    2027
+   ],
+   "geo": [
+    {
+     "years": [
+      2026,
+      2027
+     ],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://alansbmx.com/products/chase-2027-edge-micro-race-bike-cr-mo-fork-black-dark-grey",
+      "https://alansbmx.com/products/chase-edge-micro-race-bike-cement-grey",
+      "https://alansbmx.com/products/chase-edge-micro-race-bike-slate"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "18\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-chase-edge-18-1",
+     "note": "Taille du pilote conseillée : (based on Chase size chart): 100cm - 115cm."
+    }
+   ],
+   "builds": [
+    {
+     "year": "2026",
+     "build": "Micro",
+     "title": "Chase 2026 Edge Micro Race Bike Cement",
+     "gen": "Edge 18\"",
+     "price": "699,99 GBP (prix public, alansbmx.com)",
+     "weight": "6.99kg without pedals",
+     "source": "https://alansbmx.com/products/chase-edge-micro-race-bike-cement-grey",
+     "specs": {
+      "frame": "CHASE Edge Mini 16.25\" Top Tube, 6061 T6 Alloy Triple butted Hydroformed, Integrated Head Tube, Enclosed rear dropouts and Chain tensioner system",
+      "fork": "CHASE Edge Full Cr-mo, 1\" Steer Tube, Tapered Blades",
+      "brakes": "CALIPER — levier : Junior/Expert Alloy",
+      "crank": "CHASE Edge 3 Piece Crank 130mm Alloy Arm, Cr-mo Chainring Bolts",
+      "chainring": "Insight 35 Tooth 5 Bolt 110mm 1/2\"x3/32\" 3mm Alloy Ring",
+      "bb": "Euro Square 113mm Sealed Bearing",
+      "chain": "KMC Z1 narrow 1/2\"x3/32\"",
+      "cassette": "16T steel",
+      "rims": "Avant : Chase Edge Alloy 100 Double Wall 24H 18\"x1\" Presta Valve / Arrière : Chase Edge Alloy 100 Double Wall 28H 18\"x1\" Presta Valve",
+      "hubs": "Mini 24H, Sealed Bearing, 10mm Axle, M6 bolts",
+      "hubsR": "Mini ISO 28H, Sealed Bearing, 10mm Axle, M6 bolts, Steel Cassette Body with 3 Pawls at Triple Angle Engagement for 24T Ratchets",
+      "spokes": "Front 182mm, Rear 173/174mm, 14 Gauge, Steel",
+      "tires": "Vee Rubber Speedster 18\"x1\" Wire Bead",
+      "headset": "Integrated IS 42/42 Reductor 1\", Sealed Bearing",
+      "stem": "CHASE Edge 40mm 6061 T6 Alloy",
+      "bar": "Chase Edge Cr-mo 2.25\" Rise, 20\" Wide, 8° Back Sweep & 2° Up Sweep",
+      "grips": "INSIGHT C.O.G.S 115mm Lock-on",
+      "post": "Pivotal 25.4x110mm Polished Alloy",
+      "saddle": "Insight Mini Pivotal Nylon Plastic Body with Cr-mo Bolt",
+      "pedals": "Mini Platform 9/16\" Barrel Polished With Grip Nodes, Axle Boron Steel, Ball Bearing",
+      "accessories": "Collier de selle : Chase Edge QR Alloy 28.6mm"
+     },
+     "id": "3ddd399870",
+     "geoId": "bmx-chase-edge-18-1"
+    },
+    {
+     "year": "2027",
+     "build": "Micro · fourche chromoly",
+     "title": "Chase 2027 Edge Micro Race Bike Cr-Mo Fork Black / Dark Grey",
+     "gen": "Edge 18\"",
+     "price": "649,99 GBP (prix public, alansbmx.com)",
+     "weight": "6.99Kg without pedal",
+     "source": "https://alansbmx.com/products/chase-2027-edge-micro-race-bike-cr-mo-fork-black-dark-grey",
+     "specs": {
+      "frame": "Chase Edge Micro 16.25\" NEW Top Tube 6061 T6 Alloy, Closed Drop Out",
+      "fork": "Chase Edge Full Cr-mo, 1\" Steer Tube With Tapered Blades",
+      "brakes": "ISO 140mm Mechanical System",
+      "crank": "Chase Edge 3 Piece Crank 130mm Alloy",
+      "chainring": "Insight 36T 5 Bolt 110mm 1/2\"x3/32\" 3mm Alloy",
+      "rims": "Double Wall 28H 20\"x1\"",
+      "hubs": "28H, Sealed Bearing, 3/8\" Bolts Front, ISO 28H, Sealed Bearing, 3/8\" Bolts, 3 Pawls Triple Angle Engagement 24T Ratchets Rear",
+      "tires": "VEE RUBBER Speedster 18″x1″ Front and Rear",
+      "headset": "Integrated IS 42/42 Reductor 1\", Sealed Bearing",
+      "stem": "Chase Edge 1\" Steer Tube 40mm, 6061 T6 Alloy",
+      "bar": "Chase Edge Alloy 2.25\" Rise",
+      "saddle": "Mini Combo Alloy Post/Nylon Seat"
+     },
+     "id": "f06d765ce9",
+     "geoId": "bmx-chase-edge-18-1"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-09"
+}

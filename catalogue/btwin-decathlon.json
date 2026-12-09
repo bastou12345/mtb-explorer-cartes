@@ -1,0 +1,435 @@
+{
+ "brand": "Btwin (Decathlon)",
+ "models": [
+  {
+   "model": "Wipe 100",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2021,
+    2022,
+    2023
+   ],
+   "geo": [
+    {
+     "years": [
+      2021,
+      2022,
+      2023
+     ],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://bikes.fan/btwin-100-wipe-bmx-2021/",
+      "https://bikes.fan/btwin-bmx-wipe-100-20-2022/",
+      "https://bikes.fan/btwin-bmx-wipe-100-20-2023/"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-btwin-decathlon-wipe-100-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2022",
+     "build": "Wipe 100",
+     "title": "B’TWIN BMX Wipe 100 20\" 2022",
+     "gen": "Wipe 100",
+     "price": "258 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/btwin-bmx-wipe-100-20-2022/",
+     "specs": {
+      "frame": "Robust steel frame",
+      "fork": "It is made from steel for durability. 5mm fork dropouts for greater resistance to impacts. No suspension for greater manoeuvrability and lighter weight!",
+      "brakes": "Aluminium brake levers and V-brake calipers — levier : Specifically designed for children",
+      "rims": "Wide aluminium rims with 36 spokes",
+      "tires": "The 20x2.10 tyres are wide. This guarantees excellent grip and very good cushioning when landing jumps! With a slightly lugged profile, they adapt perfectly to urban use whilst still allowing the rider to comfortably adventure onto rolling terrain.",
+      "stem": "Aluminium stem using the headset system",
+      "bar": "Steel raised handlebar",
+      "grips": "140 mm grips with soft touch grooves",
+      "post": "To improve the handling of the bike and keep the correct seated position as you ride, we've equipped this bike with a seat clamp so that the saddle can be easily raised (for riding while seated) or lowered (for riding while standing) without the need for tools.",
+      "saddle": "To improve the handling of the bike and keep the correct seated position as you ride, we've equipped this bike with a seat clamp so that the saddle can be easily raised (for riding while seated) or lowered (for riding while standing) without the need for tools.",
+      "pedals": "Thin, light pedals with steel crank"
+     },
+     "id": "c660feb0ff",
+     "geoId": "bmx-btwin-decathlon-wipe-100-1"
+    },
+    {
+     "year": "2023",
+     "build": "Wipe 100",
+     "title": "B’TWIN BMX Wipe 100 20\" 2023",
+     "gen": "Wipe 100",
+     "price": "258 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/btwin-bmx-wipe-100-20-2023/",
+     "specs": {
+      "frame": "Robust steel frame",
+      "fork": "It is made from steel. 5mm fork dropouts for greater resistance to impacts. No suspension for greater manoeuvrability and lighter weight!",
+      "brakes": "Aluminium brake levers and V-brake calipers — levier : Specifically designed for children",
+      "rims": "Wide aluminium rims with 36 spokes and 10 mm axle",
+      "tires": "The 20x2.10 tyres are wide. This guarantees excellent grip and very good cushioning when landing jumps! With a slightly lugged profile, they adapt perfectly to urban use whilst still allowing the rider to comfortably adventure onto rolling terrain.",
+      "stem": "Aluminium stem using the headset system",
+      "bar": "Steel raised handlebar",
+      "grips": "140 mm grips with soft touch grooves",
+      "post": "To improve the handling of the bike and keep the correct seated position as you ride, we've equipped this bike with a seat clamp so that the saddle can be easily raised (for riding while seated) or lowered (for riding while standing) without the need for tools.",
+      "saddle": "To improve the handling of the bike and keep the correct seated position as you ride, we've equipped this bike with a seat clamp so that the saddle can be easily raised (for riding while seated) or lowered (for riding while standing) without the need for tools.",
+      "pedals": "Thin, light pedals with steel crank"
+     },
+     "id": "038cfb9d2a",
+     "geoId": "bmx-btwin-decathlon-wipe-100-1"
+    },
+    {
+     "year": "2021",
+     "build": "Wipe 100",
+     "title": "B’TWIN 100 Wipe BMX 2021",
+     "gen": "Wipe 100",
+     "price": "206 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/btwin-100-wipe-bmx-2021/",
+     "specs": {
+      "frame": "The playful geometry is designed for children from 8 to 14 years old (1.30m to 1.60m tall). It will allow you to easily do jumps, wheelies, slides. Built from reinforced steel (Hi-Ten), a high standard in the cycling industry for its durability. 6mm reinforced frame dropout, bottom bracket with larg",
+      "fork": "Built from reinforced steel (Hi-Ten), a high standard in the cycling industry for its durability. 5mm fork dropouts for greater resistance to impacts. No suspension for greater manoeuvrability and lighter weight!",
+      "brakes": "NEW: The longer, incompressible brake housing allows 720° rotation (2 turns) of the handlebars with the same braking power. This technology is used by the top professional riders to replace the detangler!!! The aluminium Tektro brake levers are designed for braking with just 2 fingers for more preci",
+      "bb": "BSA, threaded",
+      "rims": "The wide aluminium rims have been selected for their rigidity and light weight. Equipped with 36 spokes, the wheels are more resistant than ever!10 mm axles compatible with 10/14 mm threaded axle pegs (ref: 8577928)",
+      "tires": "The 20 x 2.10 styled tyres are wide for good grip and cushioning on landing from jumps! With a slightly lugged shape, they adapt perfectly to urban use whilst still allowing the rider to comfortably adventure onto rolling terrain.",
+      "stem": "The 50mm aluminium stem is built using the headset system (fixed directly onto the fork), which adds light weight and durability. This system, used on high end mountain bikes, marks a major difference in terms of durability compared to competing entry-level BMX.",
+      "bar": "The 620mm wide reinforced steel (Hi-Ten) handlebars provide durability, precision and stability. At a height of 1500mm, the BMX is the only children's bike that allows the rider to sit with a straight back for seated pedalling. But it also improves acceleration and push-offs with maximum stability f",
+      "pedals": "The new pedals are thinner for greater lower weight and style. They're also wider for better stability for the foot. The dots on the surface provide maximum grip whilst minimising the risk of injury. We've chosen composite pedals over aluminium because they're more durable and provide better grip in"
+     },
+     "id": "e2f788f2a1",
+     "geoId": "bmx-btwin-decathlon-wipe-100-1"
+    }
+   ]
+  },
+  {
+   "model": "Wipe 500",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2022,
+    2023,
+    2024
+   ],
+   "geo": [
+    {
+     "years": [
+      2022,
+      2023,
+      2024
+     ],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://bikes.fan/btwin-bmx-wipe-500-20-2022/",
+      "https://bikes.fan/btwin-bmx-wipe-500-20-2023/",
+      "https://bikes.fan/btwin-kids-20-9-14-years-bmx-wipe-500-2024/",
+      "https://bikes.fan/btwin-kids-20-bmx-age-9-14-wipe-500-2024/"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-btwin-decathlon-wipe-500-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2024",
+     "build": "Wipe 500",
+     "title": "B’TWIN Kids' 20\" 9-14 Years BMX Wipe 500 2024",
+     "gen": "Wipe 500",
+     "price": "284 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/btwin-kids-20-9-14-years-bmx-wipe-500-2024/",
+     "specs": {
+      "frame": "Its geometry has been inspired by the best on the market, making it stable and easy to handle. The frame is designed for children aged 9 to 14 (1.35 m to 1.60 m tall). So you won't be at all surprised to see your child standing up to pedal, taking turns with confidence, lifting the front wheel and j",
+      "fork": "It is made from steel for durability. 5mm fork dropouts for greater resistance to impacts. No suspension for greater manoeuvrability and lighter weight!",
+      "brakes": "brakes pad",
+      "crank": "25",
+      "bb": "monobloc",
+      "cassette": "11",
+      "rims": "aluminium",
+      "tires": "The 20x2.10 tyres are wide. This guarantees excellent grip and very good cushioning when landing jumps! With a slightly lugged profile, they adapt perfectly to urban use whilst still allowing the rider to comfortably adventure onto rolling terrain.",
+      "stem": "We equip our BMX bikes with aluminium stems using the headset system (high-end mountain and road bike system). It's strong and sturdy. 6 Allen head screws firmly attach the stem to the handlebar. Dimensions: 60 mm",
+      "bar": "We put every effort into designing and testing the handlebar's geometry. Made from steel, it is very durable! Our raised handlebar has been designed to help kids learn to ride in a standing position, while also giving them the option of riding while seated with their back nice and straight. Its widt",
+      "grips": "140 mm grips with soft touch grooves for greater comfort. Reinforced handlebar ends for better resistance to abrasion with the ground (a wear part which can be easily and cheaply replaced).",
+      "post": "25.4 mm",
+      "saddle": "combo",
+      "pedals": "The new thin, light pedals have been specially sized for kids. They're also wider for better stability for the foot. The dots on the surface provide maximum grip whilst minimising the risk of injury. The steel crank is specially designed for BMX use."
+     },
+     "id": "c09e1b368d",
+     "geoId": "bmx-btwin-decathlon-wipe-500-1"
+    },
+    {
+     "year": "2022",
+     "build": "Wipe 500",
+     "title": "B’TWIN BMX Wipe 500 20\" 2022",
+     "gen": "Wipe 500",
+     "price": "284 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/btwin-bmx-wipe-500-20-2022/",
+     "specs": {
+      "frame": "Made from steel for durability",
+      "fork": "Made from steel for durability",
+      "brakes": "2-3 finger aluminium and composite brakes, specially designed for kids' hands and for BMX riding — levier : Equipped with V-brake levers, making them stiffer for maximum efficiency",
+      "rims": "Wide aluminium rims with 36 spokes",
+      "tires": "The 20x2.10 tyres are wide. This guarantees excellent grip and very good cushioning when landing jumps! With a slightly lugged profile, they adapt perfectly to urban use whilst still allowing the rider to comfortably adventure onto rolling terrain.",
+      "stem": "Aluminium stems using the headset system",
+      "bar": "Made from steel, raised handlebar designed to help kids learn to ride in a standing position",
+      "grips": "140 mm grips with soft touch grooves for greater comfort",
+      "post": "Seat clamp so that the saddle can be easily raised or lowered without the need for tools",
+      "saddle": "To improve the handling of the bike and keep the correct seated position as you ride",
+      "pedals": "New thin, light pedals, wider for better stability for the foot"
+     },
+     "id": "d71e93374d",
+     "geoId": "bmx-btwin-decathlon-wipe-500-1"
+    },
+    {
+     "year": "2023",
+     "build": "Wipe 500",
+     "title": "B’TWIN BMX Wipe 500 20\" 2023",
+     "gen": "Wipe 500",
+     "price": "284 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/btwin-bmx-wipe-500-20-2023/",
+     "specs": {
+      "frame": "Made from steel",
+      "fork": "Made from steel",
+      "brakes": "2-3 finger aluminium and composite brakes — levier : Equipped with V-brake levers, making them stiffer for maximum efficiency",
+      "rims": "Wide aluminium rims with 36 spokes",
+      "tires": "The 20x2.10 tyres are wide. This guarantees excellent grip and very good cushioning when landing jumps! With a slightly lugged profile, they adapt perfectly to urban use whilst still allowing the rider to comfortably adventure onto rolling terrain.",
+      "stem": "Aluminium stems using the headset system",
+      "bar": "Made from steel",
+      "grips": "140 mm grips with soft touch grooves",
+      "post": "Seat clamp so that the saddle can be easily raised or lowered",
+      "saddle": "To improve the handling of the bike and keep the correct seated position as you ride",
+      "pedals": "The new thin, light pedals"
+     },
+     "id": "9b42603ceb",
+     "geoId": "bmx-btwin-decathlon-wipe-500-1"
+    }
+   ]
+  },
+  {
+   "model": "Wipe 500 16\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [
+    2024
+   ],
+   "geo": [
+    {
+     "years": [
+      2024
+     ],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://bikes.fan/btwin-kids-16-5-7-years-bmx-wipe-500-2024/"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "16\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-btwin-decathlon-wipe-500-16-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2024",
+     "build": "Wipe 500 16\"",
+     "title": "B’TWIN Kids' 16\" 5-7 Years BMX Wipe 500 2024",
+     "gen": "Wipe 500 16\"",
+     "price": "219 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/btwin-kids-16-5-7-years-bmx-wipe-500-2024/",
+     "specs": {
+      "frame": "The geometry is designed for children aged 5 to 7 years (1.1m to 1.25m). This gives them a higher riding position, with a more comfortable straight back. Strong bike made from steel. Lifetime warranty on the frame.",
+      "fork": "Steel fork. Lifetime warranty.",
+      "brakes": "brakes pad",
+      "crank": "34",
+      "bb": "squared",
+      "cassette": "16",
+      "rims": "aluminium",
+      "tires": "The wide 16 x 2.125 tyres with an 80s-style look provide excellent grip. The knobs are perfect for hybrid use exploring both urban and off-road terrain.",
+      "grips": "110 mm grips.",
+      "post": "25.4 mm",
+      "saddle": "combo",
+      "pedals": "We've chosen wide pedals to keep the feet stable. They provide comfort and safety. The bumps on the surface of the pedals make them grippy."
+     },
+     "id": "d3d36da4a4",
+     "geoId": "bmx-btwin-decathlon-wipe-500-16-1"
+    }
+   ]
+  },
+  {
+   "model": "Wipe 500 18\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [
+    2022,
+    2023,
+    2024
+   ],
+   "geo": [
+    {
+     "years": [
+      2022,
+      2023,
+      2024
+     ],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://bikes.fan/btwin-bmx-wipe-500-18-2022/",
+      "https://bikes.fan/btwin-bmx-wipe-500-18-2023/",
+      "https://bikes.fan/btwin-kids-18-7-9-years-bmx-wipe-500-2024/"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "18\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-btwin-decathlon-wipe-500-18-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2024",
+     "build": "Wipe 500 18\"",
+     "title": "B’TWIN Kids' 18\" 7-9 Years BMX Wipe 500 2024",
+     "gen": "Wipe 500 18\"",
+     "price": "258 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/btwin-kids-18-7-9-years-bmx-wipe-500-2024/",
+     "specs": {
+      "frame": "Its geometry has been inspired by the best on the market, making it stable and easy to handle. The frame is designed for children aged 7 to 9 (1.25 m to 1.35 m tall). So you won't be at all surprised to see your child standing up to pedal, taking turns with confidence, lifting the front wheel and ju",
+      "fork": "It is made from steel for durability. The 5 mm fork dropouts provide greater resistance to impacts.",
+      "brakes": "brakes pad",
+      "crank": "25",
+      "bb": "monobloc",
+      "cassette": "11",
+      "rims": "aluminium",
+      "tires": "The 18x2.10 tyres are wide. This guarantees excellent grip and very good cushioning when landing jumps! With a slightly knobby profile, the tyres adapt perfectly to urban use whilst still allowing the rider to comfortably tackle pump tracks.",
+      "stem": "We equip our BMX bikes with aluminium stems using the headset system (high-end mountain and road bike system). It's strong and sturdy. 6 Allen head screws firmly attach the stem to the handlebar. Dimensions: 35 mm",
+      "bar": "We put every effort into designing and testing the handlebar's geometry. It's made from steel to make it incredibly sturdy! Our raised handlebar has been designed to help kids learn to ride in a standing position, while also giving them the option of riding while seated with their back nice and stra",
+      "grips": "The 140 mm lock-on grips are very comfortable. The end plugs are reinforced to withstand being dragged along the ground. The grips are a wearing part that you can easily and affordably replace. Simply visit the spare parts page on our website.",
+      "post": "25.4 mm",
+      "saddle": "combo",
+      "pedals": "The new thin, light pedals have been specially sized for kids. They're also wider for better stability for the foot. The bumps on the surface make them grippy.The steel axle has been specially designed for BMX use."
+     },
+     "id": "a920b4ebc3",
+     "geoId": "bmx-btwin-decathlon-wipe-500-18-1"
+    },
+    {
+     "year": "2022",
+     "build": "Wipe 500 18\"",
+     "title": "B’TWIN BMX Wipe 500 18\" 2022",
+     "gen": "Wipe 500 18\"",
+     "price": "258 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/btwin-bmx-wipe-500-18-2022/",
+     "specs": {
+      "frame": "Robust steel frame",
+      "fork": "Steel fork with 5 mm fork dropouts",
+      "brakes": "Short brake levers (2 fingers) — levier : Specifically designed for children",
+      "crank": "152",
+      "rims": "Wide aluminium rims with 28 spokes and 10 mm axle",
+      "tires": "The 18x2.10 tyres are wide. This guarantees excellent grip and very good cushioning when landing jumps! With a slightly knobby profile, the tyres adapt perfectly to urban use whilst still allowing the rider to comfortably tackle pump tracks.",
+      "stem": "Aluminium stem with headset system",
+      "bar": "Steel raised handlebar with width for stability",
+      "grips": "140 mm lock-on grips with reinforced end plugs",
+      "saddle": "Ergonomic saddle with soft foam",
+      "pedals": "Thin, light pedals with steel axle and bumps for grip"
+     },
+     "id": "e3916533db",
+     "geoId": "bmx-btwin-decathlon-wipe-500-18-1"
+    },
+    {
+     "year": "2023",
+     "build": "Wipe 500 18\"",
+     "title": "B’TWIN BMX Wipe 500 18\" 2023",
+     "gen": "Wipe 500 18\"",
+     "price": "258 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/btwin-bmx-wipe-500-18-2023/",
+     "specs": {
+      "frame": "Robust steel frame",
+      "fork": "Steel fork with 5 mm fork dropouts",
+      "brakes": "Short brake levers (2 fingers) — levier : Specifically designed for children",
+      "crank": "152",
+      "rims": "Wide aluminium rims with 28 spokes and 10 mm axle",
+      "tires": "The 18x2.10 tyres are wide. This guarantees excellent grip and very good cushioning when landing jumps! With a slightly knobby profile, the tyres adapt perfectly to urban use whilst still allowing the rider to comfortably tackle pump tracks.",
+      "stem": "Aluminium stem with headset system",
+      "bar": "Steel raised handlebar with width for stability",
+      "grips": "140 mm lock-on grips with reinforced end plugs",
+      "saddle": "Ergonomic saddle with soft foam",
+      "pedals": "Thin, light pedals with steel axle and bumps for grip"
+     },
+     "id": "e430a52489",
+     "geoId": "bmx-btwin-decathlon-wipe-500-18-1"
+    }
+   ]
+  },
+  {
+   "model": "Wipe 520",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2020
+   ],
+   "geo": [
+    {
+     "years": [
+      2020
+     ],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://bikes.fan/btwin-520-wipe-bmx-2020/"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-btwin-decathlon-wipe-520-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2020",
+     "build": "Wipe 520",
+     "title": "B’TWIN 520 Wipe BMX 2020",
+     "gen": "Wipe 520",
+     "price": "219 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/btwin-520-wipe-bmx-2020/",
+     "specs": {
+      "frame": "The playful geometry is designed for children from 8 to 14 years old (1.30m to 1.60m tall). It will allow you to easily do jumps, wheelies, slides, etc. Made of Hi-Ten reinforced steel, a component that is widely used in the cycling industry for its strength. 6mm reinforced frame dropout, bottom bra",
+      "fork": "Built from reinforced steel (Hi-Ten), a high standard in the cycling industry for its durability. 5mm fork dropouts for greater resistance to impacts. No suspension for greater manoeuvrability and lighter weight!",
+      "brakes": "The aluminium TEKTRO brake levers are designed for braking with just 2 fingers for more precision.The shape of the levers is suitable for young riders. Unlike other BMXs, we decided to equip this one with aluminium TEKTRO V-brake levers, making them stiffer for maximum efficiency.",
+      "rims": "The wide aluminium rims have been selected for their rigidity and light weight. Equipped with 36 spokes, the wheels are more resistant than ever!",
+      "tires": "The 20 x 2.10 styled tyres are wide for good grip and cushioning on landing from jumps!With a slightly lugged shape, they adapt perfectly to urban use whilst still allowing the rider to comfortably adventure onto rolling terrain.",
+      "stem": "The 50mm aluminium stem is built using the headset system (fixed directly onto the fork), which adds light weight and durability. This system, used on high end mountain bikes, marks a major difference in terms of durability compared to competing entry-level BMX.",
+      "bar": "The 620mm wide reinforced steel (Hi-Ten) handlebars provide durability, precision and stability. At a height of 1500mm, the BMX is the only children's bike that allows the rider to sit with a straight back for seated pedalling. But it also improves acceleration and push-offs with maximum stability f",
+      "pedals": "The new pedals are thinner for greater lower weight and style. They're also wider for better stability for the foot. The dots on the surface provide maximum grip whilst minimising the risk of injury. We've chosen composite pedals over aluminium because they're more durable and provide better grip in"
+     },
+     "id": "a9c336b01a",
+     "geoId": "bmx-btwin-decathlon-wipe-520-1"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-09"
+}

@@ -1,1 +1,5419 @@
-{"brand":"Redline","updated":"2026-12-09","models":[{"model":"MX20","type":"BMX","years":[],"rearSuspension":false,"discipline":"BMX Race","geo":[{"years":[],"sizes":["Taille unique"],"geometry":{},"frame":{"wheel":"20\"","travelF":0},"gen":"MX20","sources":["https://www.diamondback.com/products/mx20"],"id":"cat-redline-mx20","frameOnly":true,"note":"Géométrie pas publiée en clair par le fabricant pour ce modèle : seule la fiche cadre est remplie."}],"builds":[{"build":"MX20","title":"MX20","gen":"MX20","source":"https://www.diamondback.com/products/mx20","specs":{"frame":"6061 Alloy w/Integrated Headtube","cassette":"16t","pedals":"RL Aluminum 9/16\" Platform","chain":"MC Z410","bar":"RL Race 8\" Rise / 10° Back / 4° up","fork":"RL Race Hi-Ten w/Tapered legs","hubs":"Redline Aluminum","grips":"Redline Hex Expert w/plugs","headset":"Integrated 1 1/8\"","hubsR":"Redline Aluminum Flip-Flop","stem":"RL Hollow Point Aluminum 1 1/8\" threadless","crank":"Race Chromo 175mm 3pc Cranks","spokes":"14g Steel","saddle":"Pivotal Race","bb":"Euro","rims":"Alloy Race 20 x 1.75, 36h","post":"Pivotal 26.8","tires":"Front: Vee Speedster 20\" x 1.95 Rear:Vee Speedster 20\" x 1.75","accessories":"REAR DERAILLEUR","brakes":"Levier : Tektro"},"id":"5a094f5205","geoId":"cat-redline-mx20"}]},{"model":"PL-26 26\"","type":"BMX","years":[],"rearSuspension":false,"discipline":"BMX Race","geo":[{"years":[],"sizes":["Taille unique"],"geometry":{},"frame":{"wheel":"26\"","travelF":0},"gen":"PL-26 26\"","sources":["https://www.diamondback.com/products/pl-26"],"id":"cat-redline-pl-26-26","frameOnly":true,"note":"Géométrie pas publiée en clair par le fabricant pour ce modèle : seule la fiche cadre est remplie."}],"builds":[{"build":"PL-26","title":"PL-26","gen":"PL-26 26\"","source":"https://www.diamondback.com/products/pl-26","specs":{"frame":"Full Chromo","cassette":"17t","pedals":"Bear Cage Aluminum 9/16\" Platform","chain":"KMC Z33","bar":"Chromo 7.5\" Rise/ 28.5\" Wide 10 deg Back, 4 deg Up, Chrome Finish","fork":"Chromo","hubs":"Aluminum Fully Sealed","grips":"RL Pro Hex Grips","headset":"Sealed Integrated Headset 1 1/8, Aluminum top cap","hubsR":"Aluminum, Flip-Flop , Fully Sealed","stem":"RL Aluminum HollowPoint 55mm","crank":"Classic Flight Cranks, Dual Pinch, Chromo, w/Chrome Finish and Retro Decal, 180mm","spokes":"14g Stainless Steel","saddle":"Retro Kashimax style, no cover","bb":"Sealed Euro BB","rims":"Alloy, 36h","post":"Aluminum 25.4mm","tires":"Vee Speedster 26 x 2.0","accessories":"REAR DERAILLEUR","brakes":"Levier : Tektro"},"id":"0d74dc7003","geoId":"cat-redline-pl-26-26"}]},{"model":"Proline","type":"BMX","years":[],"rearSuspension":false,"discipline":"BMX Race","geo":[{"years":[],"sizes":["Expert","Expert XL"],"geometry":{},"frame":{"wheel":"20\"","travelF":0},"gen":"Proline","sources":["https://www.diamondback.com/products/proline-expert","https://www.diamondback.com/products/proline-expert-xl"],"id":"cat-redline-proline","frameOnly":true,"note":"Géométrie pas publiée en clair par le fabricant pour ce modèle : seule la fiche cadre est remplie."}],"builds":[{"build":"Expert","title":"Proline Expert","gen":"Proline","source":"https://www.diamondback.com/products/proline-expert","specs":{"frame":"Proprietary Alloy Formed and Butted Tubing","cassette":"15t","pedals":"Aluminum 9/16\" Platform","chain":"KMC Z6","bar":"RL Expert Aluminum, 5.5\" Rise / 10° Back / 2° Up","fork":"Full Chromo With Tapered Legs","hubs":"Redline Aluminum Fully Sealed","grips":"RL Pro Hex Grips","headset":"Sealed Integrated Headset 1 1/8, Aluminum top cap","hubsR":"Redline Aluminum, Cassette, Fully Sealed","stem":"RL Aluminum HollowPoint","crank":"Aluminum 2 Piece 165mm cranks","spokes":"Stainless 14g, Black","saddle":"Pivotal No padding","bb":"Sealed Euro BB","rims":"A-M6 Alloy Race, 20 x 1.5, 32h","post":"Aluminum Pivotal 26.8mm","tires":"Vee Speed Booster, 20 x 1.95\" Front / 20 x 1.75\" Rear","accessories":"REAR DERAILLEUR","brakes":"Levier : Tektro 316A Linear"},"id":"815ef2ea99","geoId":"cat-redline-proline"},{"build":"Expert XL","title":"Proline Expert XL","gen":"Proline","source":"https://www.diamondback.com/products/proline-expert-xl","specs":{"frame":"Proprietary Alloy Formed and Butted Tubing","cassette":"14t","pedals":"Aluminum 9/16\" Platform","chain":"KMC Z6","bar":"Chromoly, 6.5\" Rise / 12° Back / 1° Up","fork":"Full Chromo With Tapered Legs","hubs":"Redline Aluminum Fully Sealed","grips":"RL Pro Hex Grips","headset":"Sealed Integrated Headset 1 1/8, Aluminum top cap","hubsR":"Redline Aluminum, Cassette, Fully Sealed","stem":"RL Aluminum Hollow Point","crank":"Aluminum 2 Piece 165mm cranks","spokes":"Stainless 14g, Black","saddle":"Pivotal No padding","bb":"Sealed Euro BB","rims":"A-M6 Alloy Race, 20 x 1.5, 32h","post":"Aluminum Pivotal 26.8mm","tires":"Vee Speed Booster, 20 x 1.95\" Front / 20 x 1.75\" Rear","accessories":"REAR DERAILLEUR","brakes":"Levier : Tektro 316A Linear"},"id":"238ed06e3a","geoId":"cat-redline-proline"}]}]}
+{
+ "brand": "Redline",
+ "updated": "2026-12-09",
+ "models": [
+  {
+   "model": "MX20",
+   "type": "BMX",
+   "years": [],
+   "rearSuspension": false,
+   "discipline": "BMX Race",
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {},
+     "frame": {
+      "wheel": "20\"",
+      "travelF": 0
+     },
+     "gen": "MX20",
+     "sources": [
+      "https://www.diamondback.com/products/mx20"
+     ],
+     "id": "cat-redline-mx20",
+     "frameOnly": true,
+     "note": "Géométrie pas publiée en clair par le fabricant pour ce modèle : seule la fiche cadre est remplie."
+    }
+   ],
+   "builds": [
+    {
+     "build": "MX20",
+     "title": "MX20",
+     "gen": "MX20",
+     "source": "https://www.diamondback.com/products/mx20",
+     "specs": {
+      "frame": "6061 Alloy w/Integrated Headtube",
+      "cassette": "16t",
+      "pedals": "RL Aluminum 9/16\" Platform",
+      "chain": "MC Z410",
+      "bar": "RL Race 8\" Rise / 10° Back / 4° up",
+      "fork": "RL Race Hi-Ten w/Tapered legs",
+      "hubs": "Redline Aluminum",
+      "grips": "Redline Hex Expert w/plugs",
+      "headset": "Integrated 1 1/8\"",
+      "hubsR": "Redline Aluminum Flip-Flop",
+      "stem": "RL Hollow Point Aluminum 1 1/8\" threadless",
+      "crank": "Race Chromo 175mm 3pc Cranks",
+      "spokes": "14g Steel",
+      "saddle": "Pivotal Race",
+      "bb": "Euro",
+      "rims": "Alloy Race 20 x 1.75, 36h",
+      "post": "Pivotal 26.8",
+      "tires": "Front: Vee Speedster 20\" x 1.95 Rear:Vee Speedster 20\" x 1.75",
+      "accessories": "REAR DERAILLEUR",
+      "brakes": "Levier : Tektro"
+     },
+     "id": "5a094f5205",
+     "geoId": "cat-redline-mx20"
+    }
+   ]
+  },
+  {
+   "model": "PL-26 26\"",
+   "type": "BMX",
+   "years": [],
+   "rearSuspension": false,
+   "discipline": "BMX Race",
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {},
+     "frame": {
+      "wheel": "26\"",
+      "travelF": 0
+     },
+     "gen": "PL-26 26\"",
+     "sources": [
+      "https://www.diamondback.com/products/pl-26"
+     ],
+     "id": "cat-redline-pl-26-26",
+     "frameOnly": true,
+     "note": "Géométrie pas publiée en clair par le fabricant pour ce modèle : seule la fiche cadre est remplie."
+    }
+   ],
+   "builds": [
+    {
+     "build": "PL-26",
+     "title": "PL-26",
+     "gen": "PL-26 26\"",
+     "source": "https://www.diamondback.com/products/pl-26",
+     "specs": {
+      "frame": "Full Chromo",
+      "cassette": "17t",
+      "pedals": "Bear Cage Aluminum 9/16\" Platform",
+      "chain": "KMC Z33",
+      "bar": "Chromo 7.5\" Rise/ 28.5\" Wide 10 deg Back, 4 deg Up, Chrome Finish",
+      "fork": "Chromo",
+      "hubs": "Aluminum Fully Sealed",
+      "grips": "RL Pro Hex Grips",
+      "headset": "Sealed Integrated Headset 1 1/8, Aluminum top cap",
+      "hubsR": "Aluminum, Flip-Flop , Fully Sealed",
+      "stem": "RL Aluminum HollowPoint 55mm",
+      "crank": "Classic Flight Cranks, Dual Pinch, Chromo, w/Chrome Finish and Retro Decal, 180mm",
+      "spokes": "14g Stainless Steel",
+      "saddle": "Retro Kashimax style, no cover",
+      "bb": "Sealed Euro BB",
+      "rims": "Alloy, 36h",
+      "post": "Aluminum 25.4mm",
+      "tires": "Vee Speedster 26 x 2.0",
+      "accessories": "REAR DERAILLEUR",
+      "brakes": "Levier : Tektro"
+     },
+     "id": "0d74dc7003",
+     "geoId": "cat-redline-pl-26-26"
+    }
+   ]
+  },
+  {
+   "model": "Proline",
+   "type": "BMX",
+   "years": [],
+   "rearSuspension": false,
+   "discipline": "BMX Race",
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "Expert",
+      "Expert XL"
+     ],
+     "geometry": {},
+     "frame": {
+      "wheel": "20\"",
+      "travelF": 0
+     },
+     "gen": "Proline",
+     "sources": [
+      "https://www.diamondback.com/products/proline-expert",
+      "https://www.diamondback.com/products/proline-expert-xl"
+     ],
+     "id": "cat-redline-proline",
+     "frameOnly": true,
+     "note": "Géométrie pas publiée en clair par le fabricant pour ce modèle : seule la fiche cadre est remplie."
+    }
+   ],
+   "builds": [
+    {
+     "build": "Expert",
+     "title": "Proline Expert",
+     "gen": "Proline",
+     "source": "https://www.diamondback.com/products/proline-expert",
+     "specs": {
+      "frame": "Proprietary Alloy Formed and Butted Tubing",
+      "cassette": "15t",
+      "pedals": "Aluminum 9/16\" Platform",
+      "chain": "KMC Z6",
+      "bar": "RL Expert Aluminum, 5.5\" Rise / 10° Back / 2° Up",
+      "fork": "Full Chromo With Tapered Legs",
+      "hubs": "Redline Aluminum Fully Sealed",
+      "grips": "RL Pro Hex Grips",
+      "headset": "Sealed Integrated Headset 1 1/8, Aluminum top cap",
+      "hubsR": "Redline Aluminum, Cassette, Fully Sealed",
+      "stem": "RL Aluminum HollowPoint",
+      "crank": "Aluminum 2 Piece 165mm cranks",
+      "spokes": "Stainless 14g, Black",
+      "saddle": "Pivotal No padding",
+      "bb": "Sealed Euro BB",
+      "rims": "A-M6 Alloy Race, 20 x 1.5, 32h",
+      "post": "Aluminum Pivotal 26.8mm",
+      "tires": "Vee Speed Booster, 20 x 1.95\" Front / 20 x 1.75\" Rear",
+      "accessories": "REAR DERAILLEUR",
+      "brakes": "Levier : Tektro 316A Linear"
+     },
+     "id": "815ef2ea99",
+     "geoId": "cat-redline-proline"
+    },
+    {
+     "build": "Expert XL",
+     "title": "Proline Expert XL",
+     "gen": "Proline",
+     "source": "https://www.diamondback.com/products/proline-expert-xl",
+     "specs": {
+      "frame": "Proprietary Alloy Formed and Butted Tubing",
+      "cassette": "14t",
+      "pedals": "Aluminum 9/16\" Platform",
+      "chain": "KMC Z6",
+      "bar": "Chromoly, 6.5\" Rise / 12° Back / 1° Up",
+      "fork": "Full Chromo With Tapered Legs",
+      "hubs": "Redline Aluminum Fully Sealed",
+      "grips": "RL Pro Hex Grips",
+      "headset": "Sealed Integrated Headset 1 1/8, Aluminum top cap",
+      "hubsR": "Redline Aluminum, Cassette, Fully Sealed",
+      "stem": "RL Aluminum Hollow Point",
+      "crank": "Aluminum 2 Piece 165mm cranks",
+      "spokes": "Stainless 14g, Black",
+      "saddle": "Pivotal No padding",
+      "bb": "Sealed Euro BB",
+      "rims": "A-M6 Alloy Race, 20 x 1.5, 32h",
+      "post": "Aluminum Pivotal 26.8mm",
+      "tires": "Vee Speed Booster, 20 x 1.95\" Front / 20 x 1.75\" Rear",
+      "accessories": "REAR DERAILLEUR",
+      "brakes": "Levier : Tektro 316A Linear"
+     },
+     "id": "238ed06e3a",
+     "geoId": "cat-redline-proline"
+    }
+   ]
+  },
+  {
+   "model": "Asset",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2015,
+    2016,
+    2017,
+    2018
+   ],
+   "geo": [
+    {
+     "years": [
+      2015,
+      2016,
+      2017,
+      2018
+     ],
+     "sizes": [
+      "One Size"
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       70
+      ],
+      "topTube": [
+       527
+      ],
+      "chainstay": [
+       349
+      ],
+      "bbHeight": [
+       300
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/redline-asset-20-2015/",
+      "https://bikes.fan/redline-asset-2016/",
+      "https://bikes.fan/redline-asset-2017/",
+      "https://bikes.fan/redline-asset-2018/"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier (chromoly + hi-ten)"
+     },
+     "id": "bmx-redline-asset-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2015",
+     "build": "Asset",
+     "title": "Redline Asset 20 2015",
+     "gen": "Asset",
+     "source": "https://bikes.fan/redline-asset-20-2015/",
+     "specs": {
+      "frame": "Hi-Ten with Chromo downtube, Integrated Headtube",
+      "fork": "RL Monster Chromo Steerer, Tapered leg fork",
+      "brakes": "Tektro FX 340 Rear U — levier : Textro",
+      "crank": "100% heat treated Chromo 3pc Cranks,",
+      "bb": "Sealed Mid BB",
+      "chain": "KMC Z410",
+      "rims": "RL spec 36h Alloy",
+      "hubs": "Aluminum, Chromo 3/8\" Axle",
+      "hubsR": "Aluminum, Fully Sealed, Chromo 14mm Axle",
+      "spokes": "Black",
+      "tires": "Kenda Ticket 20 x 2.25Ó",
+      "headset": "Monster Integrated",
+      "stem": "Front Load, 50mm",
+      "bar": "Hi-Ten 9\" Rise/ 28.5\" Wide 12¡ Back, 1¡ Up",
+      "grips": "Monster 151 Flangeless w/Plugs",
+      "post": "25.4",
+      "saddle": "Fat Monster Padded Combo Saddle w/25.4 Post",
+      "pedals": "Monster, Sealed Bearing, Ultra Low profile Resin Platform w/Chromo Spindle"
+     },
+     "id": "492b74b93f",
+     "geoId": "bmx-redline-asset-1"
+    },
+    {
+     "year": "2016",
+     "build": "Asset",
+     "title": "Redline Asset 2016",
+     "gen": "Asset",
+     "price": "449 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-asset-2016/",
+     "specs": {
+      "frame": "Hi-Ten with Chromo downtube, Integrated Headtube",
+      "fork": "RL Monster Chromo Steerer, Tapered leg fork",
+      "brakes": "Tektro FX 340 Rear U — levier : Textro",
+      "crank": "100% heat treated Chromo 3pc Cranks,",
+      "bb": "Sealed Mid BB",
+      "chain": "KMC Z410",
+      "rims": "RL spec 36h Alloy",
+      "hubs": "Aluminum, Chromo 3/8\" Axle",
+      "hubsR": "Aluminum, Fully Sealed, Chromo 14mm Axle",
+      "spokes": "Black",
+      "tires": "Kenda Ticket 20 x 2.25Ó Colored Sidewalls",
+      "headset": "Monster Integrated",
+      "stem": "Front Load, 50mm",
+      "bar": "Hi-Ten 9\" Rise/ 28.5\" Wide 12¡ Back, 1¡ Up",
+      "grips": "Monster 151 Flangeless w/Plugs",
+      "post": "25.4",
+      "saddle": "Fat Monster Padded Combo Saddle w/25.4 Post",
+      "pedals": "Monster, Sealed Bearing, Ultra Low profile Resin Platform w/Chromo Spindle"
+     },
+     "id": "3961fb47ef",
+     "geoId": "bmx-redline-asset-1"
+    },
+    {
+     "year": "2017",
+     "build": "Asset",
+     "title": "Redline Asset 2017",
+     "gen": "Asset",
+     "price": "379 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-asset-2017/",
+     "specs": {
+      "frame": "Hi-Ten with Chromo downtube, Integrated Headtube",
+      "fork": "RL Monster Chromo Steerer, Tapered leg fork",
+      "brakes": "Tektro FX 340 Rear U — levier : Textro",
+      "crank": "100% heat treated Chromo 3pc Cranks,",
+      "bb": "Sealed Mid BB",
+      "chain": "KMC Z410",
+      "rims": "RL spec 36h Alloy",
+      "hubs": "Aluminum, Chromo 3/8\" Axle",
+      "hubsR": "Aluminum, Fully Sealed, Chromo 14mm Axle",
+      "spokes": "Black",
+      "tires": "Kenda Ticket 20 x 2.25Ó Colored Sidewalls",
+      "headset": "Monster Integrated",
+      "stem": "Front Load, 50mm",
+      "bar": "Hi-Ten 9\" Rise/ 28.5\" Wide 12¡ Back, 1¡ Up",
+      "grips": "Monster 151 Flangeless w/Plugs",
+      "post": "25.4",
+      "saddle": "Fat Monster Padded Combo Saddle w/25.4 Post",
+      "pedals": "Monster, Sealed Bearing, Ultra Low profile Resin Platform w/Chromo Spindle"
+     },
+     "id": "9d2199405d",
+     "geoId": "bmx-redline-asset-1"
+    },
+    {
+     "year": "2018",
+     "build": "Asset",
+     "title": "Redline Asset 2018",
+     "gen": "Asset",
+     "price": "399 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-asset-2018/",
+     "specs": {
+      "frame": "Hi-Ten with Chromo downtube, Integrated Headtube",
+      "fork": "RL Monster Chromo Steerer, Tapered leg fork",
+      "brakes": "Tektro FX 340 Rear U — levier : Textro",
+      "crank": "100% heat treated Chromo 3pc Cranks,",
+      "bb": "Sealed Mid BB",
+      "chain": "KMC Z410",
+      "rims": "RL spec 36h Alloy",
+      "hubs": "Aluminum, Chromo 3/8\" Axle",
+      "hubsR": "Aluminum, Fully Sealed, Chromo 14mm Axle",
+      "spokes": "Black",
+      "tires": "Kenda Ticket 20 x 2.25Ó Colored Sidewalls",
+      "headset": "Monster Integrated",
+      "stem": "Front Load, 50mm",
+      "bar": "Hi-Ten 9\" Rise/ 28.5\" Wide 12¡ Back, 1¡ Up",
+      "grips": "Monster 151 Flangeless w/Plugs",
+      "post": "25.4",
+      "saddle": "Fat Monster Padded Combo Saddle w/25.4 Post",
+      "pedals": "Monster, Sealed Bearing, Ultra Low profile Resin Platform w/Chromo Spindle"
+     },
+     "id": "ec65dcee6b",
+     "geoId": "bmx-redline-asset-1"
+    }
+   ]
+  },
+  {
+   "model": "Asset 24\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [
+    2016,
+    2018
+   ],
+   "geo": [
+    {
+     "years": [
+      2016,
+      2018
+     ],
+     "sizes": [
+      "One Size"
+     ],
+     "geometry": {
+      "headAngle": [
+       74.5
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       552
+      ],
+      "chainstay": [
+       394
+      ],
+      "bbHeight": [
+       330
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/redline-asset-24-2016/",
+      "https://bikes.fan/redline-asset-24-2018/"
+     ],
+     "frame": {
+      "wheel": "24\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-redline-asset-24-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2016",
+     "build": "Asset 24\"",
+     "title": "Redline Asset 24 2016",
+     "gen": "Asset 24\"",
+     "price": "499 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-asset-24-2016/",
+     "specs": {
+      "frame": "Full Chromo, Integrated Headtube",
+      "fork": "RL Monster Chromo Steerer, Tapered leg fork",
+      "brakes": "Tektro FX 340 Rear U — levier : Tektro",
+      "crank": "100% heat treated Chromo 3pc Cranks,",
+      "bb": "Sealed Mid BB",
+      "chain": "KMC Z410",
+      "rims": "RL spec 36h Alloy",
+      "hubs": "Aluminum, Chromo 3/8\" Axle",
+      "hubsR": "Aluminum, Fully Sealed, Chromo 14mm Axle",
+      "spokes": "Black",
+      "tires": "Kenda Kranium 24 x 2.10Ó",
+      "headset": "Monster Integrated",
+      "stem": "Front Load, 50mm",
+      "bar": "Chromo 7.5\" Rise/ 28.5\" Wide 10¡ Back, 4¡ Up",
+      "grips": "Monster 151 Flangeless w/Plugs",
+      "post": "25.4",
+      "saddle": "Fat Monster Padded Combo Saddle",
+      "pedals": "Monster, Sealed Bearing, Ultra Low profile Resin Platform w/Chromo Spindle"
+     },
+     "id": "42e0f6f801",
+     "geoId": "bmx-redline-asset-24-1"
+    },
+    {
+     "year": "2018",
+     "build": "Asset 24\"",
+     "title": "Redline Asset 24 2018",
+     "gen": "Asset 24\"",
+     "price": "449 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-asset-24-2018/",
+     "specs": {
+      "frame": "Full Chromo, Integrated Headtube",
+      "fork": "RL Monster Chromo Steerer, Tapered leg fork",
+      "brakes": "Tektro FX 340 Rear U — levier : Tektro",
+      "crank": "100% heat treated Chromo 3pc Cranks,",
+      "bb": "Sealed Mid BB",
+      "chain": "KMC Z410",
+      "rims": "RL spec 36h Alloy",
+      "hubs": "Aluminum, Chromo 3/8\" Axle",
+      "hubsR": "Aluminum, Fully Sealed, Chromo 14mm Axle",
+      "spokes": "Black",
+      "tires": "Kenda Kranium 24 x 2.10Ó",
+      "headset": "Monster Integrated",
+      "stem": "Front Load, 50mm",
+      "bar": "Chromo 7.5\" Rise/ 28.5\" Wide 10¡ Back, 4¡ Up",
+      "grips": "Monster 151 Flangeless w/Plugs",
+      "post": "25.4",
+      "saddle": "Fat Monster Padded Combo Saddle",
+      "pedals": "Monster, Sealed Bearing, Ultra Low profile Resin Platform w/Chromo Spindle"
+     },
+     "id": "f1d77f6297",
+     "geoId": "bmx-redline-asset-24-1"
+    }
+   ]
+  },
+  {
+   "model": "Covet",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2014,
+    2015,
+    2016,
+    2017
+   ],
+   "geo": [
+    {
+     "years": [
+      2014
+     ],
+     "sizes": [
+      "One Size"
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       527
+      ],
+      "chainstay": [
+       349
+      ],
+      "bbHeight": [
+       300
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/redline-covet-2014/"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-redline-covet-1"
+    },
+    {
+     "years": [
+      2015
+     ],
+     "sizes": [
+      "One Size"
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       70
+      ],
+      "topTube": [
+       533
+      ],
+      "chainstay": [
+       349
+      ],
+      "bbHeight": [
+       300
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/redline-covet-2015/"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-redline-covet-2"
+    },
+    {
+     "years": [
+      2016,
+      2017
+     ],
+     "sizes": [
+      "One Size"
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       71
+      ],
+      "topTube": [
+       527
+      ],
+      "chainstay": [
+       356
+      ],
+      "bbHeight": [
+       300
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/redline-covet-2016/",
+      "https://bikes.fan/redline-covet-2017/"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-redline-covet-3"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2014",
+     "build": "Covet",
+     "title": "Redline Covet 2014",
+     "gen": "Covet",
+     "source": "https://bikes.fan/redline-covet-2014/",
+     "specs": {
+      "frame": "Full Chromo Double Butted, Machined Mid bb & Integrated HT",
+      "fork": "Monster Butted Chromo Fork",
+      "brakes": "Tektro FX70C Rear U-, 100% Removable mounts and hardware — levier : 2-Finger Promax",
+      "crank": "Device G7 2.5 piece Cranks",
+      "bb": "Sealed Mid BB",
+      "chain": "KMC K510HX",
+      "rims": "(F)Alienation Skylark / (R) Alienation Black Sheep",
+      "hubs": "Aluminum, Fully Sealed, Chromo 3/8\" Axle",
+      "hubsR": "Aluminum, Fully Sealed, Chromo 14mm Axle",
+      "spokes": "Black",
+      "tires": "Tioga StreetBlock 20 x 2.25\"",
+      "headset": "Integrated",
+      "stem": "Top Load, CNC, 53mm",
+      "bar": "Monster Chromo 8.75\" Rise/ 28.5\" Wide 12? Back, 1? Up",
+      "grips": "Monster 151 Flangeless w/Plugs",
+      "post": "25.4",
+      "saddle": "Device Fat Padded Pivotal Saddle",
+      "pedals": "Odyssey Twisted PC"
+     },
+     "id": "ae4ce19244",
+     "geoId": "bmx-redline-covet-1"
+    },
+    {
+     "year": "2015",
+     "build": "Covet",
+     "title": "Redline Covet 2015",
+     "gen": "Covet",
+     "source": "https://bikes.fan/redline-covet-2015/",
+     "specs": {
+      "frame": "Full Chromo, Double Butted, Machined Mid bb & Integrated HT",
+      "fork": "Butted Full Chromo Fork",
+      "brakes": "Tektro FX70C Rear U-, 100% Removable mounts and hardware — levier : 2-Finger Promax",
+      "crank": "Device G7 2.5 piece Cranks",
+      "bb": "Sealed Mid BB",
+      "chain": "KMC K510HX",
+      "rims": "(F)Alienation Skylark / (R) Alienation Black Sheep",
+      "hubs": "Aluminum, Fully Sealed, Chromo 3/8\" Axle",
+      "hubsR": "Aluminum, Fully Sealed, Chromo 14mm Axle",
+      "spokes": "Black",
+      "tires": "Kenda Ticket 20 x 2.25\"",
+      "headset": "Monster Integrated",
+      "stem": "Monster Top Load, CNC, 53mm",
+      "bar": "Monster Chromo 8.75\" Rise/ 28.5\" Wide 12? Back, 1? Up",
+      "grips": "Monster 151 Flangeless w/Plugs",
+      "post": "25.4",
+      "saddle": "Device Fat Padded Pivotal Saddle",
+      "pedals": "Monster, Sealed Bearing, Ultra Low profile Resin Platform w/Chromo Spindle"
+     },
+     "id": "2ac41a5ba5",
+     "geoId": "bmx-redline-covet-2"
+    },
+    {
+     "year": "2016",
+     "build": "Covet",
+     "title": "Redline Covet 2016",
+     "gen": "Covet",
+     "price": "699 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-covet-2016/",
+     "specs": {
+      "frame": "Full Chromo, Double Butted, Machined Mid bb & Integrated HT",
+      "fork": "Butted Full Chromo Fork",
+      "brakes": "Tektro FX70C Rear U-, 100% Removable mounts and hardware — levier : 2-Finger Promax",
+      "crank": "Device G7 2.5 piece Cranks",
+      "bb": "Sealed Mid BB",
+      "chain": "KMC K510HX",
+      "rims": "(F)Alienation Skylark / (R) Alienation Black Sheep",
+      "hubs": "Aluminum, Fully Sealed, Chromo 3/8\" Axle",
+      "hubsR": "Aluminum, Fully Sealed, Chromo 14mm Axle",
+      "spokes": "Black",
+      "tires": "20x2.20 Arisun Dare Devil Front / 20 x 2.10 Arisun Edge Rear",
+      "headset": "Monster Integrated",
+      "stem": "Monster Top Load, CNC, 53mm",
+      "bar": "Monster Chromo 8.75\" Rise/ 28.5\" Wide 12¡ Back, 1¡ Up",
+      "grips": "Monster 151 Flangeless w/Plugs",
+      "post": "25.4",
+      "saddle": "Monster Merica Fat Padded Pivotal Saddle",
+      "pedals": "Monster, Sealed Bearing, Ultra Low profile Resin Platform w/Chromo Spindle"
+     },
+     "id": "8529b9f879",
+     "geoId": "bmx-redline-covet-3"
+    },
+    {
+     "year": "2017",
+     "build": "Covet",
+     "title": "Redline Covet 2017",
+     "gen": "Covet",
+     "price": "549 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-covet-2017/",
+     "specs": {
+      "frame": "Full Chromo, Double Butted, Machined Mid bb & Integrated HT",
+      "fork": "Butted Full Chromo Fork",
+      "brakes": "Tektro FX70C Rear U-, 100% Removable mounts and hardware — levier : 2-Finger Promax",
+      "crank": "Monster 3 piece Cranks",
+      "bb": "Sealed Mid BB",
+      "chain": "KMC K510HX",
+      "rims": "(F)Alienation Skylark / (R) Alienation Black Sheep",
+      "hubs": "Aluminum, Fully Sealed, Chromo 3/8\" Axle",
+      "hubsR": "Aluminum, Fully Sealed, Chromo 14mm Axle",
+      "spokes": "Black",
+      "tires": "20x2.20 Arisun Dare Devil Front / 20 x 2.10 Arisun Edge Rear",
+      "headset": "Monster Integrated",
+      "stem": "Monster Top Load, CNC, 53mm",
+      "bar": "Monster Chromo 8.75\" Rise/ 28.5\" Wide 12¡ Back, 1¡ Up",
+      "grips": "Monster 151 Flangeless w/Plugs",
+      "post": "25.4",
+      "saddle": "Monster Merica Fat Padded Pivotal Saddle",
+      "pedals": "Monster, Sealed Bearing, Ultra Low profile Resin Platform w/Chromo Spindle"
+     },
+     "id": "d5f8010559",
+     "geoId": "bmx-redline-covet-3"
+    }
+   ]
+  },
+  {
+   "model": "Flight",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Race",
+   "category": "Race",
+   "rearSuspension": false,
+   "years": [
+    2014,
+    2015,
+    2016,
+    2017
+   ],
+   "geo": [
+    {
+     "years": [
+      2014
+     ],
+     "sizes": [
+      "One Size"
+     ],
+     "geometry": {
+      "headAngle": [
+       73
+      ],
+      "seatAngle": [
+       69
+      ],
+      "topTube": [
+       495
+      ],
+      "chainstay": [
+       353
+      ],
+      "bbHeight": [
+       279
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/redline-flight-expert-2014/"
+     ],
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-redline-flight-1"
+    },
+    {
+     "years": [
+      2015,
+      2016,
+      2017
+     ],
+     "sizes": [
+      "One Size"
+     ],
+     "geometry": {
+      "headAngle": [
+       73
+      ],
+      "seatAngle": [
+       69
+      ],
+      "topTube": [
+       495
+      ],
+      "chainstay": [
+       337
+      ],
+      "bbHeight": [
+       279
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/redline-flight-expert-2015/",
+      "https://bikes.fan/redline-flight-expert-2016/",
+      "https://bikes.fan/redline-flight-expert-2017/"
+     ],
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-redline-flight-2"
+    },
+    {
+     "years": [
+      2014
+     ],
+     "sizes": [
+      "One Size"
+     ],
+     "geometry": {
+      "headAngle": [
+       73
+      ],
+      "seatAngle": [
+       69
+      ],
+      "topTube": [
+       508
+      ],
+      "chainstay": [
+       353
+      ],
+      "bbHeight": [
+       284
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/redline-flight-expert-xl-2014/"
+     ],
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-redline-flight-3"
+    },
+    {
+     "years": [
+      2015,
+      2016,
+      2017
+     ],
+     "sizes": [
+      "One Size"
+     ],
+     "geometry": {
+      "headAngle": [
+       73
+      ],
+      "seatAngle": [
+       69
+      ],
+      "topTube": [
+       508
+      ],
+      "chainstay": [
+       337
+      ],
+      "bbHeight": [
+       284
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/redline-flight-expert-xl-2015/",
+      "https://bikes.fan/redline-flight-expert-xl-2016/",
+      "https://bikes.fan/redline-flight-expert-xl-2017/"
+     ],
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-redline-flight-4"
+    },
+    {
+     "years": [
+      2015,
+      2016,
+      2017
+     ],
+     "sizes": [
+      "One Size"
+     ],
+     "geometry": {
+      "headAngle": [
+       72
+      ],
+      "seatAngle": [
+       69
+      ],
+      "topTube": [
+       445
+      ],
+      "chainstay": [
+       318
+      ],
+      "bbHeight": [
+       267
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/redline-flight-mini-2015/",
+      "https://bikes.fan/redline-flight-mini-2016/",
+      "https://bikes.fan/redline-flight-mini-2017/"
+     ],
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-redline-flight-5"
+    },
+    {
+     "years": [
+      2015
+     ],
+     "sizes": [
+      "One Size"
+     ],
+     "geometry": {
+      "headAngle": [
+       74
+      ],
+      "seatAngle": [
+       70
+      ],
+      "topTube": [
+       533
+      ],
+      "chainstay": [
+       375
+      ],
+      "bbHeight": [
+       292
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/redline-flight-pro-xl-2015/"
+     ],
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-redline-flight-6"
+    },
+    {
+     "years": [
+      2014
+     ],
+     "sizes": [
+      "One Size"
+     ],
+     "geometry": {
+      "headAngle": [
+       74
+      ],
+      "seatAngle": [
+       70
+      ],
+      "topTube": [
+       551
+      ],
+      "chainstay": [
+       389
+      ],
+      "bbHeight": [
+       292
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/redline-flight-pro-xxl-2014/"
+     ],
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-redline-flight-7"
+    },
+    {
+     "years": [
+      2015
+     ],
+     "sizes": [
+      "One Size"
+     ],
+     "geometry": {
+      "headAngle": [
+       74
+      ],
+      "seatAngle": [
+       70
+      ],
+      "topTube": [
+       551
+      ],
+      "chainstay": [
+       375
+      ],
+      "bbHeight": [
+       292
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/redline-flight-pro-xxl-2015/"
+     ],
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-redline-flight-8"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2014",
+     "build": "Expert",
+     "title": "Redline Flight Expert 2014",
+     "gen": "Flight",
+     "source": "https://bikes.fan/redline-flight-expert-2014/",
+     "specs": {
+      "frame": "RL R7 Formed and Butted Tubing,Integrated HT, BB-86, Convertible Dropouts",
+      "fork": "Answer Scythe Pro Carbon Fiber Fork",
+      "brakes": "RL Spec Aluminum 85mm Linear, Directional cartridge pads — levier : Tektro",
+      "crank": "RL 165mm Microline 2pc Forged 6061 Aluminum",
+      "bb": "Sealed Press-Fit BB86",
+      "chain": "KMC HP6L Hollow Plate",
+      "rims": "Sun Assault SLI 36H",
+      "hubs": "Flight, Alum SB w/ Chromo Axle",
+      "hubsR": "Flight 15 Instant Cassette Hub, Alum, SB, 15mm Through Axle",
+      "spokes": "Stainless Steel 14G",
+      "tires": "Tioga PowerBlock 20 x 1-3/8\"",
+      "headset": "FSA Impact Integrated 1 1/8\"",
+      "stem": "RL Flight Forged+CNC Aluminum, 50mm W/M8 Bolts",
+      "bar": "RL Expert 6061 T-6 Aluminum,26\" W x 5.5\" T, 10¡ back, 2¡ up",
+      "grips": "RL Flight Locking 135mm",
+      "post": "RL Spec Aluminum Pivotal, Micro Adjust, 26.8mm",
+      "saddle": "Tioga D-Spyder S-Spec Pivota",
+      "pedals": "RL Spec Aluminum Platform 9/16"
+     },
+     "id": "d935285a2c",
+     "geoId": "bmx-redline-flight-1"
+    },
+    {
+     "year": "2015",
+     "build": "Expert",
+     "title": "Redline Flight Expert 2015",
+     "gen": "Flight",
+     "source": "https://bikes.fan/redline-flight-expert-2015/",
+     "specs": {
+      "frame": "Redline Proprietary R7 Formed and Butted Tubing. Integrated HT, Press-Fit BB-86, Convertible Dropouts",
+      "fork": "BOX Pro Lite Carbon “XL” w/Alloy Steer and 3/8 dropout",
+      "brakes": "Promax TX-131, 108mm, Directional cartridge pads — levier : Promax w/ Lock-on grip Integration",
+      "crank": "RL 165mm Microline 2pc Forged 6061 Aluminum",
+      "bb": "Sealed Press-Fit BB86",
+      "chain": "KMC HP6L Hollow Plate",
+      "rims": "Alienation Ankle Biters, 36h",
+      "hubs": "Flight, Alum SB w/Chromo Axle",
+      "hubsR": "Flight 120 Instant Cassette Hub, Alum, SB, 15mm Through Axle",
+      "spokes": "Stainless Steel 14G",
+      "tires": "Tioga PowerBlock 20 x 1-3/8\"",
+      "headset": "FSA Poly Carbonate Integrated 1 1/8\"",
+      "stem": "RL Flight Forged+CNC Aluminum, 50mm W/M8 Bolts",
+      "bar": "RL Expert 6061 T-6 Aluminum,26\" W x 5.5\" T, 10? back, 2? up",
+      "grips": "RL Flight Locking 145mm",
+      "post": "RL Spec Aluminum Pivotal, Micro Adjust, 26.8mm",
+      "saddle": "Tioga D-Spyder S-Spec Pivotal",
+      "pedals": "RL Spec Aluminum Platform 9/16"
+     },
+     "id": "51cf833a19",
+     "geoId": "bmx-redline-flight-2"
+    },
+    {
+     "year": "2016",
+     "build": "Expert",
+     "title": "Redline Flight Expert 2016",
+     "gen": "Flight",
+     "price": "1299 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-flight-expert-2016/",
+     "specs": {
+      "frame": "Redline Proprietary R7 Formed and Butted Tubing. Integrated HT, Press-Fit BB-86, Convertible Dropouts",
+      "fork": "BOX Pro Lite Carbon ÒXLÓ w/Alloy Steer and 3/8 dropout",
+      "brakes": "Promax TX-131, 108mm, Directional cartridge pads — levier : Promax w/ Lock-on grip Integration",
+      "crank": "RL 165mm Microline 2pc Forged 6061 Aluminum",
+      "bb": "Sealed Press-Fit BB86",
+      "chain": "KMC HP6L Hollow Plate",
+      "rims": "Alienation Ankle Biters, 36h",
+      "hubs": "Flight, Alum SB w/Chromo Axle",
+      "hubsR": "Flight 120 Instant Cassette Hub, Alum, SB, 15mm Through Axle",
+      "spokes": "Stainless Steel 14G",
+      "tires": "Tioga PowerBlock 20 x 1-3/8\"",
+      "headset": "FSA Poly Carbonate Integrated 1 1/8\"",
+      "stem": "RL Flight Forged+CNC Aluminum, 50mm W/M8 Bolts",
+      "bar": "RL Expert 6061 T-6 Aluminum,26\" W x 5.5\" T, 10¡ back, 2¡ up",
+      "grips": "RL Flight Locking 145mm",
+      "post": "RL Spec Aluminum Pivotal, Micro Adjust, 26.8mm",
+      "saddle": "Tioga D-Spyder S-Spec Pivotal",
+      "pedals": "RL Spec Aluminum Platform 9/16"
+     },
+     "id": "a5a6281670",
+     "geoId": "bmx-redline-flight-2"
+    },
+    {
+     "year": "2017",
+     "build": "Expert",
+     "title": "Redline Flight Expert 2017",
+     "gen": "Flight",
+     "price": "1099 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-flight-expert-2017/",
+     "specs": {
+      "frame": "Redline Proprietary R7 Formed and Butted Tubing. Integrated HT, Press-Fit BB-86, Convertible Dropouts",
+      "fork": "BOX Pro Lite Carbon ÒXLÓ w/Alloy Steer and 3/8 dropout",
+      "brakes": "Promax TX-131, 108mm, Directional cartridge pads — levier : Promax w/ Lock-on grip Integration",
+      "crank": "RL 165mm Microline 2pc Forged 6061 Aluminum",
+      "bb": "Sealed Press-Fit BB86",
+      "chain": "KMC HP6L Hollow Plate",
+      "rims": "Alienation Ankle Biters, 36h",
+      "hubs": "Flight, Alum SB w/Chromo Axle",
+      "hubsR": "Flight 120 Instant Cassette Hub, Alum, SB, 15mm Through Axle",
+      "spokes": "Stainless Steel 14G",
+      "tires": "Tioga PowerBlock 20 x 1-3/8\"",
+      "headset": "FSA Poly Carbonate Integrated 1 1/8\"",
+      "stem": "RL Flight Forged+CNC Aluminum, 50mm W/M8 Bolts",
+      "bar": "RL Expert 6061 T-6 Aluminum,26\" W x 5.5\" T, 10¡ back, 2¡ up",
+      "grips": "RL Flight Locking 145mm",
+      "post": "RL Spec Aluminum Pivotal, Micro Adjust, 26.8mm",
+      "saddle": "Tioga D-Spyder S-Spec Pivotal",
+      "pedals": "RL Spec Aluminum Platform 9/16"
+     },
+     "id": "752f4cb3de",
+     "geoId": "bmx-redline-flight-2"
+    },
+    {
+     "year": "2014",
+     "build": "Expert XL",
+     "title": "Redline Flight Expert XL 2014",
+     "gen": "Flight",
+     "source": "https://bikes.fan/redline-flight-expert-xl-2014/",
+     "specs": {
+      "frame": "RL R7 Formed and Butted Tubing,Integrated HT, BB-86, Convertible Dropouts",
+      "fork": "Answer Scythe Pro Carbon Fiber Fork",
+      "brakes": "RL Spec Aluminum 85mm Linear, Directional cartridge pads — levier : Tektro",
+      "crank": "RL 170mm Microline 2pc Forged 6061 Aluminum",
+      "bb": "Sealed Press-Fit BB86",
+      "chain": "KMC HP6L Hollow Plate",
+      "rims": "Sun Envy 36H",
+      "hubs": "Flight, Alum SB w/ Chromo Axle",
+      "hubsR": "Flight 15 Instant Cassette Hub, Alum, SB, 15mm Through Axle",
+      "spokes": "Stainless Steel 14G",
+      "tires": "Tioga PowerBlock (F)20 x 1.6\" / (R) 20 x 1.4\" Tires",
+      "headset": "FSA Impact Integrated 1 1/8\"",
+      "stem": "RL Flight Forged+CNC Aluminum, 50mm W/M8 Bolts",
+      "bar": "RL Expert XL Cromo, 28.5\" W x 6.5\" T, 12¡ Back, 1¡ up",
+      "grips": "RL Flight Locking 135mm",
+      "post": "RL Spec Aluminum Pivotal, Micro Adjust, 26.8mm",
+      "saddle": "Tioga D-Spyder S-Spec Pivota",
+      "pedals": "RL Spec Aluminum Platform 9/16"
+     },
+     "id": "e738bdba26",
+     "geoId": "bmx-redline-flight-3"
+    },
+    {
+     "year": "2015",
+     "build": "Expert XL",
+     "title": "Redline Flight Expert XL 2015",
+     "gen": "Flight",
+     "source": "https://bikes.fan/redline-flight-expert-xl-2015/",
+     "specs": {
+      "frame": "Redline Proprietary R7 Formed and Butted Tubing. Integrated HT, Press-Fit BB-86, Convertible Dropouts",
+      "fork": "BOX Pro Lite Carbon “XL” w/Alloy Steer and 3/8 dropout",
+      "brakes": "Promax TX-131, 108mm, Directional cartridge pads — levier : Promax w/ Lock-on grip Integration",
+      "crank": "RL 170mm Microline 2pc Forged 6061 Aluminum",
+      "bb": "Sealed Press-Fit BB86",
+      "chain": "KMC HP6L Hollow Plate",
+      "rims": "Alienation MIA, 36h",
+      "hubs": "Flight, Alum SB w/Chromo Axle",
+      "hubsR": "Flight 120 Instant Cassette Hub, Alum, SB, 15mm Through Axle",
+      "spokes": "Stainless Steel 14G",
+      "tires": "Tioga PowerBlock (F)20 x 1.6\" / (R) 20 x 1.4\" Tires",
+      "headset": "FSA Poly Carbonate Integrated 1 1/8\"",
+      "stem": "RL Flight Forged+CNC Aluminum, 50mm W/M8 Bolts",
+      "bar": "RL Expert XL Cromo, 28.5\" W x 6.5\" T, 12? Back, 1? up",
+      "grips": "RL Flight Locking 145mm",
+      "post": "RL Spec Aluminum Pivotal, Micro Adjust, 26.8mm",
+      "saddle": "Tioga D-Spyder S-Spec Pivotal",
+      "pedals": "RL Spec Aluminum Platform 9/16"
+     },
+     "id": "f8db7fdb7b",
+     "geoId": "bmx-redline-flight-4"
+    },
+    {
+     "year": "2016",
+     "build": "Expert XL",
+     "title": "Redline Flight Expert XL 2016",
+     "gen": "Flight",
+     "price": "1299 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-flight-expert-xl-2016/",
+     "specs": {
+      "frame": "Redline Proprietary R7 Formed and Butted Tubing. Integrated HT, Press-Fit BB-86, Convertible Dropouts",
+      "fork": "BOX Pro Lite Carbon ÒXLÓ w/Alloy Steer and 3/8 dropout",
+      "brakes": "Promax TX-131, 108mm, Directional cartridge pads — levier : Promax w/ Lock-on grip Integration",
+      "crank": "RL 170mm Microline 2pc Forged 6061 Aluminum",
+      "bb": "Sealed Press-Fit BB86",
+      "chain": "KMC HP6L Hollow Plate",
+      "rims": "Alienation MIA, 36h",
+      "hubs": "Flight, Alum SB w/Chromo Axle",
+      "hubsR": "Flight 120 Instant Cassette Hub, Alum, SB, 15mm Through Axle",
+      "spokes": "Stainless Steel 14G",
+      "tires": "Tioga PowerBlock (F)20 x 1.6\" / (R) 20 x 1.4\" Tires",
+      "headset": "FSA Poly Carbonate Integrated 1 1/8\"",
+      "stem": "RL Flight Forged+CNC Aluminum, 50mm W/M8 Bolts",
+      "bar": "RL Expert XL Cromo, 28.5\" W x 6.5\" T, 10¡ Back, 4¡ up",
+      "grips": "RL Flight Locking 145mm",
+      "post": "RL Spec Aluminum Pivotal, Micro Adjust, 26.8mm",
+      "saddle": "Tioga D-Spyder S-Spec Pivotal",
+      "pedals": "RL Spec Aluminum Platform 9/16"
+     },
+     "id": "cb347a79f0",
+     "geoId": "bmx-redline-flight-4"
+    },
+    {
+     "year": "2017",
+     "build": "Expert XL",
+     "title": "Redline Flight Expert XL 2017",
+     "gen": "Flight",
+     "price": "1099 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-flight-expert-xl-2017/",
+     "specs": {
+      "frame": "Redline Proprietary R7 Formed and Butted Tubing. Integrated HT, Press-Fit BB-86, Convertible Dropouts",
+      "fork": "BOX Pro Lite Carbon ÒXLÓ w/Alloy Steer and 3/8 dropout",
+      "brakes": "Promax TX-131, 108mm, Directional cartridge pads — levier : Promax w/ Lock-on grip Integration",
+      "crank": "RL 170mm Microline 2pc Forged 6061 Aluminum",
+      "bb": "Sealed Press-Fit BB86",
+      "chain": "KMC HP6L Hollow Plate",
+      "rims": "Alienation MIA, 36h",
+      "hubs": "Flight, Alum SB w/Chromo Axle",
+      "hubsR": "Flight 120 Instant Cassette Hub, Alum, SB, 15mm Through Axle",
+      "spokes": "Stainless Steel 14G",
+      "tires": "Tioga PowerBlock (F)20 x 1.6\" / (R) 20 x 1.4\" Tires",
+      "headset": "FSA Poly Carbonate Integrated 1 1/8\"",
+      "stem": "RL Flight Forged+CNC Aluminum, 50mm W/M8 Bolts",
+      "bar": "RL Expert XL Cromo, 28.5\" W x 6.5\" T, 10¡ Back, 4¡ up",
+      "grips": "RL Flight Locking 145mm",
+      "post": "RL Spec Aluminum Pivotal, Micro Adjust, 26.8mm",
+      "saddle": "Tioga D-Spyder S-Spec Pivotal",
+      "pedals": "RL Spec Aluminum Platform 9/16"
+     },
+     "id": "1c674c4292",
+     "geoId": "bmx-redline-flight-4"
+    },
+    {
+     "year": "2015",
+     "build": "Mini",
+     "title": "Redline Flight Mini 2015",
+     "gen": "Flight",
+     "source": "https://bikes.fan/redline-flight-mini-2015/",
+     "specs": {
+      "frame": "RL R6 Formed Tubing, Machined BB, Integrated 1\" Headtube",
+      "fork": "BOX Mini Carbon “XS”",
+      "brakes": "Promax MV-88, 85mm, Directional cartridge pads — levier : RL Spec",
+      "crank": "RL 140mm Microline 2pc Forged 6061 Aluminum",
+      "bb": "External Sealed Euro BB",
+      "chain": "KMC HP6L Hollow Plate",
+      "rims": "Alienation Ankle Biter, 28h",
+      "hubs": "Flight Alum SB w/Hollow Flight Axle & Race Skewer",
+      "hubsR": "Flight Alum SB Cassette w/Hollow Chromo Axle",
+      "spokes": "Stainless Steel 15G",
+      "tires": "Tioga PowerBlock 20 x 1-1/8\"",
+      "headset": "FSA Orbit IS 1\"Sealed",
+      "stem": "RL Microline Forged Aluminum, Laser etched, 40mm, Cromo Allen bolts",
+      "bar": "RL Mini 6061 T-6 Aluminum, 22\" W x 2.5\" T, 10? back, 2? up",
+      "grips": "Redline Mini Hex",
+      "post": "RL Microline Integrated Saddle post combo 22.2mm",
+      "saddle": "RL Microline Integrated Saddle post combo 22.2mm",
+      "pedals": "Redline Jr. Aluminum Platform / Chromo Axle"
+     },
+     "id": "fa5ef8a60f",
+     "geoId": "bmx-redline-flight-5"
+    },
+    {
+     "year": "2016",
+     "build": "Mini",
+     "title": "Redline Flight Mini 2016",
+     "gen": "Flight",
+     "price": "949 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-flight-mini-2016/",
+     "specs": {
+      "frame": "RL R6 Formed Tubing, Machined BB, Integrated 1\" Headtube",
+      "fork": "BOX Mini Carbon \"XS\"",
+      "brakes": "Promax MV-88, 85mm, Directional cartridge pads — levier : RL Spec",
+      "crank": "RL 140mm Microline 2pc Forged 6061 Aluminum",
+      "bb": "External Sealed Euro BB",
+      "chain": "KMC HP6L Hollow Plate",
+      "rims": "Alienation Ankle Biter, 28h",
+      "hubs": "Flight Alum SB w/Hollow Flight Axle & Race Skewer",
+      "hubsR": "Flight Alum SB Cassette w/Hollow Chromo Axle",
+      "spokes": "Stainless Steel 15G",
+      "tires": "Tioga PowerBlock 20 x 1-1/8\"",
+      "headset": "FSA Orbit IS 1\"Sealed",
+      "stem": "RL Microline Forged Aluminum, Laser etched, 40mm, Cromo Allen bolts",
+      "bar": "RL Mini 6061 T-6 Aluminum, 22\" W x 2.5\" T, 10¡ back, 2¡ up",
+      "grips": "Redline Mini Hex",
+      "post": "RL Microline Integrated Saddle post combo 22.2mm",
+      "saddle": "RL Microline Integrated Saddle post combo 22.2mm",
+      "pedals": "Redline Jr. Aluminum Platform / Chromo Axle"
+     },
+     "id": "31f582e9d9",
+     "geoId": "bmx-redline-flight-5"
+    },
+    {
+     "year": "2017",
+     "build": "Mini",
+     "title": "Redline Flight Mini 2017",
+     "gen": "Flight",
+     "price": "799 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-flight-mini-2017/",
+     "specs": {
+      "frame": "RL R6 Formed Tubing, Machined BB, Integrated 1\" Headtube",
+      "fork": "BOX Mini Carbon \"XS\"",
+      "brakes": "Promax MV-88, 85mm , Directional cartridge pads — levier : RL Spec",
+      "crank": "RL 140mm Microline 2pc Forged 6061 Aluminum",
+      "bb": "External Sealed Euro BB",
+      "chain": "KMC HP6L Hollow Plate",
+      "rims": "Alienation Ankle Biter, 28h",
+      "hubs": "Flight Alum SB w/Hollow Flight Axle & Race Skewer",
+      "hubsR": "Flight Alum SB Cassette w/Hollow Chromo Axle",
+      "spokes": "Stainless Steel 15G",
+      "tires": "Tioga PowerBlock 20 x 1-1/8\"",
+      "headset": "FSA Orbit IS 1\"Sealed",
+      "stem": "RL Microline Forged Aluminum , Laser etched, 40mm , Cromo Allen bolts",
+      "bar": "RL Mini 6061 T-6 Aluminum, 22\" W x 2.5\" T, 10¡ back , 2¡ up",
+      "grips": "Redline Mini Hex",
+      "post": "RL Microline Integrated Saddle post combo 22.2mm",
+      "saddle": "RL Microline Integrated Saddle post combo 22.2mm",
+      "pedals": "Redline Jr. Aluminum Platform / Chromo Axle"
+     },
+     "id": "f02e2c6eeb",
+     "geoId": "bmx-redline-flight-5"
+    },
+    {
+     "year": "2015",
+     "build": "Pro XL",
+     "title": "Redline Flight Pro XL 2015",
+     "gen": "Flight",
+     "source": "https://bikes.fan/redline-flight-pro-xl-2015/",
+     "specs": {
+      "frame": "Redline Proprietary R7 Formed and Butted Tubing. Integrated HT, Press-Fit BB-86, Convertible Dropouts",
+      "fork": "BOX Pro Carbon “X” w/ Chromo Steer and 3/8 dropout",
+      "brakes": "Promax TX-131, 108mm, Directional cartridge pads — levier : Promax w/ Lock-on grip Integration",
+      "crank": "Flight AL 180mm, Hollow Forged, 24mm Hollow Chromo Spindle",
+      "bb": "Sealed Press-Fit BB86",
+      "chain": "KMC Z610HX",
+      "rims": "Alienation Malice, 36H - Tubeless Compatible",
+      "hubs": "Flight, Alum SB w/Chromo Axle",
+      "hubsR": "Flight 120 Instant Cassette Hub, Alum, SB, 15mm Through Axle",
+      "spokes": "Stainless Steel 14G",
+      "tires": "Tioga PowerBand (F) 20 x 1.85\" / PowerBlock (R) 20 x 1.75\"",
+      "headset": "FSA Poly Carbonate Integrated 1 1/8\"",
+      "stem": "RL Flight Forged+CNC Aluminum, 55mm w/M8 Bolts",
+      "bar": "RL Pro Cromo, 28.25\" W x 8\" T, 12? Back, 1? up",
+      "grips": "RL Flight Locking 145mm",
+      "post": "RL Spec Aluminum Pivotal, Micro Adjust, 26.8mm",
+      "saddle": "Tioga D-Spyder S-Spec Pivotal",
+      "pedals": "RL Spec Aluminum Platform 9/16"
+     },
+     "id": "b869b8a826",
+     "geoId": "bmx-redline-flight-6"
+    },
+    {
+     "year": "2014",
+     "build": "Pro XXL",
+     "title": "Redline Flight Pro XXL 2014",
+     "gen": "Flight",
+     "source": "https://bikes.fan/redline-flight-pro-xxl-2014/",
+     "specs": {
+      "frame": "RL R7 Formed and Butted Tubing,Integrated HT, BB-86, Convertible Dropouts",
+      "fork": "Answer Scythe Pro Carbon Fiber Fork",
+      "brakes": "RL Spec Aluminum 85mm Linear, Directional cartridge pads — levier : Tektro",
+      "crank": "Flight AL 180mm, Hollow Forged, 24mm Hollow Chromo Spindle",
+      "bb": "Sealed Press-Fit BB86",
+      "chain": "KMC HP6L Hollow Plate",
+      "rims": "Sun Envy 36H",
+      "hubs": "Flight, Alum SB w/ Chromo Axle",
+      "hubsR": "Flight 15 Instant Cassette Hub, Alum, SB, 15mm Through Axle",
+      "spokes": "Stainless Steel 14G",
+      "tires": "Tioga PowerBand (F) 20 x 1.85\" / PowerBlock (R) 20 x 1.75\" Tires",
+      "headset": "FSA Impact Integrated 1 1/8\"",
+      "stem": "RL Flight Forged+CNC Aluminum, 55mm W/M8 Bolts",
+      "bar": "RL Pro Cromo, 28.5\" W x 8.25\" T, 12? Back, 1? up,",
+      "grips": "RL Flight Locking 145mm",
+      "post": "RL Spec Aluminum Pivotal, Micro Adjust, 26.8mm",
+      "saddle": "Tioga D-Spyder S-Spec Pivota",
+      "pedals": "RL Spec Aluminum Platform 9/16"
+     },
+     "id": "10e94203aa",
+     "geoId": "bmx-redline-flight-7"
+    },
+    {
+     "year": "2015",
+     "build": "Pro XXL",
+     "title": "Redline Flight Pro XXL 2015",
+     "gen": "Flight",
+     "source": "https://bikes.fan/redline-flight-pro-xxl-2015/",
+     "specs": {
+      "frame": "Redline Proprietary R7 Formed and Butted Tubing. Integrated HT, Press-Fit BB-86, Convertible Dropouts",
+      "fork": "BOX Pro Carbon “X” w/ Chromo Steer and 3/8 dropout",
+      "brakes": "Promax TX-131, 108mm, Directional cartridge pads — levier : Promax w/ Lock-on grip Integration",
+      "crank": "Flight AL 180mm, Hollow Forged, 24mm Hollow Chromo Spindle",
+      "bb": "Sealed Press-Fit BB86",
+      "chain": "KMC Z610HX",
+      "rims": "Alienation Malice, 36H - Tubeless Compatible",
+      "hubs": "Flight, Alum SB w/ Chromo Axle",
+      "hubsR": "Flight 120 Instant Cassette Hub, Alum, SB, 15mm Through Axle",
+      "spokes": "Stainless Steel 14G",
+      "tires": "Tioga PowerBand (F) 20 x 1.85\" / PowerBlock (R) 20 x 1.75\"",
+      "headset": "FSA Poly Carbonate Integrated 1 1/8\"",
+      "stem": "RL Flight Forged+CNC Aluminum, 55mm w/M8 Bolts",
+      "bar": "RL Pro Cromo, 28.25\" W x 8.25\" T, 12? Back, 1? up",
+      "grips": "RL Flight Locking 145mm",
+      "post": "RL Spec Aluminum Pivotal, Micro Adjust, 26.8mm",
+      "saddle": "Tioga D-Spyder S-Spec Pivotal",
+      "pedals": "RL Spec Aluminum Platform 9/16"
+     },
+     "id": "141ce0f683",
+     "geoId": "bmx-redline-flight-8"
+    }
+   ]
+  },
+  {
+   "model": "Flight Carbon",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Race",
+   "category": "Race",
+   "rearSuspension": false,
+   "years": [
+    2014
+   ],
+   "geo": [
+    {
+     "years": [
+      2014
+     ],
+     "sizes": [
+      "One Size"
+     ],
+     "geometry": {
+      "headAngle": [
+       74
+      ],
+      "seatAngle": [
+       70
+      ],
+      "topTube": [
+       533
+      ],
+      "chainstay": [
+       389
+      ],
+      "bbHeight": [
+       292
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/redline-flight-carbon-pro-xl-2014/"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Carbone"
+     },
+     "id": "bmx-redline-flight-carbon-1"
+    },
+    {
+     "years": [
+      2014
+     ],
+     "sizes": [
+      "One Size"
+     ],
+     "geometry": {
+      "headAngle": [
+       74
+      ],
+      "seatAngle": [
+       70
+      ],
+      "topTube": [
+       551
+      ],
+      "chainstay": [
+       389
+      ],
+      "bbHeight": [
+       292
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/redline-flight-carbon-pro-xxl-2014/"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Carbone"
+     },
+     "id": "bmx-redline-flight-carbon-2"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2014",
+     "build": "Pro XL",
+     "title": "Redline Flight Carbon Pro XL 2014",
+     "gen": "Flight Carbon",
+     "source": "https://bikes.fan/redline-flight-carbon-pro-xl-2014/",
+     "specs": {
+      "frame": "Flight Carbon Fiber with Alum inserts, BB-86, Convertible Dropouts",
+      "fork": "AnswerDagger Pro Carbon Fiber Fork",
+      "brakes": "Shimano DXR — levier : Shimano DXR",
+      "crank": "Shimano DXR, 24mm Chromo Spindle, 180mm Press-Fit BB-86",
+      "bb": "BB86/BB92, press-fit",
+      "chain": "KMC Z610HX",
+      "rims": "Sun Envy 36H",
+      "hubs": "Flight, Alum SB, 15mm Through Axle",
+      "hubsR": "Flight 15 Instant Cassette Hub, Alum, SB, 15mm Through Axle",
+      "spokes": "Stainless Steel 14G",
+      "tires": "Tioga PowerBand S-Spec F. 20 x 1.85\" / PowerBlock S-Spec R. 20 x 1.75\"",
+      "headset": "FSA ImpactI Integrated 1 1/8\"",
+      "stem": "RL Flight Forged+CNC Aluminum, 55mm W/M8 Bolts",
+      "bar": "RL Pro Cromo, 28.5\" W x 8\" T, 12? Back, 1? up,",
+      "grips": "RL Flight Locking 145mm",
+      "post": "RL Spec Aluminum Pivotal, Micro Adjust, 26.8mm",
+      "saddle": "Tioga D-Spyder S-Spec Pivota",
+      "pedals": "RL Spec Aluminum Platform 9/16"
+     },
+     "id": "263ab034ef",
+     "geoId": "bmx-redline-flight-carbon-1"
+    },
+    {
+     "year": "2014",
+     "build": "Pro XXL",
+     "title": "Redline Flight Carbon Pro XXL 2014",
+     "gen": "Flight Carbon",
+     "source": "https://bikes.fan/redline-flight-carbon-pro-xxl-2014/",
+     "specs": {
+      "frame": "Flight Carbon Fiber with Alum inserts, BB-86, Convertible Dropouts",
+      "fork": "AnswerDagger Pro Carbon Fiber Fork",
+      "brakes": "Shimano DXR — levier : Shimano DXR",
+      "crank": "Shimano DXR, 24mm Chromo Spindle, 180mm Press-Fit BB-86",
+      "bb": "BB86/BB92, press-fit",
+      "chain": "KMC Z610HX",
+      "rims": "Sun Envy 36H",
+      "hubs": "Flight, Alum SB, 15mm Through Axle",
+      "hubsR": "Flight 15 Instant Cassette Hub, Alum, SB, 15mm Through Axle",
+      "spokes": "Stainless Steel 14G",
+      "tires": "Tioga PowerBand S-Spec F. 20 x 1.85\" / PowerBlock S-Spec R. 20 x 1.75\"",
+      "headset": "FSA ImpactI Integrated 1 1/8\"",
+      "stem": "RL Flight Forged+CNC Aluminum, 55mm W/M8 Bolts",
+      "bar": "RL Pro Cromo, 28.5\" W x 8\" T, 12? Back, 1? up,",
+      "grips": "RL Flight Locking 145mm",
+      "post": "RL Spec Aluminum Pivotal, Micro Adjust, 26.8mm",
+      "saddle": "Tioga D-Spyder S-Spec Pivota",
+      "pedals": "RL Spec Aluminum Platform 9/16"
+     },
+     "id": "6098d0c739",
+     "geoId": "bmx-redline-flight-carbon-2"
+    }
+   ]
+  },
+  {
+   "model": "Flight Micro 18\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [
+    2015
+   ],
+   "geo": [
+    {
+     "years": [
+      2015
+     ],
+     "sizes": [
+      "One Size"
+     ],
+     "geometry": {
+      "headAngle": [
+       72
+      ],
+      "seatAngle": [
+       69
+      ],
+      "topTube": [
+       419
+      ],
+      "chainstay": [
+       279
+      ],
+      "bbHeight": [
+       234
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/redline-flight-micro-2015/"
+     ],
+     "frame": {
+      "wheel": "18\""
+     },
+     "id": "bmx-redline-flight-micro-18-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2015",
+     "build": "Flight Micro 18\"",
+     "title": "Redline Flight Micro 2015",
+     "gen": "Flight Micro 18\"",
+     "source": "https://bikes.fan/redline-flight-micro-2015/",
+     "specs": {
+      "frame": "RL R6 Formed Tubing, Machined BB, Integrated 1\" Headtube",
+      "fork": "RL R6 Aluminum, Tapered aero fork legs",
+      "brakes": "Promax MV-88, 85mm, Directional cartridge pads — levier : RL Spec",
+      "crank": "RL 130mm Microline 2pc Forged 6061 Aluminum",
+      "bb": "External Sealed Euro BB",
+      "chain": "KMC HP6L Hollow Plate",
+      "rims": "18X1Ò Alienation Ankle Biter 24h",
+      "hubs": "Flight Alum SB w/Hollow Flight Axle & Race Skewer",
+      "hubsR": "Flight Alum SB Cassette w/Hollow Chromo Axle",
+      "spokes": "Stainless Steel 15G",
+      "tires": "Vee Speedster 18 x 1\"",
+      "headset": "FSA Orbit IS 1\"Sealed",
+      "stem": "RL Microline Forged Aluminum, Laser etched, 40mm, Cromo Allen bolts",
+      "bar": "RL Micro 6061 T-6 Aluminum 20\"W x 1.5\"T, 10? back, 2? up",
+      "grips": "Redline Mini Hex",
+      "post": "RL Microline Integrated Saddle post combo 22.2mm",
+      "saddle": "RL Microline Integrated Saddle post combo 22.2mm",
+      "pedals": "Redline Jr. Aluminum Platform / Chromo Axle"
+     },
+     "id": "51e3a233b3",
+     "geoId": "bmx-redline-flight-micro-18-1"
+    }
+   ]
+  },
+  {
+   "model": "Flight Pro",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2014,
+    2015,
+    2017
+   ],
+   "geo": [
+    {
+     "years": [
+      2014
+     ],
+     "sizes": [
+      "One Size"
+     ],
+     "geometry": {
+      "headAngle": [
+       74
+      ],
+      "seatAngle": [
+       70
+      ],
+      "topTube": [
+       521
+      ],
+      "chainstay": [
+       366
+      ],
+      "bbHeight": [
+       287
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/redline-flight-pro-2014/"
+     ],
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-redline-flight-pro-1"
+    },
+    {
+     "years": [
+      2015,
+      2017
+     ],
+     "sizes": [
+      "One Size"
+     ],
+     "geometry": {
+      "headAngle": [
+       74
+      ],
+      "seatAngle": [
+       70
+      ],
+      "topTube": [
+       521
+      ],
+      "chainstay": [
+       349
+      ],
+      "bbHeight": [
+       287
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/redline-flight-pro-2015/",
+      "https://bikes.fan/redline-flight-pro-2017/"
+     ],
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-redline-flight-pro-2"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2014",
+     "build": "Flight Pro",
+     "title": "Redline Flight Pro 2014",
+     "gen": "Flight Pro",
+     "source": "https://bikes.fan/redline-flight-pro-2014/",
+     "specs": {
+      "frame": "RL R7 Formed and Butted Tubing,Integrated HT, BB-86, Convertible Dropouts",
+      "fork": "Answer Scythe Pro Carbon Fiber Fork",
+      "brakes": "RL Spec Aluminum 85mm Linear, Directional cartridge pads — levier : Tektro",
+      "crank": "Flight AL 175mm, Hollow Forged, 24mm Hollow Chromo Spindle",
+      "bb": "Sealed Press-Fit BB86",
+      "chain": "KMC HP6L Hollow Plate",
+      "rims": "Sun Envy 36H",
+      "hubs": "Flight, Alum SB w/ Chromo Axle",
+      "hubsR": "Flight 15 Instant Cassette Hub, Alum, SB, 15mm Through Axle",
+      "spokes": "Stainless Steel 14G",
+      "tires": "Tioga PowerBand (F) 20 x 1.85\" / PowerBlock (R) 20 x 1.75\" Tires",
+      "headset": "FSA Impact Integrated 1 1/8\"",
+      "stem": "RL Flight Forged+CNC Aluminum, 50mm W/M8 Bolts",
+      "bar": "RL Pro Cromo, 28.5\" W x 7.5\" T, 12¡ Back, 1¡ up,",
+      "grips": "RL Flight Locking 145mm",
+      "post": "RL Spec Aluminum Pivotal, Micro Adjust, 26.8mm",
+      "saddle": "Tioga D-Spyder S-Spec Pivota",
+      "pedals": "RL Spec Aluminum Platform 9/16"
+     },
+     "id": "39b01772b5",
+     "geoId": "bmx-redline-flight-pro-1"
+    },
+    {
+     "year": "2015",
+     "build": "Flight Pro",
+     "title": "Redline Flight Pro 2015",
+     "gen": "Flight Pro",
+     "source": "https://bikes.fan/redline-flight-pro-2015/",
+     "specs": {
+      "frame": "Redline Proprietary R7 Formed and Butted Tubing. Integrated HT, Press-Fit BB-86, Convertible Dropouts",
+      "fork": "BOX Pro Carbon “X” w/ Chromo Steer and 3/8 dropout",
+      "brakes": "Promax TX-131, 108mm, Directional cartridge pads — levier : Promax w/ Lock-on grip Integration",
+      "crank": "Flight AL 175mm, Hollow Forged, 24mm Hollow Chromo Spindle",
+      "bb": "Sealed Press-Fit BB86",
+      "chain": "KMC Z610HX",
+      "rims": "Alienation Malice, 36H - Tubeless Compatible",
+      "hubs": "Flight, Alum SB w/Chromo Axle",
+      "hubsR": "Flight 120 Instant Cassette Hub, Alum, SB, 15mm Through Axle",
+      "spokes": "Stainless Steel 14G",
+      "tires": "Tioga PowerBand (F) 20 x 1.85\" / PowerBlock (R) 20 x 1.75\"",
+      "headset": "FSA Poly Carbonate Integrated 1 1/8\"",
+      "stem": "RL Flight Forged+CNC Aluminum, 55mm w/M8 Bolts",
+      "bar": "RL Pro Cromo, 28.25\" W x 7.5\" T, 12? Back, 1? up",
+      "grips": "RL Flight Locking 145mm",
+      "post": "RL Spec Aluminum Pivotal, Micro Adjust, 26.8mm",
+      "saddle": "Tioga D-Spyder S-Spec Pivotal",
+      "pedals": "RL Spec Aluminum Platform 9/16"
+     },
+     "id": "4a7489f885",
+     "geoId": "bmx-redline-flight-pro-2"
+    },
+    {
+     "year": "2017",
+     "build": "Flight Pro",
+     "title": "Redline Flight Pro 2017",
+     "gen": "Flight Pro",
+     "price": "1199 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-flight-pro-2017/",
+     "specs": {
+      "frame": "Redline Proprietary R7 Formed and Butted Tubing. Integrated HT, Press-Fit BB-86, Convertible Dropouts",
+      "fork": "BOX Pro Carbon ÒXÓ w/ Chromo Steer and 3/8 dropout",
+      "brakes": "Promax TX-131, 108mm, Directional cartridge pads — levier : Promax w/ Lock-on grip Integration",
+      "crank": "Flight AL 175mm, Hollow Forged, 24mm Hollow Chromo Spindle",
+      "bb": "Sealed Press-Fit BB86",
+      "chain": "KMC Z610HX",
+      "rims": "Alienation Malice, 36H - Tubeless Compatible",
+      "hubs": "Flight, Alum SB w/Chromo Axle",
+      "hubsR": "Flight 120 Instant Cassette Hub, Alum, SB, 15mm Through Axle",
+      "spokes": "Stainless Steel 14G",
+      "tires": "Tioga PowerBand (F) 20 x 1.85\" / PowerBlock (R) 20 x 1.75\"",
+      "headset": "FSA Poly Carbonate Integrated 1 1/8\"",
+      "stem": "RL Flight Forged+CNC Aluminum, 55mm w/M8 Bolts",
+      "bar": "RL Pro Cromo, 28.25\" W x 7.5\" T, 10¡ Back, 4¡ up",
+      "grips": "RL Flight Locking 145mm",
+      "post": "RL Spec Aluminum Pivotal, Micro Adjust, 26.8mm",
+      "saddle": "Tioga D-Spyder S-Spec Pivotal",
+      "pedals": "RL Spec Aluminum Platform 9/16"
+     },
+     "id": "8c5933696b",
+     "geoId": "bmx-redline-flight-pro-2"
+    }
+   ]
+  },
+  {
+   "model": "Flight Pro 24\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [
+    2015,
+    2016,
+    2017
+   ],
+   "geo": [
+    {
+     "years": [
+      2015,
+      2016,
+      2017
+     ],
+     "sizes": [
+      "One Size"
+     ],
+     "geometry": {
+      "headAngle": [
+       74
+      ],
+      "seatAngle": [
+       70
+      ],
+      "topTube": [
+       554
+      ],
+      "chainstay": [
+       366
+      ],
+      "bbHeight": [
+       305
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/redline-flight-pro-24-2015/",
+      "https://bikes.fan/redline-flight-pro-24-2016/",
+      "https://bikes.fan/redline-flight-pro-24-2017/"
+     ],
+     "frame": {
+      "wheel": "24\""
+     },
+     "id": "bmx-redline-flight-pro-24-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2015",
+     "build": "Flight Pro 24\"",
+     "title": "Redline Flight Pro 24 2015",
+     "gen": "Flight Pro 24\"",
+     "source": "https://bikes.fan/redline-flight-pro-24-2015/",
+     "specs": {
+      "frame": "Redline Proprietary R7 Formed and Butted Tubing. Integrated HT, Press-Fit BB-86, Convertible Dropouts",
+      "fork": "BOX Pro Carbon “X” w/ Chromo Steer and 3/8 dropout",
+      "brakes": "Promax TX-131, 108mm, Directional cartridge pads — levier : Promax w/ Lock-on grip Integration",
+      "crank": "Flight AL 180mm, Hollow Forged, 24mm Hollow Chromo Spindle",
+      "bb": "Sealed Press-Fit BB86",
+      "chain": "KMC Z610HX",
+      "rims": "Alienation Malice, 36H - Tubeless Compatible",
+      "hubs": "Flight, Alum SB w/ Chromo Axle",
+      "hubsR": "Flight 120 Instant Cassette Hub, Alum, SB, 15mm Through Axle",
+      "spokes": "Stainless Steel 14G",
+      "tires": "Tioga PowerBlock (F) 24 x 1.75\" / (R) 24 x 1.6\"",
+      "headset": "FSA Poly Carbonate Integrated 1 1/8\"",
+      "stem": "RL Flight Forged+CNC Aluminum, 55mm w/M8 Bolts",
+      "bar": "RL Cromo, 28.25\" W x5.5\" T, 12? Back, 1? up",
+      "grips": "RL Flight Locking 145mm",
+      "post": "RL Spec Aluminum Pivotal, Micro Adjust, 26.8mm",
+      "saddle": "Tioga D-Spyder S-Spec Pivotal",
+      "pedals": "RL Spec Aluminum Platform 9/16"
+     },
+     "id": "99ec3c69a7",
+     "geoId": "bmx-redline-flight-pro-24-1"
+    },
+    {
+     "year": "2016",
+     "build": "Flight Pro 24\"",
+     "title": "Redline Flight Pro 24 2016",
+     "gen": "Flight Pro 24\"",
+     "price": "1499 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-flight-pro-24-2016/",
+     "specs": {
+      "frame": "Redline Proprietary R7 Formed and Butted Tubing. Integrated HT, Press-Fit BB-86, Convertible Dropouts",
+      "fork": "BOX Pro Carbon ÒXÓ w/ Chromo Steer and 3/8 dropout",
+      "brakes": "Promax TX-131, 108mm, Directional cartridge pads — levier : Promax w/ Lock-on grip Integration",
+      "crank": "Flight AL 180mm, Hollow Forged, 24mm Hollow Chromo Spindle",
+      "bb": "Sealed Press-Fit BB86",
+      "chain": "KMC Z610HX",
+      "rims": "Alienation Malice, 36H - Tubeless Compatible",
+      "hubs": "Flight, Alum SB w/ Chromo Axle",
+      "hubsR": "Flight 120 Instant Cassette Hub, Alum, SB, 15mm Through Axle",
+      "spokes": "Stainless Steel 14G",
+      "tires": "Tioga PowerBlock (F) 24 x 1.75\" / (R) 24 x 1.6\"",
+      "headset": "FSA Poly Carbonate Integrated 1 1/8\"",
+      "stem": "RL Flight Forged+CNC Aluminum, 55mm w/M8 Bolts",
+      "bar": "RL Cromo, 28.25\" W x 5.5\" T, 10¡ Back, 4¡ up",
+      "grips": "RL Flight Locking 145mm",
+      "post": "RL Spec Aluminum Pivotal, Micro Adjust, 26.8mm",
+      "saddle": "Tioga D-Spyder S-Spec Pivotal",
+      "pedals": "RL Spec Aluminum Platform 9/16"
+     },
+     "id": "3054e99dc2",
+     "geoId": "bmx-redline-flight-pro-24-1"
+    },
+    {
+     "year": "2017",
+     "build": "Flight Pro 24\"",
+     "title": "Redline Flight Pro 24 2017",
+     "gen": "Flight Pro 24\"",
+     "price": "1199 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-flight-pro-24-2017/",
+     "specs": {
+      "frame": "Redline Proprietary R7 Formed and Butted Tubing. Integrated HT, Press-Fit BB-86, Convertible Dropouts",
+      "fork": "BOX Pro Carbon ÒXÓ w/ Chromo Steer and 3/8 dropout",
+      "brakes": "Promax TX-131, 108mm, Directional cartridge pads — levier : Promax w/ Lock-on grip Integration",
+      "crank": "Flight AL 180mm, Hollow Forged, 24mm Hollow Chromo Spindle",
+      "bb": "Sealed Press-Fit BB86",
+      "chain": "KMC Z610HX",
+      "rims": "Alienation Malice, 36H - Tubeless Compatible",
+      "hubs": "Flight, Alum SB w/ Chromo Axle",
+      "hubsR": "Flight 120 Instant Cassette Hub, Alum, SB, 15mm Through Axle",
+      "spokes": "Stainless Steel 14G",
+      "tires": "Tioga PowerBlock (F) 24 x 1.75\" / (R) 24 x 1.6\"",
+      "headset": "FSA Poly Carbonate Integrated 1 1/8\"",
+      "stem": "RL Flight Forged+CNC Aluminum, 55mm w/M8 Bolts",
+      "bar": "RL Cromo, 28.25\" W x 5.5\" T, 10¡ Back, 4¡ up",
+      "grips": "RL Flight Locking 145mm",
+      "post": "RL Spec Aluminum Pivotal, Micro Adjust, 26.8mm",
+      "saddle": "Tioga D-Spyder S-Spec Pivotal",
+      "pedals": "RL Spec Aluminum Platform 9/16"
+     },
+     "id": "0ccbd783d8",
+     "geoId": "bmx-redline-flight-pro-24-1"
+    }
+   ]
+  },
+  {
+   "model": "Flight XXL",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Race",
+   "category": "Race",
+   "rearSuspension": false,
+   "years": [
+    2016,
+    2017
+   ],
+   "geo": [
+    {
+     "years": [
+      2016,
+      2017
+     ],
+     "sizes": [
+      "One Size"
+     ],
+     "geometry": {
+      "headAngle": [
+       74
+      ],
+      "seatAngle": [
+       70
+      ],
+      "topTube": [
+       551
+      ],
+      "chainstay": [
+       375
+      ],
+      "bbHeight": [
+       292
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/redline-flight-pro-xl-and-xxl-2016/",
+      "https://bikes.fan/redline-flight-pro-xl-and-xxl-2017/"
+     ],
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-redline-flight-xxl-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2016",
+     "build": "Pro XL",
+     "title": "Redline Flight Pro XL and XXL 2016",
+     "gen": "Flight XXL",
+     "price": "1499 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-flight-pro-xl-and-xxl-2016/",
+     "specs": {
+      "frame": "Redline Proprietary R7 Formed and Butted Tubing. Integrated HT, Press-Fit BB-86, Convertible Dropouts",
+      "fork": "BOX Pro Carbon ÒXÓ w/ Chromo Steer and 3/8 dropout",
+      "brakes": "Promax TX-131, 108mm, Directional cartridge pads — levier : Promax w/ Lock-on grip Integration",
+      "crank": "Flight AL 180mm, Hollow Forged, 24mm Hollow Chromo Spindle",
+      "bb": "Sealed Press-Fit BB86",
+      "chain": "KMC Z610HX",
+      "rims": "Alienation Malice, 36H - Tubeless Compatible",
+      "hubs": "Flight, Alum SB w/Chromo Axle",
+      "hubsR": "Flight 120 Instant Cassette Hub, Alum, SB, 15mm Through Axle",
+      "spokes": "Stainless Steel 14G",
+      "tires": "Tioga PowerBand (F) 20 x 1.85\" / PowerBlock (R) 20 x 1.75\"",
+      "headset": "FSA Poly Carbonate Integrated 1 1/8\"",
+      "stem": "RL Flight Forged+CNC Aluminum, 55mm w/M8 Bolts",
+      "bar": "RL Pro Cromo, 28.25\" W x 8\" T, 10¡ Back, 4¡ up",
+      "grips": "RL Flight Locking 145mm",
+      "post": "RL Spec Aluminum Pivotal, Micro Adjust, 26.8mm",
+      "saddle": "Tioga D-Spyder S-Spec Pivotal",
+      "pedals": "RL Spec Aluminum Platform 9/16"
+     },
+     "id": "2d6de631d4",
+     "geoId": "bmx-redline-flight-xxl-1"
+    },
+    {
+     "year": "2017",
+     "build": "Pro XL",
+     "title": "Redline Flight Pro XL and XXL 2017",
+     "gen": "Flight XXL",
+     "price": "1199 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-flight-pro-xl-and-xxl-2017/",
+     "specs": {
+      "frame": "Redline Proprietary R7 Formed and Butted Tubing. Integrated HT, Press-Fit BB-86, Convertible Dropouts",
+      "fork": "BOX Pro Carbon ÒXÓ w/ Chromo Steer and 3/8 dropout",
+      "brakes": "Promax TX-131, 108mm, Directional cartridge pads — levier : Promax w/ Lock-on grip Integration",
+      "crank": "Flight AL 180mm, Hollow Forged, 24mm Hollow Chromo Spindle",
+      "bb": "Sealed Press-Fit BB86",
+      "chain": "KMC Z610HX",
+      "rims": "Alienation Malice, 36H - Tubeless Compatible",
+      "hubs": "Flight, Alum SB w/Chromo Axle",
+      "hubsR": "Flight 120 Instant Cassette Hub, Alum, SB, 15mm Through Axle",
+      "spokes": "Stainless Steel 14G",
+      "tires": "Tioga PowerBand (F) 20 x 1.85\" / PowerBlock (R) 20 x 1.75\"",
+      "headset": "FSA Poly Carbonate Integrated 1 1/8\"",
+      "stem": "RL Flight Forged+CNC Aluminum, 55mm w/M8 Bolts",
+      "bar": "RL Pro Cromo, 28.25\" W x 8\" T, 10¡ Back, 4¡ up",
+      "grips": "RL Flight Locking 145mm",
+      "post": "RL Spec Aluminum Pivotal, Micro Adjust, 26.8mm",
+      "saddle": "Tioga D-Spyder S-Spec Pivotal",
+      "pedals": "RL Spec Aluminum Platform 9/16"
+     },
+     "id": "0609b6e2c1",
+     "geoId": "bmx-redline-flight-xxl-1"
+    }
+   ]
+  },
+  {
+   "model": "MX",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Race",
+   "category": "Race",
+   "rearSuspension": false,
+   "years": [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018
+   ],
+   "geo": [
+    {
+     "years": [
+      2014
+     ],
+     "sizes": [
+      "One Size"
+     ],
+     "geometry": {
+      "headAngle": [
+       74
+      ],
+      "seatAngle": [
+       70
+      ],
+      "topTube": [
+       527
+      ],
+      "chainstay": [
+       394
+      ],
+      "bbHeight": [
+       292
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/redline-mx-20-2014/"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-redline-mx-1"
+    },
+    {
+     "years": [
+      2015
+     ],
+     "sizes": [
+      "One Size"
+     ],
+     "geometry": {
+      "headAngle": [
+       74
+      ],
+      "seatAngle": [
+       70
+      ],
+      "topTube": [
+       514
+      ],
+      "chainstay": [
+       394
+      ],
+      "bbHeight": [
+       292
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/redline-mx-20-2015/"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-redline-mx-2"
+    },
+    {
+     "years": [
+      2014,
+      2015,
+      2016,
+      2017
+     ],
+     "sizes": [
+      "One Size"
+     ],
+     "geometry": {
+      "headAngle": [
+       73
+      ],
+      "seatAngle": [
+       69
+      ],
+      "topTube": [
+       495
+      ],
+      "chainstay": [
+       349
+      ],
+      "bbHeight": [
+       290
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/redline-mx-expert-2014/",
+      "https://bikes.fan/redline-mx-expert-2015/",
+      "https://bikes.fan/redline-mx-expert-2016/",
+      "https://bikes.fan/redline-mx-expert-2017/"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-redline-mx-3"
+    },
+    {
+     "years": [
+      2015,
+      2016,
+      2017,
+      2018
+     ],
+     "sizes": [
+      "One Size"
+     ],
+     "geometry": {
+      "headAngle": [
+       73
+      ],
+      "seatAngle": [
+       69
+      ],
+      "topTube": [
+       508
+      ],
+      "chainstay": [
+       351
+      ],
+      "bbHeight": [
+       284
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/redline-mx-expert-xl-2015/",
+      "https://bikes.fan/redline-mx-expert-xl-2016/",
+      "https://bikes.fan/redline-mx-expert-xl-2017/",
+      "https://bikes.fan/redline-mx-expert-xl-2018/"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-redline-mx-4"
+    },
+    {
+     "years": [
+      2014,
+      2015,
+      2016,
+      2017,
+      2018
+     ],
+     "sizes": [
+      "One Size"
+     ],
+     "geometry": {
+      "headAngle": [
+       72
+      ],
+      "seatAngle": [
+       69
+      ],
+      "topTube": [
+       457
+      ],
+      "chainstay": [
+       333
+      ],
+      "bbHeight": [
+       267
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/redline-mx-mini-2014/",
+      "https://bikes.fan/redline-mx-mini-2015/",
+      "https://bikes.fan/redline-mx-mini-2016/",
+      "https://bikes.fan/redline-mx-mini-2017/",
+      "https://bikes.fan/redline-mx-mini-2018/"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-redline-mx-5"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2014",
+     "build": "MX",
+     "title": "Redline MX 20 2014",
+     "gen": "MX",
+     "source": "https://bikes.fan/redline-mx-20-2014/",
+     "specs": {
+      "frame": "6061 Aluminum,Integrated HT, Ovalized Anti-Flex Stays",
+      "fork": "RL Race Chromo Steer, Taperd leg, 30mm Off set",
+      "brakes": "Tektro 918 Linear — levier : Tektro",
+      "crank": "RL Chromo 175mm 3pc Cranks",
+      "bb": "Sealed Euro",
+      "chain": "KMC Z410",
+      "rims": "Race 20 x 1.75",
+      "hubs": "RL Aluminum",
+      "hubsR": "RL Aluminum Flip-Flop",
+      "spokes": "Black 14g",
+      "tires": "Tioga PowerBlock (F)20 x 1.9 / (R)20 x 1.75\" Tires",
+      "headset": "Integrated 1 1/8\"",
+      "stem": "RL Hollowpoint Aluminum 56mm Threadless with M8 bolts",
+      "bar": "RL Race 8\", 12? Back 1? Up",
+      "grips": "Redline Hex Pro w/plugs",
+      "post": "26.8",
+      "saddle": "Pivotal Race",
+      "pedals": "RL Aluminum 9/16\" Platform"
+     },
+     "id": "8c4e1392af",
+     "geoId": "bmx-redline-mx-1"
+    },
+    {
+     "year": "2015",
+     "build": "MX",
+     "title": "Redline MX 20 2015",
+     "gen": "MX",
+     "source": "https://bikes.fan/redline-mx-20-2015/",
+     "specs": {
+      "frame": "6061 Aluminum, Integrated HT, Ovalized Anti-Flex Stays",
+      "fork": "RL Race Chromo Steer, Taperd leg, 30mm Off set",
+      "brakes": "Tektro 918 Linear — levier : Tektro",
+      "crank": "RL Chromo 175mm 3pc Cranks",
+      "bb": "Sealed Euro",
+      "chain": "KMC Z410",
+      "rims": "Race 20 x 1.75, 36h",
+      "hubs": "RL Aluminum",
+      "hubsR": "RL Aluminum Flip-Flop",
+      "spokes": "Black 14g",
+      "tires": "Tioga PowerBlock (F)20 x 1.9 / (R)20 x 1.75\" Tires",
+      "headset": "Integrated 1 1/8\"",
+      "stem": "RL Hollowpoint Aluminum 55mm Threadless with M8 bolts",
+      "bar": "RL Race 8\", 12? Back 1? Up",
+      "grips": "Redline Hex Pro w/plugs",
+      "post": "Pivotal 26.8",
+      "saddle": "Pivotal Race",
+      "pedals": "RL Aluminum 9/16\" Platform"
+     },
+     "id": "127d4cfa33",
+     "geoId": "bmx-redline-mx-2"
+    },
+    {
+     "year": "2014",
+     "build": "Expert",
+     "title": "Redline MX Expert 2014",
+     "gen": "MX",
+     "source": "https://bikes.fan/redline-mx-expert-2014/",
+     "specs": {
+      "frame": "6061 Aluminum,Integrated HT, Ovalized Anti-Flex Stays",
+      "fork": "RL Race Chromo Steer, Taperd leg, 30mm Off set",
+      "brakes": "Tektro BX-1 Linear — levier : Tektro",
+      "crank": "RL Race Aluminum 165mm 3pc Cranks & Euro BB",
+      "bb": "Euro",
+      "chain": "KMC Z410",
+      "rims": "Race 20 x 1 1/8",
+      "hubs": "RL Aluminum",
+      "hubsR": "RL Aluminum Flip-Flop",
+      "spokes": "Black 14g",
+      "tires": "Tioga PowerBlock 20 x 1-3/8\" Tires",
+      "headset": "Integrated 1 1/8\"",
+      "stem": "RL Race 50mm Aluminum 1 1/8\" threadless",
+      "bar": "RL Race 5.5\", 12? Back 1? Up",
+      "grips": "Redline Hex expert w/plugs",
+      "post": "26.8",
+      "saddle": "Pivotal Race",
+      "pedals": "RL Race 9/16\" PC pedal"
+     },
+     "id": "9a00730edb",
+     "geoId": "bmx-redline-mx-3"
+    },
+    {
+     "year": "2015",
+     "build": "Expert",
+     "title": "Redline MX EXPERT 2015",
+     "gen": "MX",
+     "source": "https://bikes.fan/redline-mx-expert-2015/",
+     "specs": {
+      "frame": "6061 Aluminum,Integrated HT, Ovalized Anti-Flex Stays",
+      "fork": "RL Race Chromo Steer, Taperd leg, 30mm Off set",
+      "brakes": "Tektro BX-1 Linear — levier : Tektro",
+      "crank": "RL Race Aluminum 165mm 3pc Cranks & Euro BB",
+      "bb": "Sealed Euro",
+      "chain": "KMC Z410",
+      "rims": "Race 20 x 1 1/8, 36h",
+      "hubs": "RL Aluminum",
+      "hubsR": "RL Aluminum Flip-Flop",
+      "spokes": "Black 14g",
+      "tires": "Tioga PowerBlock 20 x 1-3/8\" Tires",
+      "headset": "Integrated 1 1/8\"",
+      "stem": "RL Race 50mm Aluminum 1 1/8\" threadless",
+      "bar": "RL Race 5.5\", 12? Back 1? Up",
+      "grips": "Redline Hex expert w/plugs",
+      "post": "Pivotal 26.8",
+      "saddle": "Pivotal Race",
+      "pedals": "RL Race 9/16\" PC pedal"
+     },
+     "id": "c687c6d2b2",
+     "geoId": "bmx-redline-mx-3"
+    },
+    {
+     "year": "2016",
+     "build": "Expert",
+     "title": "Redline MX Expert 2016",
+     "gen": "MX",
+     "price": "419 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-mx-expert-2016/",
+     "specs": {
+      "frame": "6061 Aluminum,Integrated HT, Ovalized Anti-Flex Stays",
+      "fork": "RL Race Chromo Steer, Taperd leg, 30mm Off set",
+      "brakes": "Tektro BX-1 Linear — levier : Tektro",
+      "crank": "RL Race Aluminum 165mm 3pc Cranks & Euro BB",
+      "bb": "Sealed Euro",
+      "chain": "KMC Z410",
+      "rims": "Race 20 x 1 1/8, 36h",
+      "hubs": "RL Aluminum",
+      "hubsR": "RL Aluminum Flip-Flop",
+      "spokes": "Black 14g",
+      "tires": "Tioga PowerBlock 20 x 1-3/8\" Tires",
+      "headset": "Integrated 1 1/8\"",
+      "stem": "RL Race 50mm Aluminum 1 1/8\" threadless",
+      "bar": "RL Race 5.5\", 12¡ Back 1¡ Up",
+      "grips": "Redline Hex expert w/plugs",
+      "post": "Pivotal 26.8",
+      "saddle": "Pivotal Race",
+      "pedals": "RL Race 9/16\" PC pedal"
+     },
+     "id": "a43808131a",
+     "geoId": "bmx-redline-mx-3"
+    },
+    {
+     "year": "2017",
+     "build": "Expert",
+     "title": "Redline MX Expert 2017",
+     "gen": "MX",
+     "price": "329 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-mx-expert-2017/",
+     "specs": {
+      "frame": "6061 Aluminum,Integrated HT, Ovalized Anti-Flex Stays",
+      "fork": "RL Race Chromo Steer, Taperd leg, 30mm Off set",
+      "brakes": "Tektro BX-1 Linear — levier : Tektro",
+      "crank": "RL Race Aluminum 165mm 3pc Cranks & Euro BB",
+      "bb": "Sealed Euro",
+      "chain": "KMC Z410",
+      "rims": "Race 20 x 1 1/8, 36h",
+      "hubs": "RL Aluminum",
+      "hubsR": "RL Aluminum Flip-Flop",
+      "spokes": "Black 14g",
+      "tires": "Tioga PowerBlock 20 x 1-3/8\" Tires",
+      "headset": "Integrated 1 1/8\"",
+      "stem": "RL Race 50mm Aluminum 1 1/8\" threadless",
+      "bar": "RL Race 5.5\", 12¡ Back 1¡ Up",
+      "grips": "Redline Hex expert w/plugs",
+      "post": "Pivotal 26.8",
+      "saddle": "Pivotal Race",
+      "pedals": "RL Race 9/16\" PC pedal"
+     },
+     "id": "31a5aaeb28",
+     "geoId": "bmx-redline-mx-3"
+    },
+    {
+     "year": "2015",
+     "build": "Expert XL",
+     "title": "Redline MX EXPERT XL 2015",
+     "gen": "MX",
+     "source": "https://bikes.fan/redline-mx-expert-xl-2015/",
+     "specs": {
+      "frame": "6061 Aluminum, Integrated HT, Ovalized Anti-Flex Stays",
+      "fork": "RL Race Chromo Steer, Taperd leg, 30mm Off set",
+      "brakes": "Tektro BX-1 Linear — levier : Tektro",
+      "crank": "RL Race Aluminum 170mm 3pc Cranks",
+      "bb": "Sealed Euro",
+      "chain": "KMC Z410",
+      "rims": "Race 20 x 1.5, 36h",
+      "hubs": "RL Aluminum",
+      "hubsR": "RL Aluminum Flip-Flop",
+      "spokes": "Black 14g",
+      "tires": "Tioga PowerBlock (F)20 x 1.6\" / (R)20 x 1.4\"",
+      "headset": "Integrated 1 1/8\"",
+      "stem": "RL Race 50mm Aluminum 1 1/8\" threadless",
+      "bar": "RL Race 6.5\", 12? Back 1? Up",
+      "grips": "Redline Hex expert w/plugs",
+      "post": "Pivotal 26.8",
+      "saddle": "Pivotal Race",
+      "pedals": "RL Race 9/16\" PC pedal"
+     },
+     "id": "e667005ddb",
+     "geoId": "bmx-redline-mx-4"
+    },
+    {
+     "year": "2016",
+     "build": "Expert XL",
+     "title": "Redline MX-Expert XL 2016",
+     "gen": "MX",
+     "price": "419 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-mx-expert-xl-2016/",
+     "specs": {
+      "frame": "6061 Aluminum,Integrated HT, Ovalized Anti-Flex Stays",
+      "fork": "RL Race Chromo Steer, Taperd leg, 30mm Off set",
+      "brakes": "Tektro BX-1 Linear — levier : Tektro",
+      "crank": "RL Race Aluminum 170mm 3pc Cranks",
+      "bb": "Sealed Euro",
+      "chain": "KMC Z410",
+      "rims": "Race 20 x 1.5, 36h",
+      "hubs": "RL Aluminum",
+      "hubsR": "RL Aluminum Flip-Flop",
+      "spokes": "Black 14g",
+      "tires": "Tioga PowerBlock (F)20 x 1.6\" / (R)20 x 1.4\"",
+      "headset": "Integrated 1 1/8\"",
+      "stem": "RL Race 50mm Aluminum 1 1/8\" threadless",
+      "bar": "RL Race 6.5\", 12¡ Back 1¡ Up",
+      "grips": "Redline Hex expert w/plugs",
+      "post": "Pivotal 26.8",
+      "saddle": "Pivotal Race",
+      "pedals": "RL Race 9/16\" PC pedal"
+     },
+     "id": "c9e46ee3d4",
+     "geoId": "bmx-redline-mx-4"
+    },
+    {
+     "year": "2017",
+     "build": "Expert XL",
+     "title": "Redline MX Expert XL 2017",
+     "gen": "MX",
+     "price": "329 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-mx-expert-xl-2017/",
+     "specs": {
+      "frame": "6061 Aluminum,Integrated HT, Ovalized Anti-Flex Stays",
+      "fork": "RL Race Chromo Steer, Taperd leg, 30mm Off set",
+      "brakes": "Tektro BX-1 Linear — levier : Tektro",
+      "crank": "RL Race Aluminum 170mm 3pc Cranks",
+      "bb": "Sealed Euro",
+      "chain": "KMC Z410",
+      "rims": "Race 20 x 1.5, 36h",
+      "hubs": "RL Aluminum",
+      "hubsR": "RL Aluminum Flip-Flop",
+      "spokes": "Black 14g",
+      "tires": "Tioga PowerBlock (F)20 x 1.6\" / (R)20 x 1.4\"",
+      "headset": "Integrated 1 1/8\"",
+      "stem": "RL Race 50mm Aluminum 1 1/8\" threadless",
+      "bar": "RL Race 6.5\", 12¡ Back 1¡ Up",
+      "grips": "Redline Hex expert w/plugs",
+      "post": "Pivotal 26.8",
+      "saddle": "Pivotal Race",
+      "pedals": "RL Race 9/16\" PC pedal"
+     },
+     "id": "7c10fac275",
+     "geoId": "bmx-redline-mx-4"
+    },
+    {
+     "year": "2018",
+     "build": "Expert XL",
+     "title": "Redline MX Expert XL 2018",
+     "gen": "MX",
+     "price": "319 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-mx-expert-xl-2018/",
+     "specs": {
+      "frame": "6061 Aluminum,Integrated HT, Ovalized Anti-Flex Stays",
+      "fork": "RL Race Chromo Steer, Taperd leg, 30mm Off set",
+      "brakes": "Tektro BX-1 Linear — levier : Tektro",
+      "crank": "RL Race Aluminum 170mm 3pc Cranks",
+      "bb": "Sealed Euro",
+      "chain": "KMC Z410",
+      "rims": "Race 20 x 1.5, 36h",
+      "hubs": "RL Aluminum",
+      "hubsR": "RL Aluminum Flip-Flop",
+      "spokes": "Black 14g",
+      "tires": "Tioga PowerBlock (F)20 x 1.6\" / (R)20 x 1.4\"",
+      "headset": "Integrated 1 1/8\"",
+      "stem": "RL Race 50mm Aluminum 1 1/8\" threadless",
+      "bar": "RL Race 6.5\", 12¡ Back 1¡ Up",
+      "grips": "Redline Hex expert w/plugs",
+      "post": "Pivotal 26.8",
+      "saddle": "Pivotal Race",
+      "pedals": "RL Race 9/16\" PC pedal"
+     },
+     "id": "5fcb26a1fe",
+     "geoId": "bmx-redline-mx-4"
+    },
+    {
+     "year": "2014",
+     "build": "Mini",
+     "title": "Redline MX Mini 2014",
+     "gen": "MX",
+     "source": "https://bikes.fan/redline-mx-mini-2014/",
+     "specs": {
+      "frame": "6061 Aluminum,Integrated HT, Ovalized Anti-Flex Stays",
+      "fork": "RL Race 100% Hi ten, Taperd leg, 23mm Off set",
+      "brakes": "Tektro 926 Linear — levier : Tektro",
+      "crank": "RL Race Aluminum 155mm 3pc Cranks",
+      "bb": "Euro BB",
+      "chain": "KMC Z410",
+      "rims": "Race 20 x 1 1/8",
+      "hubs": "RL Aluminum",
+      "hubsR": "RL Aluminum Flip-Flop",
+      "spokes": "Black 14g",
+      "tires": "Tioga PowerBlock 20 x 1-1/8\" Tires",
+      "headset": "Integrated 1\"",
+      "stem": "RL Race 40mm Aluminum 25.4mm threadless",
+      "bar": "RL Race Aluminum 3\", 10? Back 2? Up",
+      "grips": "Redline Hex Mini w/plugs",
+      "post": "22.2",
+      "saddle": "RL Race Integrated",
+      "pedals": "RL Race 9/16\" PC pedal"
+     },
+     "id": "dd88950afc",
+     "geoId": "bmx-redline-mx-5"
+    },
+    {
+     "year": "2015",
+     "build": "Mini",
+     "title": "Redline MX Mini 2015",
+     "gen": "MX",
+     "source": "https://bikes.fan/redline-mx-mini-2015/",
+     "specs": {
+      "frame": "6061 Aluminum, Integrated HT, Ovalized Anti-Flex Stays",
+      "fork": "RL Race 100% Hi ten, Taperd leg, 23mm Off set",
+      "brakes": "Tektro 926 Linear — levier : Tektro",
+      "crank": "RL Race Aluminum 140mm 3pc Cranks",
+      "bb": "Euro BB",
+      "chain": "KMC Z410",
+      "rims": "Race 20 x 1 1/8",
+      "hubs": "RL Aluminum",
+      "hubsR": "RL Aluminum Flip-Flop",
+      "spokes": "Black 14g",
+      "tires": "Tioga PowerBlock 20 x 1-1/8\" Tires",
+      "headset": "Integrated 1\"",
+      "stem": "RL Race 40mm Aluminum 25.4mm threadless",
+      "bar": "RL Race Aluminum 2.5\", 10? Back 2? Up",
+      "grips": "Redline Hex Mini w/plugs",
+      "post": "RL Race Integrated w/22.2 Post",
+      "saddle": "RL Race Integrated w/22.2 Post",
+      "pedals": "RL Race 9/16\" PC pedal"
+     },
+     "id": "88ce35f7dc",
+     "geoId": "bmx-redline-mx-5"
+    },
+    {
+     "year": "2016",
+     "build": "Mini",
+     "title": "Redline MX Mini 2016",
+     "gen": "MX",
+     "price": "399 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-mx-mini-2016/",
+     "specs": {
+      "frame": "6061 Aluminum,Integrated HT, Ovalized Anti-Flex Stays",
+      "fork": "RL Race 100% Hi ten, Taperd leg, 23mm Off set",
+      "brakes": "Tektro 926 Linear — levier : Tektro",
+      "crank": "RL Race Aluminum 155mm 3pc Cranks",
+      "bb": "Euro BB",
+      "chain": "KMC Z410",
+      "rims": "Race 20 x 1 1/8",
+      "hubs": "RL Aluminum",
+      "hubsR": "RL Aluminum Flip-Flop",
+      "spokes": "Black 14g",
+      "tires": "Tioga PowerBlock 20 x 1-1/8\" Tires",
+      "headset": "Integrated 1\"",
+      "stem": "RL Race 40mm Aluminum 25.4mm threadless",
+      "bar": "RL Race Aluminum 2.5\", 10¡ Back 2¡ Up",
+      "grips": "Redline Hex Mini w/plugs",
+      "post": "RL Race Integrated w/22.2 Post",
+      "saddle": "RL Race Integrated w/22.2 Post",
+      "pedals": "RL Race 9/16\" PC pedal"
+     },
+     "id": "73c322b607",
+     "geoId": "bmx-redline-mx-5"
+    },
+    {
+     "year": "2017",
+     "build": "Mini",
+     "title": "Redline MX Mini 2017",
+     "gen": "MX",
+     "price": "299 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-mx-mini-2017/",
+     "specs": {
+      "frame": "6061 Aluminum,Integrated HT, Ovalized Anti-Flex Stays",
+      "fork": "RL Race 100% Hi ten, Taperd leg, 23mm Off set",
+      "brakes": "Tektro 926 Linear — levier : Tektro",
+      "crank": "RL Race Aluminum 155mm 3pc Cranks",
+      "bb": "Euro BB",
+      "chain": "KMC Z410",
+      "rims": "Race 20 x 1 1/8",
+      "hubs": "RL Aluminum",
+      "hubsR": "RL Aluminum Flip-Flop",
+      "spokes": "Black 14g",
+      "tires": "Tioga PowerBlock 20 x 1-1/8\" Tires",
+      "headset": "Integrated 1\"",
+      "stem": "RL Race 40mm Aluminum 25.4mm threadless",
+      "bar": "RL Race Aluminum 2.5\", 10¡ Back 2¡ Up",
+      "grips": "Redline Hex Mini w/plugs",
+      "post": "RL Race Integrated w/22.2 Post",
+      "saddle": "RL Race Integrated w/22.2 Post",
+      "pedals": "RL Race 9/16\" PC pedal"
+     },
+     "id": "cc6759b8ab",
+     "geoId": "bmx-redline-mx-5"
+    },
+    {
+     "year": "2018",
+     "build": "Mini",
+     "title": "Redline MX Mini 2018",
+     "gen": "MX",
+     "price": "299 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-mx-mini-2018/",
+     "specs": {
+      "frame": "6061 Aluminum,Integrated HT, Ovalized Anti-Flex Stays",
+      "fork": "RL Race 100% Hi ten, Taperd leg, 23mm Off set",
+      "brakes": "Tektro 926 Linear — levier : Tektro",
+      "crank": "RL Race Aluminum 155mm 3pc Cranks",
+      "bb": "Euro BB",
+      "chain": "KMC Z410",
+      "rims": "Race 20 x 1 1/8",
+      "hubs": "RL Aluminum",
+      "hubsR": "RL Aluminum Flip-Flop",
+      "spokes": "Black 14g",
+      "tires": "Tioga PowerBlock 20 x 1-1/8\" Tires",
+      "headset": "Integrated 1\"",
+      "stem": "RL Race 40mm Aluminum 25.4mm threadless",
+      "bar": "RL Race Aluminum 2.5\", 10¡ Back 2¡ Up",
+      "grips": "Redline Hex Mini w/plugs",
+      "post": "RL Race Integrated w/22.2 Post",
+      "saddle": "RL Race Integrated w/22.2 Post",
+      "pedals": "RL Race 9/16\" PC pedal"
+     },
+     "id": "3c441779dc",
+     "geoId": "bmx-redline-mx-5"
+    }
+   ]
+  },
+  {
+   "model": "MX 24\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [
+    2015,
+    2017
+   ],
+   "geo": [
+    {
+     "years": [
+      2015,
+      2017
+     ],
+     "sizes": [
+      "One Size"
+     ],
+     "geometry": {
+      "headAngle": [
+       74
+      ],
+      "seatAngle": [
+       70
+      ],
+      "topTube": [
+       554
+      ],
+      "chainstay": [
+       384
+      ],
+      "bbHeight": [
+       305
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/redline-mx-24-2015/",
+      "https://bikes.fan/redline-mx-24-2017/"
+     ],
+     "frame": {
+      "wheel": "24\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-redline-mx-24-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2015",
+     "build": "MX 24\"",
+     "title": "Redline MX 24 2015",
+     "gen": "MX 24\"",
+     "source": "https://bikes.fan/redline-mx-24-2015/",
+     "specs": {
+      "frame": "6061 Aluminum, Integrated HT, Ovalized Anti-Flex Stays",
+      "fork": "RL Race Chromo Steer, Taperd leg, 30mm Off set",
+      "brakes": "Tektro 918 Linear — levier : Tektro",
+      "crank": "RL Chromo 175mm 3pc Cranks",
+      "bb": "Sealed Euro",
+      "chain": "KMC Z410",
+      "rims": "Race 24 x 1.75, 36h",
+      "hubs": "RL Aluminum",
+      "hubsR": "RL Aluminum Flip-Flop",
+      "spokes": "Black 14g",
+      "tires": "Tioga PowerBlock (F)24 X 1.75\" / (R) 24 X 1.60\" Tires",
+      "headset": "Integrated 1 1/8\"",
+      "stem": "RL Hollowpoint Aluminum 55mm Threadless with M8 bolts",
+      "bar": "RL Race 5.5\", 12? Back 1? Up",
+      "grips": "Redline Hex Pro w/plugs",
+      "post": "Pivotal 26.8",
+      "saddle": "Pivotal Race",
+      "pedals": "RL Aluminum 9/16\" Platform"
+     },
+     "id": "287a46ff25",
+     "geoId": "bmx-redline-mx-24-1"
+    },
+    {
+     "year": "2017",
+     "build": "MX 24\"",
+     "title": "Redline MX 24 2017",
+     "gen": "MX 24\"",
+     "price": "379 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-mx-24-2017/",
+     "specs": {
+      "frame": "6061 Aluminum,Integrated HT, Ovalized Anti-Flex Stays",
+      "fork": "RL Race Chromo Steer, Taperd leg, 30mm Off set",
+      "brakes": "Tektro 918 Linear — levier : Tektro",
+      "crank": "RL Chromo 175mm 3pc Cranks",
+      "bb": "Sealed Euro",
+      "chain": "KMC Z410",
+      "rims": "Race 24 x 1.75, 36h",
+      "hubs": "RL Aluminum",
+      "hubsR": "RL Aluminum Flip-Flop",
+      "spokes": "Black 14g",
+      "tires": "Tioga PowerBlock (F)24 X 1.75\" / (R) 24 X 1.60\" Tires",
+      "headset": "Integrated 1 1/8\"",
+      "stem": "RL Hollowpoint Aluminum 55mm Threadless with M8 bolts",
+      "bar": "RL Race 5.5\", 12¡ Back 1¡ Up",
+      "grips": "Redline Hex Pro w/plugs",
+      "post": "Pivotal 26.8",
+      "saddle": "Pivotal Race",
+      "pedals": "RL Aluminum 9/16\" Platform"
+     },
+     "id": "b0d1da59ba",
+     "geoId": "bmx-redline-mx-24-1"
+    }
+   ]
+  },
+  {
+   "model": "MX-24 24\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [
+    2016,
+    2018
+   ],
+   "geo": [
+    {
+     "years": [
+      2016,
+      2018
+     ],
+     "sizes": [
+      "One Size"
+     ],
+     "geometry": {
+      "headAngle": [
+       74
+      ],
+      "seatAngle": [
+       70
+      ],
+      "topTube": [
+       554
+      ],
+      "chainstay": [
+       384
+      ],
+      "bbHeight": [
+       305
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/redline-mx-24-2016/",
+      "https://bikes.fan/redline-mx-24-2018/"
+     ],
+     "frame": {
+      "wheel": "24\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-redline-mx-24-24-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2016",
+     "build": "MX-24 24\"",
+     "title": "Redline MX-24 2016",
+     "gen": "MX-24 24\"",
+     "price": "449 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-mx-24-2016/",
+     "specs": {
+      "frame": "6061 Aluminum,Integrated HT, Ovalized Anti-Flex Stays",
+      "fork": "RL Race Chromo Steer, Taperd leg, 30mm Off set",
+      "brakes": "Tektro 918 Linear — levier : Tektro",
+      "crank": "RL Chromo 175mm 3pc Cranks",
+      "bb": "Sealed Euro",
+      "chain": "KMC Z410",
+      "rims": "Race 24 x 1.75, 36h",
+      "hubs": "RL Aluminum",
+      "hubsR": "RL Aluminum Flip-Flop",
+      "spokes": "Black 14g",
+      "tires": "Tioga PowerBlock (F)24 X 1.75\" / (R) 24 X 1.60\" Tires",
+      "headset": "Integrated 1 1/8\"",
+      "stem": "RL Hollowpoint Aluminum 55mm Threadless with M8 bolts",
+      "bar": "RL Race 5.5\", 12¡ Back 1¡ Up",
+      "grips": "Redline Hex Pro w/plugs",
+      "post": "Pivotal 26.8",
+      "saddle": "Pivotal Race",
+      "pedals": "RL Aluminum 9/16\" Platform"
+     },
+     "id": "fa600a112a",
+     "geoId": "bmx-redline-mx-24-24-1"
+    },
+    {
+     "year": "2018",
+     "build": "MX-24 24\"",
+     "title": "Redline MX-24 2018",
+     "gen": "MX-24 24\"",
+     "price": "359 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-mx-24-2018/",
+     "specs": {
+      "frame": "6061 Aluminum,Integrated HT, Ovalized Anti-Flex Stays",
+      "fork": "RL Race Chromo Steer, Taperd leg, 30mm Off set",
+      "brakes": "Tektro 918 Linear — levier : Tektro",
+      "crank": "RL Chromo 175mm 3pc Cranks",
+      "bb": "Sealed Euro",
+      "chain": "KMC Z410",
+      "rims": "Race 24 x 1.75, 36h",
+      "hubs": "RL Aluminum",
+      "hubsR": "RL Aluminum Flip-Flop",
+      "spokes": "Black 14g",
+      "tires": "Tioga PowerBlock (F)24 X 1.75\" / (R) 24 X 1.60\" Tires",
+      "headset": "Integrated 1 1/8\"",
+      "stem": "RL Hollowpoint Aluminum 55mm Threadless with M8 bolts",
+      "bar": "RL Race 5.5\", 12¡ Back 1¡ Up",
+      "grips": "Redline Hex Pro w/plugs",
+      "post": "Pivotal 26.8",
+      "saddle": "Pivotal Race",
+      "pedals": "RL Aluminum 9/16\" Platform"
+     },
+     "id": "cedc1470ab",
+     "geoId": "bmx-redline-mx-24-24-1"
+    }
+   ]
+  },
+  {
+   "model": "PL 26\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [
+    2017,
+    2018
+   ],
+   "geo": [
+    {
+     "years": [
+      2017,
+      2018
+     ],
+     "sizes": [
+      "One Size"
+     ],
+     "geometry": {
+      "headAngle": [
+       71
+      ],
+      "seatAngle": [
+       73
+      ],
+      "topTube": [
+       564
+      ],
+      "bbHeight": [
+       305
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/redline-pl-26-2017/",
+      "https://bikes.fan/redline-pl-26-2018/"
+     ],
+     "frame": {
+      "wheel": "26\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-redline-pl-26-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2017",
+     "build": "PL 26\"",
+     "title": "Redline PL 26 2017",
+     "gen": "PL 26\"",
+     "price": "549 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-pl-26-2017/",
+     "specs": {
+      "frame": "Full Chromo, Machined BB, Integrated HT, Euro BB",
+      "fork": "RL 100% Full Chromo, Multi Butted with Tapered Legs",
+      "brakes": "Tektro 930AL Linear — levier : Tektro",
+      "crank": "Flight Cranks, Dual Pinch, Chromo, Chrome Finish w/Retro Decal",
+      "bb": "Sealed Euro BB",
+      "chain": "KMC Z33",
+      "rims": "DM22 double wall",
+      "hubs": "Aluminum Fully Sealed",
+      "hubsR": "Aluminum, Flip-Flop, Fully Sealed",
+      "spokes": "Black, Stainless Steel",
+      "tires": "Tioga PowerBlock 26 x 2.10\"",
+      "headset": "Integrated Headset 1 1/8, Aluminum top cap",
+      "stem": "RL Aluminum HollowPoint 55mm",
+      "bar": "Chromo 7.5\" Rise/ 28.5\" Wide 10û Back, 4û Up, Chrome Finish",
+      "grips": "RL Pro Hex Grips",
+      "post": "Aluminum 25.4mm",
+      "saddle": "Retro Kashimax style, no cover",
+      "pedals": "Bear Cage Aluminum 9/16\" Platform"
+     },
+     "id": "f548a40dcb",
+     "geoId": "bmx-redline-pl-26-1"
+    },
+    {
+     "year": "2018",
+     "build": "PL 26\"",
+     "title": "Redline PL 26 2018",
+     "gen": "PL 26\"",
+     "price": "549 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-pl-26-2018/",
+     "specs": {
+      "frame": "Full Chromo, Machined BB, Integrated HT, Euro BB",
+      "fork": "RL 100% Full Chromo, Multi Butted with Tapered Legs",
+      "brakes": "Tektro 930AL Linear — levier : Tektro",
+      "crank": "Flight Cranks, Dual Pinch, Chromo, Chrome Finish w/Retro Decal",
+      "bb": "Sealed Euro BB",
+      "chain": "KMC Z33",
+      "rims": "DM22 double wall",
+      "hubs": "Aluminum Fully Sealed",
+      "hubsR": "Aluminum, Flip-Flop, Fully Sealed",
+      "spokes": "Black, Stainless Steel",
+      "tires": "Tioga PowerBlock 26 x 2.10\"",
+      "headset": "Integrated Headset 1 1/8, Aluminum top cap",
+      "stem": "RL Aluminum HollowPoint 55mm",
+      "bar": "Chromo 7.5\" Rise/ 28.5\" Wide 10û Back, 4û Up, Chrome Finish",
+      "grips": "RL Pro Hex Grips",
+      "post": "Aluminum 25.4mm",
+      "saddle": "Retro Kashimax style, no cover",
+      "pedals": "Bear Cage Aluminum 9/16\" Platform"
+     },
+     "id": "2e1a5d8724",
+     "geoId": "bmx-redline-pl-26-1"
+    }
+   ]
+  },
+  {
+   "model": "Proline Micro 18\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [
+    2015,
+    2016,
+    2018
+   ],
+   "geo": [
+    {
+     "years": [
+      2015,
+      2016,
+      2018
+     ],
+     "sizes": [
+      "One Size"
+     ],
+     "geometry": {
+      "headAngle": [
+       72
+      ],
+      "seatAngle": [
+       69
+      ],
+      "topTube": [
+       419
+      ],
+      "chainstay": [
+       279
+      ],
+      "bbHeight": [
+       234
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/redline-proline-micro-2015/",
+      "https://bikes.fan/redline-proline-micro-2016/",
+      "https://bikes.fan/redline-proline-micro-2018/"
+     ],
+     "frame": {
+      "wheel": "18\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-redline-proline-micro-18-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2015",
+     "build": "Proline Micro 18\"",
+     "title": "Redline PROLINE MICRO 2015",
+     "gen": "Proline Micro 18\"",
+     "source": "https://bikes.fan/redline-proline-micro-2015/",
+     "specs": {
+      "frame": "Redline Proprietary 6061 T6 Alloy Formed Tubing, Machined BB, Integrated HT, Euro BB",
+      "fork": "RL Chromo 1\" steer tube, tapered legs",
+      "brakes": "Tektro 926AL Linear — levier : Tektro",
+      "crank": "Alloy 3pc 130mm,Cranks,",
+      "bb": "Sealed Euro BB",
+      "chain": "KMC Z33",
+      "rims": "Sun M13II 28h",
+      "hubs": "Redline Aluminum Fully Sealed",
+      "hubsR": "Redline Aluminum, Flip-Flop w/FW",
+      "spokes": "Black, Stainless Steel",
+      "tires": "Vee Speedster 18 X 1\"",
+      "headset": "Integrated 1\" Headset",
+      "stem": "RL Mini Aluminum HollowPoint 40mm",
+      "bar": "RL Micro Aluminum 1.5\" 10? Back x 2? Up",
+      "grips": "RL Mini Hex Grips",
+      "post": "RL Microline Seat/Post Combo 22.2 Aluminum post",
+      "saddle": "RL Microline Seat/Post Combo 22.2 Aluminum post",
+      "pedals": "Redline Jr Aluminum Platform / Chromo Spindle"
+     },
+     "id": "24dfc89639",
+     "geoId": "bmx-redline-proline-micro-18-1"
+    },
+    {
+     "year": "2016",
+     "build": "Proline Micro 18\"",
+     "title": "Redline Proline Micro 2016",
+     "gen": "Proline Micro 18\"",
+     "price": "499 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-proline-micro-2016/",
+     "specs": {
+      "frame": "Redline Proprietary 6061 T6 Alloy Formed Tubing, Machined BB, Integrated HT, Euro BB",
+      "fork": "RL Chromo 1\"steer tube, tapered legs",
+      "brakes": "Tektro 926AL Linear — levier : Tektro",
+      "crank": "Alloy 3pc 130mm,Cranks,",
+      "bb": "Sealed Euro BB",
+      "chain": "KMC Z33",
+      "rims": "Sun M13II 28h",
+      "hubs": "Redline Aluminum Fully Sealed",
+      "hubsR": "Redline Aluminum, Cassette, Fully Sealed",
+      "spokes": "Black, Stainless Steel",
+      "tires": "Vee Speedster 18 X 1\"",
+      "headset": "Integrated 1 \"Headset",
+      "stem": "RL Mini Aluminum HollowPoint 40mm",
+      "bar": "RL Micro Aluminum 1.5\" 10¡ Back x 2¡ Up",
+      "grips": "RL Mini Hex Grips",
+      "post": "RL Microline Seat/Post Combo 22.2 Aluminum post",
+      "saddle": "RL Microline Seat/Post Combo 22.2 Aluminum post",
+      "pedals": "Redline Jr Aluminum Platform / Chromo Spindle"
+     },
+     "id": "314c77cfc3",
+     "geoId": "bmx-redline-proline-micro-18-1"
+    },
+    {
+     "year": "2018",
+     "build": "Proline Micro 18\"",
+     "title": "Redline Proline Micro 2018",
+     "gen": "Proline Micro 18\"",
+     "price": "419 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-proline-micro-2018/",
+     "specs": {
+      "frame": "Redline Proprietary 6061 T6 Alloy Formed Tubing, Machined BB, Integrated HT, Euro BB",
+      "fork": "RL Chromo 1\"steer tube, tapered legs",
+      "brakes": "Tektro 926AL Linear — levier : Tektro",
+      "crank": "Alloy 3pc 130mm,Cranks,",
+      "bb": "Sealed Euro BB",
+      "chain": "KMC Z33",
+      "rims": "Sun M13II 28h",
+      "hubs": "Redline Aluminum Fully Sealed",
+      "hubsR": "Redline Aluminum, Cassette, Fully Sealed",
+      "spokes": "Black, Stainless Steel",
+      "tires": "Vee Speedster 18 X 1\"",
+      "headset": "Integrated 1 \"Headset",
+      "stem": "RL Mini Aluminum HollowPoint 40mm",
+      "bar": "RL Micro Aluminum 1.5\" 10¡ Back x 2¡ Up",
+      "grips": "RL Mini Hex Grips",
+      "post": "RL Microline Seat/Post Combo 22.2 Aluminum post",
+      "saddle": "RL Microline Seat/Post Combo 22.2 Aluminum post",
+      "pedals": "Redline Jr Aluminum Platform / Chromo Spindle"
+     },
+     "id": "d3a59155e1",
+     "geoId": "bmx-redline-proline-micro-18-1"
+    }
+   ]
+  },
+  {
+   "model": "Proline Pitboss 16\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [
+    2016,
+    2017,
+    2018
+   ],
+   "geo": [
+    {
+     "years": [
+      2016,
+      2017,
+      2018
+     ],
+     "sizes": [
+      "One Size"
+     ],
+     "geometry": {
+      "headAngle": [
+       72
+      ],
+      "seatAngle": [
+       72
+      ],
+      "topTube": [
+       366
+      ],
+      "chainstay": [
+       302
+      ],
+      "bbHeight": [
+       246
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/redline-proline-pitboss-2016/",
+      "https://bikes.fan/redline-proline-pitboss-2017/",
+      "https://bikes.fan/redline-proline-pitboss-2018/"
+     ],
+     "frame": {
+      "wheel": "16\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-redline-proline-pitboss-16-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2016",
+     "build": "Proline Pitboss 16\"",
+     "title": "Redline Proline Pitboss 2016",
+     "gen": "Proline Pitboss 16\"",
+     "price": "419 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-proline-pitboss-2016/",
+     "specs": {
+      "frame": "6061 T6 Alloy Formed Tubing, Machined BB, Integrated HT, Euro BB",
+      "fork": "RL Chromo 1\"steer tube, tapered legs",
+      "brakes": "Tektro 926AL Linear — levier : Tektro",
+      "crank": "RL Microline 3pc 140mm,Cranks",
+      "bb": "Sealed Euro BB",
+      "chain": "KMC Z33",
+      "rims": "RL Spec 28h Aluminum",
+      "hubs": "Redline Aluminum",
+      "hubsR": "Redline Aluminum Flip-Flop",
+      "spokes": "Black 14g",
+      "tires": "Kenda Kontact 16x 1.75 Tires",
+      "headset": "Integrated 1 \"Headset",
+      "stem": "RL Mini Aluminum HollowPoint 40mm",
+      "bar": "RL Aluminum 5.5\" 10¡ Back x 2¡ Up",
+      "grips": "RL Mini Hex Grips",
+      "post": "RL Microline Seat/Post Combo 22.2 Aluminum post",
+      "saddle": "RL Microline Seat/Post Combo 22.2 Aluminum post",
+      "pedals": "Redline Jr Aluminum Platform / Chromo Spindle"
+     },
+     "id": "bbfe417d0d",
+     "geoId": "bmx-redline-proline-pitboss-16-1"
+    },
+    {
+     "year": "2017",
+     "build": "Proline Pitboss 16\"",
+     "title": "Redline Proline Pitboss 2017",
+     "gen": "Proline Pitboss 16\"",
+     "price": "349 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-proline-pitboss-2017/",
+     "specs": {
+      "frame": "6061 T6 Alloy Formed Tubing, Machined BB, Integrated HT, Euro BB",
+      "fork": "RL Chromo 1\"steer tube, tapered legs",
+      "brakes": "Tektro 926AL Linear — levier : Tektro",
+      "crank": "RL Microline 3pc 140mm,Cranks",
+      "bb": "Sealed Euro BB",
+      "chain": "KMC Z33",
+      "rims": "RL Spec 28h Aluminum",
+      "hubs": "Redline Aluminum",
+      "hubsR": "Redline Aluminum Flip-Flop",
+      "spokes": "Black 14g",
+      "tires": "Kenda Kontact 16x 1.75 Tires",
+      "headset": "Integrated 1 \"Headset",
+      "stem": "RL Mini Aluminum HollowPoint 40mm",
+      "bar": "RL Aluminum 5.5\" 10¡ Back x 2¡ Up",
+      "grips": "RL Mini Hex Grips",
+      "post": "RL Microline Seat/Post Combo 22.2 Aluminum post",
+      "saddle": "RL Microline Seat/Post Combo 22.2 Aluminum post",
+      "pedals": "Redline Jr Aluminum Platform / Chromo Spindle"
+     },
+     "id": "61ac55f7c7",
+     "geoId": "bmx-redline-proline-pitboss-16-1"
+    },
+    {
+     "year": "2018",
+     "build": "Proline Pitboss 16\"",
+     "title": "Redline Proline Pitboss 2018",
+     "gen": "Proline Pitboss 16\"",
+     "price": "329 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-proline-pitboss-2018/",
+     "specs": {
+      "frame": "6061 T6 Alloy Formed Tubing, Machined BB, Integrated HT, Euro BB",
+      "fork": "RL Chromo 1\"steer tube, tapered legs",
+      "brakes": "Tektro 926AL Linear — levier : Tektro",
+      "crank": "RL Microline 3pc 140mm,Cranks",
+      "bb": "Sealed Euro BB",
+      "chain": "KMC Z33",
+      "rims": "RL Spec 28h Aluminum",
+      "hubs": "Redline Aluminum",
+      "hubsR": "Redline Aluminum Flip-Flop",
+      "spokes": "Black 14g",
+      "tires": "Kenda Kontact 16x 1.75 Tires",
+      "headset": "Integrated 1 \"Headset",
+      "stem": "RL Mini Aluminum HollowPoint 40mm",
+      "bar": "RL Aluminum 5.5\" 10¡ Back x 2¡ Up",
+      "grips": "RL Mini Hex Grips",
+      "post": "RL Microline Seat/Post Combo 22.2 Aluminum post",
+      "saddle": "RL Microline Seat/Post Combo 22.2 Aluminum post",
+      "pedals": "Redline Jr Aluminum Platform / Chromo Spindle"
+     },
+     "id": "9e9d4485e9",
+     "geoId": "bmx-redline-proline-pitboss-16-1"
+    }
+   ]
+  },
+  {
+   "model": "Proline Pro",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2014,
+    2015,
+    2017,
+    2018
+   ],
+   "geo": [
+    {
+     "years": [
+      2014
+     ],
+     "sizes": [
+      "One Size"
+     ],
+     "geometry": {
+      "headAngle": [
+       74
+      ],
+      "seatAngle": [
+       70
+      ],
+      "topTube": [
+       521
+      ],
+      "chainstay": [
+       366
+      ],
+      "bbHeight": [
+       287
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/redline-proline-pro-2014/"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-redline-proline-pro-1"
+    },
+    {
+     "years": [
+      2015,
+      2017,
+      2018
+     ],
+     "sizes": [
+      "One Size"
+     ],
+     "geometry": {
+      "headAngle": [
+       74
+      ],
+      "seatAngle": [
+       70
+      ],
+      "topTube": [
+       521
+      ],
+      "chainstay": [
+       349
+      ],
+      "bbHeight": [
+       287
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/redline-proline-pro-2015/",
+      "https://bikes.fan/redline-proline-pro-2017/",
+      "https://bikes.fan/redline-proline-pro-2018/"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-redline-proline-pro-2"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2014",
+     "build": "Proline Pro",
+     "title": "Redline Proline Pro 2014",
+     "gen": "Proline Pro",
+     "source": "https://bikes.fan/redline-proline-pro-2014/",
+     "specs": {
+      "frame": "6061 T6 Alloy Formed Tubing, Machined BB, Integrated HT, Euro BB",
+      "fork": "RL 100% Full Chromo, Multi Butted with Tapered Legs",
+      "brakes": "Tektro 930AL Linear — levier : Tektro",
+      "crank": "RL Flight Cranks 175mm",
+      "bb": "Sealed Euro BB",
+      "chain": "KMC Z33",
+      "rims": "Sun Rhyno Lite",
+      "hubs": "Redline Aluminum Fully Sealed",
+      "hubsR": "Redline Aluminum, Cassette, Fully Sealed",
+      "spokes": "Black, Stainless Steel",
+      "tires": "Tioga PowerBand F. 20 x 1.85\" / PowerBlock R. 20 x 1.75\" Tires",
+      "headset": "Integrated Headset 1 1/8, Aluminum top cap",
+      "stem": "RL Aluminum HollowPoint 50mm",
+      "bar": "RL Pro Chromo 7.5\" 12? Back, 1? Up",
+      "grips": "RL Pro Hex Grips",
+      "post": "Aluminum Pivotal 26.8mm",
+      "saddle": "Pivotal No padding",
+      "pedals": "RL Aluminum 9/16\" Platform"
+     },
+     "id": "2d16e76d29",
+     "geoId": "bmx-redline-proline-pro-1"
+    },
+    {
+     "year": "2015",
+     "build": "Proline Pro",
+     "title": "Redline Proline Pro 2015",
+     "gen": "Proline Pro",
+     "source": "https://bikes.fan/redline-proline-pro-2015/",
+     "specs": {
+      "frame": "Redline Proprietary 6061 T6 Alloy Formed Tubing, Machined BB, Integrated HT, Euro BB",
+      "fork": "RL 100% Full Chromo, Multi Butted with Tapered Legs",
+      "brakes": "Tektro 930AL Linear — levier : Tektro",
+      "crank": "Proline 2pc Alloy Forged Cranks 175mm w/24mm Chromo Spindle",
+      "bb": "Sealed Euro BB",
+      "chain": "KMC Z33",
+      "rims": "Sun Rhyno Lite",
+      "hubs": "Redline Aluminum Fully Sealed",
+      "hubsR": "Redline Aluminum, Cassette, Fully Sealed",
+      "spokes": "Black, Stainless Steel",
+      "tires": "Tioga PowerBand F. 20 x 1.85\" / PowerBlock R. 20 x 1.75\" Tires",
+      "headset": "Integrated Headset 1 1/8, Aluminum top cap",
+      "stem": "RL Aluminum HollowPoint 55mm",
+      "bar": "RL Pro Chromo 7.5\" 12? Back, 1? Up",
+      "grips": "RL Pro Hex Grips",
+      "post": "Aluminum Pivotal 26.8mm",
+      "saddle": "Pivotal No padding",
+      "pedals": "RL Aluminum 9/16\" Platform"
+     },
+     "id": "6d0096dabb",
+     "geoId": "bmx-redline-proline-pro-2"
+    },
+    {
+     "year": "2017",
+     "build": "Proline Pro",
+     "title": "Redline Proline Pro 2017",
+     "gen": "Proline Pro",
+     "price": "599 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-proline-pro-2017/",
+     "specs": {
+      "frame": "Redline Proprietary 6061 T6 Alloy Formed Tubing, Machined BB, Integrated HT, Euro BB",
+      "fork": "RL 100% Full Chromo, Multi Butted with Tapered Legs",
+      "brakes": "Tektro 930AL Linear — levier : Tektro",
+      "crank": "Proline 2pc Alloy Forged Cranks 175mm w/24mm Chromo Spindle",
+      "bb": "Sealed Euro BB",
+      "chain": "KMC Z33",
+      "rims": "Sun Rhyno Lite",
+      "hubs": "Redline Aluminum Fully Sealed",
+      "hubsR": "Redline Aluminum, Cassette, Fully Sealed",
+      "spokes": "Black, Stainless Steel",
+      "tires": "Tioga PowerBand F. 20 x 1.85\" / PowerBlock R. 20 x 1.75\" Tires",
+      "headset": "Integrated Headset 1 1/8, Aluminum top cap",
+      "stem": "RL Aluminum HollowPoint 55mm",
+      "bar": "RL Pro Chromo 7.5\" 12? Back, 1? Up",
+      "grips": "RL Pro Hex Grips",
+      "post": "Aluminum Pivotal 26.8mm",
+      "saddle": "Pivotal No padding",
+      "pedals": "RL Aluminum 9/16\" Platform"
+     },
+     "id": "8a882001bc",
+     "geoId": "bmx-redline-proline-pro-2"
+    },
+    {
+     "year": "2018",
+     "build": "Proline Pro",
+     "title": "Redline Proline Pro 2018",
+     "gen": "Proline Pro",
+     "price": "599 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-proline-pro-2018/",
+     "specs": {
+      "frame": "Redline Proprietary 6061 T6 Alloy Formed Tubing, Machined BB, Integrated HT, Euro BB",
+      "fork": "RL 100% Full Chromo, Multi Butted with Tapered Legs",
+      "brakes": "Tektro 930AL Linear — levier : Tektro",
+      "crank": "Proline 2pc Alloy Forged Cranks 175mm w/24mm Chromo Spindle",
+      "bb": "Sealed Euro BB",
+      "chain": "KMC Z33",
+      "rims": "Sun Rhyno Lite",
+      "hubs": "Redline Aluminum Fully Sealed",
+      "hubsR": "Redline Aluminum, Cassette, Fully Sealed",
+      "spokes": "Black, Stainless Steel",
+      "tires": "Tioga PowerBand F. 20 x 1.85\" / PowerBlock R. 20 x 1.75\" Tires",
+      "headset": "Integrated Headset 1 1/8, Aluminum top cap",
+      "stem": "RL Aluminum HollowPoint 55mm",
+      "bar": "RL Pro Chromo 7.5\" 12? Back, 1? Up",
+      "grips": "RL Pro Hex Grips",
+      "post": "Aluminum Pivotal 26.8mm",
+      "saddle": "Pivotal No padding",
+      "pedals": "RL Aluminum 9/16\" Platform"
+     },
+     "id": "471621d659",
+     "geoId": "bmx-redline-proline-pro-2"
+    }
+   ]
+  },
+  {
+   "model": "Proline Pro 24\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle grandes roues",
+   "rearSuspension": false,
+   "years": [
+    2015,
+    2016,
+    2017,
+    2018
+   ],
+   "geo": [
+    {
+     "years": [
+      2015,
+      2016,
+      2017,
+      2018
+     ],
+     "sizes": [
+      "One Size"
+     ],
+     "geometry": {
+      "headAngle": [
+       74
+      ],
+      "seatAngle": [
+       70
+      ],
+      "topTube": [
+       554
+      ],
+      "chainstay": [
+       366
+      ],
+      "bbHeight": [
+       305
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/redline-proline-pro-24-2015/",
+      "https://bikes.fan/redline-proline-pro-24-2016/",
+      "https://bikes.fan/redline-proline-pro-24-2017/",
+      "https://bikes.fan/redline-proline-pro-24-2018/"
+     ],
+     "frame": {
+      "wheel": "24\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-redline-proline-pro-24-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2015",
+     "build": "Proline Pro 24\"",
+     "title": "Redline Proline Pro 24 2015",
+     "gen": "Proline Pro 24\"",
+     "source": "https://bikes.fan/redline-proline-pro-24-2015/",
+     "specs": {
+      "frame": "Redline Proprietary 6061 T6 Alloy Formed Tubing, Machined BB, Integrated HT, Euro BB",
+      "fork": "RL 100% Full Chromo, Multi Butted with Tapered Legs",
+      "brakes": "Tektro 930AL Linear — levier : Tektro",
+      "crank": "2pc Alloy Forged Cranks 180mm w/24mm Chromo Spindle",
+      "bb": "Sealed Euro BB",
+      "chain": "KMC Z33",
+      "rims": "Sun Rhyno Lite",
+      "hubs": "Redline Aluminum Fully Sealed",
+      "hubsR": "Redline Aluminum, Cassette, Fully Sealed",
+      "spokes": "Black, Stainless Steel",
+      "tires": "Tioga PowerBlock F. 24 x 1.75\" / R. 24 x 1.6\"",
+      "headset": "Integrated Headset 1 1/8, Aluminum top cap",
+      "stem": "RL Aluminum HollowPoint 55mm",
+      "bar": "RL Pro Chromo 5.5\" 12? Back, 1? Up",
+      "grips": "RL Pro Hex Grips",
+      "post": "Aluminum Pivotal 26.8mm",
+      "saddle": "Pivotal No padding",
+      "pedals": "RL Aluminum 9/16\" Platform"
+     },
+     "id": "1a56458c97",
+     "geoId": "bmx-redline-proline-pro-24-1"
+    },
+    {
+     "year": "2016",
+     "build": "Proline Pro 24\"",
+     "title": "Redline Proline Pro 24 2016",
+     "gen": "Proline Pro 24\"",
+     "price": "749 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-proline-pro-24-2016/",
+     "specs": {
+      "frame": "Redline Proprietary 6061 T6 Alloy Formed Tubing, Machined BB, Integrated HT, Euro BB",
+      "fork": "RL 100% Full Chromo, Multi Butted with Tapered Legs",
+      "brakes": "Tektro 930AL Linear — levier : Tektro",
+      "crank": "Proline 2pc Alloy Forged Cranks 180mm w/24mm Chromo Spindle",
+      "bb": "Sealed Euro BB",
+      "chain": "KMC Z33",
+      "rims": "Sun Rhyno Lite",
+      "hubs": "Redline Aluminum Fully Sealed",
+      "hubsR": "Redline Aluminum, Cassette, Fully Sealed",
+      "spokes": "Black, Stainless Steel",
+      "tires": "Tioga PowerBlock F. 24 x 1.75\" / R. 24 x 1.6\"",
+      "headset": "Integrated Headset 1 1/8, Aluminum top cap",
+      "stem": "RL Aluminum HollowPoint 55mm",
+      "bar": "RL Pro Chromo 5.5\" 10¡ Back, 4¡ Up",
+      "grips": "RL Pro Hex Grips",
+      "post": "Aluminum Pivotal 26.8mm",
+      "saddle": "Pivotal No padding",
+      "pedals": "RL Aluminum 9/16\" Platform"
+     },
+     "id": "3657569027",
+     "geoId": "bmx-redline-proline-pro-24-1"
+    },
+    {
+     "year": "2017",
+     "build": "Proline Pro 24\"",
+     "title": "Redline Proline Pro 24 2017",
+     "gen": "Proline Pro 24\"",
+     "price": "599 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-proline-pro-24-2017/",
+     "specs": {
+      "frame": "Redline Proprietary 6061 T6 Alloy Formed Tubing, Machined BB, Integrated HT, Euro BB",
+      "fork": "RL 100% Full Chromo, Multi Butted with Tapered Legs",
+      "brakes": "Tektro 930AL Linear — levier : Tektro",
+      "crank": "Proline 2pc Alloy Forged Cranks 180mm w/24mm Chromo Spindle",
+      "bb": "Sealed Euro BB",
+      "chain": "KMC Z33",
+      "rims": "Sun Rhyno Lite",
+      "hubs": "Redline Aluminum Fully Sealed",
+      "hubsR": "Redline Aluminum, Cassette, Fully Sealed",
+      "spokes": "Black, Stainless Steel",
+      "tires": "Tioga PowerBlock F. 24 x 1.75\" / R. 24 x 1.6\"",
+      "headset": "Integrated Headset 1 1/8, Aluminum top cap",
+      "stem": "RL Aluminum HollowPoint 55mm",
+      "bar": "RL Pro Chromo 5.5\" 10¡ Back, 4¡ Up",
+      "grips": "RL Pro Hex Grips",
+      "post": "Aluminum Pivotal 26.8mm",
+      "saddle": "Pivotal No padding",
+      "pedals": "RL Aluminum 9/16\" Platform"
+     },
+     "id": "69ccb73d11",
+     "geoId": "bmx-redline-proline-pro-24-1"
+    },
+    {
+     "year": "2018",
+     "build": "Proline Pro 24\"",
+     "title": "Redline Proline Pro 24 2018",
+     "gen": "Proline Pro 24\"",
+     "price": "599 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-proline-pro-24-2018/",
+     "specs": {
+      "frame": "Redline Proprietary 6061 T6 Alloy Formed Tubing, Machined BB, Integrated HT, Euro BB",
+      "fork": "RL 100% Full Chromo, Multi Butted with Tapered Legs",
+      "brakes": "Tektro 930AL Linear — levier : Tektro",
+      "crank": "Proline 2pc Alloy Forged Cranks 180mm w/24mm Chromo Spindle",
+      "bb": "Sealed Euro BB",
+      "chain": "KMC Z33",
+      "rims": "Sun Rhyno Lite",
+      "hubs": "Redline Aluminum Fully Sealed",
+      "hubsR": "Redline Aluminum, Cassette, Fully Sealed",
+      "spokes": "Black, Stainless Steel",
+      "tires": "Tioga PowerBlock F. 24 x 1.75\" / R. 24 x 1.6\"",
+      "headset": "Integrated Headset 1 1/8, Aluminum top cap",
+      "stem": "RL Aluminum HollowPoint 55mm",
+      "bar": "RL Pro Chromo 5.5\" 10¡ Back, 4¡ Up",
+      "grips": "RL Pro Hex Grips",
+      "post": "Aluminum Pivotal 26.8mm",
+      "saddle": "Pivotal No padding",
+      "pedals": "RL Aluminum 9/16\" Platform"
+     },
+     "id": "cacb39eff5",
+     "geoId": "bmx-redline-proline-pro-24-1"
+    }
+   ]
+  },
+  {
+   "model": "Raid 16\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [
+    2014,
+    2016,
+    2017
+   ],
+   "geo": [
+    {
+     "years": [
+      2014,
+      2016,
+      2017
+     ],
+     "sizes": [
+      "One Size"
+     ],
+     "geometry": {
+      "headAngle": [
+       72
+      ],
+      "seatAngle": [
+       69
+      ],
+      "topTube": [
+       366
+      ],
+      "chainstay": [
+       305
+      ],
+      "bbHeight": [
+       229
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/redline-raid-16-2014/",
+      "https://bikes.fan/redline-raid-16-2016/",
+      "https://bikes.fan/redline-raid-16-2017/"
+     ],
+     "frame": {
+      "wheel": "16\""
+     },
+     "id": "bmx-redline-raid-16-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2014",
+     "build": "Raid 16\"",
+     "title": "Redline Raid 16 2014",
+     "gen": "Raid 16\"",
+     "source": "https://bikes.fan/redline-raid-16-2014/",
+     "specs": {
+      "frame": "RL spec 100% Hi ten tubing, Race Inspired geometry",
+      "fork": "RL spec 100% Hi ten tubular fork",
+      "brakes": "Coaster Brake — levier : N/A",
+      "crank": "RL spec 130mm One Piece crank",
+      "bb": "American",
+      "chain": "KMC Z410",
+      "rims": "RL spec Aluminum",
+      "hubs": "RL Spec",
+      "hubsR": "RL Spec Coaster Brake",
+      "spokes": "14g",
+      "tires": "Kenda Kontact (F) 16 x 2.25\" / (R) 16 x 1.75\" Tires",
+      "headset": "RL spec 1\" Threaded Headset",
+      "stem": "RL spec 38mm Aluminum 2-Bolt",
+      "bar": "RL spec 100% Hi ten 5.25\" 12? Back, 1? Up",
+      "grips": "Redline Hex Mini",
+      "post": "22.2",
+      "saddle": "RL Padded",
+      "pedals": "RL spec PC Platform 1/2\""
+     },
+     "id": "6ec2d92ae8",
+     "geoId": "bmx-redline-raid-16-1"
+    },
+    {
+     "year": "2016",
+     "build": "Raid 16\"",
+     "title": "Redline Raid 16 2016",
+     "gen": "Raid 16\"",
+     "price": "229 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-raid-16-2016/",
+     "specs": {
+      "frame": "RL spec 100% Hi ten tubing, Race Inspired geometry",
+      "fork": "RL spec 100% Hi ten tubular fork",
+      "brakes": "Coaster Brake — levier : N/A",
+      "crank": "RL spec 130mm One Piece crank",
+      "bb": "American",
+      "chain": "KMC Z410",
+      "rims": "RL spec Aluminum",
+      "hubs": "RL Spec",
+      "hubsR": "RL Spec Coaster Brake",
+      "spokes": "14g",
+      "tires": "Kenda Kontact (F) 16 x 2.25\" / (R) 16 x 1.75\" Tires",
+      "headset": "RL spec 1\" Threaded Headset",
+      "stem": "RL spec 38mm Aluminum 2-Bolt",
+      "bar": "RL spec 100% Hi ten 5.25\" 12¡ Back, 1¡ Up",
+      "grips": "Redline Hex Mini",
+      "post": "22.2",
+      "saddle": "RL Padded",
+      "pedals": "RL spec PC Platform 1/2\""
+     },
+     "id": "fa4401734a",
+     "geoId": "bmx-redline-raid-16-1"
+    },
+    {
+     "year": "2017",
+     "build": "Raid 16\"",
+     "title": "Redline Raid 16 2017",
+     "gen": "Raid 16\"",
+     "price": "169 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-raid-16-2017/",
+     "specs": {
+      "frame": "RL spec 100% Hi ten tubing, Race Inspired geometry",
+      "fork": "RL spec 100% Hi ten tubular fork",
+      "brakes": "Coaster Brake — levier : N/A",
+      "crank": "RL spec 130mm One Piece crank",
+      "bb": "American",
+      "chain": "KMC Z410",
+      "rims": "RL spec Aluminum",
+      "hubs": "RL Spec",
+      "hubsR": "RL Spec Coaster Brake",
+      "spokes": "14g",
+      "tires": "Kenda Kontact (F) 16 x 2.25\" / (R) 16 x 1.75\" Tires",
+      "headset": "RL spec 1\" Threaded Headset",
+      "stem": "RL spec 38mm Aluminum 2-Bolt",
+      "bar": "RL spec 100% Hi ten 5.25\" 12¡ Back, 1¡ Up",
+      "grips": "Redline Hex Mini",
+      "post": "22.2",
+      "saddle": "RL Padded",
+      "pedals": "RL spec PC Platform 1/2\""
+     },
+     "id": "b78df9d194",
+     "geoId": "bmx-redline-raid-16-1"
+    }
+   ]
+  },
+  {
+   "model": "Raid CB",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2015,
+    2016,
+    2018
+   ],
+   "geo": [
+    {
+     "years": [
+      2015,
+      2016,
+      2018
+     ],
+     "sizes": [
+      "One Size"
+     ],
+     "geometry": {
+      "headAngle": [
+       72
+      ],
+      "seatAngle": [
+       69
+      ],
+      "topTube": [
+       457
+      ],
+      "chainstay": [
+       353
+      ],
+      "bbHeight": [
+       260
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/redline-raid-cb-2015/",
+      "https://bikes.fan/redline-raid-cb-2016/",
+      "https://bikes.fan/redline-raid-cb-2018/"
+     ],
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-redline-raid-cb-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2015",
+     "build": "Raid CB",
+     "title": "Redline Raid CB 2015",
+     "gen": "Raid CB",
+     "source": "https://bikes.fan/redline-raid-cb-2015/",
+     "specs": {
+      "frame": "RL spec 100% Hi ten tubing, Sloping Top Tube, Race inspired geometry",
+      "fork": "RL spec 100% Hi ten tubular fork",
+      "brakes": "RL spec Linear — levier : RL Spec",
+      "crank": "RL spec 140mm One Piece crank",
+      "bb": "American",
+      "chain": "KMC Z410",
+      "rims": "RL spec Aluminum",
+      "hubs": "RL Spec",
+      "hubsR": "RL Spec Coaster Brake",
+      "spokes": "14g",
+      "tires": "Kenda Kontact 20 x 1.95\"",
+      "headset": "RL spec 1\" Threadless",
+      "stem": "RL spec 40mm Aluminum",
+      "bar": "RL spec 100% Hi ten, 5.5\", 12? Back, 1? Up",
+      "grips": "Redline Hex Mini w/Plugs",
+      "post": "22.2",
+      "saddle": "RL Padded",
+      "pedals": "RL spec PC Platform 1/2\""
+     },
+     "id": "031de17b2e",
+     "geoId": "bmx-redline-raid-cb-1"
+    },
+    {
+     "year": "2016",
+     "build": "Raid CB",
+     "title": "Redline Raid CB 2016",
+     "gen": "Raid CB",
+     "price": "239 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-raid-cb-2016/",
+     "specs": {
+      "frame": "RL spec 100% Hi ten tubing, Sloping Top Tube, Race inspired geometry",
+      "fork": "RL spec 100% Hi ten tubular fork",
+      "brakes": "RL spec Linear — levier : RL Spec",
+      "crank": "RL spec 140mm One Piece crank",
+      "bb": "American",
+      "chain": "KMC Z410",
+      "rims": "RL spec Aluminum",
+      "hubs": "RL Spec",
+      "hubsR": "RL Spec Coaster Brake",
+      "spokes": "14g",
+      "tires": "Kenda Kontact 20 x 1.95\"",
+      "headset": "RL spec 1\" Threadless",
+      "stem": "RL spec 40mm Aluminum",
+      "bar": "RL spec 100% Hi ten, 5.5\", 12Á Back, 1Á Up",
+      "grips": "Redline Hex Mini w/Plugs",
+      "post": "22.2",
+      "saddle": "RL Padded",
+      "pedals": "RL spec PC Platform 1/2\""
+     },
+     "id": "a72c872d0a",
+     "geoId": "bmx-redline-raid-cb-1"
+    },
+    {
+     "year": "2018",
+     "build": "Raid CB",
+     "title": "Redline Raid CB 2018",
+     "gen": "Raid CB",
+     "price": "199 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-raid-cb-2018/",
+     "specs": {
+      "frame": "RL spec 100% Hi ten tubing, Sloping Top Tube, Race inspired geometry",
+      "fork": "RL spec 100% Hi ten tubular fork",
+      "brakes": "RL spec Linear — levier : RL Spec",
+      "crank": "RL spec 140mm One Piece crank",
+      "bb": "American",
+      "chain": "KMC Z410",
+      "rims": "RL spec Aluminum",
+      "hubs": "RL Spec",
+      "hubsR": "RL Spec Coaster Brake",
+      "spokes": "14g",
+      "tires": "Kenda Kontact 20 x 1.95\"",
+      "headset": "RL spec 1\" Threadless",
+      "stem": "RL spec 40mm Aluminum",
+      "bar": "RL spec 100% Hi ten, 5.5\", 12Á Back, 1Á Up",
+      "grips": "Redline Hex Mini w/Plugs",
+      "post": "22.2",
+      "saddle": "RL Padded",
+      "pedals": "RL spec PC Platform 1/2\""
+     },
+     "id": "c9f2e2bf3a",
+     "geoId": "bmx-redline-raid-cb-1"
+    }
+   ]
+  },
+  {
+   "model": "Raid CB or FB",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2017
+   ],
+   "geo": [
+    {
+     "years": [
+      2017
+     ],
+     "sizes": [
+      "One Size"
+     ],
+     "geometry": {
+      "headAngle": [
+       72
+      ],
+      "seatAngle": [
+       69
+      ],
+      "topTube": [
+       457
+      ],
+      "chainstay": [
+       353
+      ],
+      "bbHeight": [
+       260
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/redline-raid-cb-or-fb-2017/"
+     ],
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-redline-raid-cb-or-fb-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2017",
+     "build": "Raid CB or FB",
+     "title": "Redline Raid CB or FB 2017",
+     "gen": "Raid CB or FB",
+     "price": "199 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-raid-cb-or-fb-2017/",
+     "specs": {
+      "frame": "RL spec 100% Hi ten tubing, Sloping Top Tube, Race inspired geometry",
+      "fork": "RL spec 100% Hi ten tubular fork",
+      "brakes": "RL spec Linear — levier : RL Spec",
+      "crank": "RL spec 140mm One Piece crank",
+      "bb": "American",
+      "chain": "KMC Z410",
+      "rims": "RL spec Aluminum",
+      "hubs": "RL Spec",
+      "hubsR": "RL Spec Coaster Brake",
+      "spokes": "14g",
+      "tires": "Kenda Kontact 20 x 1.95\"",
+      "headset": "RL spec 1\" Threadless",
+      "stem": "RL spec 40mm Aluminum",
+      "bar": "RL spec 100% Hi ten, 5.5\", 12Á Back, 1Á Up",
+      "grips": "Redline Hex Mini w/Plugs",
+      "post": "22.2",
+      "saddle": "RL Padded",
+      "pedals": "RL spec PC Platform 1/2\""
+     },
+     "id": "69c517edbf",
+     "geoId": "bmx-redline-raid-cb-or-fb-1"
+    }
+   ]
+  },
+  {
+   "model": "Raid FW",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2014,
+    2015,
+    2016
+   ],
+   "geo": [
+    {
+     "years": [
+      2014,
+      2015,
+      2016
+     ],
+     "sizes": [
+      "One Size"
+     ],
+     "geometry": {
+      "headAngle": [
+       72
+      ],
+      "seatAngle": [
+       69
+      ],
+      "topTube": [
+       457
+      ],
+      "chainstay": [
+       353
+      ],
+      "bbHeight": [
+       260
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/redline-raid-fw-2014/",
+      "https://bikes.fan/redline-raid-fw-2015/",
+      "https://bikes.fan/redline-raid-fw-2016/"
+     ],
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-redline-raid-fw-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2014",
+     "build": "Raid FW",
+     "title": "Redline Raid FW 2014",
+     "gen": "Raid FW",
+     "source": "https://bikes.fan/redline-raid-fw-2014/",
+     "specs": {
+      "frame": "RL spec 100% Hi ten tubing, Sloping Top Tube, Race inspired geometry",
+      "fork": "RL spec 100% Hi ten tubular fork",
+      "brakes": "RL spec Linear — levier : RL Spec",
+      "crank": "RL spec 140mm One Piece crank",
+      "bb": "American",
+      "chain": "KMC Z410",
+      "rims": "RL spec Aluminum",
+      "hubs": "RL Spec",
+      "hubsR": "RL Spec FW",
+      "spokes": "14g",
+      "tires": "Kenda Kontact 20 x 1.95\"",
+      "headset": "RL spec 25.4mm Threadless",
+      "stem": "RL spec 40mm Aluminum",
+      "bar": "RL spec 100% Hi ten, 5.5\", 12? Back, 1? Up",
+      "grips": "Redline Hex Mini w/Plugs",
+      "post": "22.2",
+      "saddle": "RL Padded",
+      "pedals": "RL spec PC Platform 1/2\""
+     },
+     "id": "57ef7267dd",
+     "geoId": "bmx-redline-raid-fw-1"
+    },
+    {
+     "year": "2015",
+     "build": "Raid FW",
+     "title": "Redline Raid FW 2015",
+     "gen": "Raid FW",
+     "source": "https://bikes.fan/redline-raid-fw-2015/",
+     "specs": {
+      "frame": "RL spec 100% Hi ten tubing, Sloping Top Tube, Race inspired geometry",
+      "fork": "RL spec 100% Hi ten tubular fork",
+      "brakes": "RL spec Linear — levier : RL Spec",
+      "crank": "RL spec 140mm One Piece crank",
+      "bb": "American",
+      "chain": "KMC Z410",
+      "rims": "RL spec Aluminum",
+      "hubs": "RL Spec",
+      "hubsR": "RL Spec FW",
+      "spokes": "14g",
+      "tires": "Kenda Kontact 20 x 1.95\"",
+      "headset": "RL spec 1\" Threadless",
+      "stem": "RL spec 40mm Aluminum",
+      "bar": "RL spec 100% Hi ten, 5.5\", 12? Back, 1? Up",
+      "grips": "Redline Hex Mini w/Plugs",
+      "post": "22.2",
+      "saddle": "RL Padded",
+      "pedals": "RL spec PC Platform 1/2\""
+     },
+     "id": "de09126d0c",
+     "geoId": "bmx-redline-raid-fw-1"
+    },
+    {
+     "year": "2016",
+     "build": "Raid FW",
+     "title": "Redline Raid FW 2016",
+     "gen": "Raid FW",
+     "source": "https://bikes.fan/redline-raid-fw-2016/",
+     "specs": {
+      "frame": "RL spec 100% Hi ten tubing, Sloping Top Tube, Race inspired geometry",
+      "fork": "RL spec 100% Hi ten tubular fork",
+      "brakes": "RL spec Linear — levier : RL Spec",
+      "crank": "RL spec 140mm One Piece crank",
+      "bb": "American",
+      "chain": "KMC Z410",
+      "rims": "RL spec Aluminum",
+      "hubs": "RL Spec",
+      "hubsR": "RL Spec FW",
+      "spokes": "14g",
+      "tires": "Kenda Kontact 20 x 1.95\"",
+      "headset": "RL spec 1\" Threadless",
+      "stem": "RL spec 40mm Aluminum",
+      "bar": "RL spec 100% Hi ten, 5.5\", 12¡ Back, 1¡ Up",
+      "grips": "Redline Hex Mini w/Plugs",
+      "post": "22.2",
+      "saddle": "RL Padded",
+      "pedals": "RL spec PC Platform 1/2\""
+     },
+     "id": "95277322d1",
+     "geoId": "bmx-redline-raid-fw-1"
+    }
+   ]
+  },
+  {
+   "model": "Random",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018
+   ],
+   "geo": [
+    {
+     "years": [
+      2014,
+      2015,
+      2016,
+      2017,
+      2018
+     ],
+     "sizes": [
+      "One Size"
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       70
+      ],
+      "topTube": [
+       527
+      ],
+      "chainstay": [
+       349
+      ],
+      "bbHeight": [
+       300
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/redline-random-2014/",
+      "https://bikes.fan/redline-random-2015/",
+      "https://bikes.fan/redline-random-2016/",
+      "https://bikes.fan/redline-random-2017/",
+      "https://bikes.fan/redline-random-2018/"
+     ],
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-redline-random-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2014",
+     "build": "Random",
+     "title": "Redline Random 2014",
+     "gen": "Random",
+     "source": "https://bikes.fan/redline-random-2014/",
+     "specs": {
+      "frame": "Hi-Ten with Chromo downtube, Integrated Headtube, Integrated Spc, mid bb",
+      "fork": "RL Monster Chromo Steerer, Tapered leg fork",
+      "brakes": "Tektro FX 340 Rear U — levier : Textro",
+      "crank": "100% heat treated Chromo 3pc Cranks",
+      "bb": "Sealed Mid BB",
+      "chain": "KMC Z410",
+      "rims": "Alienation Primus 36h",
+      "hubs": "Aluminum, Fully Sealed, Chromo 3/8\" Axle",
+      "hubsR": "Aluminum, Fully Sealed, Chromo 14mm Axle",
+      "spokes": "Black",
+      "tires": "Kenda Kranium 20 x 2.30\"",
+      "headset": "Integrated",
+      "stem": "Top Load, 50mm",
+      "bar": "Monster Chromo 8.75\" Rise/ 28.5\" Wide 12? Back, 1? Up",
+      "grips": "Monster 151 Flangeless w/Plugs",
+      "post": "25.4",
+      "saddle": "Monster Padded Combo Saddle",
+      "pedals": "Odyssey Twisted PC"
+     },
+     "id": "761048b8df",
+     "geoId": "bmx-redline-random-1"
+    },
+    {
+     "year": "2015",
+     "build": "Random",
+     "title": "Redline Random 2015",
+     "gen": "Random",
+     "source": "https://bikes.fan/redline-random-2015/",
+     "specs": {
+      "frame": "Hi-Ten with Chromo downtube, Integrated Headtube, Integrated Spc, mid bb",
+      "fork": "RL Monster Chromo Steerer, Tapered leg fork",
+      "brakes": "Tektro FX 340 Rear U — levier : Textro",
+      "crank": "100% heat treated Chromo 3pc Cranks",
+      "bb": "Sealed Mid BB",
+      "chain": "KMC Z410",
+      "rims": "Alienation Primus 36h",
+      "hubs": "Aluminum, Fully Sealed, Chromo 3/8\" Axle",
+      "hubsR": "Aluminum, Fully Sealed, Chromo 14mm Axle",
+      "spokes": "Black",
+      "tires": "Kenda Kranium 20 x 2.30\"",
+      "headset": "Integrated",
+      "stem": "Top Load, 50mm",
+      "bar": "Monster Chromo 8.75\" Rise/ 28.5\" Wide 12? Back, 1? Up",
+      "grips": "Monster 151 Flangeless w/Plugs",
+      "post": "25.4",
+      "saddle": "Monster Padded Combo Saddle",
+      "pedals": "Odyssey Twisted PC"
+     },
+     "id": "87e0e0b52f",
+     "geoId": "bmx-redline-random-1"
+    },
+    {
+     "year": "2016",
+     "build": "Random",
+     "title": "Redline Random 2016",
+     "gen": "Random",
+     "price": "499 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-random-2016/",
+     "specs": {
+      "frame": "Chromo Front Triangle, Integrated Headtube",
+      "fork": "RL Monster Chromo Steerer, Tapered leg fork",
+      "brakes": "Tektro FX 340 Rear U — levier : Textro",
+      "crank": "100% heat treated Chromo 3pc Cranks",
+      "bb": "Sealed Mid BB",
+      "chain": "KMC Z410",
+      "rims": "Alienation Primus 36h",
+      "hubs": "Aluminum, Fully Sealed, Chromo 3/8\" Axle",
+      "hubsR": "Aluminum, Fully Sealed, Chromo 14mm Axle",
+      "spokes": "Black",
+      "tires": "Kenda Ticket 20 x 2.25Ó Colored Sidewalls",
+      "headset": "Monster Integrated",
+      "stem": "Hi-Rise Top Load, 50mm",
+      "bar": "Monster Chromo 8.75\" Rise/ 28.5\" Wide 12¡ Back, 1¡ Up",
+      "grips": "Monster 151 Flangeless w/Plugs",
+      "post": "25.4",
+      "saddle": "Monster Padded Combo Saddle",
+      "pedals": "Monster, Sealed Bearing, Ultra Low profile Resin Platform w/Chromo Spindle"
+     },
+     "id": "b6d7ff6bcb",
+     "geoId": "bmx-redline-random-1"
+    },
+    {
+     "year": "2017",
+     "build": "Random",
+     "title": "Redline Random 2017",
+     "gen": "Random",
+     "price": "429 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-random-2017/",
+     "specs": {
+      "frame": "Chromo Front Triangle, Integrated Headtube",
+      "fork": "RL Monster Chromo Steerer, Tapered leg fork",
+      "brakes": "Tektro FX 340 Rear U — levier : Textro",
+      "crank": "100% heat treated Chromo 3pc Cranks",
+      "bb": "Sealed Mid BB",
+      "chain": "KMC Z410",
+      "rims": "Alienation Primus 36h",
+      "hubs": "Aluminum, Fully Sealed, Chromo 3/8\" Axle",
+      "hubsR": "Aluminum, Fully Sealed, Chromo 14mm Axle",
+      "spokes": "Black",
+      "tires": "Kenda Ticket 20 x 2.25Ó Colored Sidewalls",
+      "headset": "Monster Integrated",
+      "stem": "Hi-Rise Top Load, 50mm",
+      "bar": "Monster Chromo 8.75\" Rise/ 28.5\" Wide 12¡ Back, 1¡ Up",
+      "grips": "Monster 151 Flangeless w/Plugs",
+      "post": "25.4",
+      "saddle": "Monster Padded Combo Saddle",
+      "pedals": "Monster, Sealed Bearing, Ultra Low profile Resin Platform w/Chromo Spindle"
+     },
+     "id": "0675ff7664",
+     "geoId": "bmx-redline-random-1"
+    },
+    {
+     "year": "2018",
+     "build": "Random",
+     "title": "Redline Random 2018",
+     "gen": "Random",
+     "price": "429 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-random-2018/",
+     "specs": {
+      "frame": "Chromo Front Triangle, Integrated Headtube",
+      "fork": "RL Monster Chromo Steerer, Tapered leg fork",
+      "brakes": "Tektro FX 340 Rear U — levier : Textro",
+      "crank": "100% heat treated Chromo 3pc Cranks",
+      "bb": "Sealed Mid BB",
+      "chain": "KMC Z410",
+      "rims": "Alienation Primus 36h",
+      "hubs": "Aluminum, Fully Sealed, Chromo 3/8\" Axle",
+      "hubsR": "Aluminum, Fully Sealed, Chromo 14mm Axle",
+      "spokes": "Black",
+      "tires": "Kenda Ticket 20 x 2.25Ó Colored Sidewalls",
+      "headset": "Monster Integrated",
+      "stem": "Hi-Rise Top Load, 50mm",
+      "bar": "Monster Chromo 8.75\" Rise/ 28.5\" Wide 12¡ Back, 1¡ Up",
+      "grips": "Monster 151 Flangeless w/Plugs",
+      "post": "25.4",
+      "saddle": "Monster Padded Combo Saddle",
+      "pedals": "Monster, Sealed Bearing, Ultra Low profile Resin Platform w/Chromo Spindle"
+     },
+     "id": "a8e66ce6b0",
+     "geoId": "bmx-redline-random-1"
+    }
+   ]
+  },
+  {
+   "model": "Recon",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018
+   ],
+   "geo": [
+    {
+     "years": [
+      2015,
+      2016,
+      2017,
+      2018
+     ],
+     "sizes": [
+      "One Size"
+     ],
+     "geometry": {
+      "headAngle": [
+       74
+      ],
+      "seatAngle": [
+       70
+      ],
+      "topTube": [
+       518
+      ],
+      "chainstay": [
+       348
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/redline-recon-20-2015/",
+      "https://bikes.fan/redline-recon-2016/",
+      "https://bikes.fan/redline-recon-2017/",
+      "https://bikes.fan/redline-recon-2018/"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-redline-recon-1"
+    },
+    {
+     "years": [
+      2014
+     ],
+     "sizes": [
+      "One Size"
+     ],
+     "geometry": {
+      "headAngle": [
+       74
+      ],
+      "seatAngle": [
+       70
+      ],
+      "topTube": [
+       518
+      ],
+      "chainstay": [
+       348
+      ],
+      "bbHeight": [
+       300
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/redline-recon-2014/"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-redline-recon-2"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2015",
+     "build": "Recon",
+     "title": "Redline Recon 20 2015",
+     "gen": "Recon",
+     "source": "https://bikes.fan/redline-recon-20-2015/",
+     "specs": {
+      "frame": "Hi-Ten Machined Head tube, Device type 5mm dropouts",
+      "fork": "RL Monster Tapered leg fork",
+      "brakes": "Tektro 340 Rear U-Brake — levier : Tektro",
+      "crank": "100% chromo 170mm 3pc tubular cranks",
+      "bb": "American",
+      "chain": "Z410",
+      "rims": "RL spec 36h Alloy",
+      "hubs": "RL Spec 3/8\" Heat Treated Axle",
+      "hubsR": "Aluminum, Fully Sealed, Chromo 14mm axle",
+      "spokes": "Black",
+      "tires": "20 x 2.25\"\" Park Tires",
+      "headset": "Threadless 1 1/8",
+      "stem": "Top Load, 50mm",
+      "bar": "Hi-Ten 8.25 Rise/ 28\" Wide 12? Back, 1? Up",
+      "grips": "Monster 151 Flangeless w/Plugs",
+      "post": "25.4mm post",
+      "saddle": "Monster Padded Combo Saddle w/ 25.4 Post",
+      "pedals": "RL Spec 9/16\" Ultra Low Profile Resin Platform"
+     },
+     "id": "d51467049a",
+     "geoId": "bmx-redline-recon-1"
+    },
+    {
+     "year": "2014",
+     "build": "Recon",
+     "title": "Redline Recon 2014",
+     "gen": "Recon",
+     "source": "https://bikes.fan/redline-recon-2014/",
+     "specs": {
+      "frame": "Hi-Ten Machined Head tube, Device type 5mm dropouts",
+      "fork": "RL Monster Tapered leg fork",
+      "brakes": "Tektro 340 Rear U-Brake — levier : Tektro",
+      "crank": "100% chromo 170mm 3pc tubular cranks",
+      "bb": "American",
+      "chain": "Z410",
+      "rims": "RL spec 36h Alloy",
+      "hubs": "RL Spec 3/8\" Heat Treated Axle",
+      "hubsR": "Aluminum, Fully Sealed, Chromo 14mm axle",
+      "spokes": "Black",
+      "tires": "20 x 2.25\"\" Park Tires",
+      "headset": "Threadless 1 1/8",
+      "stem": "Top Load, 50mm",
+      "bar": "Hi-Ten 8.25 Rise/ 28\" Wide 12? Back, 1? Up",
+      "grips": "Monster 151 Flangeless w/Plugs",
+      "post": "25.4mm post",
+      "saddle": "Monster Padded Combo Saddle",
+      "pedals": "9/16\" Low Profile PC Platform"
+     },
+     "id": "bd35020f2e",
+     "geoId": "bmx-redline-recon-2"
+    },
+    {
+     "year": "2016",
+     "build": "Recon",
+     "title": "Redline Recon 2016",
+     "gen": "Recon",
+     "price": "359 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-recon-2016/",
+     "specs": {
+      "frame": "Hi-Ten Machined Head tube, Device type 5mm dropouts",
+      "fork": "RL Monster Tapered leg fork",
+      "brakes": "Tektro 340 Rear U-Brake — levier : Tektro",
+      "crank": "100% chromo 170mm 3pc tubular cranks",
+      "bb": "American",
+      "chain": "Z410",
+      "rims": "RL spec 36h Alloy",
+      "hubs": "RL Spec 3/8\" Heat Treated Axle",
+      "hubsR": "Aluminum, Fully Sealed, Chromo 14mm axle",
+      "spokes": "Black",
+      "tires": "20 x 2.30\"\" Park/Street Tires",
+      "headset": "Threadless 1 1/8",
+      "stem": "Hi-Rise Top Load, 50mm",
+      "bar": "Hi-Ten 8.25 Rise/ 28\" Wide 12¡ Back, 1¡ Up",
+      "grips": "Monster 151 Flangeless w/Plugs",
+      "post": "25.4mm post",
+      "saddle": "Monster Padded Combo Saddle w/ 25.4 Post",
+      "pedals": "RL Spec 9/16\" Ultra Low Profile Resin Platform"
+     },
+     "id": "d0ca0ae2a7",
+     "geoId": "bmx-redline-recon-1"
+    },
+    {
+     "year": "2017",
+     "build": "Recon",
+     "title": "Redline Recon 2017",
+     "gen": "Recon",
+     "price": "319 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-recon-2017/",
+     "specs": {
+      "frame": "Hi-Ten Machined Head tube, Device type 5mm dropouts",
+      "fork": "RL Monster Tapered leg fork",
+      "brakes": "Tektro 340 Rear U-Brake — levier : Tektro",
+      "crank": "100% chromo 170mm 3pc tubular cranks",
+      "bb": "American",
+      "chain": "Z410",
+      "rims": "RL spec 36h Alloy",
+      "hubs": "RL Spec 3/8\" Heat Treated Axle",
+      "hubsR": "Aluminum, Fully Sealed, Chromo 14mm axle",
+      "spokes": "Black",
+      "tires": "20 x 2.30\"\" Park/Street Tires",
+      "headset": "Threadless 1 1/8",
+      "stem": "Hi-Rise Top Load, 50mm",
+      "bar": "Hi-Ten 8.25 Rise/ 28\" Wide 12¡ Back, 1¡ Up",
+      "grips": "Monster 151 Flangeless w/Plugs",
+      "post": "25.4mm post",
+      "saddle": "Monster Padded Combo Saddle w/ 25.4 Post",
+      "pedals": "RL Spec 9/16\" Ultra Low Profile Resin Platform"
+     },
+     "id": "c30c78a590",
+     "geoId": "bmx-redline-recon-1"
+    },
+    {
+     "year": "2018",
+     "build": "Recon",
+     "title": "Redline Recon 2018",
+     "gen": "Recon",
+     "price": "319 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-recon-2018/",
+     "specs": {
+      "frame": "Hi-Ten Machined Head tube, Device type 5mm dropouts",
+      "fork": "RL Monster Tapered leg fork",
+      "brakes": "Tektro 340 Rear U-Brake — levier : Tektro",
+      "crank": "100% chromo 170mm 3pc tubular cranks",
+      "bb": "American",
+      "chain": "Z410",
+      "rims": "RL spec 36h Alloy",
+      "hubs": "RL Spec 3/8\" Heat Treated Axle",
+      "hubsR": "Aluminum, Fully Sealed, Chromo 14mm axle",
+      "spokes": "Black",
+      "tires": "20 x 2.30\"\" Park/Street Tires",
+      "headset": "Threadless 1 1/8",
+      "stem": "Hi-Rise Top Load, 50mm",
+      "bar": "Hi-Ten 8.25 Rise/ 28\" Wide 12¡ Back, 1¡ Up",
+      "grips": "Monster 151 Flangeless w/Plugs",
+      "post": "25.4mm post",
+      "saddle": "Monster Padded Combo Saddle w/ 25.4 Post",
+      "pedals": "RL Spec 9/16\" Ultra Low Profile Resin Platform"
+     },
+     "id": "7c7a0c2133",
+     "geoId": "bmx-redline-recon-1"
+    }
+   ]
+  },
+  {
+   "model": "Rival",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2015,
+    2016,
+    2017,
+    2018
+   ],
+   "geo": [
+    {
+     "years": [
+      2015,
+      2016,
+      2017,
+      2018
+     ],
+     "sizes": [
+      "One Size"
+     ],
+     "geometry": {
+      "headAngle": [
+       74
+      ],
+      "seatAngle": [
+       70
+      ],
+      "topTube": [
+       483
+      ],
+      "chainstay": [
+       348
+      ],
+      "bbHeight": [
+       300
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/redline-rival-20-2015/",
+      "https://bikes.fan/redline-rival-2016/",
+      "https://bikes.fan/redline-rival-2017/",
+      "https://bikes.fan/redline-rival-2018/"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-redline-rival-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2015",
+     "build": "Rival",
+     "title": "Redline Rival 20 2015",
+     "gen": "Rival",
+     "source": "https://bikes.fan/redline-rival-20-2015/",
+     "specs": {
+      "frame": "Hi-Ten Tubing, Integrated Seatpost Clamp",
+      "fork": "100% Hi-Ten Tubular",
+      "brakes": "Tektro FX340 Rear U-Brake — levier : Tektro",
+      "crank": "Forged, 165mm, One Piece design",
+      "bb": "American",
+      "chain": "KMC Z410",
+      "rims": "Alloy 36H",
+      "hubs": "RL Spec 3/8\" Axle",
+      "hubsR": "Flip- Flop F/W, 14mm Axle",
+      "spokes": "Black",
+      "tires": "20 x 2.125\" Park Tires",
+      "headset": "Threadless 1 1/8",
+      "stem": "Top Load 40mm",
+      "bar": "RL 100% Hi-Ten 8\" Rise/ 25\" Wide 12¡ Back, 1¡ Up",
+      "grips": "Pryme Square Knot w/ Plugs 143mm",
+      "post": "25.4mm",
+      "saddle": "Monster Padded Saddle",
+      "pedals": "RL Spec 1/2\" Resin Platform"
+     },
+     "id": "c9c7fa28a0",
+     "geoId": "bmx-redline-rival-1"
+    },
+    {
+     "year": "2016",
+     "build": "Rival",
+     "title": "Redline Rival 2016",
+     "gen": "Rival",
+     "price": "279 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-rival-2016/",
+     "specs": {
+      "frame": "Hi-Ten Tubing, Integrated Seatpost Clamp",
+      "fork": "100% Hi-Ten Tubular",
+      "brakes": "Tektro FX340 Rear U-Brake — levier : Tektro",
+      "crank": "Forged, 165mm, One Piece design",
+      "bb": "American",
+      "chain": "KMC Z410",
+      "rims": "Alloy 36H",
+      "hubs": "RL Spec 3/8\" Axle",
+      "hubsR": "Flip- Flop F/W, 14mm Axle",
+      "spokes": "Black",
+      "tires": "20 x 2.125\" Park Tires",
+      "headset": "Threadless 1 1/8",
+      "stem": "Top Load 40mm",
+      "bar": "RL 100% Hi-Ten 8\" Rise/ 25\" Wide 12¡ Back, 1¡ Up",
+      "grips": "Pryme Square Knot w/ Plugs 143mm",
+      "post": "25.4mm",
+      "saddle": "Monster Padded Saddle",
+      "pedals": "RL Spec 1/2\" Resin Platform"
+     },
+     "id": "39012035c9",
+     "geoId": "bmx-redline-rival-1"
+    },
+    {
+     "year": "2017",
+     "build": "Rival",
+     "title": "Redline Rival 2017",
+     "gen": "Rival",
+     "price": "229 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-rival-2017/",
+     "specs": {
+      "frame": "Hi-Ten Tubing, Integrated Seatpost Clamp",
+      "fork": "100% Hi-Ten Tubular",
+      "brakes": "Tektro FX340 Rear U-Brake — levier : Tektro",
+      "crank": "Forged, 165mm, One Piece design",
+      "bb": "American",
+      "chain": "KMC Z410",
+      "rims": "Alloy 36H",
+      "hubs": "RL Spec 3/8\" Axle",
+      "hubsR": "Cassette w 14mm Axle",
+      "spokes": "Black",
+      "tires": "20 x 2.125\" Park Tires",
+      "headset": "Threadless 1 1/8",
+      "stem": "Top Load 40mm",
+      "bar": "RL 100% Hi-Ten 8\" Rise/ 25\" Wide 12¡ Back, 1¡ Up",
+      "grips": "Pryme Square Knot w/ Plugs 143mm",
+      "post": "25.4mm",
+      "saddle": "Monster Padded Saddle",
+      "pedals": "RL Spec 1/2\" Resin Platform"
+     },
+     "id": "57d8fed555",
+     "geoId": "bmx-redline-rival-1"
+    },
+    {
+     "year": "2018",
+     "build": "Rival",
+     "title": "Redline Rival 2018",
+     "gen": "Rival",
+     "price": "229 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-rival-2018/",
+     "specs": {
+      "frame": "Hi-Ten Tubing, Integrated Seatpost Clamp",
+      "fork": "100% Hi-Ten Tubular",
+      "brakes": "Tektro FX340 Rear U-Brake — levier : Tektro",
+      "crank": "Forged, 165mm, One Piece design",
+      "bb": "American",
+      "chain": "KMC Z410",
+      "rims": "Alloy 36H",
+      "hubs": "RL Spec 3/8\" Axle",
+      "hubsR": "Cassette w 14mm Axle",
+      "spokes": "Black",
+      "tires": "20 x 2.125\" Park Tires",
+      "headset": "Threadless 1 1/8",
+      "stem": "Top Load 40mm",
+      "bar": "RL 100% Hi-Ten 8\" Rise/ 25\" Wide 12¡ Back, 1¡ Up",
+      "grips": "Pryme Square Knot w/ Plugs 143mm",
+      "post": "25.4mm",
+      "saddle": "Monster Padded Saddle",
+      "pedals": "RL Spec 1/2\" Resin Platform"
+     },
+     "id": "c914e868e7",
+     "geoId": "bmx-redline-rival-1"
+    }
+   ]
+  },
+  {
+   "model": "RL275",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.diamondback.com/products/rl275"
+     ],
+     "frameOnly": true,
+     "frame": {},
+     "id": "bmx-redline-rl275-1"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "model": "Roam",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018
+   ],
+   "geo": [
+    {
+     "years": [
+      2014,
+      2015,
+      2016,
+      2017,
+      2018
+     ],
+     "sizes": [
+      "One Size"
+     ],
+     "geometry": {
+      "headAngle": [
+       72
+      ],
+      "seatAngle": [
+       69
+      ],
+      "topTube": [
+       485
+      ],
+      "chainstay": [
+       381
+      ],
+      "bbHeight": [
+       279
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/redline-roam-2014/",
+      "https://bikes.fan/redline-roam-2015/",
+      "https://bikes.fan/redline-roam-2016/",
+      "https://bikes.fan/redline-roam-2017/",
+      "https://bikes.fan/redline-roam-2018/"
+     ],
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-redline-roam-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2014",
+     "build": "Roam",
+     "title": "Redline Roam 2014",
+     "gen": "Roam",
+     "source": "https://bikes.fan/redline-roam-2014/",
+     "specs": {
+      "frame": "RL spec 100% Hi ten tubing, Oversized Down tube",
+      "fork": "RL spec 100% Hi ten tubular fork",
+      "brakes": "RL spec Linear rear — levier : RL Spec",
+      "crank": "RL spec 175mm One Piece crank",
+      "bb": "American",
+      "chain": "KMC Z410",
+      "rims": "RL spec Aluminum",
+      "hubs": "RL Spec",
+      "hubsR": "RL Spec FW",
+      "spokes": "14g",
+      "tires": "Kenda Kontact F. 20 x 1.95 / R. 20 x 1.75\" Tires",
+      "headset": "RL spec 1 1/8\" Threadless",
+      "stem": "RL spec 56mm Aluminum 1 1/8\" threadless",
+      "bar": "RL spec 100% Hi ten 2 pce design, 6.5\", 12? Back, 1? Up",
+      "grips": "Redline Hex Expert w/plugs",
+      "post": "25.4",
+      "saddle": "RL Padded Saddle",
+      "pedals": "RL spec PC Platform 1/2\""
+     },
+     "id": "993693b58a",
+     "geoId": "bmx-redline-roam-1"
+    },
+    {
+     "year": "2015",
+     "build": "Roam",
+     "title": "Redline Roam 2015",
+     "gen": "Roam",
+     "source": "https://bikes.fan/redline-roam-2015/",
+     "specs": {
+      "frame": "RL spec 100% Hi ten tubing, Oversized Down tube",
+      "fork": "RL spec 100% Hi ten tubular fork",
+      "brakes": "RL spec Linear rear — levier : RL Spec",
+      "crank": "RL spec 175mm One Piece crank",
+      "bb": "American",
+      "chain": "KMC Z410",
+      "rims": "RL spec Aluminum",
+      "hubs": "RL Spec",
+      "hubsR": "RL Spec FW",
+      "spokes": "14g",
+      "tires": "Kenda Kontact F. 20 x 1.95 / R. 20 x 1.75\" Tires",
+      "headset": "RL spec 1 1/8\" Threadless",
+      "stem": "RL spec 55mm Aluminum 1 1/8\" threadless",
+      "bar": "RL spec 100% Hi ten 2 pce design, 6.5\", 12? Back, 1? Up",
+      "grips": "Redline Hex Expert w/plugs",
+      "post": "25.4",
+      "saddle": "RL Padded",
+      "pedals": "RL spec PC Platform 1/2\""
+     },
+     "id": "2b770ebda5",
+     "geoId": "bmx-redline-roam-1"
+    },
+    {
+     "year": "2016",
+     "build": "Roam",
+     "title": "Redline Roam 2016",
+     "gen": "Roam",
+     "price": "259 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-roam-2016/",
+     "specs": {
+      "frame": "RL spec 100% Hi ten tubing, Oversized Down tube",
+      "fork": "RL spec 100% Hi ten tubular fork",
+      "brakes": "RL spec Linear rear — levier : RL Spec",
+      "crank": "RL spec 175mm One Piece crank",
+      "bb": "American",
+      "chain": "KMC Z410",
+      "rims": "RL spec Aluminum",
+      "hubs": "RL Spec",
+      "hubsR": "RL Spec FW",
+      "spokes": "14g",
+      "tires": "Kenda Kontact F. 20 x 1.95 / R. 20 x 1.75\" Tires",
+      "headset": "RL spec 1 1/8\" Threadless",
+      "stem": "RL spec 55mm Aluminum 1 1/8\" threadless",
+      "bar": "RL spec 100% Hi ten 2 pce design, 6.5\", 12¡ Back, 1¡ Up",
+      "grips": "Redline Hex Expert w/plugs",
+      "post": "25.4",
+      "saddle": "RL Padded",
+      "pedals": "RL spec PC Platform 1/2\""
+     },
+     "id": "204f2f06ca",
+     "geoId": "bmx-redline-roam-1"
+    },
+    {
+     "year": "2017",
+     "build": "Roam",
+     "title": "Redline Roam 2017",
+     "gen": "Roam",
+     "price": "199 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-roam-2017/",
+     "specs": {
+      "frame": "RL spec 100% Hi ten tubing, Oversized Down tube",
+      "fork": "RL spec 100% Hi ten tubular fork",
+      "brakes": "RL spec Linear rear — levier : RL Spec",
+      "crank": "RL spec 175mm One Piece crank",
+      "bb": "American",
+      "chain": "KMC Z410",
+      "rims": "RL spec Aluminum",
+      "hubs": "RL Spec",
+      "hubsR": "RL Spec FW",
+      "spokes": "14g",
+      "tires": "Kenda Kontact F. 20 x 1.95 / R. 20 x 1.75\" Tires",
+      "headset": "RL spec 1 1/8\" Threadless",
+      "stem": "RL spec 55mm Aluminum 1 1/8\" threadless",
+      "bar": "RL spec 100% Hi ten 2 pce design, 6.5\", 12¡ Back, 1¡ Up",
+      "grips": "Redline Hex Expert w/plugs",
+      "post": "25.4",
+      "saddle": "RL Padded",
+      "pedals": "RL spec PC Platform 1/2\""
+     },
+     "id": "319e922b5d",
+     "geoId": "bmx-redline-roam-1"
+    },
+    {
+     "year": "2018",
+     "build": "Roam",
+     "title": "Redline Roam 2018",
+     "gen": "Roam",
+     "price": "199 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-roam-2018/",
+     "specs": {
+      "frame": "RL spec 100% Hi ten tubing, Oversized Down tube",
+      "fork": "RL spec 100% Hi ten tubular fork",
+      "brakes": "RL spec Linear rear — levier : RL Spec",
+      "crank": "RL spec 175mm One Piece crank",
+      "bb": "American",
+      "chain": "KMC Z410",
+      "rims": "RL spec Aluminum",
+      "hubs": "RL Spec",
+      "hubsR": "RL Spec FW",
+      "spokes": "14g",
+      "tires": "Kenda Kontact F. 20 x 1.95 / R. 20 x 1.75\" Tires",
+      "headset": "RL spec 1 1/8\" Threadless",
+      "stem": "RL spec 55mm Aluminum 1 1/8\" threadless",
+      "bar": "RL spec 100% Hi ten 2 pce design, 6.5\", 12¡ Back, 1¡ Up",
+      "grips": "Redline Hex Expert w/plugs",
+      "post": "25.4",
+      "saddle": "RL Padded",
+      "pedals": "RL spec PC Platform 1/2\""
+     },
+     "id": "b4749df676",
+     "geoId": "bmx-redline-roam-1"
+    }
+   ]
+  },
+  {
+   "model": "Romp",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2014,
+    2015,
+    2016,
+    2018
+   ],
+   "geo": [
+    {
+     "years": [
+      2014,
+      2015
+     ],
+     "sizes": [
+      "One Size"
+     ],
+     "geometry": {
+      "headAngle": [
+       74
+      ],
+      "seatAngle": [
+       70
+      ],
+      "topTube": [
+       518
+      ],
+      "chainstay": [
+       348
+      ],
+      "bbHeight": [
+       300
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/redline-romp-20-2015/",
+      "https://bikes.fan/redline-romp-2014/"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier hi-ten"
+     },
+     "id": "bmx-redline-romp-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2015",
+     "build": "Romp",
+     "title": "Redline Romp 20 2015",
+     "gen": "Romp",
+     "source": "https://bikes.fan/redline-romp-20-2015/",
+     "specs": {
+      "frame": "Hi-Ten Machined Head tube, Device type 5mm dropouts",
+      "fork": "Hi-Ten Monster tubular",
+      "brakes": "Tektro 340 Rear U-Brake — levier : Tektro",
+      "crank": "100% chromo 170mm 3pc tubular cranks",
+      "bb": "American",
+      "chain": "KMC Z410",
+      "rims": "RL spec 36h Alloy Rims",
+      "hubs": "RL Spec 3/8\" Heat Treated Axle",
+      "hubsR": "Aluminum, Semi-sealed, Chromo 14mm axle",
+      "spokes": "Black",
+      "tires": "20 x 2.125\" Park Tires",
+      "headset": "Threadless 1 1/8",
+      "stem": "Top Load, 50mm",
+      "bar": "Hi-Ten 8.25 Rise/ 28\" Wide 12? Back, 1? Up",
+      "grips": "Monster 151 Flangeless w/Plugs",
+      "post": "25.4mm",
+      "saddle": "Monster Padded Combo Saddle w/ 25.4 Post",
+      "pedals": "RL Spec 9/16\" Ultra Low Profile Resin Platform"
+     },
+     "id": "f1cb06823b",
+     "geoId": "bmx-redline-romp-1"
+    },
+    {
+     "year": "2014",
+     "build": "Romp",
+     "title": "Redline Romp 2014",
+     "gen": "Romp",
+     "source": "https://bikes.fan/redline-romp-2014/",
+     "specs": {
+      "frame": "Hi-Ten Machined Head tube, Device type 5mm dropouts",
+      "fork": "Hi-Ten Monster tubular",
+      "brakes": "Tektro 340 Rear U-Brake — levier : Tektro",
+      "crank": "100% chromo 170mm 3pc tubular cranks",
+      "bb": "American",
+      "chain": "KMC Z410",
+      "rims": "RL spec 36h Alloy Rims",
+      "hubs": "RL Spec 3/8\" Heat Treated Axle",
+      "hubsR": "Aluminum, Semi-sealed, Chromo 14mm axle",
+      "spokes": "Black",
+      "tires": "20 x 2.125\" Park Tires",
+      "headset": "Threadless 1 1/8",
+      "stem": "Top Load, 50mm",
+      "bar": "Hi-Ten 8.25 Rise/ 28\" Wide 12? Back, 1? Up",
+      "grips": "Monster 151 Flangeless w/Plugs",
+      "post": "25.4mm",
+      "saddle": "RL 8mm Railed Padded Saddle with nose guard,",
+      "pedals": "RL Spec 9/16\" Resin Platform"
+     },
+     "id": "af573b1ff5",
+     "geoId": "bmx-redline-romp-1"
+    },
+    {
+     "year": "2016",
+     "build": "Romp",
+     "title": "Redline Romp 2016",
+     "gen": "Romp",
+     "price": "299 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-romp-2016/",
+     "specs": {
+      "frame": "Hi-Ten Machined Head tube, Device type 5mm dropouts",
+      "fork": "Hi-Ten Monster tubular",
+      "brakes": "Rear U-Brake — levier : Tektro",
+      "crank": "100% chromo 170mm 3pc tubular cranks",
+      "bb": "American",
+      "chain": "KMC Z410",
+      "rims": "RL spec 36h Alloy Rims",
+      "hubs": "RL Spec 3/8\" Heat Treated Axle",
+      "hubsR": "Aluminum, Semi-sealed, Chromo 14mm axle",
+      "spokes": "Black",
+      "tires": "20 x 2.125\" Park Tires",
+      "headset": "Threadless 1 1/8",
+      "stem": "Top Load, 50mm",
+      "bar": "Hi-Ten 8.25 Rise/ 28\" Wide 12¡ Back, 1¡ Up",
+      "grips": "Monster 151 Flangeless w/Plugs",
+      "post": "25.4mm",
+      "saddle": "Monster Padded Combo Saddle w/ 25.4 Post",
+      "pedals": "RL Spec 9/16\" Ultra Low Profile Resin Platform"
+     },
+     "id": "accfac7f15",
+     "geoId": "bmx-redline-romp-1"
+    },
+    {
+     "year": "2018",
+     "build": "Romp",
+     "title": "Redline Romp 2018",
+     "gen": "Romp",
+     "price": "269 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-romp-2018/",
+     "specs": {
+      "frame": "Hi-Ten Machined Head tube, Device type 5mm dropouts",
+      "fork": "Hi-Ten Monster tubular",
+      "brakes": "Rear U-Brake — levier : Tektro",
+      "crank": "100% chromo 170mm 3pc tubular cranks",
+      "bb": "American",
+      "chain": "KMC Z410",
+      "rims": "RL spec 36h Alloy Rims",
+      "hubs": "RL Spec 3/8\" Heat Treated Axle",
+      "hubsR": "Aluminum, Semi-sealed, Chromo 14mm axle",
+      "spokes": "Black",
+      "tires": "20 x 2.125\" Park Tires",
+      "headset": "Threadless 1 1/8",
+      "stem": "Top Load, 50mm",
+      "bar": "Hi-Ten 8.25 Rise/ 28\" Wide 12¡ Back, 1¡ Up",
+      "grips": "Monster 151 Flangeless w/Plugs",
+      "post": "25.4mm",
+      "saddle": "Monster Padded Combo Saddle w/ 25.4 Post",
+      "pedals": "RL Spec 9/16\" Ultra Low Profile Resin Platform"
+     },
+     "id": "576a7a106d",
+     "geoId": "bmx-redline-romp-1"
+    }
+   ]
+  },
+  {
+   "model": "Romp 18\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [
+    2016
+   ],
+   "geo": [
+    {
+     "years": [
+      2016
+     ],
+     "sizes": [
+      "One Size"
+     ],
+     "geometry": {
+      "headAngle": [
+       74
+      ],
+      "seatAngle": [
+       69
+      ],
+      "topTube": [
+       457
+      ],
+      "chainstay": [
+       330
+      ],
+      "bbHeight": [
+       234
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/redline-romp-18-2016/"
+     ],
+     "frame": {
+      "wheel": "18\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-redline-romp-18-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2016",
+     "build": "Romp 18\"",
+     "title": "Redline Romp 18 2016",
+     "gen": "Romp 18\"",
+     "price": "359 USD (prix estimé, Bikes.Fan)",
+     "source": "https://bikes.fan/redline-romp-18-2016/",
+     "specs": {
+      "frame": "6061 Alloy Frame w/14mm dropouts",
+      "fork": "Hi-Ten Monster tubular",
+      "brakes": "Tektro 340 Rear U-Brake — levier : Tektro",
+      "crank": "100% chromo 152mm 3pc tubular cranks",
+      "bb": "American",
+      "chain": "KMC Z410",
+      "rims": "RL spec 36h Alloy Rims",
+      "hubs": "RL Spec 3/8\" Heat Treated Axle",
+      "hubsR": "Aluminum, Semi-sealed, Chromo 14mm axle",
+      "spokes": "Black",
+      "tires": "18\" x 2.125\" Park Tires",
+      "headset": "Threadless 1 1/8",
+      "stem": "Top Load, 40mm",
+      "bar": "Hi-Ten 8Ó Rise/ 28\" Wide 12¡ Back, 1¡ Up",
+      "grips": "Monster 151 Flangeless w/Plugs",
+      "post": "25.4mm",
+      "saddle": "Monster Padded Combo Saddle w/ 25.4 Post",
+      "pedals": "RL Spec 9/16\" Ultra Low Profile Resin Platform"
+     },
+     "id": "f6b1073ff6",
+     "geoId": "bmx-redline-romp-18-1"
+    }
+   ]
+  },
+  {
+   "model": "SQB-26",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://www.diamondback.com/products/sqb-26"
+     ],
+     "frameOnly": true,
+     "frame": {},
+     "id": "bmx-redline-sqb-26-1"
+    }
+   ],
+   "builds": []
+  },
+  {
+   "model": "Syntax",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [
+    2015
+   ],
+   "geo": [
+    {
+     "years": [
+      2015
+     ],
+     "sizes": [
+      "One Size"
+     ],
+     "geometry": {
+      "headAngle": [
+       75
+      ],
+      "seatAngle": [
+       70
+      ],
+      "topTube": [
+       533
+      ],
+      "chainstay": [
+       349
+      ],
+      "bbHeight": [
+       300
+      ]
+     },
+     "sources": [
+      "https://bikes.fan/redline-syntax-2015/"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-redline-syntax-1"
+    }
+   ],
+   "builds": [
+    {
+     "year": "2015",
+     "build": "Syntax",
+     "title": "Redline Syntax 2015",
+     "gen": "Syntax",
+     "source": "https://bikes.fan/redline-syntax-2015/",
+     "specs": {
+      "frame": "4130 chromoly Main frame Integrated Head,Integrated Spc, mid bb",
+      "fork": "RL Monster Chromo Steerer, Tapered leg fork",
+      "brakes": "Tektro FX 340 Rear U, 100% Removable mounts and hardware — levier : Textro",
+      "crank": "Monster 100% heat treated Chromo 3pc Cranks",
+      "bb": "Sealed Mid BB",
+      "chain": "KMC Z410",
+      "rims": "(F)Alienation PBR / (R) Alienation Blacksheep",
+      "hubs": "Aluminum, Fully Sealed, Chromo 3/8\" Axle",
+      "hubsR": "Aluminum, Fully Sealed, Chromo 14mm Axle",
+      "spokes": "Black",
+      "tires": "Tioga FS-100 20 x 2.25\"",
+      "headset": "Integrated",
+      "stem": "Top Load, 53mm",
+      "bar": "Monster Chromo 8.75\" Rise/ 28.5\" Wide 12? Back, 1? Up",
+      "grips": "Monster 151 Flangeless w/Plugs",
+      "post": "25.4",
+      "saddle": "Monster Chubby Padded Pivotal Saddle",
+      "pedals": "Odyssey Twisted PC"
+     },
+     "id": "55101daa7b",
+     "geoId": "bmx-redline-syntax-1"
+    }
+   ]
+  }
+ ]
+}

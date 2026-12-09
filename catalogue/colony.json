@@ -1,0 +1,614 @@
+{
+ "brand": "Colony",
+ "models": [
+  {
+   "model": "Cadet Custom",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 19.25\""
+     ],
+     "geometry": {
+      "topTube": [
+       488
+      ]
+     },
+     "sources": [
+      "https://alansbmx.com/products/colony-cadet-19-5-tt-custom-bike-black-chrome-purple",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-colony-cadet-custom-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 19.25\"",
+     "title": "Colony Cadet 19.2\" TT Custom Bike Black / Chrome / Purple",
+     "gen": "Cadet Custom",
+     "price": "1499,99 GBP (prix public, alansbmx.com)",
+     "weight": "9.91kg",
+     "source": "https://alansbmx.com/products/colony-cadet-19-5-tt-custom-bike-black-chrome-purple",
+     "specs": {
+      "frame": "Colony Cadet 19.2” TT 4130 cro-mo, 13.25” rear, 75.2º HA, 71º ST. 11.5″ BB Height. Stand over height is 7.5\" (centre of BB shell to centre of TT).",
+      "fork": "Federal Session, 28mm offset.",
+      "brakes": "(rear): Odyssey Springfield. — levier : (left): Odyssey Monolever Small.",
+      "crank": "Cult Crew 48-spline 165mm.",
+      "chainring": "Snafu Ola 25T.",
+      "bb": "Mid sealed bearing.",
+      "chain": "KMC.",
+      "wheels": "Custom build. Sun Rhyno Lite rims / Tall Order hubs / Halo spokes / Halo alloy nipples.",
+      "tires": "Tall Order Kieran Reilly Park, 2.1\".",
+      "headset": "Tribal Integrated.",
+      "stem": "Profile Racing Push, 53mm.",
+      "bar": "Snafu Magical.",
+      "grips": "Colony Much Room.",
+      "post": "Colony Stump Pivotal, 135mm.",
+      "saddle": "Eclat Bios Slim pivotal.",
+      "pedals": "Colony Fantastic Plastic.",
+      "accessories": "Rotor (gyro) : Snafu Mobeus with Odyssey cables."
+     },
+     "id": "f38d2f3aea",
+     "geoId": "bmx-colony-cadet-custom-1"
+    }
+   ]
+  },
+  {
+   "model": "Cadet Custom 18\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://alansbmx.com/products/colony-cadet-18-inch-custom-bike-black"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "18\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-colony-cadet-custom-18-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Cadet Custom 18\"",
+     "title": "Colony Cadet 18 Inch Custom Bike Black / Oil Slick",
+     "gen": "Cadet Custom 18\"",
+     "price": "1099,99 GBP (prix public, alansbmx.com)",
+     "weight": "TBC",
+     "source": "https://alansbmx.com/products/colony-cadet-18-inch-custom-bike-black",
+     "specs": {
+      "frame": "Colony Cadet 18” 18 ”TT 4130 cro-mo, 12.7” rear, 75.2º HA, 71º ST. 11.5″ BB height. Standover height is 7.4″. Weight: 4.5 lbs (2,040 grams).",
+      "fork": "Wethepeople Prodigy 18” CrMo with tapered legs. 20mm offset,",
+      "brakes": "(rear): Odyssey Springfield. — levier : (right): Odyssey Monolever Small.",
+      "crank": "Cult Crew 140mm.",
+      "chainring": "Salt Comp 25T.",
+      "bb": "KHE Mid sealed bearing.",
+      "chain": "KMC.",
+      "wheels": "Fit Bike Co OEM cassette with sealed bearings.",
+      "tires": "Salt Racer 2.10\".",
+      "headset": "Colony Integrated.",
+      "stem": "Colony Exon Top Load 40mm reach.",
+      "bar": "Demolition Mini Axes cro-mo 8.0” rise.",
+      "grips": "Colony Much Room.",
+      "post": "Colony Stump Pivotal, 185mm.",
+      "saddle": "Colony Pivotal Mini.",
+      "pedals": "Colony Fantastic Plastic."
+     },
+     "id": "766bddb150",
+     "geoId": "bmx-colony-cadet-custom-18-1"
+    }
+   ]
+  },
+  {
+   "model": "Horizon",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "20\""
+     ],
+     "geometry": {
+      "bbHeight": [
+       290
+      ]
+     },
+     "sources": [
+      "https://alansbmx.com/products/colony-horizon-20-inch-bike-gloss-clear-purple",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-colony-horizon-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "Horizon",
+     "title": "Colony Horizon 20 Inch Bike Gloss Clear Purple",
+     "gen": "Horizon",
+     "price": "499,99 GBP (prix public, alansbmx.com)",
+     "weight": "10.6 kgs.",
+     "source": "https://alansbmx.com/products/colony-horizon-20-inch-bike-gloss-clear-purple",
+     "specs": {
+      "frame": "Colony Horizon 20” 18.9”TT 6061T6 Alloy, 12.9” rear, 75.0º HA, 71º ST, Mid BB, 1-1/8\" Integrated Headset.",
+      "fork": "Colony Horizon 20” CrMo tapered legs.",
+      "brakes": "(rear): 990 style with clear pads. — levier : (right): Alloy short reach.",
+      "crank": "Colony Horizon Tubular CrMo 3pce 165mm.",
+      "chainring": "Colony Horizon 25T.",
+      "bb": "MID sealed bearing.",
+      "chain": "KMC.",
+      "rims": "Alloy Single Wall 36hole.",
+      "hubs": "Colony Horizon Alloy, sealed bearing, 10mm axle.",
+      "hubsR": "Colony Horizon Alloy, Full sealed bearing cassette, 10mm axle with 9T driver.",
+      "spokes": "Black steel.",
+      "tires": "Family F641 20” x 2.3”.",
+      "headset": "1-1/8” Integrated",
+      "stem": "Colony Horizon Alloy Top Load short reach.",
+      "bar": "Colony Horizon 8.5” rise 26” wide CrMo.",
+      "grips": "Colony Horizon",
+      "post": "Alloy 27.2mm diameter.",
+      "saddle": "Colony Horizon Railed.",
+      "pedals": "Plastic.",
+      "color": "Clear Black"
+     },
+     "id": "0b234b503e",
+     "geoId": "bmx-colony-horizon-1"
+    }
+   ]
+  },
+  {
+   "model": "Horizon 12\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://alansbmx.com/products/colony-horizon-12-inch-bike-clear-black"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "12\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-colony-horizon-12-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Horizon 12\"",
+     "title": "Colony Horizon 12 Inch Bike Clear Black",
+     "gen": "Horizon 12\"",
+     "price": "469,99 GBP (prix public, alansbmx.com)",
+     "weight": "7.6 kgs (without training wheels)",
+     "source": "https://alansbmx.com/products/colony-horizon-12-inch-bike-clear-black",
+     "specs": {
+      "frame": "Colony Horizon 12” 11.9”TT 6061T6 Alloy, 9.4” rear, 75.0º HA, 71º ST, 7.7″ Mid BB height, 1-1/8″ Integrated Headset.",
+      "fork": "Colony Horizon 12” CrMo tapered legs.",
+      "brakes": "(rear): V-Brake alloy with clear pads. — levier : (right): Alloy short reach.",
+      "crank": "Colony Horizon Tubular CrMo 3pce 90mm.",
+      "chainring": "Colony Horizon 25T.",
+      "bb": "MID sealed bearing.",
+      "chain": "KMC.",
+      "rims": "Alloy Single Wall 28 hole.",
+      "hubs": "Colony Horizon Alloy, sealed bearing, 10mm axle.",
+      "hubsR": "Colony Horizon Alloy, Full sealed bearing cassette, 10mm axle with 9T driver.",
+      "spokes": "Black steel.",
+      "tires": "Family F2128 12” x 2.25”.",
+      "headset": "1-1/8” Integrated",
+      "stem": "Colony Horizon Alloy Top Load short reach.",
+      "bar": "Colony Horizon 5.0” rise 20.0” wide CrMo.",
+      "grips": "Colony Horizon",
+      "post": "Alloy 27.2mm diameter.",
+      "saddle": "Colony Horizon Railed.",
+      "pedals": "Plastic."
+     },
+     "id": "b1eae2260f",
+     "geoId": "bmx-colony-horizon-12-1"
+    }
+   ]
+  },
+  {
+   "model": "Horizon 14\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "14\""
+     ],
+     "geometry": {
+      "bbHeight": [
+       221
+      ]
+     },
+     "sources": [
+      "https://alansbmx.com/products/colony-horizon-14-inch-bike-clear-black",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "14\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-colony-horizon-14-1",
+     "note": "Cotes publiées en pouces, converties en mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "Horizon 14\"",
+     "title": "Colony Horizon 14 Inch Bike Clear Black",
+     "gen": "Horizon 14\"",
+     "price": "469,99 GBP (prix public, alansbmx.com)",
+     "weight": "8.2 kgs.",
+     "source": "https://alansbmx.com/products/colony-horizon-14-inch-bike-clear-black",
+     "specs": {
+      "frame": "Colony Horizon 14” 13.9”TT 6061T6 Alloy, 10.25” rear, 75.0º HA, 71º ST, Mid BB, 1-1/8\" Integrated Headset.",
+      "fork": "Colony Horizon 14” CrMo tapered legs. Lightweight 4130 chrome-moly tubing.",
+      "brakes": "(rear): V-Brake alloy with clear pads. — levier : (right): Alloy short reach.",
+      "crank": "Colony Horizon Tubular CrMo 3pce 110mm.",
+      "chainring": "Colony Horizon 25T.",
+      "bb": "MID sealed bearing.",
+      "chain": "KMC.",
+      "rims": "Alloy Single Wall 28 hole.",
+      "hubs": "Colony Horizon Alloy, sealed bearing, 10mm axle, 28H",
+      "hubsR": "Colony Horizon Alloy, Full sealed bearing cassette, 10mm axle with 9T driver, 28H",
+      "spokes": "Black steel.",
+      "tires": "Family F641 14” x 2.3” (tyres will vary on colour models)",
+      "headset": "1-1/8” Integrated",
+      "stem": "Colony Horizon Alloy Top Load short reach.",
+      "bar": "Colony Horizon 6.5” rise 21.5” wide CrMo.",
+      "grips": "Colony Horizon",
+      "post": "Alloy 27.2mm diameter.",
+      "saddle": "Colony Horizon Railed.",
+      "pedals": "Plastic.",
+      "color": "Clear Black & Clear Teal"
+     },
+     "id": "bc3b6c5df1",
+     "geoId": "bmx-colony-horizon-14-1"
+    }
+   ]
+  },
+  {
+   "model": "Horizon 16\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://alansbmx.com/products/colony-horizon-16-inch-bike-gloss-clear-black",
+      "https://alansbmx.com/products/colony-horizon-16-inch-bike-gloss-clear-blue",
+      "https://alansbmx.com/products/colony-horizon-16-inch-bike-gloss-clear-purple",
+      "https://www.albes.com/products/colony-horizon-16-bike"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "16\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-colony-horizon-16-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Horizon 16\"",
+     "title": "Colony Horizon 16 Inch Bike Gloss Clear Purple",
+     "gen": "Horizon 16\"",
+     "price": "499,99 GBP (prix public, alansbmx.com)",
+     "weight": "8.8 kgs.",
+     "source": "https://alansbmx.com/products/colony-horizon-16-inch-bike-gloss-clear-purple",
+     "specs": {
+      "frame": "Colony Horizon 16” 15.9”TT 6061T6 Alloy, 11.25” rear, 75.0º HA, 71º ST, 9.5″ Mid BB height, 1-1/8″ Integrated Headset. The light weight alloy frame is substantially lighter than steel.",
+      "fork": "Colony Horizon 16” CrMo tapered legs. Chrome-moly tubing is lighter and strong thean hi-tensile steel that's usually used on kids bikes.",
+      "brakes": "(rear): 990 style with clear pads. — levier : (right): Alloy short reach. Designed for smaller hands.",
+      "crank": "Colony Horizon Tubular CrMo 3pce 125mm. Perfect length for 16\" wheels.",
+      "chainring": "Colony Horizon 25T. Steel, but cheap to upgrade to alloy should you wish.",
+      "bb": "MID sealed bearing. Maintenence-free, just like on a £2000 bike.",
+      "chain": "KMC.",
+      "rims": "Alloy Single Wall 28hole.",
+      "hubs": "Colony Horizon Alloy, sealed bearing, 10mm axle, 28H. 28 spokes instead of 36 to keep the weight down.",
+      "hubsR": "Colony Horizon Alloy, Full sealed bearing cassette, 10mm axle with 9T driver, 28H. Fully sealed systems like this mean less manitenance and are rattle free.",
+      "spokes": "Black steel.",
+      "tires": "Family F2128 16” x 2.1”.",
+      "headset": "1-1/8” Integrated Sealed bearinsg hidden inside the frame's headtube, just like on the Pro's bikes.",
+      "stem": "Colony Horizon Alloy Top Load short reach.",
+      "bar": "Colony Horizon 7.0” rise 23” wide CrMo. See above re Chrome-Moly!",
+      "grips": "Colony Horizon Made specially for smaller hands.",
+      "post": "Alloy 27.2mm diameter. If do you want to change to a Pivotal system, we do have Pivotal seatposts in this size.",
+      "saddle": "Colony Horizon Railed. Padded kevlar type for comfort and durability. Railed seats are better for the smaller kids as they give more adjustability, not just the angle but also back and forth.",
+      "pedals": "Plastic."
+     },
+     "id": "84c33cd4eb",
+     "geoId": "bmx-colony-horizon-16-1"
+    }
+   ]
+  },
+  {
+   "model": "Horizon 18\"",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX enfant",
+   "category": "Enfant",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://alansbmx.com/products/colony-horizon-18-inch-bike-gloss-clear-black",
+      "https://alansbmx.com/products/colony-horizon-18-inch-bike-gloss-clear-blue"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "18\"",
+      "frame": "Aluminium"
+     },
+     "id": "bmx-colony-horizon-18-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Horizon 18\"",
+     "title": "Colony Horizon 18 Inch Bike Gloss Clear Blue",
+     "gen": "Horizon 18\"",
+     "price": "499,99 GBP (prix public, alansbmx.com)",
+     "weight": "9.4kgs. Yes it's light.",
+     "source": "https://alansbmx.com/products/colony-horizon-18-inch-bike-gloss-clear-blue",
+     "specs": {
+      "frame": "Colony Horizon 18” 17.9 ”TT 6061T6 Alloy, 12.0” rear, 75.0º HA, 71º ST, 10″ Mid BB height, 1-1/8″ Integrated Headset. Alloy frames are lighter than any steel and light weight is essential for younger riders so they can learn tricks on a lighter bike.",
+      "fork": "Colony Horizon 18” CrMo with tapered legs. Fully chrome-moly tubing = lighter and stronger.",
+      "brakes": "(rear): 990 style with clear pads. Clear pads stop better :) — levier : (right): Alloy short reach. Made specfically for smaller hands.",
+      "crank": "Colony Horizon Tubular CrMo 3pce 140mm. Optmised length for riders of this size bike.",
+      "chainring": "Colony Horizon 25T. Steel, but upgradable to alloy cheaply.",
+      "bb": "MID sealed bearing. Virtually maintenance free - the same as used on a £2000 bike!",
+      "chain": "KMC.",
+      "rims": "Alloy Single Wall 36hole.",
+      "hubs": "Colony Horizon Alloy, sealed bearing, 10mm axle. Sealed bearings are virtually maintenance free, no cone adjustment!",
+      "hubsR": "Colony Horizon Alloy, Full sealed bearing cassette, 10mm axle with 9T driver. Sealed driver and 10mm axle for light weight (riders don't need a heavier 14mm axle at this age).",
+      "spokes": "Black steel.",
+      "tires": "Family F2128 18” x 2.1”.",
+      "headset": "1-1/8” Integrated Sealed bearings hidden inside the frame headtube just like on all the Pro's bikes.",
+      "stem": "Colony Horizon Alloy Top Load short reach.",
+      "bar": "Colony Horizon 8.0” rise 25.5” wide CrMo. See above!",
+      "grips": "Colony Horizon Make specially for smaller hands. Standard size though so any bike grips will fit.",
+      "post": "Alloy 27.2mm diameter. Pivotal seatposts in this less-common-for-BMX 27.2mm size are available from us .",
+      "saddle": "Colony Horizon Railed. Railed seat systems allow for more adjustability, not just the angle but also fore and aft. We have a million Pivotal seats if you want to upgrade to one.",
+      "pedals": "Plastic. Standard 9/16\" size, same as mountain bikes - so there are thousands available to choose from when you want to upgrade."
+     },
+     "id": "815de3d94b",
+     "geoId": "bmx-colony-horizon-18-1"
+    }
+   ]
+  },
+  {
+   "model": "Injustice",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [],
+     "geometry": {},
+     "sources": [
+      "https://alansbmx.com/products/colony-injustice-complete-bike-clear-red",
+      "https://alansbmx.com/products/colony-injustice-complete-bike-ed-black"
+     ],
+     "frameOnly": true,
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-colony-injustice-1"
+    }
+   ],
+   "builds": [
+    {
+     "build": "Injustice",
+     "title": "Colony Injustice Complete Bike Clear Red",
+     "gen": "Injustice",
+     "price": "1099,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/colony-injustice-complete-bike-clear-red",
+     "specs": {
+      "fork": "Colony BMX Guardian Full Heat Treated CrMo tapered legs with 1 piece CNC steer tube.(25mm offset)",
+      "brakes": "Alloy 990 style (rear) with clear pads",
+      "crank": "Colony CrMo Tubular 48 spline 19mm spindle 170mm (RHD/LHD ready)",
+      "chainring": "Colony Endeavour Alloy 25T",
+      "bb": "Sealed Mid 19mm",
+      "chain": "KMC",
+      "wheels": "Colony Pintour with Wasp Alloy, Female Axle, Full Sealed Bearing, 36h. 2 x Plastic Hub Guards.",
+      "wheelsR": "Colony Pintour with Wasp Alloy Cassette, Female axle, Full Sealed Bearing with RHD 9t driver, 36h. Non Drive Side Plastic Guard.",
+      "tires": "Colony Griplock 20×2.35″ with tube",
+      "headset": "Integrated",
+      "stem": "Colony Squareback Top Load Full CNC 7075T6 Alloy",
+      "bar": "Colony Guardian Full CrMo 9.0″ Rise, 29.5″ Width.",
+      "grips": "Colony Much Room",
+      "saddle": "& Seatpost: Colony Stars Fat Seat/Post Combo",
+      "pedals": "Colony Plastic Fantastic"
+     },
+     "id": "c9a783f33a",
+     "geoId": "bmx-colony-injustice-1"
+    }
+   ]
+  },
+  {
+   "model": "Prody Elite",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 20.5\""
+     ],
+     "geometry": {
+      "topTube": [
+       523
+      ]
+     },
+     "sources": [
+      "https://alansbmx.com/products/colony-prody-elite-20-6-tt-bike-black-chrome",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\"",
+      "frame": "Acier chromoly"
+     },
+     "id": "bmx-colony-prody-elite-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 216 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 20.5\"",
+     "title": "Colony Prody Elite 20.6\" TT Bike Matt Bronze / Chrome",
+     "gen": "Prody Elite",
+     "price": "1099,99 GBP (prix public, alansbmx.com)",
+     "weight": "11.8kgs.",
+     "source": "https://alansbmx.com/products/colony-prody-elite-20-6-tt-bike-black-chrome",
+     "specs": {
+      "frame": "Colony BMX Prody new model Frame Full CrMo 20.6″ TT, 13.75″ rear slammed, 75.2 HT, 71 ST,",
+      "fork": "Colony BMX Prody with brake mounts & peg mounts, Full Heat Treated CrMo tapered legs with 1 piece CNC steer tube.",
+      "brakes": "Alloy 990 style (rear) with clear pads",
+      "crank": "Colony Venator 170mm Black",
+      "chainring": "Colony Endeavour Alloy 25T",
+      "bb": "Sealed Mid 22mm",
+      "chain": "KMC",
+      "rims": "Colony Contour 36h Black",
+      "hubs": "Colony Wasp Alloy, Female Axle, Full Sealed Bearing, 36h. Plastic Hub Guards.",
+      "spokes": "Black",
+      "tires": "Colony Griplock 20×2.2″",
+      "headset": "Integrated",
+      "stem": "Colony Squareback Top Load Full CNC 7075T6 Alloy",
+      "bar": "Colony Prody Kue Full CrMo Heat Treated 9.0″ Rise, 28.5″ Width.",
+      "grips": "Colony Much Room",
+      "post": "Colony Pivotal 330mm long",
+      "saddle": "Colony Fat Pivotal (Seats may vary on different colour models)",
+      "pedals": "Colony Fantastic Plastic",
+      "accessories": "Rotor (gyro) : Colony RX3 Rotary alloy gyro"
+     },
+     "id": "5a55a13a60",
+     "geoId": "bmx-colony-prody-elite-1"
+    }
+   ]
+  },
+  {
+   "model": "Rico Renato Rancso Balkan Eagle FC Custom",
+   "type": "BMX",
+   "bmx": true,
+   "discipline": "BMX Freestyle",
+   "category": "Freestyle",
+   "rearSuspension": false,
+   "years": [],
+   "geo": [
+    {
+     "years": [],
+     "sizes": [
+      "TT 21\""
+     ],
+     "geometry": {
+      "topTube": [
+       533
+      ]
+     },
+     "sources": [
+      "https://alansbmx.com/products/colony-rico-balkan-eagle-fc-21-tt-custom-bike-ed-black",
+      "Cotes en pouces converties en mm"
+     ],
+     "frame": {
+      "wheel": "20\""
+     },
+     "id": "bmx-colony-rico-renato-rancso-balkan-eagle-fc-custom-1",
+     "note": "Cotes publiées en pouces, converties en mm. Hauteur d'enjambement : 234 mm."
+    }
+   ],
+   "builds": [
+    {
+     "build": "TT 21\"",
+     "title": "Colony Rico Renato Rancso Balkan Eagle FC 21\" TT Custom Bike ED Black",
+     "gen": "Rico Renato Rancso Balkan Eagle FC Custom",
+     "price": "999,99 GBP (prix public, alansbmx.com)",
+     "source": "https://alansbmx.com/products/colony-rico-balkan-eagle-fc-21-tt-custom-bike-ed-black",
+     "specs": {
+      "frame": "weight: 2.54 kg / 5.6 lbs (20.7\" TT)",
+      "fork": "Colony BMX Guardian Full Heat Treated CrMo tapered legs with 1 piece CNC steer tube. 25mm offset.",
+      "brakes": "Alloy 990 style (rear) with clear pads",
+      "crank": "Colony Venator 170 mm CrMo Tubular 48 spline 22mm spindle",
+      "chainring": "Colony Endeavour Alloy 25T",
+      "bb": "Sealed Mid 22mm",
+      "chain": "KMC",
+      "rims": "Colony Pintour 36h.",
+      "hubs": "Colony Wasp Alloy, Female Axle, Full Sealed Bearing, 36h. Plastic Hub Guards.",
+      "hubsR": "Colony Clone Free Coaster, 14mm Male axle, Full Sealed Bearing with 9t driver, 36h. Both Sides Plastic Hub Guards",
+      "spokes": "Black",
+      "tires": "Colony Griplock 20×2.35″",
+      "headset": "Integrated",
+      "stem": "Colony Squareback Top Load Full CNC 7075T6 Alloy",
+      "bar": "Colony Guardian Full CrMo Heat Treated 9.4″ Rise, 29.5″ Width.",
+      "grips": "Colony Much Room",
+      "post": "Colony Pivotal Post",
+      "saddle": "Colony Rico Pivotal Seat",
+      "pedals": "Colony Fantastic Plastic"
+     },
+     "id": "a0d7ee9dde",
+     "geoId": "bmx-colony-rico-renato-rancso-balkan-eagle-fc-custom-1"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-09"
+}
