@@ -18,11 +18,33 @@
      "geometry": {
       "topTube": [
        488
+      ],
+      "forkOffset": [
+       28
+      ],
+      "seatAngle": [
+       71.0
+      ],
+      "crankLength": [
+       165.0
+      ],
+      "bbHeight": [
+       292
+      ],
+      "chainstay": [
+       337
+      ],
+      "stemLength": [
+       53
+      ],
+      "headAngle": [
+       75.2
       ]
      },
      "sources": [
       "https://alansbmx.com/products/colony-cadet-19-5-tt-custom-bike-black-chrome-purple",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "frame": "Acier chromoly"
@@ -74,10 +96,41 @@
    "geo": [
     {
      "years": [],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "forkOffset": [
+       20
+      ],
+      "seatAngle": [
+       71.0
+      ],
+      "crankLength": [
+       140.0
+      ],
+      "bbHeight": [
+       292
+      ],
+      "barRise": [
+       203
+      ],
+      "chainstay": [
+       323
+      ],
+      "stemLength": [
+       40
+      ],
+      "headAngle": [
+       75.2
+      ],
+      "topTube": [
+       457
+      ]
+     },
      "sources": [
-      "https://alansbmx.com/products/colony-cadet-18-inch-custom-bike-black"
+      "https://alansbmx.com/products/colony-cadet-18-inch-custom-bike-black",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
@@ -135,11 +188,33 @@
      "geometry": {
       "bbHeight": [
        290
+      ],
+      "seatAngle": [
+       71.0
+      ],
+      "crankLength": [
+       165.0
+      ],
+      "barWidth": [
+       660
+      ],
+      "barRise": [
+       216
+      ],
+      "chainstay": [
+       328
+      ],
+      "topTube": [
+       480
+      ],
+      "headAngle": [
+       75.0
       ]
      },
      "sources": [
       "https://alansbmx.com/products/colony-horizon-20-inch-bike-gloss-clear-purple",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -195,10 +270,29 @@
    "geo": [
     {
      "years": [],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "seatAngle": [
+       71.0
+      ],
+      "crankLength": [
+       90.0
+      ],
+      "barWidth": [
+       508
+      ],
+      "barRise": [
+       127
+      ],
+      "headAngle": [
+       75.0
+      ]
+     },
      "sources": [
-      "https://alansbmx.com/products/colony-horizon-12-inch-bike-clear-black"
+      "https://alansbmx.com/products/colony-horizon-12-inch-bike-clear-black",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
@@ -259,11 +353,30 @@
      "geometry": {
       "bbHeight": [
        221
+      ],
+      "seatAngle": [
+       71.0
+      ],
+      "crankLength": [
+       110.0
+      ],
+      "barWidth": [
+       546
+      ],
+      "barRise": [
+       165
+      ],
+      "topTube": [
+       353
+      ],
+      "headAngle": [
+       75.0
       ]
      },
      "sources": [
       "https://alansbmx.com/products/colony-horizon-14-inch-bike-clear-black",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "14\"",
@@ -319,13 +432,38 @@
    "geo": [
     {
      "years": [],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "seatAngle": [
+       71.0
+      ],
+      "crankLength": [
+       125.0
+      ],
+      "barWidth": [
+       584
+      ],
+      "barRise": [
+       178
+      ],
+      "chainstay": [
+       286
+      ],
+      "topTube": [
+       404
+      ],
+      "headAngle": [
+       75.0
+      ]
+     },
      "sources": [
       "https://alansbmx.com/products/colony-horizon-16-inch-bike-gloss-clear-black",
       "https://alansbmx.com/products/colony-horizon-16-inch-bike-gloss-clear-blue",
       "https://alansbmx.com/products/colony-horizon-16-inch-bike-gloss-clear-purple",
-      "https://www.albes.com/products/colony-horizon-16-bike"
+      "https://www.albes.com/products/colony-horizon-16-bike",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
@@ -380,11 +518,36 @@
    "geo": [
     {
      "years": [],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "seatAngle": [
+       71.0
+      ],
+      "crankLength": [
+       140.0
+      ],
+      "barWidth": [
+       648
+      ],
+      "barRise": [
+       203
+      ],
+      "chainstay": [
+       305
+      ],
+      "topTube": [
+       455
+      ],
+      "headAngle": [
+       75.0
+      ]
+     },
      "sources": [
       "https://alansbmx.com/products/colony-horizon-18-inch-bike-gloss-clear-black",
-      "https://alansbmx.com/products/colony-horizon-18-inch-bike-gloss-clear-blue"
+      "https://alansbmx.com/products/colony-horizon-18-inch-bike-gloss-clear-blue",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
@@ -439,11 +602,27 @@
    "geo": [
     {
      "years": [],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "crankLength": [
+       170.0
+      ],
+      "barWidth": [
+       749
+      ],
+      "forkOffset": [
+       25
+      ],
+      "barRise": [
+       229
+      ]
+     },
      "sources": [
       "https://alansbmx.com/products/colony-injustice-complete-bike-clear-red",
-      "https://alansbmx.com/products/colony-injustice-complete-bike-ed-black"
+      "https://alansbmx.com/products/colony-injustice-complete-bike-ed-black",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
@@ -498,11 +677,24 @@
      "geometry": {
       "topTube": [
        523
+      ],
+      "crankLength": [
+       170.0
+      ],
+      "barWidth": [
+       724
+      ],
+      "barRise": [
+       229
+      ],
+      "chainstay": [
+       349
       ]
      },
      "sources": [
       "https://alansbmx.com/products/colony-prody-elite-20-6-tt-bike-black-chrome",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -563,11 +755,24 @@
      "geometry": {
       "topTube": [
        533
+      ],
+      "forkOffset": [
+       25
+      ],
+      "crankLength": [
+       170.0
+      ],
+      "barWidth": [
+       749
+      ],
+      "barRise": [
+       239
       ]
      },
      "sources": [
       "https://alansbmx.com/products/colony-rico-balkan-eagle-fc-21-tt-custom-bike-ed-black",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\""

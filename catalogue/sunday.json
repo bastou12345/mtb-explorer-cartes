@@ -30,11 +30,18 @@
       ],
       "bbHeight": [
        297
+      ],
+      "crankLength": [
+       160.0
+      ],
+      "stemLength": [
+       48
       ]
      },
      "sources": [
       "https://www.albes.com/products/sunday-aaron-ross-signature-bike-1",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -108,11 +115,15 @@
       ],
       "bbHeight": [
        210
+      ],
+      "stemLength": [
+       40
       ]
      },
      "sources": [
       "https://alansbmx.com/products/sunday-aluminium-primer-14-inch-bike-gloss-marine-blue",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "14\"",
@@ -186,11 +197,18 @@
       ],
       "bbHeight": [
        235
+      ],
+      "crankLength": [
+       127.0
+      ],
+      "stemLength": [
+       40
       ]
      },
      "sources": [
       "https://alansbmx.com/products/sunday-aluminium-primer-16-inch-bike-gloss-classic-white",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "16\"",
@@ -264,11 +282,18 @@
       ],
       "bbHeight": [
        263
+      ],
+      "crankLength": [
+       140.0
+      ],
+      "stemLength": [
+       48
       ]
      },
      "sources": [
       "https://alansbmx.com/products/sunday-aluminium-primer-18-inch-bike-gloss-toothpaste",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "18\"",
@@ -357,13 +382,41 @@
        292,
        292,
        292
+      ],
+      "crankLength": [
+       160.0,
+       160.0,
+       170.0
+      ],
+      "stemLength": [
+       48,
+       48,
+       48
+      ],
+      "standover": [
+       222,
+       222,
+       null
+      ],
+      "barRise": [
+       229,
+       229,
+       null
+      ],
+      "barWidth": [
+       724,
+       724,
+       null
       ]
      },
      "sources": [
       "https://alansbmx.com/products/sunday-blueprint-20-5-tt-bike-gloss-surf-pink",
       "https://alansbmx.com/products/sunday-blueprint-20-tt-bike-gloss-grape-soda",
       "https://alansbmx.com/products/sunday-blueprint-21-tt-bike-matte-maroon",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://shop.sundaybikes.com/products/sunday-blueprint-gloss-surf-pink-with-20-5-tt-in-rhd",
+      "https://shop.sundaybikes.com/products/sunday-blueprint-gloss-black-20-tt-in-rhd"
      ],
      "frame": {
       "wheel": "20\"",
@@ -538,12 +591,38 @@
       "chainstay": [
        286,
        286
+      ],
+      "crankLength": [
+       115.0,
+       null
+      ],
+      "stemLength": [
+       40,
+       null
+      ],
+      "bbHeight": [
+       235,
+       null
+      ],
+      "standover": [
+       175,
+       null
+      ],
+      "barRise": [
+       171,
+       null
+      ],
+      "barWidth": [
+       584,
+       null
       ]
      },
      "sources": [
       "https://www.albes.com/products/sunday-blueprint-16-bike-2023",
       "https://www.sourcebmx.com/products/sunday-blueprint-16-bmx-bike",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://shop.sundaybikes.com/products/sunday-blueprint-16-gloss-ocean-blue-with-15-5-tt-in-rhd"
      ],
      "frame": {
       "wheel": "16\"",
@@ -646,11 +725,28 @@
       ],
       "bbHeight": [
        349
+      ],
+      "crankLength": [
+       170.0
+      ],
+      "stemLength": [
+       48
+      ],
+      "standover": [
+       235
+      ],
+      "barRise": [
+       197
+      ],
+      "barWidth": [
+       711
       ]
      },
      "sources": [
       "https://www.albes.com/products/sunday-model-c-24-bike",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://shop.sundaybikes.com/products/sunday-model-c-24-chrome-with-22-tt"
      ],
      "frame": {
       "wheel": "24\""
@@ -723,11 +819,28 @@
       ],
       "bbHeight": [
        298
+      ],
+      "crankLength": [
+       170.0
+      ],
+      "stemLength": [
+       50
+      ],
+      "forkOffset": [
+       28
+      ],
+      "standover": [
+       235
+      ],
+      "headTube": [
+       130
       ]
      },
      "sources": [
       "https://www.albes.com/products/sunday-darkwave-authentic-bike",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://shop.sundaybikes.com/products/sunday-darkwave-frame-limited-edition-cajun-khaki (cadre seul « Sunday Darkwave Frame (Limited Edition Cajun Khaki) », cité dans l'équipement d'origine)"
      ],
      "frame": {
       "wheel": "20\"",
@@ -801,11 +914,28 @@
       ],
       "bbHeight": [
        298
+      ],
+      "crankLength": [
+       170.0
+      ],
+      "stemLength": [
+       50
+      ],
+      "forkOffset": [
+       28
+      ],
+      "standover": [
+       235
+      ],
+      "headTube": [
+       130
       ]
      },
      "sources": [
       "https://www.empirebmx.com/products/sunday-darkwave-authentic-broc-raiford-21-25-lhd-fc-matte-pine-green",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://shop.sundaybikes.com/products/sunday-darkwave-frame-limited-edition-cajun-khaki (cadre seul « Sunday Darkwave Frame (Limited Edition Cajun Khaki) », cité dans l'équipement d'origine)"
      ],
      "frame": {
       "wheel": "20\"",
@@ -935,10 +1065,38 @@
      "years": [
       2027
      ],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "topTube": [
+       540
+      ],
+      "headAngle": [
+       75.2
+      ],
+      "seatAngle": [
+       71.0
+      ],
+      "bbHeight": [
+       298
+      ],
+      "standover": [
+       235
+      ],
+      "barRise": [
+       249
+      ],
+      "barWidth": [
+       737
+      ],
+      "chainstay": [
+       337
+      ]
+     },
      "sources": [
-      "https://www.sourcebmx.com/products/sunday-darkwave-broc-raiford-authentic-bmx-bike-2027-lhd"
+      "https://www.sourcebmx.com/products/sunday-darkwave-broc-raiford-authentic-bmx-bike-2027-lhd",
+      "https://shop.sundaybikes.com/products/sunday-darkwave-broc-raiford-authentic-matte-pine-green-with-21-25-tt-in-lhd"
      ],
      "frameOnly": true,
      "frame": {},
@@ -976,11 +1134,28 @@
       ],
       "bbHeight": [
        298
+      ],
+      "crankLength": [
+       170.0
+      ],
+      "stemLength": [
+       50
+      ],
+      "forkOffset": [
+       28
+      ],
+      "standover": [
+       235
+      ],
+      "headTube": [
+       130
       ]
      },
      "sources": [
       "https://alansbmx.com/products/sunday-darkwave-fc-bike-21-25-lhd-raiford-matte-pine-green",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://shop.sundaybikes.com/products/sunday-darkwave-frame-limited-edition-cajun-khaki (cadre seul « Sunday Darkwave Frame (Limited Edition Cajun Khaki) », cité dans l'équipement d'origine)"
      ],
      "frame": {
       "wheel": "20\"",
@@ -1069,11 +1244,27 @@
      "geometry": {
       "topTube": [
        527
+      ],
+      "forkOffset": [
+       25
+      ],
+      "crankLength": [
+       165.0
+      ],
+      "barWidth": [
+       737
+      ],
+      "barRise": [
+       229
+      ],
+      "stemLength": [
+       48
       ]
      },
      "sources": [
       "https://alansbmx.com/products/sunday-ex-arteaga-signature-20-75-tt-bike-gloss-iridescent-pearl",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -1145,11 +1336,21 @@
       ],
       "bbHeight": [
        292
+      ],
+      "crankLength": [
+       165.0
+      ],
+      "stemLength": [
+       48
+      ],
+      "forkOffset": [
+       25
       ]
      },
      "sources": [
       "https://www.albes.com/products/sunday-ex-bike-2023",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -1223,11 +1424,21 @@
       ],
       "bbHeight": [
        292
+      ],
+      "crankLength": [
+       165.0
+      ],
+      "stemLength": [
+       48
+      ],
+      "forkOffset": [
+       25
       ]
      },
      "sources": [
       "https://www.empirebmx.com/products/sunday-ex-erik-elstran-21-csst-gloss-toothpaste",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -1291,12 +1502,54 @@
       "headAngle": [
        71,
        75
+      ],
+      "crankLength": [
+       null,
+       165.0
+      ],
+      "stemLength": [
+       null,
+       48
+      ],
+      "forkOffset": [
+       null,
+       25
+      ],
+      "topTube": [
+       null,
+       533
+      ],
+      "seatAngle": [
+       null,
+       71.0
+      ],
+      "bbHeight": [
+       null,
+       292
+      ],
+      "standover": [
+       null,
+       229
+      ],
+      "barRise": [
+       null,
+       229
+      ],
+      "barWidth": [
+       null,
+       724
+      ],
+      "chainstay": [
+       null,
+       335
       ]
      },
      "sources": [
       "https://alansbmx.com/products/sunday-ex-21-tt-erik-elstran-signature-gloss-toothpaste",
       "https://www.sourcebmx.com/products/sunday-ex-erik-elstran-signature-bmx-bike",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://shop.sundaybikes.com/products/sunday-ex-erik-elstran-signature-gloss-toothpaste-with-21-tt-in-rhd-lhd"
      ],
      "frame": {
       "wheel": "20\"",
@@ -1395,11 +1648,21 @@
       ],
       "bbHeight": [
        292
+      ],
+      "crankLength": [
+       165.0
+      ],
+      "stemLength": [
+       48
+      ],
+      "forkOffset": [
+       25
       ]
      },
      "sources": [
       "https://www.empirebmx.com/products/sunday-ex-julian-arteaga-20-75-fc-gloss-iridescent-pearl",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -1473,11 +1736,31 @@
       ],
       "bbHeight": [
        292
+      ],
+      "crankLength": [
+       165.0
+      ],
+      "stemLength": [
+       48
+      ],
+      "forkOffset": [
+       25
+      ],
+      "standover": [
+       229
+      ],
+      "barRise": [
+       229
+      ],
+      "barWidth": [
+       737
       ]
      },
      "sources": [
       "https://www.albes.com/products/sunday-ex-julian-arteaga-signature-bike",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://shop.sundaybikes.com/products/sunday-ex-julian-arteaga-signature-gloss-iridescent-pearl-with-20-75-tt-in-rhd"
      ],
      "frame": {
       "wheel": "20\"",
@@ -1625,12 +1908,40 @@
       "bbHeight": [
        295,
        297
+      ],
+      "crankLength": [
+       160.0,
+       170.0
+      ],
+      "stemLength": [
+       48,
+       48
+      ],
+      "standover": [
+       190,
+       229
+      ],
+      "barRise": [
+       229,
+       229
+      ],
+      "barWidth": [
+       724,
+       737
+      ],
+      "chainstay": [
+       null,
+       335
       ]
      },
      "sources": [
       "https://www.albes.com/products/sunday-forecaster-bike-2023",
       "https://www.albes.com/products/sunday-forecaster-park-bike-2023",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://shop.sundaybikes.com/products/sunday-forecaster-park-maca-perez-grasset-signature-matte-sunset-orange-with-20-5-tt-in-rhd",
+      "https://shop.sundaybikes.com/products/sunday-forecaster-matte-grape-soda-with-20-75-tt",
+      "https://shop.sundaybikes.com/products/2023-sunday-forecaster-matte-maroon-with-20-75-tt"
      ],
      "frame": {
       "wheel": "20\"",
@@ -1736,11 +2047,18 @@
       ],
       "bbHeight": [
        297
+      ],
+      "crankLength": [
+       160.0
+      ],
+      "stemLength": [
+       48
       ]
      },
      "sources": [
       "https://www.empirebmx.com/products/sunday-forecaster-aaron-ross-20-5-fc-gloss-fluorescent-yellow",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -1811,11 +2129,24 @@
       ],
       "chainstay": [
        335
+      ],
+      "bbHeight": [
+       297
+      ],
+      "standover": [
+       229
+      ],
+      "barRise": [
+       229
+      ],
+      "barWidth": [
+       724
       ]
      },
      "sources": [
       "https://www.sourcebmx.com/products/sunday-forecaster-aaron-ross-signature-bmx-bike-1",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "https://shop.sundaybikes.com/products/sunday-forecaster-aaron-ross-signature-gloss-fluorescent-yellow-with-20-5-tt-in-rhd"
      ],
      "frame": {
       "wheel": "20\"",
@@ -1888,11 +2219,15 @@
       ],
       "bbHeight": [
        297
+      ],
+      "crankLength": [
+       170.0
       ]
      },
      "sources": [
       "https://www.empirebmx.com/products/sunday-forecaster-brett-silva-20-75-2025",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -1999,11 +2334,25 @@
       ],
       "bbHeight": [
        297
+      ],
+      "crankLength": [
+       165.0
+      ],
+      "standover": [
+       229
+      ],
+      "barRise": [
+       229
+      ],
+      "barWidth": [
+       724
       ]
      },
      "sources": [
       "https://www.albes.com/products/sunday-forecaster-brett-silva-signature-bike",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://shop.sundaybikes.com/products/sunday-forecaster-brett-silva-signature-gloss-seaweed-green-with-20-75-tt-in-rhd"
      ],
      "frame": {
       "wheel": "20\"",
@@ -2082,11 +2431,18 @@
       ],
       "bbHeight": [
        297
+      ],
+      "crankLength": [
+       170.0
+      ],
+      "stemLength": [
+       48
       ]
      },
      "sources": [
       "https://www.empirebmx.com/products/sunday-forecaster-broc-raiford-21-2025",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -2161,11 +2517,18 @@
       ],
       "bbHeight": [
        297
+      ],
+      "crankLength": [
+       170.0
+      ],
+      "stemLength": [
+       48
       ]
      },
      "sources": [
       "https://www.empirebmx.com/products/sunday-forecaster-broc-raiford-21-fc-gloss-sky-blue",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -2236,11 +2599,24 @@
       ],
       "chainstay": [
        335
+      ],
+      "bbHeight": [
+       297
+      ],
+      "standover": [
+       229
+      ],
+      "barRise": [
+       229
+      ],
+      "barWidth": [
+       724
       ]
      },
      "sources": [
       "https://www.sourcebmx.com/products/sunday-forecaster-broc-raiford-signature-bmx-bike",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "https://shop.sundaybikes.com/products/sunday-forecaster-broc-raiford-signature-gloss-sky-blue-with-21-tt-in-lhd-or-rhd"
      ],
      "frame": {
       "wheel": "20\"",
@@ -2309,11 +2685,18 @@
       ],
       "bbHeight": [
        297
+      ],
+      "crankLength": [
+       170.0
+      ],
+      "stemLength": [
+       48
       ]
      },
      "sources": [
       "https://alansbmx.com/products/sunday-forecaster-20-75-tt-bike-duncan-gloss-burnt-orange",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -2387,11 +2770,18 @@
       ],
       "bbHeight": [
        297
+      ],
+      "crankLength": [
+       165.0
+      ],
+      "stemLength": [
+       48
       ]
      },
      "sources": [
       "https://www.empirebmx.com/products/sunday-forecaster-jared-duncan-20-75-fc-gloss-burnt-orange",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -2465,11 +2855,28 @@
       ],
       "bbHeight": [
        297
+      ],
+      "crankLength": [
+       165.0
+      ],
+      "stemLength": [
+       48
+      ],
+      "standover": [
+       229
+      ],
+      "barRise": [
+       229
+      ],
+      "barWidth": [
+       737
       ]
      },
      "sources": [
       "https://www.albes.com/products/sunday-forecaster-jared-duncan-signature",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://shop.sundaybikes.com/products/sunday-forecaster-jared-duncan-signature-gloss-burnt-orange-with-20-75-tt-in-rhd"
      ],
      "frame": {
       "wheel": "20\"",
@@ -2545,11 +2952,18 @@
       ],
       "bbHeight": [
        295
+      ],
+      "crankLength": [
+       160.0
+      ],
+      "stemLength": [
+       48
       ]
      },
      "sources": [
       "https://www.empirebmx.com/products/sunday-forecaster-park-maca-perez-grasset-20-5-matte-sunset-orange",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -2620,11 +3034,18 @@
       ],
       "bbHeight": [
        295
+      ],
+      "crankLength": [
+       160.0
+      ],
+      "stemLength": [
+       48
       ]
      },
      "sources": [
       "https://www.albes.com/products/sunday-forecaster-maca-perez-grasset-signature-park-bike",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -2695,11 +3116,18 @@
       ],
       "bbHeight": [
        297
+      ],
+      "crankLength": [
+       170.0
+      ],
+      "barRise": [
+       229
       ]
      },
      "sources": [
       "https://alansbmx.com/products/sunday-forecaster-20-75-tt-bike-perez-matte-sunset-orange",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -2761,11 +3189,18 @@
       ],
       "bbHeight": [
        297
+      ],
+      "crankLength": [
+       170.0
+      ],
+      "barRise": [
+       229
       ]
      },
      "sources": [
       "https://alansbmx.com/products/sunday-forecaster-21-tt-bike-raiford-gloss-sky-blue",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -2829,11 +3264,18 @@
       ],
       "bbHeight": [
        297
+      ],
+      "crankLength": [
+       170.0
+      ],
+      "stemLength": [
+       48
       ]
      },
      "sources": [
       "https://www.albes.com/products/sunday-forecaster-raiford-signature-bike-2023",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -2907,11 +3349,18 @@
       ],
       "bbHeight": [
        297
+      ],
+      "crankLength": [
+       170.0
+      ],
+      "stemLength": [
+       48
       ]
      },
      "sources": [
       "https://www.albes.com/products/sunday-forecaster-silva-signature-bike-2023",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -2984,11 +3433,28 @@
       ],
       "chainstay": [
        444
+      ],
+      "crankLength": [
+       175.0
+      ],
+      "stemLength": [
+       48
+      ],
+      "seatTube": [
+       447
+      ],
+      "barRise": [
+       159
+      ],
+      "barWidth": [
+       737
       ]
      },
      "sources": [
       "https://alansbmx.com/products/sunday-high-c-29-inch-bike-gloss-classic-white",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://shop.sundaybikes.com/products/sunday-high-c-29-gloss-classic-white-with-23-5-tt"
      ],
      "frame": {
       "wheel": "29\"",
@@ -3082,6 +3548,36 @@
        295,
        292,
        292
+      ],
+      "crankLength": [
+       160.0,
+       160.0,
+       165.0,
+       170.0
+      ],
+      "stemLength": [
+       48,
+       48,
+       48,
+       48
+      ],
+      "barRise": [
+       229,
+       229,
+       229,
+       229
+      ],
+      "barWidth": [
+       724,
+       724,
+       724,
+       724
+      ],
+      "standover": [
+       222,
+       222,
+       222,
+       222
       ]
      },
      "sources": [
@@ -3089,7 +3585,13 @@
       "https://alansbmx.com/products/sunday-primer-20-75-tt-bike-gloss-pine-green-copy",
       "https://alansbmx.com/products/sunday-primer-park-20-5-tt-bike-gloss-berry",
       "https://www.empirebmx.com/products/sunday-primer-21-matte-dark-brown",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://shop.sundaybikes.com/products/sunday-primer-park-gloss-berry-with-20-5-tt-in-rhd",
+      "https://shop.sundaybikes.com/products/sunday-primer-gloss-black-with-20-tt-in-rhd",
+      "https://shop.sundaybikes.com/products/sunday-primer-gloss-pine-green-with-20-75-tt-in-rhd",
+      "https://shop.sundaybikes.com/products/sunday-primer-matte-dark-brown-with-21-tt-in-rhd",
+      "https://shop.sundaybikes.com/products/sunday-primer-gloss-surf-pink-with-20-5-tt"
      ],
      "frame": {
       "wheel": "20\"",
@@ -3245,10 +3747,38 @@
      "years": [
       2027
      ],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "topTube": [
+       362
+      ],
+      "headAngle": [
+       74.0
+      ],
+      "seatAngle": [
+       71.0
+      ],
+      "bbHeight": [
+       210
+      ],
+      "standover": [
+       171
+      ],
+      "barRise": [
+       152
+      ],
+      "barWidth": [
+       533
+      ],
+      "chainstay": [
+       259
+      ]
+     },
      "sources": [
-      "https://www.sourcebmx.com/products/sunday-primer-14-bmx-bike-2027-gloss-marine-blue"
+      "https://www.sourcebmx.com/products/sunday-primer-14-bmx-bike-2027-gloss-marine-blue",
+      "https://shop.sundaybikes.com/products/sunday-aluminum-primer-14-gloss-marine-blue-with-14-25-tt-in-rhd"
      ],
      "frameOnly": true,
      "frame": {
@@ -3292,12 +3822,38 @@
       "chainstay": [
        269,
        269
+      ],
+      "crankLength": [
+       null,
+       127.0
+      ],
+      "stemLength": [
+       null,
+       40
+      ],
+      "bbHeight": [
+       null,
+       235
+      ],
+      "standover": [
+       null,
+       175
+      ],
+      "barRise": [
+       null,
+       171
+      ],
+      "barWidth": [
+       null,
+       584
       ]
      },
      "sources": [
       "https://www.albes.com/products/sunday-primer-16-bike-2023",
       "https://www.sourcebmx.com/products/sunday-primer-16-bmx-bike",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://shop.sundaybikes.com/products/sunday-aluminum-primer-16-gloss-classic-white-with-16-5-tt-in-rhd"
      ],
      "frame": {
       "wheel": "16\"",
@@ -3400,11 +3956,28 @@
       ],
       "bbHeight": [
        263
+      ],
+      "crankLength": [
+       140.0
+      ],
+      "stemLength": [
+       48
+      ],
+      "standover": [
+       190
+      ],
+      "barRise": [
+       194
+      ],
+      "barWidth": [
+       648
       ]
      },
      "sources": [
       "https://www.albes.com/products/sunday-primer-18-bike-2023",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://shop.sundaybikes.com/products/sunday-aluminum-primer-18-gloss-black-with-18-5-tt-in-rhd"
      ],
      "frame": {
       "wheel": "18\"",
@@ -3478,11 +4051,18 @@
       ],
       "bbHeight": [
        263
+      ],
+      "crankLength": [
+       140.0
+      ],
+      "stemLength": [
+       48
       ]
      },
      "sources": [
       "https://www.empirebmx.com/products/sunday-primer-al-18",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "18\"",
@@ -3567,12 +4147,35 @@
       "bbHeight": [
        292,
        292
+      ],
+      "crankLength": [
+       165.0,
+       170.0
+      ],
+      "stemLength": [
+       48,
+       48
+      ],
+      "standover": [
+       229,
+       229
+      ],
+      "barRise": [
+       229,
+       229
+      ],
+      "barWidth": [
+       724,
+       737
       ]
      },
      "sources": [
       "https://alansbmx.com/products/sunday-scout-20-75-tt-bike-matte-midnight-purple",
       "https://www.empirebmx.com/products/sunday-scout-21-2025",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://shop.sundaybikes.com/products/sunday-scout-matte-midnight-purple-with-20-75-tt-in-rhd",
+      "https://shop.sundaybikes.com/products/sunday-scout-gloss-metallic-dark-silver-with-21-tt-in-rhd"
      ],
      "frame": {
       "wheel": "20\""
@@ -3770,11 +4373,28 @@
       ],
       "bbHeight": [
        295
+      ],
+      "crankLength": [
+       165.0
+      ],
+      "stemLength": [
+       48
+      ],
+      "forkOffset": [
+       25
+      ],
+      "standover": [
+       241
+      ],
+      "headTube": [
+       127
       ]
      },
      "sources": [
       "https://www.empirebmx.com/products/sunday-silvawave-brett-silva-21-csst-gloss-dark-brick-red",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://shop.sundaybikes.com/products/sunday-silvawave-frame-gloss-dark-brick-red (cadre seul « Sunday Silvawave Frame (Gloss Dark Brick Red) », cité dans l'équipement d'origine)"
      ],
      "frame": {
       "wheel": "20\"",
@@ -3848,11 +4468,35 @@
       ],
       "bbHeight": [
        295
+      ],
+      "crankLength": [
+       165.0
+      ],
+      "stemLength": [
+       48
+      ],
+      "forkOffset": [
+       25
+      ],
+      "standover": [
+       241
+      ],
+      "barRise": [
+       229
+      ],
+      "barWidth": [
+       724
+      ],
+      "headTube": [
+       127
       ]
      },
      "sources": [
       "https://alansbmx.com/products/sunday-silvawave-brett-silva-signature-gloss-dark-brick-red",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://shop.sundaybikes.com/products/sunday-silvawave-brett-silva-signature-gloss-dark-brick-red-with-21-tt-in-rhd-lhd",
+      "https://shop.sundaybikes.com/products/sunday-silvawave-frame-gloss-dark-brick-red (cadre seul « Sunday Silvawave Frame (Gloss Dark Brick Red) », cité dans l'équipement d'origine)"
      ],
      "frame": {
       "wheel": "20\"",
@@ -3928,11 +4572,35 @@
       ],
       "bbHeight": [
        292
+      ],
+      "crankLength": [
+       170.0
+      ],
+      "stemLength": [
+       48
+      ],
+      "forkOffset": [
+       28
+      ],
+      "standover": [
+       229
+      ],
+      "barRise": [
+       241
+      ],
+      "barWidth": [
+       737
+      ],
+      "headTube": [
+       127
       ]
      },
      "sources": [
       "https://alansbmx.com/products/sunday-soundwave-freecoaster-special-21-tt-bike-gloss-lichen-blue",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://shop.sundaybikes.com/products/sunday-soundwave-special-gloss-lichen-blue-with-21-tt-in-rhd",
+      "https://shop.sundaybikes.com/products/sunday-soundwave-v3-frame-gloss-leaf-green (cadre seul « Sunday Soundwave v3 Frame (Gloss Leaf Green) », cité dans l'équipement d'origine)"
      ],
      "frame": {
       "wheel": "20\"",
@@ -4041,11 +4709,28 @@
       ],
       "bbHeight": [
        292
+      ],
+      "crankLength": [
+       170.0
+      ],
+      "stemLength": [
+       48
+      ],
+      "forkOffset": [
+       28
+      ],
+      "standover": [
+       229
+      ],
+      "headTube": [
+       127
       ]
      },
      "sources": [
       "https://www.albes.com/products/sunday-soundwave-special-fc-bike",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://shop.sundaybikes.com/products/sunday-soundwave-v3-frame-gloss-leaf-green (cadre seul « Sunday Soundwave v3 Frame (Gloss Leaf Green) », cité dans l'équipement d'origine)"
      ],
      "frame": {
       "wheel": "20\"",
@@ -4149,11 +4834,25 @@
       ],
       "bbHeight": [
        297
+      ],
+      "crankLength": [
+       160.0
+      ],
+      "stemLength": [
+       48
+      ],
+      "forkOffset": [
+       25
+      ],
+      "standover": [
+       224
       ]
      },
      "sources": [
       "https://www.empirebmx.com/products/sunday-street-sweeper-jake-seeley-20-75-fc-gloss-berry",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://shop.sundaybikes.com/products/sunday-street-sweeper-frame-gloss-berry (cadre seul « Sunday Street Sweeper Frame (Gloss Berry) », cité dans l'équipement d'origine)"
      ],
      "frame": {
       "wheel": "20\"",
@@ -4230,11 +4929,31 @@
       ],
       "bbHeight": [
        297
+      ],
+      "crankLength": [
+       160.0
+      ],
+      "stemLength": [
+       48
+      ],
+      "forkOffset": [
+       25
+      ],
+      "standover": [
+       225
+      ],
+      "barRise": [
+       229
+      ],
+      "barWidth": [
+       737
       ]
      },
      "sources": [
       "https://www.albes.com/products/sunday-street-sweeper-jake-seeley-signature-bike",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://shop.sundaybikes.com/products/sunday-street-sweeper-jake-seeley-signature-gloss-berry-with-20-75-tt-in-rhd"
      ],
      "frame": {
       "wheel": "20\"",
@@ -4311,11 +5030,25 @@
       ],
       "bbHeight": [
        297
+      ],
+      "crankLength": [
+       160.0
+      ],
+      "stemLength": [
+       48
+      ],
+      "forkOffset": [
+       25
+      ],
+      "standover": [
+       224
       ]
      },
      "sources": [
       "https://alansbmx.com/products/sunday-street-sweeper-20-75-tt-bike-seeley-gloss-berry",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://shop.sundaybikes.com/products/sunday-street-sweeper-frame-gloss-berry (cadre seul « Sunday Street Sweeper Frame (Gloss Berry) », cité dans l'équipement d'origine)"
      ],
      "frame": {
       "wheel": "20\"",
@@ -4486,11 +5219,28 @@
       ],
       "bbHeight": [
        292
+      ],
+      "crankLength": [
+       170.0
+      ],
+      "stemLength": [
+       48
+      ],
+      "forkOffset": [
+       28
+      ],
+      "standover": [
+       229
+      ],
+      "headTube": [
+       127
       ]
      },
      "sources": [
       "https://www.empirebmx.com/products/sunday-wavelength-gary-young-21-csst-matte-metallic-gold",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://shop.sundaybikes.com/products/sunday-wavelength-frame-gloss-burnt-orange (cadre seul « Sunday Wavelength Frame (Gloss Burnt Orange) », cité dans l'équipement d'origine)"
      ],
      "frame": {
       "wheel": "20\"",
@@ -4563,11 +5313,35 @@
       ],
       "bbHeight": [
        292
+      ],
+      "crankLength": [
+       170.0
+      ],
+      "stemLength": [
+       48
+      ],
+      "forkOffset": [
+       28
+      ],
+      "standover": [
+       229
+      ],
+      "barRise": [
+       241
+      ],
+      "barWidth": [
+       737
+      ],
+      "headTube": [
+       127
       ]
      },
      "sources": [
       "https://www.albes.com/products/sunday-wavelength-gary-young-signature-bike",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://shop.sundaybikes.com/products/sunday-wavelength-gary-young-signature-matte-gold-metallic-with-21-tt-in-rhd-lhd",
+      "https://shop.sundaybikes.com/products/sunday-wavelength-frame-gloss-burnt-orange (cadre seul « Sunday Wavelength Frame (Gloss Burnt Orange) », cité dans l'équipement d'origine)"
      ],
      "frame": {
       "wheel": "20\"",
@@ -4640,11 +5414,28 @@
       ],
       "bbHeight": [
        292
+      ],
+      "crankLength": [
+       170.0
+      ],
+      "stemLength": [
+       48
+      ],
+      "forkOffset": [
+       28
+      ],
+      "standover": [
+       229
+      ],
+      "headTube": [
+       127
       ]
      },
      "sources": [
       "https://alansbmx.com/products/sunday-wavelength-21-tt-bike-young-matte-metallic-gold",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://shop.sundaybikes.com/products/sunday-wavelength-frame-gloss-burnt-orange (cadre seul « Sunday Wavelength Frame (Gloss Burnt Orange) », cité dans l'équipement d'origine)"
      ],
      "frame": {
       "frame": "Acier chromoly"

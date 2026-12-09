@@ -30,11 +30,27 @@
       ],
       "bbHeight": [
        297
+      ],
+      "forkOffset": [
+       25
+      ],
+      "crankLength": [
+       165.0
+      ],
+      "barWidth": [
+       749
+      ],
+      "barRise": [
+       235
+      ],
+      "stemLength": [
+       50
       ]
      },
      "sources": [
       "https://alansbmx.com/products/rixin-big-apple-bike-black",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -135,11 +151,27 @@
       ],
       "topTube": [
        597
+      ],
+      "forkOffset": [
+       30
+      ],
+      "crankLength": [
+       170.0
+      ],
+      "barWidth": [
+       762
+      ],
+      "barRise": [
+       127
+      ],
+      "stemLength": [
+       50
       ]
      },
      "sources": [
       "https://alansbmx.com/products/rixin-district-29-inch-bike-teal-rain",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "29\"",
@@ -202,11 +234,27 @@
      "geometry": {
       "topTube": [
        521
+      ],
+      "forkOffset": [
+       30
+      ],
+      "crankLength": [
+       165.0
+      ],
+      "barWidth": [
+       749
+      ],
+      "barRise": [
+       229
+      ],
+      "stemLength": [
+       50
       ]
      },
      "sources": [
       "https://alansbmx.com/products/rixin-express-xl-21-tt-bike-raw",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -301,11 +349,27 @@
      "geometry": {
       "topTube": [
        533
+      ],
+      "forkOffset": [
+       30
+      ],
+      "crankLength": [
+       165.0
+      ],
+      "barWidth": [
+       749
+      ],
+      "barRise": [
+       235
+      ],
+      "stemLength": [
+       50
       ]
      },
      "sources": [
       "https://alansbmx.com/products/rixin-express-20-5-tt-bike-black",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -409,11 +473,24 @@
       ],
       "bbHeight": [
        292
+      ],
+      "crankLength": [
+       165.0
+      ],
+      "stemLength": [
+       50
+      ],
+      "barWidth": [
+       724
+      ],
+      "barRise": [
+       222
       ]
      },
      "sources": [
       "https://alansbmx.com/products/rixin-local-20-25-tt-bike-blue",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -482,11 +559,27 @@
       ],
       "topTube": [
        597
+      ],
+      "forkOffset": [
+       30
+      ],
+      "crankLength": [
+       170.0
+      ],
+      "barWidth": [
+       762
+      ],
+      "barRise": [
+       152
+      ],
+      "stemLength": [
+       50
       ]
      },
      "sources": [
       "https://www.albes.com/products/rixin-prospect-29-bike",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "29\"",

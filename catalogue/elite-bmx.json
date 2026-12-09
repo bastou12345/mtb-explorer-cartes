@@ -12,10 +12,26 @@
    "geo": [
     {
      "years": [],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "crankLength": [
+       170.0
+      ],
+      "stemLength": [
+       50
+      ],
+      "topTube": [
+       610
+      ],
+      "barRise": [
+       222
+      ]
+     },
      "sources": [
-      "https://www.elitebmxbikes.com/products/bandit-24"
+      "https://www.elitebmxbikes.com/products/bandit-24",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
@@ -66,13 +82,29 @@
    "geo": [
     {
      "years": [],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "crankLength": [
+       170.0
+      ],
+      "stemLength": [
+       50
+      ],
+      "topTube": [
+       673
+      ],
+      "barRise": [
+       222
+      ]
+     },
      "sources": [
       "https://www.albes.com/products/elite-bandit-26-bike",
       "https://www.elitebmxbikes.com/products/bandit",
       "https://www.elitebmxbikes.com/products/bandit-1",
-      "https://www.elitebmxbikes.com/products/bandit-2"
+      "https://www.elitebmxbikes.com/products/bandit-2",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
@@ -123,13 +155,26 @@
    "geo": [
     {
      "years": [],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "crankLength": [
+       170.0
+      ],
+      "stemLength": [
+       50
+      ],
+      "barRise": [
+       222
+      ]
+     },
      "sources": [
       "https://www.albes.com/products/elite-bandit-29-bike",
       "https://www.elitebmxbikes.com/products/bandit-b",
       "https://www.elitebmxbikes.com/products/bandit-black-purple-29-copy",
-      "https://www.elitebmxbikes.com/products/bandit-black-yellow-29-copy"
+      "https://www.elitebmxbikes.com/products/bandit-black-yellow-29-copy",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
@@ -180,15 +225,31 @@
    "geo": [
     {
      "years": [],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "crankLength": [
+       170.0
+      ],
+      "stemLength": [
+       50
+      ],
+      "topTube": [
+       508
+      ],
+      "barRise": [
+       222
+      ]
+     },
      "sources": [
       "https://www.albes.com/products/elite-bmx-destro-bike-2020",
       "https://www.elitebmxbikes.com/products/copy-of-destro-neo-chrome-1",
       "https://www.elitebmxbikes.com/products/copy-of-pre-order-6-3-6-12-destro-white-chrome",
       "https://www.elitebmxbikes.com/products/destro-black-camo-1",
       "https://www.elitebmxbikes.com/products/destro-black-matte",
-      "https://www.elitebmxbikes.com/products/destro-chrome-camo"
+      "https://www.elitebmxbikes.com/products/destro-chrome-camo",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
@@ -237,12 +298,25 @@
    "geo": [
     {
      "years": [],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "crankLength": [
+       170.0
+      ],
+      "stemLength": [
+       50
+      ],
+      "barRise": [
+       222
+      ]
+     },
      "sources": [
       "https://www.albes.com/products/elite-outlaw-26-bike-2021",
       "https://www.elitebmxbikes.com/products/outlaw-black-combat",
-      "https://www.elitebmxbikes.com/products/outlaw-white-combat"
+      "https://www.elitebmxbikes.com/products/outlaw-white-combat",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
@@ -292,14 +366,27 @@
    "geo": [
     {
      "years": [],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "crankLength": [
+       170.0
+      ],
+      "stemLength": [
+       50
+      ],
+      "barRise": [
+       152
+      ]
+     },
      "sources": [
       "https://www.albes.com/products/elite-bmx-pee-wee-16-bike-2020",
       "https://www.elitebmxbikes.com/products/pee-wee-16-black-combat",
       "https://www.elitebmxbikes.com/products/pee-wee-16-blue-royalty",
       "https://www.elitebmxbikes.com/products/pee-wee-16-sky-chrome",
-      "https://www.elitebmxbikes.com/products/pee-wee-16-white-chrome"
+      "https://www.elitebmxbikes.com/products/pee-wee-16-white-chrome",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
@@ -351,14 +438,27 @@
    "geo": [
     {
      "years": [],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "crankLength": [
+       170.0
+      ],
+      "stemLength": [
+       50
+      ],
+      "barRise": [
+       222
+      ]
+     },
      "sources": [
       "https://www.albes.com/products/elite-bmx-pee-wee-18-bike-2020",
       "https://www.elitebmxbikes.com/products/pee-wee-18-asphalt-grape-copy",
       "https://www.elitebmxbikes.com/products/pee-wee-18-black-matt",
       "https://www.elitebmxbikes.com/products/pee-wee-18-black-matte-copy",
-      "https://www.elitebmxbikes.com/products/pee-wee-18-blue-royale"
+      "https://www.elitebmxbikes.com/products/pee-wee-18-blue-royale",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
@@ -408,10 +508,23 @@
    "geo": [
     {
      "years": [],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "crankLength": [
+       170.0
+      ],
+      "stemLength": [
+       50
+      ],
+      "barRise": [
+       222
+      ]
+     },
      "sources": [
-      "https://www.albes.com/products/elite-bmx-pee-wee-naruto-18-bike"
+      "https://www.albes.com/products/elite-bmx-pee-wee-naruto-18-bike",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
@@ -461,15 +574,31 @@
    "geo": [
     {
      "years": [],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "crankLength": [
+       170.0
+      ],
+      "stemLength": [
+       50
+      ],
+      "topTube": [
+       508
+      ],
+      "barRise": [
+       222
+      ]
+     },
      "sources": [
       "https://www.albes.com/products/elite-bmx-stealth-bike-2021",
       "https://www.elitebmxbikes.com/products/copy-of-elite-bmx-stealth-black-blue",
       "https://www.elitebmxbikes.com/products/copy-of-elite-bmx-stealth-red",
       "https://www.elitebmxbikes.com/products/elite-bmx-stealth-black",
       "https://www.elitebmxbikes.com/products/elite-bmx-stealth-black-gum",
-      "https://www.elitebmxbikes.com/products/elite-bmx-stealth-gunmetal-grey"
+      "https://www.elitebmxbikes.com/products/elite-bmx-stealth-gunmetal-grey",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {

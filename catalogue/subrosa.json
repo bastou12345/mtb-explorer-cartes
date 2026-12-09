@@ -159,12 +159,21 @@
       "headAngle": [
        71,
        75
+      ],
+      "forkOffset": [
+       30,
+       30
+      ],
+      "barRise": [
+       178,
+       178
       ]
      },
      "sources": [
       "https://www.sourcebmx.com/products/subrosa-altus-16-bmx-bike",
       "https://www.sourcebmx.com/products/subrosa-altus-16-bmx-bike-1",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "16\"",
@@ -248,12 +257,21 @@
       "headAngle": [
        71,
        74
+      ],
+      "forkOffset": [
+       null,
+       28
+      ],
+      "barRise": [
+       null,
+       127
       ]
      },
      "sources": [
       "https://www.sourcebmx.com/products/subrosa-altus-balance-bmx-bike",
       "https://www.sourcebmx.com/products/subrosa-altus-balance-bmx-bike-1",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "12\"",
@@ -1269,12 +1287,21 @@
       "headAngle": [
        71,
        75
+      ],
+      "forkOffset": [
+       30,
+       30
+      ],
+      "barRise": [
+       229,
+       229
       ]
      },
      "sources": [
       "https://www.sourcebmx.com/products/subrosa-tiro-l-bmx-bike",
       "https://www.sourcebmx.com/products/subrosa-tiro-l-bmx-bike-1",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",

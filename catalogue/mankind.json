@@ -227,11 +227,21 @@
       ],
       "chainstay": [
        337
+      ],
+      "crankLength": [
+       170.0
+      ],
+      "stemLength": [
+       50
+      ],
+      "forkOffset": [
+       28
       ]
      },
      "sources": [
       "https://www.sourcebmx.com/products/mankind-nxs-bmx-bike",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -297,11 +307,27 @@
       ],
       "chainstay": [
        311
+      ],
+      "forkOffset": [
+       28
+      ],
+      "crankLength": [
+       155.0
+      ],
+      "barWidth": [
+       660
+      ],
+      "barRise": [
+       197
+      ],
+      "stemLength": [
+       40
       ]
      },
      "sources": [
       "https://www.sourcebmx.com/products/mankind-nxs-18-bmx-bike",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "18\"",
@@ -837,11 +863,27 @@
       ],
       "chainstay": [
        337
+      ],
+      "forkOffset": [
+       28
+      ],
+      "crankLength": [
+       170.0
+      ],
+      "barWidth": [
+       737
+      ],
+      "barRise": [
+       226
+      ],
+      "stemLength": [
+       50
       ]
      },
      "sources": [
       "https://www.sourcebmx.com/products/mankind-sureshot-bmx-bike",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -898,11 +940,24 @@
      "geometry": {
       "headAngle": [
        71
+      ],
+      "forkOffset": [
+       28
+      ],
+      "stemLength": [
+       50
+      ],
+      "barWidth": [
+       737
+      ],
+      "barRise": [
+       226
       ]
      },
      "sources": [
       "https://www.sourcebmx.com/products/mankind-sureshot-xl-bmx-bike",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -967,11 +1022,27 @@
       ],
       "chainstay": [
        343
+      ],
+      "forkOffset": [
+       28
+      ],
+      "crankLength": [
+       170.0
+      ],
+      "barWidth": [
+       737
+      ],
+      "barRise": [
+       226
+      ],
+      "stemLength": [
+       50
       ]
      },
      "sources": [
       "https://www.sourcebmx.com/products/mankind-thunder-bmx-bike",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",

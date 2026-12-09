@@ -1527,10 +1527,17 @@
      "years": [
       2021
      ],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "stemLength": [
+       49
+      ]
+     },
      "sources": [
-      "https://bikes.fan/polygon-blizzard-2021/"
+      "https://bikes.fan/polygon-blizzard-2021/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
@@ -1587,11 +1594,21 @@
       2020,
       2023
      ],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "crankLength": [
+       170.0
+      ],
+      "barWidth": [
+       710
+      ]
+     },
      "sources": [
       "https://bikes.fan/polygon-razor-2020/",
-      "https://bikes.fan/polygon-razor-2023/"
+      "https://bikes.fan/polygon-razor-2023/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
@@ -1705,11 +1722,18 @@
       ],
       "bbHeight": [
        278
+      ],
+      "crankLength": [
+       175.0
+      ],
+      "stemLength": [
+       53
       ]
      },
      "sources": [
       "https://bikes.fan/polygon-razor-elite-2018/",
-      "https://bikes.fan/polygon-razor-elite-2020/"
+      "https://bikes.fan/polygon-razor-elite-2020/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\""
@@ -1903,11 +1927,21 @@
       ],
       "bbHeight": [
        285
+      ],
+      "crankLength": [
+       170.0
+      ],
+      "stemLength": [
+       50
+      ],
+      "barWidth": [
+       670
       ]
      },
      "sources": [
       "https://bikes.fan/polygon-rogue-2021/",
-      "https://bikes.fan/polygon-rogue-2024/"
+      "https://bikes.fan/polygon-rogue-2024/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\""
@@ -2018,11 +2052,18 @@
       ],
       "bbHeight": [
        300
+      ],
+      "crankLength": [
+       170.0
+      ],
+      "stemLength": [
+       49
       ]
      },
      "sources": [
       "https://bikes.fan/polygon-rudge-2021/",
-      "https://bikes.fan/polygon-rudge-bmx-bike-2021/"
+      "https://bikes.fan/polygon-rudge-bmx-bike-2021/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -2143,13 +2184,23 @@
       ],
       "bbHeight": [
        300
+      ],
+      "crankLength": [
+       170.0
+      ],
+      "stemLength": [
+       50
+      ],
+      "barWidth": [
+       670
       ]
      },
      "sources": [
       "https://bikes.fan/polygon-rudge-3-2018/",
       "https://bikes.fan/polygon-rudge-3-2020/",
       "https://bikes.fan/polygon-rudge-3-2021/",
-      "https://bikes.fan/polygon-rudge-3-2022/"
+      "https://bikes.fan/polygon-rudge-3-2022/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -2358,6 +2409,12 @@
       ],
       "wheelbase": [
        1047
+      ],
+      "crankLength": [
+       170.0
+      ],
+      "stemLength": [
+       40
       ]
      },
      "frame": {
@@ -2371,7 +2428,8 @@
       "https://bikes.fan/polygon-trid-2022/",
       "https://bikes.fan/polygon-trid-2023/",
       "https://bikes.fan/polygon-trid-2024/",
-      "https://bikes.fan/polygon-trid-frameset-2021/"
+      "https://bikes.fan/polygon-trid-frameset-2021/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "id": "bf-polygon-trid-1",
      "note": "Géométrie et équipement d'origine d'après la base bikes.fan (années 2021, 2022, 2023, 2024 ; cote retenue = la plus fréquente d'une année à l'autre)."
@@ -2474,6 +2532,12 @@
       ],
       "wheelbase": [
        1077
+      ],
+      "crankLength": [
+       170.0
+      ],
+      "stemLength": [
+       40
       ]
      },
      "frame": {
@@ -2490,7 +2554,8 @@
       "https://bikes.fan/polygon-trid-zz-2023/",
       "https://bikes.fan/polygon-trid-zz-frameset-2021/",
       "https://bikes.fan/polygon-trid-zz-frameset-2022/",
-      "https://bikes.fan/polygon-trid-zz-slopestyle-2025/"
+      "https://bikes.fan/polygon-trid-zz-slopestyle-2025/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "id": "bf-polygon-trid-zz-1",
      "note": "Géométrie et équipement d'origine d'après la base bikes.fan (années 2021, 2022, 2023, 2025 ; cote retenue = la plus fréquente d'une année à l'autre)."

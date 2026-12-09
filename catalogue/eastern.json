@@ -37,10 +37,26 @@
    "geo": [
     {
      "years": [],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "topTube": [
+       508
+      ],
+      "chainstay": [
+       340
+      ],
+      "headAngle": [
+       74.5
+      ],
+      "seatAngle": [
+       71.0
+      ]
+     },
      "sources": [
-      "https://www.easternbikes.com/products/cobra"
+      "https://www.easternbikes.com/products/cobra",
+      "https://easternbikes.com/products/cobra"
      ],
      "frameOnly": true,
      "frame": {
@@ -100,11 +116,27 @@
    "geo": [
     {
      "years": [],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "topTube": [
+       527
+      ],
+      "chainstay": [
+       340
+      ],
+      "headAngle": [
+       74.5
+      ],
+      "seatAngle": [
+       71.2
+      ]
+     },
      "sources": [
       "https://www.easternbikes.com/products/element",
-      "https://www.sourcebmx.com/products/eastern-element-20-bmx-bike"
+      "https://www.sourcebmx.com/products/eastern-element-20-bmx-bike",
+      "https://easternbikes.com/products/element"
      ],
      "frameOnly": true,
      "frame": {
@@ -126,10 +158,26 @@
    "geo": [
     {
      "years": [],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "topTube": [
+       572
+      ],
+      "chainstay": [
+       429
+      ],
+      "headAngle": [
+       71.0
+      ],
+      "seatAngle": [
+       73.0
+      ]
+     },
      "sources": [
-      "https://www.easternbikes.com/products/growler-26"
+      "https://www.easternbikes.com/products/growler-26",
+      "https://easternbikes.com/products/growler-26-ltd"
      ],
      "frameOnly": true,
      "frame": {
@@ -151,10 +199,26 @@
    "geo": [
     {
      "years": [],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "topTube": [
+       610
+      ],
+      "chainstay": [
+       457
+      ],
+      "headAngle": [
+       71.0
+      ],
+      "seatAngle": [
+       71.0
+      ]
+     },
      "sources": [
-      "https://www.easternbikes.com/products/growler-29"
+      "https://www.easternbikes.com/products/growler-29",
+      "https://easternbikes.com/products/growler-29"
      ],
      "frameOnly": true,
      "frame": {
@@ -201,11 +265,34 @@
    "geo": [
     {
      "years": [],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "crankLength": [
+       170.0
+      ],
+      "forkOffset": [
+       28
+      ],
+      "chainstay": [
+       340
+      ],
+      "topTube": [
+       521
+      ],
+      "headAngle": [
+       74.4
+      ],
+      "seatAngle": [
+       71.0
+      ]
+     },
      "sources": [
       "https://www.albes.com/products/eastern-javelin-20-bmx-bike",
-      "https://www.easternbikes.com/products/javelin"
+      "https://www.easternbikes.com/products/javelin",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://easternbikes.com/products/javelin"
      ],
      "frameOnly": true,
      "frame": {
@@ -265,11 +352,22 @@
       ],
       "chainstay": [
        340
+      ],
+      "crankLength": [
+       165.0
+      ],
+      "headAngle": [
+       74.5
+      ],
+      "seatAngle": [
+       71.0
       ]
      },
      "sources": [
       "https://www.albes.com/products/eastern-bikes-lowdown-bike",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://easternbikes.com/products/lowdown"
      ],
      "frame": {
       "wheel": "20\"",
@@ -322,11 +420,27 @@
    "geo": [
     {
      "years": [],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "topTube": [
+       521
+      ],
+      "chainstay": [
+       340
+      ],
+      "headAngle": [
+       74.5
+      ],
+      "seatAngle": [
+       71.2
+      ]
+     },
      "sources": [
       "https://www.easternbikes.com/products/nightwasp",
-      "https://www.sourcebmx.com/products/eastern-nightwasp-20-bmx-bike"
+      "https://www.sourcebmx.com/products/eastern-nightwasp-20-bmx-bike",
+      "https://easternbikes.com/products/nightwasp"
      ],
      "frameOnly": true,
      "frame": {
@@ -348,10 +462,26 @@
    "geo": [
     {
      "years": [],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "topTube": [
+       514
+      ],
+      "chainstay": [
+       340
+      ],
+      "headAngle": [
+       74.5
+      ],
+      "seatAngle": [
+       71.2
+      ]
+     },
      "sources": [
-      "https://www.easternbikes.com/products/orbit"
+      "https://www.easternbikes.com/products/orbit",
+      "https://easternbikes.com/products/orbit"
      ],
      "frameOnly": true,
      "frame": {
@@ -373,10 +503,26 @@
    "geo": [
     {
      "years": [],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "topTube": [
+       508
+      ],
+      "chainstay": [
+       340
+      ],
+      "headAngle": [
+       74.5
+      ],
+      "seatAngle": [
+       71.0
+      ]
+     },
      "sources": [
-      "https://www.easternbikes.com/products/paydirt"
+      "https://www.easternbikes.com/products/paydirt",
+      "https://easternbikes.com/products/paydirt"
      ],
      "frameOnly": true,
      "frame": {
@@ -421,10 +567,26 @@
    "geo": [
     {
      "years": [],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "topTube": [
+       533
+      ],
+      "chainstay": [
+       343
+      ],
+      "headAngle": [
+       74.5
+      ],
+      "seatAngle": [
+       71.2
+      ]
+     },
      "sources": [
-      "https://www.easternbikes.com/products/reaper"
+      "https://www.easternbikes.com/products/reaper",
+      "https://easternbikes.com/products/reaper"
      ],
      "frameOnly": true,
      "frame": {
@@ -472,10 +634,26 @@
    "geo": [
     {
      "years": [],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "topTube": [
+       533
+      ],
+      "chainstay": [
+       340
+      ],
+      "headAngle": [
+       74.6
+      ],
+      "seatAngle": [
+       71.2
+      ]
+     },
      "sources": [
-      "https://www.easternbikes.com/products/thunderbird-v1"
+      "https://www.easternbikes.com/products/thunderbird-v1",
+      "https://easternbikes.com/products/thunderbird-v1"
      ],
      "frameOnly": true,
      "frame": {
@@ -497,10 +675,26 @@
    "geo": [
     {
      "years": [],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "topTube": [
+       533
+      ],
+      "chainstay": [
+       343
+      ],
+      "headAngle": [
+       74.5
+      ],
+      "seatAngle": [
+       71.2
+      ]
+     },
      "sources": [
-      "https://www.easternbikes.com/products/thunderbird-v2"
+      "https://www.easternbikes.com/products/thunderbird-v2",
+      "https://easternbikes.com/products/thunderbird-v2"
      ],
      "frameOnly": true,
      "frame": {
@@ -522,11 +716,27 @@
    "geo": [
     {
      "years": [],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "topTube": [
+       527
+      ],
+      "chainstay": [
+       340
+      ],
+      "headAngle": [
+       74.6
+      ],
+      "seatAngle": [
+       71.2
+      ]
+     },
      "sources": [
       "https://www.easternbikes.com/products/traildigger",
-      "https://www.sourcebmx.com/products/eastern-traildigger-20-bmx-bike"
+      "https://www.sourcebmx.com/products/eastern-traildigger-20-bmx-bike",
+      "https://easternbikes.com/products/traildigger"
      ],
      "frameOnly": true,
      "frame": {
@@ -548,11 +758,27 @@
    "geo": [
     {
      "years": [],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "topTube": [
+       527
+      ],
+      "chainstay": [
+       340
+      ],
+      "headAngle": [
+       74.5
+      ],
+      "seatAngle": [
+       71.2
+      ]
+     },
      "sources": [
       "https://www.easternbikes.com/products/wolfdog",
-      "https://www.sourcebmx.com/products/eastern-wolfdog-20-bmx-bike"
+      "https://www.sourcebmx.com/products/eastern-wolfdog-20-bmx-bike",
+      "https://easternbikes.com/products/wolfdog"
      ],
      "frameOnly": true,
      "frame": {

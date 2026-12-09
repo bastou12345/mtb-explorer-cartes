@@ -4784,10 +4784,14 @@
       ],
       "chainstay": [
        363
+      ],
+      "barRise": [
+       166
       ]
      },
      "sources": [
-      "https://bikes.fan/giant-gfr-fw-2014/"
+      "https://bikes.fan/giant-gfr-fw-2014/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -5009,10 +5013,17 @@
       ],
       "chainstay": [
        351
+      ],
+      "crankLength": [
+       175.0
+      ],
+      "barRise": [
+       203
       ]
      },
      "sources": [
-      "https://bikes.fan/giant-method-00-2011/"
+      "https://bikes.fan/giant-method-00-2011/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -5088,12 +5099,19 @@
       ],
       "chainstay": [
        351
+      ],
+      "crankLength": [
+       175.0
+      ],
+      "barRise": [
+       203
       ]
      },
      "sources": [
       "https://bikes.fan/giant-method-01-2011/",
       "https://bikes.fan/giant-method-01-2012/",
-      "https://bikes.fan/giant-method-01-2013/"
+      "https://bikes.fan/giant-method-01-2013/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -5227,13 +5245,20 @@
       ],
       "chainstay": [
        351
+      ],
+      "crankLength": [
+       175.0
+      ],
+      "barRise": [
+       203
       ]
      },
      "sources": [
       "https://bikes.fan/giant-method-02-2013/",
       "https://bikes.fan/giant-method-02-grayblack-2012/",
       "https://bikes.fan/giant-method-02-matte-black-neon-yellow-2011/",
-      "https://bikes.fan/giant-method-02-satin-whiteolive-green-2012/"
+      "https://bikes.fan/giant-method-02-satin-whiteolive-green-2012/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -5368,12 +5393,16 @@
       ],
       "chainstay": [
        351
+      ],
+      "barRise": [
+       166
       ]
      },
      "sources": [
       "https://bikes.fan/giant-method-03-2011/",
       "https://bikes.fan/giant-method-03-2012/",
-      "https://bikes.fan/giant-method-03-2013/"
+      "https://bikes.fan/giant-method-03-2013/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -5561,10 +5590,17 @@
       ],
       "chainstay": [
        351
+      ],
+      "crankLength": [
+       175.0
+      ],
+      "barRise": [
+       203
       ]
      },
      "sources": [
-      "https://bikes.fan/giant-method-2-2015/"
+      "https://bikes.fan/giant-method-2-2015/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -5664,10 +5700,14 @@
       ],
       "chainstay": [
        351
+      ],
+      "barRise": [
+       166
       ]
      },
      "sources": [
-      "https://bikes.fan/giant-method-3-2015/"
+      "https://bikes.fan/giant-method-3-2015/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",

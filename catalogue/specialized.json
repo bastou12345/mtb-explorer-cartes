@@ -41341,10 +41341,46 @@
        279,
        283,
        279
+      ],
+      "crankLength": [
+       175.0,
+       175.0,
+       175.0,
+       175.0,
+       175.0
+      ],
+      "barWidth": [
+       675,
+       675,
+       675,
+       675,
+       675
+      ],
+      "barRise": [
+       205,
+       205,
+       205,
+       205,
+       205
+      ],
+      "stemLength": [
+       50,
+       50,
+       50,
+       50,
+       50
+      ],
+      "topTube": [
+       521,
+       521,
+       521,
+       521,
+       521
       ]
      },
      "sources": [
-      "https://bikes.fan/specialized-fuse-1-2010/"
+      "https://bikes.fan/specialized-fuse-1-2010/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -41450,10 +41486,39 @@
        279,
        283,
        279
+      ],
+      "crankLength": [
+       140.0,
+       140.0,
+       140.0,
+       140.0,
+       140.0
+      ],
+      "stemLength": [
+       50,
+       50,
+       50,
+       50,
+       50
+      ],
+      "barWidth": [
+       560,
+       560,
+       560,
+       560,
+       560
+      ],
+      "barRise": [
+       165,
+       165,
+       165,
+       165,
+       165
       ]
      },
      "sources": [
-      "https://bikes.fan/specialized-fuse-16-2010/"
+      "https://bikes.fan/specialized-fuse-16-2010/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "16\"",
@@ -41559,10 +41624,46 @@
        279,
        283,
        279
+      ],
+      "crankLength": [
+       175.0,
+       175.0,
+       175.0,
+       175.0,
+       175.0
+      ],
+      "barWidth": [
+       675,
+       675,
+       675,
+       675,
+       675
+      ],
+      "barRise": [
+       205,
+       205,
+       205,
+       205,
+       205
+      ],
+      "stemLength": [
+       50,
+       50,
+       50,
+       50,
+       50
+      ],
+      "topTube": [
+       521,
+       521,
+       521,
+       521,
+       521
       ]
      },
      "sources": [
-      "https://bikes.fan/specialized-fuse-2-2010/"
+      "https://bikes.fan/specialized-fuse-2-2010/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -41668,10 +41769,46 @@
        279,
        283,
        279
+      ],
+      "crankLength": [
+       175.0,
+       175.0,
+       175.0,
+       175.0,
+       175.0
+      ],
+      "barWidth": [
+       560,
+       560,
+       560,
+       560,
+       560
+      ],
+      "barRise": [
+       165,
+       165,
+       165,
+       165,
+       165
+      ],
+      "stemLength": [
+       50,
+       50,
+       50,
+       50,
+       50
+      ],
+      "topTube": [
+       527,
+       527,
+       527,
+       527,
+       527
       ]
      },
      "sources": [
-      "https://bikes.fan/specialized-fuse-3-2010/"
+      "https://bikes.fan/specialized-fuse-3-2010/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\""
@@ -41776,10 +41913,46 @@
        279,
        283,
        279
+      ],
+      "crankLength": [
+       175,
+       175,
+       175,
+       175,
+       175
+      ],
+      "barWidth": [
+       675,
+       675,
+       675,
+       675,
+       675
+      ],
+      "barRise": [
+       205,
+       205,
+       205,
+       205,
+       205
+      ],
+      "stemLength": [
+       50,
+       50,
+       50,
+       50,
+       50
+      ],
+      "topTube": [
+       533,
+       533,
+       533,
+       533,
+       533
       ]
      },
      "sources": [
-      "https://bikes.fan/specialized-fuse-4-2010/"
+      "https://bikes.fan/specialized-fuse-4-2010/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\""
@@ -41864,10 +42037,17 @@
       ],
       "bbHeight": [
        294
+      ],
+      "barWidth": [
+       737
+      ],
+      "stemLength": [
+       50
       ]
      },
      "sources": [
-      "https://bikes.fan/specialized-p-20-2011/"
+      "https://bikes.fan/specialized-p-20-2011/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -42104,10 +42284,26 @@
       ],
       "bbHeight": [
        291
+      ],
+      "crankLength": [
+       170.0
+      ],
+      "barWidth": [
+       710
+      ],
+      "barRise": [
+       210
+      ],
+      "stemLength": [
+       50
+      ],
+      "topTube": [
+       521
       ]
      },
      "sources": [
-      "https://bikes.fan/specialized-p-20-am-2012/"
+      "https://bikes.fan/specialized-p-20-am-2012/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -42269,10 +42465,20 @@
       ],
       "bbHeight": [
        294
+      ],
+      "stemLength": [
+       52
+      ],
+      "topTube": [
+       533
+      ],
+      "barRise": [
+       217
       ]
      },
      "sources": [
-      "https://bikes.fan/specialized-p-20-pro-2015/"
+      "https://bikes.fan/specialized-p-20-pro-2015/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -42361,6 +42567,15 @@
       ],
       "wheelbase": [
        841
+      ],
+      "crankLength": [
+       115.0
+      ],
+      "barWidth": [
+       600
+      ],
+      "forkLength": [
+       372
       ]
      },
      "frame": {
@@ -42371,7 +42586,8 @@
      "gen": "P.1 20\"",
      "sources": [
       "https://bikes.fan/specialized-p-1-2023/",
-      "https://bikes.fan/specialized-p-1-2024/"
+      "https://bikes.fan/specialized-p-1-2024/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "id": "bf-specialized-p-1-20-1",
      "note": "Géométrie et équipement d'origine d'après la base bikes.fan (années 2023, 2024 ; cote retenue = la plus fréquente d'une année à l'autre)."
@@ -42458,6 +42674,15 @@
       ],
       "wheelbase": [
        960
+      ],
+      "crankLength": [
+       140.0
+      ],
+      "barWidth": [
+       750
+      ],
+      "barRise": [
+       38
       ]
      },
      "frame": {
@@ -42469,7 +42694,8 @@
      "gen": "P.2 24\"",
      "sources": [
       "https://bikes.fan/specialized-p-2-2023/",
-      "https://bikes.fan/specialized-p-2-2024/"
+      "https://bikes.fan/specialized-p-2-2024/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "id": "bf-specialized-p-2-24-1",
      "note": "Géométrie et équipement d'origine d'après la base bikes.fan (années 2023, 2024 ; cote retenue = la plus fréquente d'une année à l'autre)."
@@ -42562,6 +42788,18 @@
       ],
       "wheelbase": [
        1060
+      ],
+      "crankLength": [
+       165.0
+      ],
+      "barWidth": [
+       750
+      ],
+      "forkOffset": [
+       37
+      ],
+      "barRise": [
+       38
       ]
      },
      "frame": {
@@ -42579,7 +42817,8 @@
       "https://bikes.fan/specialized-p-3-frame-2024/",
       "https://bikes.fan/specialized-p-3-frameset-2021/",
       "https://bikes.fan/specialized-p-3-frameset-2022/",
-      "https://bikes.fan/specialized-p-3-rahmen-2023/"
+      "https://bikes.fan/specialized-p-3-rahmen-2023/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "id": "bf-specialized-p-3-1",
      "note": "Géométrie et équipement d'origine d'après la base bikes.fan (années 2021, 2022, 2023, 2024, 2025 ; cote retenue = la plus fréquente d'une année à l'autre)."
@@ -42679,6 +42918,18 @@
       ],
       "wheelbase": [
        1095
+      ],
+      "crankLength": [
+       165.0
+      ],
+      "barWidth": [
+       750
+      ],
+      "forkOffset": [
+       44
+      ],
+      "barRise": [
+       38
       ]
      },
      "frame": {
@@ -42694,7 +42945,8 @@
       "https://bikes.fan/specialized-p-4-frame-2023/",
       "https://bikes.fan/specialized-p-4-frame-2024/",
       "https://bikes.fan/specialized-p-4-frameset-2023/",
-      "https://bikes.fan/specialized-p-4-rahmen-2023/"
+      "https://bikes.fan/specialized-p-4-rahmen-2023/",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "id": "bf-specialized-p-4-27-5-1",
      "note": "Géométrie et équipement d'origine d'après la base bikes.fan (années 2023, 2024 ; cote retenue = la plus fréquente d'une année à l'autre)."

@@ -90,12 +90,29 @@
       "topTube": [
        470,
        514
+      ],
+      "crankLength": [
+       165.0,
+       165.0
+      ],
+      "stemLength": [
+       50,
+       50
+      ],
+      "barWidth": [
+       686,
+       686
+      ],
+      "barRise": [
+       210,
+       210
       ]
      },
      "sources": [
       "https://alansbmx.com/products/united-recruit-18-5-tt-bike-gloss-black",
       "https://www.unitedbikeco.com/products/cbun48bk",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",
@@ -188,11 +205,34 @@
      "geometry": {
       "topTube": [
        406
+      ],
+      "crankLength": [
+       127.0
+      ],
+      "stemLength": [
+       40
+      ],
+      "barWidth": [
+       572
+      ],
+      "barRise": [
+       178
+      ],
+      "headAngle": [
+       75.0
+      ],
+      "seatAngle": [
+       71.0
+      ],
+      "standover": [
+       171
       ]
      },
      "sources": [
       "https://www.unitedbikeco.com/products/cbun45bk",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://unitedbikeco.com/products/cbun45bk"
      ],
      "frame": {
       "wheel": "16\"",
@@ -253,11 +293,37 @@
      "geometry": {
       "topTube": [
        457
+      ],
+      "crankLength": [
+       140.0
+      ],
+      "stemLength": [
+       40
+      ],
+      "barWidth": [
+       660
+      ],
+      "barRise": [
+       197
+      ],
+      "chainstay": [
+       311
+      ],
+      "headAngle": [
+       75.0
+      ],
+      "seatAngle": [
+       71.0
+      ],
+      "standover": [
+       190
       ]
      },
      "sources": [
       "https://www.unitedbikeco.com/products/cbun46bk",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://unitedbikeco.com/products/cbun46bk"
      ],
      "frame": {
       "wheel": "18\"",
@@ -319,11 +385,24 @@
      "geometry": {
       "topTube": [
        470
+      ],
+      "crankLength": [
+       165.0
+      ],
+      "stemLength": [
+       50
+      ],
+      "barWidth": [
+       686
+      ],
+      "barRise": [
+       210
       ]
      },
      "sources": [
       "https://www.unitedbikeco.com/products/cbun47bk",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frame": {
       "wheel": "20\"",

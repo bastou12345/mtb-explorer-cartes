@@ -12,10 +12,26 @@
    "geo": [
     {
      "years": [],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "stemLength": [
+       55
+      ],
+      "barWidth": [
+       737
+      ],
+      "topTube": [
+       559
+      ],
+      "barRise": [
+       152
+      ]
+     },
      "sources": [
-      "https://www.albes.com/products/race-inc-retro-ra26-r-bike"
+      "https://www.albes.com/products/race-inc-retro-ra26-r-bike",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
@@ -56,10 +72,26 @@
    "geo": [
     {
      "years": [],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "stemLength": [
+       55
+      ],
+      "barWidth": [
+       737
+      ],
+      "topTube": [
+       599
+      ],
+      "barRise": [
+       152
+      ]
+     },
      "sources": [
-      "https://www.albes.com/products/race-inc-retro-ra29-r-bike"
+      "https://www.albes.com/products/race-inc-retro-ra29-r-bike",
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
      ],
      "frameOnly": true,
      "frame": {
