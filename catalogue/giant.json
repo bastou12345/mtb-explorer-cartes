@@ -949,7 +949,241 @@
      "id": "cat-giant-fathom-2025"
     }
    ],
-   "builds": [],
+   "builds": [
+    {
+     "id": "vp2dbdf16a",
+     "year": "2020",
+     "build": "Fathom 1",
+     "title": "Fathom 1",
+     "gen": "Fathom",
+     "source": "https://velopedia.com/bikes/giant/2020/fathom-1-900003050/",
+     "specs": {
+      "frame": "ALUXX SL-Grade Aluminum (Aluminum)",
+      "fork": "RockShox Recon RL 120mm, Solo Air, Taper, 15x110 Maxle Lite",
+      "shifter": "SRAM SX Eagle",
+      "derailleur": "SRAM NX Eagle",
+      "crank": "TruVativ Descendent 6k DUB, 30t",
+      "bb": "SRAM DUB, press fit",
+      "cassette": "SRAM SX Eagle, 11x50",
+      "chain": "SRAM SX Eagle",
+      "brakes": "Shimano MT400",
+      "bar": "Giant Connect Trail, 780x31.8, [GA 690]",
+      "stem": "Giant Contact",
+      "saddle": "Giant Contact (neutral)",
+      "post": "Giant Contact Switch dropper post with remote, 30.9",
+      "hubs": "[F] Giant Tracker Performance Boost 15x110, sealed bearing [R] Giant Tracker Giant Sport Boost QR 141, loose ball",
+      "rims": "Giant AM 27.5 tubeless ready sleeve-joint rim, 30mm inner width",
+      "spokes": "Sapim",
+      "tireF": "Maxxis Ardent Race 27.5x2.6, folding, TR",
+      "tireR": "Maxxis Ardent Race 27.5x2.6, folding, TR"
+     },
+     "price": "1500 USD (prix public d’origine, archive Velopedia)"
+    },
+    {
+     "id": "vpba0a885a",
+     "year": "2020",
+     "build": "Fathom 2",
+     "title": "Fathom 2",
+     "gen": "Fathom",
+     "source": "https://velopedia.com/bikes/giant/2020/fathom-2-900003049/",
+     "specs": {
+      "frame": "ALUXX SL-Grade Aluminum (Aluminum)",
+      "fork": "Suntour Raidon XC LO-R (120mm, tapered, 15x110 QR) OR Giant Crest 34 Suspension Fork",
+      "shifter": "SRAM SX Eagle",
+      "derailleur": "SRAM SX Eagle",
+      "crank": "SRAM Eagle SX DUB, 30t",
+      "bb": "SRAM DUB, press fit",
+      "cassette": "SRAM SX Eagle, 11x50",
+      "chain": "SRAM SX Eagle",
+      "brakes": "Tektro HDM 275",
+      "bar": "Giant Connect Trail, 780x31.8, [GA 690]",
+      "stem": "Giant Contact",
+      "saddle": "Giant custom",
+      "post": "Giant Contact Switch dropper post with remote, 30.9",
+      "hubs": "[F] Giant Tracker Performance Boost 15x110, sealed bearing [R] Giant Tracker Giant Sport Boost QR 141, loose ball",
+      "rims": "Giant AM 27.5 tubeless ready sleeve-joint rim, 30mm inner width",
+      "spokes": "Sapim",
+      "tireF": "Maxxis Ardent Race 27.5x2.6, folding, TR",
+      "tireR": "Maxxis Ardent Race 27.5x2.6, folding, TR"
+     },
+     "price": "1200 USD (prix public d’origine, archive Velopedia)"
+    },
+    {
+     "id": "vp0997f45d",
+     "year": "2020",
+     "build": "Fathom 29 1",
+     "title": "Fathom 29 1",
+     "gen": "Fathom",
+     "source": "https://velopedia.com/bikes/giant/2020/fathom-29-1-900003048/",
+     "specs": {
+      "frame": "ALUXX SL-Grade Aluminum (Aluminum)",
+      "fork": "Rock Shock Recon RL 100mm, Solo Air, 15x110 Maxle Lite",
+      "shifter": "SRAM SX Eagle",
+      "derailleur": "SRAM NX Eagle",
+      "crank": "TruVativ Descendent 6k DUB, 30t",
+      "bb": "SRAM DUB, press fit",
+      "cassette": "SRAM SX Eagle, 11x50",
+      "chain": "SRAM SX Eagle",
+      "brakes": "Shimano MT400",
+      "bar": "Giant Connect Trail, 780x31.8, [GA 690]",
+      "stem": "Giant Contact",
+      "saddle": "Giant Contact (neutral)",
+      "post": "Giant Contact Switch dropper post with remote, 30.9",
+      "hubs": "[F] Giant Tracker Performance Boost 15x110, sealed bearing [R] Giant Tracker Giant Sport Boost QR 141, loose ball",
+      "rims": "Giant XCT 29” tubeless ready sleeve-joint rim, 25mm inner width",
+      "spokes": "Sapim",
+      "tireF": "Maxxis Forekaster 2, , EXO/TR",
+      "tireR": "Maxxis 29x2.35 Rekon Race, foldable, , EXO/T"
+     },
+     "price": "1500 USD (prix public d’origine, archive Velopedia)"
+    },
+    {
+     "id": "vpc2de29a8",
+     "year": "2020",
+     "build": "Fathom 29 2",
+     "title": "Fathom 29 2",
+     "gen": "Fathom",
+     "source": "https://velopedia.com/bikes/giant/2020/fathom-29-2-900002225/",
+     "specs": {
+      "frame": "ALUXX SL-Grade Aluminum (Aluminum)",
+      "fork": "Suntour Raidon XC LO-R (100mm, tapered, 15x110 QR) OR Giant Crest 34 Suspension Fork",
+      "shifter": "SRAM SX Eagle",
+      "derailleur": "SRAM SX Eagle",
+      "crank": "SRAM Eagle SX Eagle DUB, 30t",
+      "bb": "SRAM DUB, press fit",
+      "cassette": "SRAM SX Eagle, 11x50",
+      "chain": "SRAM SX Eagle",
+      "pedals": "platform",
+      "brakes": "Tektro HDM 275",
+      "bar": "Giant Connect Trail, 780x31.8, [GA 690]",
+      "stem": "Giant Contact",
+      "saddle": "Giant custom",
+      "post": "Giant Connect, 30.9",
+      "hubs": "[F] Giant Tracker Performance Boost 15x110, sealed bearing [R] Giant Tracker Giant Sport Boost QR 141, loose ball",
+      "rims": "Giant XCT 29” tubeless ready sleeve-joint rim, 25mm inner width",
+      "spokes": "Sapim",
+      "tireF": "Maxxis Forekaster 2, , EXO/TR",
+      "tireR": "Maxxis 29x2.35 Rekon Race, foldable, , EXO/T"
+     },
+     "price": "1200 USD (prix public d’origine, archive Velopedia)"
+    },
+    {
+     "id": "vp9e7ac0bd",
+     "year": "2020",
+     "build": "Fathom E+ 3 Power",
+     "title": "Fathom E+ 3 Power",
+     "gen": "Fathom",
+     "source": "https://velopedia.com/bikes/giant/2020/fathom-e-3-power-900002215/",
+     "specs": {
+      "frame": "ALUXX aluminum, Overdrive 1½ - 1⅛\" head tube, 141mm Boost QR, integrated KS18 kickstand mount (Aluminum)",
+      "fork": "SR Suntour XCM 32 NLO DS 15AH-110, 27.5 120mm travel, Tapered 1½ - 1⅛\" steerer, lockout",
+      "shifter": "Shimano SL-M2000",
+      "derailleur": "Shimano Deore, 9-Speed, Shadow design",
+      "crank": "Forged Alloy minimal Q-factor, 36T Steel Direct Mount ring",
+      "cassette": "Shimano CS-HG200, 11-36T, 9-Speed",
+      "chain": "KMC e.9 Sport",
+      "pedals": "Aluminum Platform",
+      "brakes": "Tektro HD-M285, hydraulic disc, 180mm",
+      "bar": "Giant Connect TR Riser 31.8x750mm",
+      "stem": "Giant Contact",
+      "saddle": "Giant Sport",
+      "post": "Giant 30.9mm, 2-bolt Micro Adjustable, Forged Aluminium",
+      "hubs": "Giant eTracker Sport, [F] 15mm Thru-Axle [R] 141mm QR",
+      "rims": "Giant AM 27.5, Tubeless ready, 30mm inner width",
+      "spokes": "Stainless steel",
+      "tireF": "Maxxis Forekaster 27.5x2.6, foldable, 60 TPI, EXO, Tubeless ready",
+      "tireR": "Maxxis Forekaster 27.5x2.6, foldable, 60 TPI, EXO, Tubeless ready"
+     },
+     "price": "2700 USD (prix public d’origine, archive Velopedia)"
+    },
+    {
+     "id": "vp1d789da6",
+     "year": "2017",
+     "build": "Fathom 1",
+     "title": "Fathom 1",
+     "gen": "Fathom",
+     "source": "https://velopedia.com/bikes/giant/2017/fathom-1-900002216/",
+     "specs": {
+      "frame": "ALUXX SL-grade aluminum (Aluminum)",
+      "fork": "SR Suntour Axon LO-RC, 15mm thru-axle, OverDrive, 120mm travel",
+      "shifter": "Shimano SLX",
+      "derailleur": "Shimano SLX, Shadow+",
+      "crank": "Shimano SLX, 30T",
+      "bb": "Shimano, Press fit",
+      "cassette": "Shimano SLX 11x42, 11-speed",
+      "chain": "Shimano HG 601",
+      "pedals": "Platform, caged",
+      "brakes": "Shimano M365, hydraulic disc, [F] 180mm [R] 160mm",
+      "bar": "Giant Connect Trail, 31.8mm",
+      "stem": "Giant Connect",
+      "saddle": "Giant Connect Upright",
+      "post": "TranzX YSP-15 dropper post, internal routing, 30.9mm",
+      "hubs": "Giant Performance Tracker Disc, 28h, [F] 15mm thru-axle, [R] QR",
+      "rims": "Giant XC-1",
+      "spokes": "Stainless Steel, 14g",
+      "tireF": "Maxxis Ardent, 27.5x2.25, Folding",
+      "tireR": "Maxxis Ardent, 27.5x2.25, Folding"
+     }
+    },
+    {
+     "id": "vpe9a8d793",
+     "year": "2017",
+     "build": "Fathom 2",
+     "title": "Fathom 2",
+     "gen": "Fathom",
+     "source": "https://velopedia.com/bikes/giant/2017/fathom-2-900002226/",
+     "specs": {
+      "frame": "ALUXX SL-grade aluminum (Aluminum)",
+      "fork": "SR Suntour Raidon XC LO-R, 9mm thru-axle, OverDrive, 120mm travel",
+      "shifter": "Shimano Alivio",
+      "derailleur": "Shimano Deore",
+      "crank": "FSA Comet, 24/38",
+      "bb": "FSA, Press fit",
+      "cassette": "Shimano HG400 12x36, 9-speed",
+      "chain": "KMC X9",
+      "pedals": "Platform, caged",
+      "brakes": "Shimano M315, hydraulic disc, [F] 180mm [R] 160mm",
+      "bar": "Giant Connect Trail, 31.8mm",
+      "stem": "Giant Connect",
+      "saddle": "Giant Connect Upright",
+      "post": "TranzX YSP-03 dropper post, internal routing, 30.9mm",
+      "hubs": "Giant Sport Tracker Disc, [F] 9mm thru-axle 28h, [R] QR 32h",
+      "rims": "Giant Alloy, Double wall",
+      "spokes": "Stainless Steel, 14g",
+      "tireF": "Maxxis Ardent, 27.5x2.25, Folding",
+      "tireR": "Maxxis Ardent, 27.5x2.25, Folding"
+     }
+    },
+    {
+     "id": "vpafcb2766",
+     "year": "2017",
+     "build": "Fathom 29 1",
+     "title": "Fathom 29 1",
+     "gen": "Fathom",
+     "source": "https://velopedia.com/bikes/giant/2017/fathom-29-1-900002401/",
+     "specs": {
+      "frame": "ALUXX SL-grade aluminum (Aluminum)",
+      "fork": "SR Suntour Axon LO-RC, 15mm thru-axle, OverDrive, 100mm travel",
+      "shifter": "SRAM NX",
+      "derailleur": "SRAM NX",
+      "crank": "SRAM NX, 28T",
+      "bb": "SRAM GXP, Press fit",
+      "cassette": "SRAM NX 11x42, 11-speed",
+      "chain": "KMC X11",
+      "pedals": "Platform, caged",
+      "brakes": "Shimano M395, hydraulic disc, [F] 180mm [R] 160mm",
+      "bar": "Giant Connect Trail, 31.8mm",
+      "stem": "Giant Connect",
+      "saddle": "Giant Connect Upright",
+      "post": "Giant Connect, 30.9mm",
+      "hubs": "Giant Sport Tracker Disc, 28h, [F] 15mm thru-axle, [R] QR",
+      "rims": "Giant XC-3",
+      "spokes": "Stainless Steel, 14g",
+      "tireF": "Maxxis Ikon, 29x2.20, Wire",
+      "tireR": "Maxxis Ikon, 29x2.20, Wire"
+     }
+    }
+   ],
    "years": [
     2020,
     2021,
@@ -1657,30 +1891,87 @@
    "type": "VTTAE",
    "geo": [
     {
+     "id": "vp-giant-reign-e--d31464",
      "years": [
-      2024
+      2020
      ],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ],
+     "geometry": {
+      "seatTube": [
+       406,
+       445,
+       482,
+       507
+      ],
+      "topTube": [
+       595,
+       620,
+       645,
+       670
+      ],
+      "headTube": [
+       100,
+       110,
+       120,
+       130
+      ],
+      "headAngle": [
+       64.5,
+       64.5,
+       64.5,
+       64.5
+      ],
+      "seatAngle": [
+       76,
+       76,
+       76,
+       76
+      ],
+      "chainstay": [
+       470,
+       470,
+       470,
+       470
+      ],
+      "wheelbase": [
+       1223,
+       1249,
+       1276,
+       1303
+      ],
+      "reach": [
+       430,
+       452,
+       475,
+       497
+      ],
+      "stack": [
+       592,
+       602,
+       611,
+       620
+      ]
+     },
      "frame": {
-      "wheel": "29\"",
-      "offset": 44,
+      "travelF": 170,
+      "shockSize": "205 × 62,5 mm",
+      "travelR": 160,
       "rearAxle": "148 × 12 mm",
-      "seatpostDia": "30,9"
+      "seatpostDia": "30,9",
+      "frame": "Aluminium",
+      "wheel": "27,5\"",
+      "offset": 44
      },
      "sources": [
-      "https://www.giant-bicycles.com/fr/reign-eplus-3-2024",
-      "https://www.giant-bicycles.com/fr/reign-eplus-2-2024",
-      "Cadre : valeurs relevées dans l’équipement d’origine publié par le fabricant"
-     ],
-     "frameOnly": true,
-     "note": "Géométrie pas encore publiée en clair par le fabricant pour ce modèle : seule la fiche cadre est remplie.",
-     "id": "cat-giant-reign-e-cadre-3d7f",
-     "derived": [
-      "offset",
-      "rearAxle",
-      "seatpostDia",
-      "wheel"
+      "https://velopedia.com/bikes/giant/2020/reign-e-0-pro-900002610/",
+      "https://velopedia.com/bikes/giant/2020/reign-e-1-pro-900002609/",
+      "https://velopedia.com/bikes/giant/2020/reign-e-2-pro-900002608/",
+      "Cadre : valeurs relevées dans l’équipement d’origine (unanimes sur les versions de ce cadre)"
      ]
     }
    ],
@@ -1903,6 +2194,7 @@
     }
    ],
    "years": [
+    2020,
     2024
    ]
   },
@@ -2225,7 +2517,243 @@
      "id": "cat-giant-stp-2025"
     }
    ],
-   "builds": [],
+   "builds": [
+    {
+     "id": "vp2f1bfded",
+     "year": "2026",
+     "build": "STP 20 FS",
+     "title": "STP 20 FS",
+     "gen": "STP",
+     "source": "https://velopedia.com/bikes/giant/2026/stp-20-fs-900001285/",
+     "specs": {
+      "frame": "ALUXX-grade aluminum, 12x142mm thru-axle (Aluminum)",
+      "fork": "SR XCT Jr. L20, coil spring, 9x100mm QR, 63mm travel",
+      "shifter": "MicroSHIFT Advent, 1x8, youth ergonomics",
+      "derailleur": "MicroSHIFT Advent, short cage",
+      "crank": "alloy forged, 30t, 140mm",
+      "bb": "threaded cartridge",
+      "cassette": "Shimano CS-H083, 11x38",
+      "chain": "KMC X9",
+      "pedals": "platform",
+      "brakes": "Tektro HD-J2820 hydraulic [F]160mm, [R]160mm rotors",
+      "bar": "Giant Sport, alloy, 31.8mm, 600mm",
+      "stem": "forged alloy, 0-degree",
+      "saddle": "Giant Grit Jr.",
+      "post": "alloy, two-bolt, 30.9x260mm",
+      "hubs": "[F] Giant Tracker, QR, 6-bolt, [R] Giant Tracker, thru-axle, 6-bolt, HG driver body",
+      "rims": "Giant TRA 2, 20\", alloy",
+      "spokes": "stainless, 14g",
+      "tireF": "Kenda Amrak, 20x2.2\"",
+      "tireR": "Kenda Amrak, 20x2.2\""
+     },
+     "price": "790 USD (prix public d’origine, archive Velopedia)"
+    },
+    {
+     "id": "vpa3475572",
+     "year": "2026",
+     "build": "STP 24",
+     "title": "STP 24",
+     "gen": "STP",
+     "source": "https://velopedia.com/bikes/giant/2026/stp-24-900001284/",
+     "specs": {
+      "frame": "ALUXX-grade aluminum, 12x142mm thru-axle (Aluminum)",
+      "fork": "Crest TR Comp, 34mm stanchions, 15x110mm thru-axle, 100mm travel, youth tuned",
+      "shifter": "MicroSHIFT Advent, 1x9, youth ergonomics",
+      "derailleur": "MicroSHIFT Advent, short cage",
+      "crank": "alloy forged, 30t, 140mm",
+      "bb": "threaded cartridge",
+      "cassette": "Shimano CS-H093, 11x38",
+      "chain": "KMC X9",
+      "pedals": "platform",
+      "brakes": "Tektro HD-J2820 hydraulic [F]180mm, [R]160mm rotors",
+      "bar": "Giant Sport, alloy, 31.8mm, 640mm",
+      "stem": "forged alloy, 0-degree",
+      "saddle": "Giant Grit Jr.",
+      "post": "Contact Switch AT Lite dropper, remote, 70-100mm travel, 30.9mm",
+      "hubs": "[F] Giant Tracker, thru-axle, 6-bolt, [R] Giant Tracker thru-axle, 6-bolt, HG driver body",
+      "rims": "Giant TRA 2, 24\", alloy",
+      "spokes": "stainless, 14g",
+      "tireF": "Kenda Amrak, 24x2.2\"",
+      "tireR": "Kenda Amrak, 24x2.2\""
+     },
+     "price": "1250 USD (prix public d’origine, archive Velopedia)"
+    },
+    {
+     "id": "vp62015c85",
+     "year": "2026",
+     "build": "STP 26",
+     "title": "STP 26",
+     "gen": "STP",
+     "source": "https://velopedia.com/bikes/giant/2026/stp-26-900001283/",
+     "specs": {
+      "frame": "ALUXX-grade aluminum, 10x135mm horizontal sliding dropouts (Aluminum)",
+      "fork": "Marzocchi Bomber DJ, 36mm stanchions, GRIP damper, 20x110mm, 100mm travel",
+      "crank": "Prowheel forged, alloy, 30t, 165mm",
+      "bb": "73mm, threaded",
+      "cassette": "13t, stainless steel",
+      "chain": "KMC Z1 wide",
+      "brakes": "[F] mechanical disc, [R] Shimano MT500, hydraulic TR-55 [F]180mm, [R]160mm rotors",
+      "bar": "Giant Contact TR35, alloy, 760mm, 35mm rise",
+      "stem": "Giant Contact 35 DJ, 0-degree, 35mm",
+      "saddle": "Giant Ergo Contact Trail",
+      "post": "alloy, two-bolt, 30.9x300mm",
+      "hubs": "Giant Disc, 32h, [F] 20x110 [R] 10x135 thru-axle, alloy, disc",
+      "rims": "Giant TRA 2, 26\", alloy",
+      "spokes": "stainless, 14g",
+      "tireF": "Kenda Booster, 26x2.25\"",
+      "tireR": "Kenda Booster, 26x2.25\""
+     },
+     "price": "1950 USD (prix public d’origine, archive Velopedia)"
+    },
+    {
+     "id": "vpc8c270f2",
+     "year": "2025",
+     "build": "STP 26",
+     "title": "STP 26",
+     "gen": "STP",
+     "source": "https://velopedia.com/bikes/giant/2025/stp-26-900002380/",
+     "specs": {
+      "frame": "ALUXX-grade aluminum, horizontal dropouts, integrated chain tensioner (Aluminum)",
+      "fork": "Giant CREST 34 Boost RCL, 15x110mm, 100mm",
+      "shifter": "MicroSHIFT Advent X SL-M9605",
+      "derailleur": "MicroSHIFT Advent X RD-M6205",
+      "crank": "Prowheel Charm, 30t, 155mm (regular) Prowheel Charm, 30t, 155mm (large)",
+      "bb": "threaded",
+      "cassette": "MicroSHIFT Advent X CS-H104, 11x48",
+      "chain": "KMC X10",
+      "pedals": "platform",
+      "brakes": "Tektro HD-M275, hydraulic [F]180mm, [R]160mm rotors",
+      "bar": "Giant Sport, alloy, 31.8mm",
+      "stem": "forged alloy, 0-degree",
+      "saddle": "Giant Sport",
+      "post": "alloy, two-bolt, 30.9x300mm (regular) alloy, two-bolt, 30.9x350mm (large)",
+      "hubs": "Giant Disc, 28h, 100x15 thru-axle, alloy, disc",
+      "rims": "Giant 26\", alloy, 28mm inner width",
+      "spokes": "stainless, 14g",
+      "tireF": "Maxxis Ikon, 26x2.2\"",
+      "tireR": "Maxxis Ikon, 26x2.2\""
+     },
+     "price": "1200 USD (prix public d’origine, archive Velopedia)"
+    },
+    {
+     "id": "vpdc51d8c9",
+     "year": "2025",
+     "build": "STP 26 SS",
+     "title": "STP 26 SS",
+     "gen": "STP",
+     "source": "https://velopedia.com/bikes/giant/2025/stp-26-ss-900003322/",
+     "specs": {
+      "frame": "ALUXX-grade aluminum, horizontal dropouts, integrated chain tensioner (Aluminum)",
+      "fork": "Giant CREST 34 Boost RCL, 15x110mm, 100mm",
+      "crank": "Prowheel Charm, 30t, 155mm (regular) Prowheel Charm, 30t, 155mm (large)",
+      "bb": "threaded",
+      "cassette": "16t",
+      "chain": "Z610",
+      "pedals": "platform",
+      "brakes": "Tektro HD-M275, hydraulic [F]180mm, [R]160mm rotors",
+      "bar": "Giant Sport, alloy, 31.8mm",
+      "stem": "forged alloy, 0-degree",
+      "saddle": "Giant Sport",
+      "post": "alloy, two-bolt, 30.9x300mm (regular) alloy, two-bolt, 30.9x350mm (large)",
+      "hubs": "Giant Disc, 28h, 100x15 thru-axle, alloy, disc",
+      "rims": "Giant 26\", alloy, 28mm inner width",
+      "spokes": "stainless, 14g",
+      "tireF": "Maxxis Ikon, 26x2.2\"",
+      "tireR": "Maxxis Ikon, 26x2.2\""
+     },
+     "price": "980 USD (prix public d’origine, archive Velopedia)"
+    },
+    {
+     "id": "vp8df60c6e",
+     "year": "2024",
+     "build": "STP 20",
+     "title": "STP 20",
+     "gen": "STP",
+     "source": "https://velopedia.com/bikes/giant/2024/stp-20-900003323/",
+     "specs": {
+      "frame": "ALUXX-grade aluminum (Aluminum)",
+      "fork": "alloy, rigid",
+      "shifter": "microSHIFT DS45-7",
+      "derailleur": "Shimano Tourney",
+      "crank": "alloy forged, 30t, 127mm",
+      "bb": "cartridge",
+      "cassette": "Shimano CS-HG200, 12x32",
+      "chain": "KMC Z7",
+      "pedals": "platform",
+      "brakes": "mechanical disc [F]160mm, [R]160mm rotors",
+      "bar": "Giant Sport, alloy, 31.8mm",
+      "stem": "forged alloy, 0-degree",
+      "saddle": "Giant Jr. Sport",
+      "post": "alloy, 27.2x250mm",
+      "hubs": "Giant Disc, 28h, QR, alloy, disc",
+      "rims": "Giant 20\", alloy, 28mm inner width",
+      "spokes": "stainless, 14g",
+      "tireF": "Kenda Karma, 20x2.6\"",
+      "tireR": "Kenda Karma, 20x2.6\""
+     },
+     "price": "580 USD (prix public d’origine, archive Velopedia)"
+    },
+    {
+     "id": "vp8bc5cc9d",
+     "year": "2024",
+     "build": "STP 20 FS",
+     "title": "STP 20 FS",
+     "gen": "STP",
+     "source": "https://velopedia.com/bikes/giant/2024/stp-20-fs-900003333/",
+     "specs": {
+      "frame": "ALUXX-grade aluminum (Aluminum)",
+      "fork": "SR XCT L20, coil, 60mm, lockout",
+      "shifter": "microSHIFT DS45-7",
+      "derailleur": "Shimano Tourney",
+      "crank": "alloy forged, 30t, 127mm",
+      "bb": "cartridge",
+      "cassette": "Shimano CS-HG200, 12x32",
+      "chain": "KMC Z7",
+      "pedals": "platform",
+      "brakes": "Tektro HD-J285, hydraulic [F]160mm, [R]160mm rotors",
+      "bar": "Giant Sport, alloy, 31.8mm",
+      "stem": "forged alloy, 0-degree",
+      "saddle": "Giant Jr. Sport",
+      "post": "alloy, 27.2x250mm",
+      "hubs": "Giant Disc, 28h, QR, alloy, disc",
+      "rims": "Giant 20\", alloy, 28mm inner width",
+      "spokes": "stainless, 14g",
+      "tireF": "Kenda Karma, 20x2.2\"",
+      "tireR": "Kenda Karma, 20x2.2\""
+     },
+     "price": "630 USD (prix public d’origine, archive Velopedia)"
+    },
+    {
+     "id": "vpd282e313",
+     "year": "2024",
+     "build": "STP 24",
+     "title": "STP 24",
+     "gen": "STP",
+     "source": "https://velopedia.com/bikes/giant/2024/stp-24-900003334/",
+     "specs": {
+      "frame": "ALUXX-grade aluminum (Aluminum)",
+      "fork": "alloy, rigid",
+      "shifter": "MicroSHIFT Acolyte, 1x8",
+      "derailleur": "MicroSHIFT Acolyte",
+      "crank": "alloy forged, 30t, 140mm",
+      "bb": "cartridge",
+      "cassette": "MicroSHIFT Acolyte, 12x42",
+      "chain": "KMC Z8.3",
+      "pedals": "platform",
+      "brakes": "mechanical disc [F]160mm, [R]160mm rotors",
+      "bar": "Giant Sport, alloy, 31.8mm",
+      "stem": "forged alloy, 0-degree",
+      "saddle": "Giant Jr. Sport",
+      "post": "alloy, two-bolt, 30.9x300mm",
+      "hubs": "Giant Disc, 28h, QR, alloy, disc",
+      "rims": "Giant 24\", alloy, 28mm inner width",
+      "spokes": "stainless, 14g",
+      "tireF": "Kenda Karma, 24x2.6\"",
+      "tireR": "Kenda Karma, 24x2.6\""
+     },
+     "price": "620 USD (prix public d’origine, archive Velopedia)"
+    }
+   ],
    "years": [
     2025
    ]
@@ -2941,32 +3469,163 @@
    "type": "VTTAE",
    "geo": [
     {
+     "id": "vp-giant-talon-e--5b4056",
      "years": [
-      2027
+      2022
      ],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ],
+     "geometry": {
+      "seatTube": [
+       405,
+       455,
+       505,
+       535
+      ],
+      "topTube": [
+       575,
+       600,
+       625,
+       650
+      ],
+      "headTube": [
+       105,
+       115,
+       125,
+       140
+      ],
+      "headAngle": [
+       68,
+       68,
+       68,
+       68
+      ],
+      "seatAngle": [
+       73,
+       73,
+       73,
+       73
+      ],
+      "chainstay": [
+       475,
+       475,
+       475,
+       475
+      ],
+      "wheelbase": [
+       1141,
+       1167,
+       1193,
+       1219
+      ],
+      "reach": [
+       384,
+       406,
+       428,
+       449
+      ],
+      "stack": [
+       625,
+       634,
+       643,
+       657
+      ]
+     },
      "frame": {
-      "travelF": 100,
-      "wheel": "29\"",
-      "rearAxle": "148 × 12 mm",
       "seatpostDia": "30,9",
-      "frame": "Aluminium"
+      "frame": "Aluminium",
+      "wheel": "29\"",
+      "offset": 46,
+      "travelF": 100,
+      "rearAxle": "148 × 12 mm"
      },
      "sources": [
-      "https://www.giant-bicycles.com/fr/talon-eplus-2-2027",
-      "https://www.giant-bicycles.com/fr/talon-eplus-1-2027",
-      "Cadre : valeurs relevées dans l’équipement d’origine publié par le fabricant"
+      "https://velopedia.com/bikes/giant/2022/talon-e-3-29er-900002067/",
+      "Cadre : valeurs relevées dans l’équipement d’origine (unanimes sur les versions de ce cadre)"
+     ]
+    },
+    {
+     "id": "vp-giant-talon-e--b4c4f7",
+     "years": [
+      2021
      ],
-     "frameOnly": true,
-     "note": "Géométrie pas encore publiée en clair par le fabricant pour ce modèle : seule la fiche cadre est remplie.",
-     "id": "cat-giant-talon-e-cadre-100a",
-     "derived": [
-      "frame",
-      "rearAxle",
-      "seatpostDia",
-      "travelF",
-      "wheel"
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ],
+     "geometry": {
+      "seatTube": [
+       405,
+       468,
+       505,
+       535
+      ],
+      "topTube": [
+       575,
+       600,
+       625,
+       650
+      ],
+      "headTube": [
+       110,
+       115,
+       130,
+       140
+      ],
+      "headAngle": [
+       68,
+       68,
+       68,
+       68
+      ],
+      "seatAngle": [
+       73,
+       73,
+       73,
+       73
+      ],
+      "chainstay": [
+       485,
+       485,
+       485,
+       485
+      ],
+      "wheelbase": [
+       1150,
+       1176,
+       1202,
+       1228
+      ],
+      "reach": [
+       386,
+       410,
+       430,
+       452
+      ],
+      "stack": [
+       617,
+       622,
+       636,
+       645
+      ]
+     },
+     "frame": {
+      "seatpostDia": "30,9",
+      "frame": "Aluminium",
+      "wheel": "29\"",
+      "offset": 46,
+      "travelF": 100,
+      "rearAxle": "148 × 12 mm"
+     },
+     "sources": [
+      "https://velopedia.com/bikes/giant/2021/talon-e-29-3-900002069/",
+      "Cadre : valeurs relevées dans l’équipement d’origine (unanimes sur les versions de ce cadre)"
      ]
     }
    ],
@@ -3045,6 +3704,8 @@
     }
    ],
    "years": [
+    2021,
+    2022,
     2027
    ]
   },
@@ -3462,32 +4123,173 @@
    "type": "VTTAE",
    "geo": [
     {
+     "id": "vp-giant-trance-e--f4d65e",
      "years": [
-      2027
+      2020
      ],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ],
+     "geometry": {
+      "seatTube": [
+       406,
+       445,
+       482,
+       507
+      ],
+      "topTube": [
+       585,
+       610,
+       630,
+       655
+      ],
+      "headTube": [
+       95,
+       100,
+       110,
+       130
+      ],
+      "headAngle": [
+       66.5,
+       66.5,
+       66.5,
+       66.5
+      ],
+      "seatAngle": [
+       74,
+       74,
+       74,
+       74
+      ],
+      "chainstay": [
+       470,
+       470,
+       470,
+       470
+      ],
+      "wheelbase": [
+       1184,
+       1210,
+       1231,
+       1259
+      ],
+      "reach": [
+       418,
+       442,
+       460,
+       479
+      ],
+      "stack": [
+       579,
+       584,
+       593,
+       611
+      ]
+     },
      "frame": {
-      "travelF": 160,
-      "shockSize": "185 × 55 mm",
-      "wheel": "29\"",
+      "travelF": 150,
+      "shockSize": "185 × 52,5 mm",
+      "travelR": 140,
       "rearAxle": "148 × 12 mm",
-      "seatpostDia": "30,9"
+      "seatpostDia": "30,9",
+      "wheel": "27,5\"",
+      "offset": 44
      },
      "sources": [
-      "https://www.giant-bicycles.com/fr/trance-advanced-eplus-2-2027",
-      "https://www.giant-bicycles.com/fr/trance-advanced-eplus-1-2027",
-      "Cadre : valeurs relevées dans l’équipement d’origine publié par le fabricant"
+      "https://velopedia.com/bikes/giant/2020/trance-e-1-pro-900002212/",
+      "https://velopedia.com/bikes/giant/2020/trance-e-3-pro-900002211/",
+      "Cadre : valeurs relevées dans l’équipement d’origine (unanimes sur les versions de ce cadre)"
+     ]
+    },
+    {
+     "id": "vp-giant-trance-e--6bf247",
+     "years": [
+      2019
      ],
-     "frameOnly": true,
-     "note": "Géométrie pas encore publiée en clair par le fabricant pour ce modèle : seule la fiche cadre est remplie.",
-     "id": "cat-giant-trance-e-cadre-6ced",
-     "derived": [
-      "rearAxle",
-      "seatpostDia",
-      "shockSize",
-      "travelF",
-      "wheel"
+     "sizes": [
+      "SM",
+      "MD",
+      "LG",
+      "XL"
+     ],
+     "geometry": {
+      "bbHeight": [
+       340,
+       340,
+       340,
+       340
+      ],
+      "stack": [
+       585,
+       590,
+       599,
+       617
+      ],
+      "reach": [
+       424,
+       448,
+       466,
+       485
+      ],
+      "topTube": [
+       591,
+       616,
+       636,
+       661
+      ],
+      "seatAngle": [
+       74,
+       74,
+       74,
+       74
+      ],
+      "seatTube": [
+       406,
+       445,
+       482,
+       507
+      ],
+      "headAngle": [
+       66.5,
+       66.5,
+       66.5,
+       66.5
+      ],
+      "headTube": [
+       95,
+       100,
+       110,
+       130
+      ],
+      "chainstay": [
+       476,
+       476,
+       476,
+       476
+      ],
+      "wheelbase": [
+       1190,
+       1216,
+       1237,
+       1265
+      ]
+     },
+     "frame": {
+      "travelF": 150,
+      "shockSize": "185 × 52,5 mm",
+      "travelR": 140,
+      "rearAxle": "148 × 12 mm",
+      "seatpostDia": "30,9",
+      "frame": "Aluminium",
+      "wheel": "27,5\""
+     },
+     "sources": [
+      "https://bikes.fan/giant-trance-e-1-2019/",
+      "https://bikes.fan/giant-trance-e-2-2019/",
+      "Cadre : valeurs relevées dans l’équipement d’origine (unanimes sur les versions de ce cadre)"
      ]
     }
    ],
@@ -3602,6 +4404,8 @@
     }
    ],
    "years": [
+    2019,
+    2020,
     2027
    ]
   },
@@ -4132,37 +4936,87 @@
    "type": "VTTAE",
    "geo": [
     {
+     "id": "vp-giant-trance-x-e--383100",
      "years": [
-      2023
+      2022
      ],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ],
+     "geometry": {
+      "seatTube": [
+       400,
+       425,
+       450,
+       475
+      ],
+      "topTube": [
+       575,
+       605,
+       635,
+       665
+      ],
+      "headTube": [
+       95,
+       100,
+       110,
+       120
+      ],
+      "headAngle": [
+       66.5,
+       66.5,
+       66.5,
+       66.5
+      ],
+      "seatAngle": [
+       76.7,
+       76.7,
+       76.7,
+       76.7
+      ],
+      "chainstay": [
+       473,
+       473,
+       473,
+       473
+      ],
+      "wheelbase": [
+       1206,
+       1237,
+       1269,
+       1301
+      ],
+      "reach": [
+       447,
+       462,
+       489,
+       517
+      ],
+      "stack": [
+       601,
+       605,
+       614,
+       624
+      ]
+     },
      "frame": {
       "travelF": 150,
-      "shockSize": "185 × 52,5 mm (trunnion)",
-      "wheel": "29\"",
-      "offset": 44,
+      "shockSize": "185 × 52,5 mm",
       "rearAxle": "148 × 12 mm",
       "seatpostDia": "30,9",
+      "wheel": "29\"",
+      "offset": 44,
       "frame": "Aluminium"
      },
      "sources": [
-      "https://www.giant-bicycles.com/fr/trance-x-eplus-2-2023",
-      "https://www.giant-bicycles.com/fr/trance-x-eplus-1-2023",
-      "Cadre : valeurs relevées dans l’équipement d’origine publié par le fabricant"
+      "https://velopedia.com/bikes/giant/2022/trance-x-e-2-pro-29er-900002157/",
+      "https://velopedia.com/bikes/giant/2022/trance-x-e-3-pro-900002153/",
+      "Cadre : valeurs relevées dans l’équipement d’origine (unanimes sur les versions de ce cadre)"
      ],
-     "frameOnly": true,
-     "note": "Géométrie pas encore publiée en clair par le fabricant pour ce modèle : seule la fiche cadre est remplie.",
-     "id": "cat-giant-trance-x-e-cadre-dfc8",
-     "derived": [
-      "frame",
-      "offset",
-      "rearAxle",
-      "seatpostDia",
-      "shockSize",
-      "travelF",
-      "wheel"
-     ]
+     "note": "Géométrie publiée en position HIGH du flip chip (la source donne aussi : Low)"
     }
    ],
    "builds": [
@@ -4242,6 +5096,7 @@
     }
    ],
    "years": [
+    2022,
     2023
    ]
   },
