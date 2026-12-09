@@ -36,12 +36,22 @@
       ],
       "stemLength": [
        40
+      ],
+      "standover": [
+       208
+      ],
+      "barRise": [
+       178
+      ],
+      "barWidth": [
+       610
       ]
      },
      "sources": [
       "https://alansbmx.com/products/we-the-people-aerox-16-inch-bmx-bike-midnight-blue-metallic",
       "Cotes en pouces converties en mm",
-      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://wethepeoplebmx.de/bikes/aerox-16"
      ],
      "frame": {
       "wheel": "16\"",
@@ -123,12 +133,25 @@
       ],
       "forkOffset": [
        26
+      ],
+      "bbHeight": [
+       298
+      ],
+      "standover": [
+       222
+      ],
+      "barRise": [
+       229
+      ],
+      "barWidth": [
+       737
       ]
      },
      "sources": [
       "https://www.sourcebmx.com/products/wethepeople-arcade-bmx-bike",
       "Cotes en pouces converties en mm",
-      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://wethepeoplebmx.de/bikes/arcade"
      ],
      "frame": {
       "wheel": "20\""
@@ -263,12 +286,25 @@
       ],
       "stemLength": [
        53
+      ],
+      "bbHeight": [
+       311
+      ],
+      "standover": [
+       241
+      ],
+      "barRise": [
+       180
+      ],
+      "barWidth": [
+       711
       ]
      },
      "sources": [
       "https://www.sourcebmx.com/products/wethepeople-atlas-24-2023-bmx-bike",
       "Cotes en pouces converties en mm",
-      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://wethepeoplebmx.de/bikes/atlas-disc-24"
      ],
      "frame": {
       "wheel": "24\"",
@@ -491,11 +527,24 @@
       ],
       "chainstay": [
        323
+      ],
+      "bbHeight": [
+       297
+      ],
+      "standover": [
+       229
+      ],
+      "barRise": [
+       231
+      ],
+      "barWidth": [
+       754
       ]
      },
      "sources": [
       "https://www.sourcebmx.com/products/wethepeople-battleship-2023-bmx-bike",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "https://wethepeoplebmx.de/bikes/battleship"
      ],
      "frame": {
       "wheel": "20\"",
@@ -598,12 +647,25 @@
       ],
       "forkOffset": [
        26
+      ],
+      "bbHeight": [
+       298
+      ],
+      "standover": [
+       213
+      ],
+      "barRise": [
+       225
+      ],
+      "barWidth": [
+       737
       ]
      },
      "sources": [
       "https://www.sourcebmx.com/products/wethepeople-crs-bmx-bike",
       "Cotes en pouces converties en mm",
-      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://wethepeoplebmx.de/bikes/crs"
      ],
      "frame": {
       "wheel": "20\""
@@ -703,12 +765,25 @@
       ],
       "forkOffset": [
        26
+      ],
+      "bbHeight": [
+       273
+      ],
+      "standover": [
+       190
+      ],
+      "barRise": [
+       203
+      ],
+      "barWidth": [
+       680
       ]
      },
      "sources": [
       "https://www.sourcebmx.com/products/wethepeople-crs-18-bmx-bike",
       "Cotes en pouces converties en mm",
-      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://wethepeoplebmx.de/bikes/crs-18"
      ],
      "frame": {
       "wheel": "18\"",
@@ -853,12 +928,25 @@
       ],
       "forkOffset": [
        26
+      ],
+      "bbHeight": [
+       273
+      ],
+      "standover": [
+       190
+      ],
+      "barRise": [
+       203
+      ],
+      "barWidth": [
+       680
       ]
      },
      "sources": [
       "https://www.sourcebmx.com/products/wethepeople-crs-18-fc-bmx-bike",
       "Cotes en pouces converties en mm",
-      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://wethepeoplebmx.de/bikes/crs-fs-18"
      ],
      "frame": {
       "wheel": "18\"",
@@ -933,12 +1021,25 @@
       ],
       "forkOffset": [
        26
+      ],
+      "bbHeight": [
+       296
+      ],
+      "standover": [
+       222
+      ],
+      "barRise": [
+       246
+      ],
+      "barWidth": [
+       749
       ]
      },
      "sources": [
       "https://www.sourcebmx.com/products/wethepeople-crysis-bmx-bike",
       "Cotes en pouces converties en mm",
-      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://wethepeoplebmx.de/bikes/crysis"
      ],
      "frame": {
       "wheel": "20\"",
@@ -1017,12 +1118,25 @@
       ],
       "forkOffset": [
        25
+      ],
+      "bbHeight": [
+       297
+      ],
+      "standover": [
+       222
+      ],
+      "barRise": [
+       239
+      ],
+      "barWidth": [
+       757
       ]
      },
      "sources": [
       "https://www.sourcebmx.com/products/wethepeople-envy-2023-bmx-bike",
       "Cotes en pouces converties en mm",
-      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://wethepeoplebmx.de/bikes/envy"
      ],
      "frame": {
       "wheel": "20\""
@@ -1153,12 +1267,28 @@
       ],
       "forkOffset": [
        25
+      ],
+      "headAngle": [
+       75.2
+      ],
+      "seatAngle": [
+       71.5
+      ],
+      "standover": [
+       222
+      ],
+      "barRise": [
+       239
+      ],
+      "barWidth": [
+       757
       ]
      },
      "sources": [
       "https://www.albes.com/products/we-the-people-envy-carbonic-bike",
       "Cotes en pouces converties en mm",
-      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://wethepeoplebmx.de/bikes/envy-carbonic"
      ],
      "frame": {
       "wheel": "20\""
@@ -1240,12 +1370,22 @@
       ],
       "forkOffset": [
        32
+      ],
+      "standover": [
+       241
+      ],
+      "barRise": [
+       229
+      ],
+      "barWidth": [
+       743
       ]
      },
      "sources": [
       "https://alansbmx.com/products/we-the-people-havoc-21-35tt-20-inch-bmx-bike-black",
       "Cotes en pouces converties en mm",
-      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://wethepeoplebmx.de/bikes/havoc-20"
      ],
      "frame": {
       "wheel": "20\"",
@@ -1356,12 +1496,25 @@
       ],
       "forkOffset": [
        32
+      ],
+      "bbHeight": [
+       311
+      ],
+      "standover": [
+       248
+      ],
+      "barRise": [
+       229
+      ],
+      "barWidth": [
+       743
       ]
      },
      "sources": [
       "https://www.sourcebmx.com/products/wethepeople-havoc-22-bmx-bike-glossy-black",
       "Cotes en pouces converties en mm",
-      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://wethepeoplebmx.de/bikes/havoc-22"
      ],
      "frame": {
       "wheel": "22\"",
@@ -1463,11 +1616,24 @@
       ],
       "chainstay": [
        324
+      ],
+      "bbHeight": [
+       298
+      ],
+      "standover": [
+       229
+      ],
+      "barRise": [
+       229
+      ],
+      "barWidth": [
+       743
       ]
      },
      "sources": [
       "https://www.sourcebmx.com/products/wethepeople-justice-2023-bmx-bike",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "https://wethepeoplebmx.de/bikes/justice"
      ],
      "frame": {
       "wheel": "20\"",
@@ -1547,12 +1713,25 @@
       ],
       "forkOffset": [
        26
+      ],
+      "bbHeight": [
+       298
+      ],
+      "standover": [
+       213
+      ],
+      "barRise": [
+       225
+      ],
+      "barWidth": [
+       737
       ]
      },
      "sources": [
       "https://www.sourcebmx.com/products/wethepeople-nova-2023-bmx-bike",
       "Cotes en pouces converties en mm",
-      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://wethepeoplebmx.de/bikes/nova"
      ],
      "frame": {
       "wheel": "20\"",
@@ -1771,11 +1950,21 @@
       ],
       "chainstay": [
        241
+      ],
+      "bbHeight": [
+       180
+      ],
+      "barRise": [
+       131
+      ],
+      "barWidth": [
+       500
       ]
      },
      "sources": [
       "https://www.sourcebmx.com/products/wethepeople-prime-drive-12-bmx-bike",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "https://wethepeoplebmx.de/bikes/prime-drive-12"
      ],
      "frame": {
       "wheel": "12\"",
@@ -1920,12 +2109,25 @@
       ],
       "forkOffset": [
        15
+      ],
+      "bbHeight": [
+       298
+      ],
+      "standover": [
+       229
+      ],
+      "barRise": [
+       229
+      ],
+      "barWidth": [
+       749
       ]
      },
      "sources": [
       "https://www.sourcebmx.com/products/wethepeople-reason-bmx-bike",
       "Cotes en pouces converties en mm",
-      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://wethepeoplebmx.de/bikes/reason"
      ],
      "frame": {
       "wheel": "20\"",
@@ -1991,11 +2193,24 @@
       ],
       "chainstay": [
        343
+      ],
+      "bbHeight": [
+       291
+      ],
+      "standover": [
+       231
+      ],
+      "barRise": [
+       235
+      ],
+      "barWidth": [
+       754
       ]
      },
      "sources": [
       "https://www.sourcebmx.com/products/wethepeople-revolver-bmx-bike",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "https://wethepeoplebmx.de/bikes/revolver"
      ],
      "frame": {
       "wheel": "20\"",
@@ -2266,11 +2481,24 @@
       ],
       "chainstay": [
        318
+      ],
+      "bbHeight": [
+       310
+      ],
+      "standover": [
+       158
+      ],
+      "barRise": [
+       222
+      ],
+      "barWidth": [
+       718
       ]
      },
      "sources": [
       "https://www.sourcebmx.com/products/wethepeople-sinus-bmx-bike",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "https://wethepeoplebmx.de/bikes/sinus"
      ],
      "frame": {
       "wheel": "20\"",
@@ -2443,11 +2671,36 @@
       ],
       "forkOffset": [
        26
+      ],
+      "topTube": [
+       521
+      ],
+      "chainstay": [
+       324
+      ],
+      "headAngle": [
+       74.5
+      ],
+      "seatAngle": [
+       71.5
+      ],
+      "bbHeight": [
+       297
+      ],
+      "standover": [
+       203
+      ],
+      "barRise": [
+       229
+      ],
+      "barWidth": [
+       733
       ]
      },
      "sources": [
       "https://www.albes.com/products/we-the-people-thrillseeker-bike",
-      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://wethepeoplebmx.de/bikes/thrillseeker-l"
      ],
      "frameOnly": true,
      "frame": {
@@ -2821,12 +3074,29 @@
       "chainstay": [
        324,
        335
+      ],
+      "bbHeight": [
+       null,
+       297
+      ],
+      "standover": [
+       null,
+       229
+      ],
+      "barRise": [
+       null,
+       235
+      ],
+      "barWidth": [
+       null,
+       743
       ]
      },
      "sources": [
       "https://www.sourcebmx.com/products/wethepeople-trust-2023-bmx-bike",
       "https://www.sourcebmx.com/products/wethepeople-trust-bmx-bike",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "https://wethepeoplebmx.de/bikes/trust"
      ],
      "frame": {
       "wheel": "20\"",
@@ -2924,11 +3194,24 @@
       ],
       "chainstay": [
        324
+      ],
+      "bbHeight": [
+       297
+      ],
+      "standover": [
+       229
+      ],
+      "barRise": [
+       239
+      ],
+      "barWidth": [
+       752
       ]
      },
      "sources": [
       "https://www.sourcebmx.com/products/wethepeople-trust-fc-2023-bmx-bike",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "https://wethepeoplebmx.de/bikes/trust-fc"
      ],
      "frame": {
       "wheel": "20\"",
@@ -2998,11 +3281,24 @@
       ],
       "chainstay": [
        324
+      ],
+      "bbHeight": [
+       293
+      ],
+      "standover": [
+       197
+      ],
+      "barRise": [
+       229
+      ],
+      "barWidth": [
+       743
       ]
      },
      "sources": [
       "https://www.sourcebmx.com/products/wethepeople-versus-2023-bmx-bike",
-      "Cotes en pouces converties en mm"
+      "Cotes en pouces converties en mm",
+      "https://wethepeoplebmx.de/bikes/versus"
      ],
      "frame": {
       "wheel": "20\"",

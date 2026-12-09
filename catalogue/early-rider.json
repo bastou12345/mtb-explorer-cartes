@@ -83,6 +83,12 @@
       ],
       "barRise": [
        35
+      ],
+      "standover": [
+       330
+      ],
+      "topTube": [
+       319
       ]
      },
      "sources": [
@@ -174,6 +180,9 @@
       ],
       "barRise": [
        35
+      ],
+      "standover": [
+       370
       ]
      },
      "sources": [
@@ -271,6 +280,12 @@
       ],
       "barRise": [
        25
+      ],
+      "standover": [
+       410
+      ],
+      "forkLength": [
+       272
       ]
      },
      "sources": [
@@ -368,6 +383,12 @@
       ],
       "barRise": [
        35
+      ],
+      "standover": [
+       410
+      ],
+      "forkLength": [
+       272
       ]
      },
      "sources": [
@@ -465,6 +486,12 @@
       ],
       "barRise": [
        30
+      ],
+      "standover": [
+       500
+      ],
+      "forkLength": [
+       340
       ]
      },
      "sources": [
@@ -579,6 +606,14 @@
       "barRise": [
        null,
        30
+      ],
+      "standover": [
+       630,
+       585
+      ],
+      "forkLength": [
+       375,
+       410
       ]
      },
      "sources": [
@@ -695,6 +730,9 @@
       ],
       "stemLength": [
        35
+      ],
+      "standover": [
+       305
       ]
      },
      "sources": [
@@ -759,6 +797,15 @@
       ],
       "barRise": [
        20
+      ],
+      "headAngle": [
+       70.0
+      ],
+      "standover": [
+       330
+      ],
+      "seatAngle": [
+       71.0
       ]
      },
      "sources": [
@@ -850,6 +897,12 @@
       ],
       "barRise": [
        25
+      ],
+      "standover": [
+       540
+      ],
+      "forkLength": [
+       410
       ]
      },
      "sources": [
@@ -934,6 +987,9 @@
       ],
       "stemLength": [
        35
+      ],
+      "standover": [
+       295
       ]
      },
      "sources": [
@@ -1028,6 +1084,12 @@
       ],
       "barRise": [
        22
+      ],
+      "standover": [
+       450
+      ],
+      "forkLength": [
+       325
       ]
      },
      "sources": [
@@ -1126,6 +1188,12 @@
       ],
       "barRise": [
        25
+      ],
+      "standover": [
+       620
+      ],
+      "forkLength": [
+       459
       ]
      },
      "sources": [
@@ -1186,8 +1254,20 @@
    "geo": [
     {
      "years": [],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "headAngle": [
+       66.0
+      ],
+      "standover": [
+       305
+      ],
+      "seatAngle": [
+       63.0
+      ]
+     },
      "sources": [
       "https://www.earlyrider.com/products/classic-balance-bike-for-three-year-old"
      ],
@@ -1330,8 +1410,20 @@
    "geo": [
     {
      "years": [],
-     "sizes": [],
-     "geometry": {},
+     "sizes": [
+      "Taille unique"
+     ],
+     "geometry": {
+      "headAngle": [
+       71.0
+      ],
+      "standover": [
+       295
+      ],
+      "seatAngle": [
+       73.0
+      ]
+     },
      "sources": [
       "https://www.earlyrider.com/products/lite-wooden-balance-bike-toddler"
      ],
@@ -1417,6 +1509,12 @@
       ],
       "barRise": [
        30
+      ],
+      "standover": [
+       510
+      ],
+      "forkLength": [
+       340
       ]
      },
      "sources": [
@@ -1504,6 +1602,15 @@
       ],
       "barRise": [
        35
+      ],
+      "standover": [
+       330
+      ],
+      "topTube": [
+       314
+      ],
+      "stack": [
+       304
       ]
      },
      "sources": [
@@ -1595,6 +1702,9 @@
       ],
       "barRise": [
        22
+      ],
+      "standover": [
+       380
       ]
      },
      "sources": [
@@ -1693,6 +1803,12 @@
       ],
       "barRise": [
        22
+      ],
+      "standover": [
+       410
+      ],
+      "forkLength": [
+       272
       ]
      },
      "sources": [
@@ -1791,6 +1907,12 @@
       ],
       "barRise": [
        30
+      ],
+      "standover": [
+       600
+      ],
+      "forkLength": [
+       410
       ]
      },
      "sources": [

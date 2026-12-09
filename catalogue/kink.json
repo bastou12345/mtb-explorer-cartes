@@ -45,12 +45,19 @@
       ],
       "barRise": [
        178
+      ],
+      "standover": [
+       171
+      ],
+      "forkOffset": [
+       30
       ]
      },
      "sources": [
       "https://www.kinkbmx.com/products/carve-16-2027",
       "Cotes en pouces converties en mm",
-      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://kinkbmx.com/products/carve-16-2027"
      ],
      "frame": {
       "wheel": "16\"",
@@ -182,12 +189,19 @@
       ],
       "barRise": [
        127
+      ],
+      "headTube": [
+       74
+      ],
+      "forkOffset": [
+       30
       ]
      },
      "sources": [
       "https://www.kinkbmx.com/products/coast-12-2027",
       "Cotes en pouces converties en mm",
-      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://kinkbmx.com/products/coast-12-2027"
      ],
      "frame": {
       "wheel": "12\"",
@@ -387,12 +401,19 @@
       ],
       "barRise": [
        222
+      ],
+      "standover": [
+       216
+      ],
+      "forkOffset": [
+       30
       ]
      },
      "sources": [
       "https://www.kinkbmx.com/products/curb-2027",
       "Cotes en pouces converties en mm",
-      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://kinkbmx.com/products/curb-2027"
      ],
      "frame": {
       "wheel": "20\"",
@@ -537,12 +558,19 @@
       ],
       "barRise": [
        241
+      ],
+      "standover": [
+       235
+      ],
+      "forkOffset": [
+       25
       ]
      },
      "sources": [
       "https://www.kinkbmx.com/products/downside-2027",
       "Cotes en pouces converties en mm",
-      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://kinkbmx.com/products/downside-2027"
      ],
      "frame": {
       "wheel": "20\"",
@@ -685,12 +713,19 @@
       ],
       "barRise": [
        178
+      ],
+      "standover": [
+       330
+      ],
+      "forkOffset": [
+       25
       ]
      },
      "sources": [
       "https://www.kinkbmx.com/products/drifter-2027",
       "Cotes en pouces converties en mm",
-      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://kinkbmx.com/products/drifter-2027"
      ],
      "frame": {
       "wheel": "26\"",
@@ -1072,12 +1107,19 @@
       ],
       "barRise": [
        203
+      ],
+      "standover": [
+       190
+      ],
+      "forkOffset": [
+       30
       ]
      },
      "sources": [
       "https://www.kinkbmx.com/products/kicker-18-2027",
       "Cotes en pouces converties en mm",
-      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://kinkbmx.com/products/kicker-18-2027"
      ],
      "frame": {
       "wheel": "18\"",
@@ -1220,12 +1262,19 @@
       ],
       "barRise": [
        222
+      ],
+      "standover": [
+       222
+      ],
+      "forkOffset": [
+       30
       ]
      },
      "sources": [
       "https://www.kinkbmx.com/products/launch-2027",
       "Cotes en pouces converties en mm",
-      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://kinkbmx.com/products/launch-2027"
      ],
      "frame": {
       "wheel": "20\"",
@@ -1417,12 +1466,19 @@
       ],
       "barRise": [
        222
+      ],
+      "standover": [
+       222
+      ],
+      "forkOffset": [
+       30
       ]
      },
      "sources": [
       "https://www.kinkbmx.com/products/launch-ltd-2027",
       "Cotes en pouces converties en mm",
-      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://kinkbmx.com/products/launch-ltd-2027"
      ],
      "frame": {
       "wheel": "20\"",
@@ -1516,12 +1572,16 @@
       ],
       "barRise": [
        152
+      ],
+      "standover": [
+       165
       ]
      },
      "sources": [
       "https://www.kinkbmx.com/products/pump-14-2027",
       "Cotes en pouces converties en mm",
-      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://kinkbmx.com/products/pump-14-2027"
      ],
      "frame": {
       "wheel": "14\"",
@@ -1696,12 +1756,16 @@
       ],
       "barRise": [
        127
+      ],
+      "forkOffset": [
+       30
       ]
      },
      "sources": [
       "https://www.kinkbmx.com/products/roaster-12-2027",
       "Cotes en pouces converties en mm",
-      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://kinkbmx.com/products/roaster-12-2027"
      ],
      "frame": {
       "wheel": "12\"",
@@ -1876,12 +1940,19 @@
       ],
       "barRise": [
        229
+      ],
+      "standover": [
+       229
+      ],
+      "forkOffset": [
+       30
       ]
      },
      "sources": [
       "https://www.kinkbmx.com/products/setup-2027",
       "Cotes en pouces converties en mm",
-      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://kinkbmx.com/products/setup-2027"
      ],
      "frame": {
       "wheel": "20\"",
@@ -1970,12 +2041,19 @@
       ],
       "barRise": [
        235
+      ],
+      "standover": [
+       229
+      ],
+      "forkOffset": [
+       30
       ]
      },
      "sources": [
       "https://www.kinkbmx.com/products/setup-xl-2027",
       "Cotes en pouces converties en mm",
-      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://kinkbmx.com/products/setup-xl-2027"
      ],
      "frame": {
       "wheel": "20\"",
@@ -2066,12 +2144,19 @@
       ],
       "barRise": [
        229
+      ],
+      "standover": [
+       229
+      ],
+      "forkOffset": [
+       25
       ]
      },
      "sources": [
       "https://www.kinkbmx.com/products/switch-2027",
       "Cotes en pouces converties en mm",
-      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://kinkbmx.com/products/switch-2027"
      ],
      "frame": {
       "wheel": "20\"",
@@ -2215,12 +2300,19 @@
       ],
       "barRise": [
        229
+      ],
+      "standover": [
+       229
+      ],
+      "forkOffset": [
+       30
       ]
      },
      "sources": [
       "https://www.kinkbmx.com/products/whip-2027",
       "Cotes en pouces converties en mm",
-      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://kinkbmx.com/products/whip-2027"
      ],
      "frame": {
       "wheel": "20\"",
@@ -2364,12 +2456,19 @@
       ],
       "barRise": [
        235
+      ],
+      "standover": [
+       229
+      ],
+      "forkOffset": [
+       30
       ]
      },
      "sources": [
       "https://www.kinkbmx.com/products/whip-xl-2027",
       "Cotes en pouces converties en mm",
-      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://kinkbmx.com/products/whip-xl-2027"
      ],
      "frame": {
       "wheel": "20\"",
@@ -2513,12 +2612,19 @@
       ],
       "barRise": [
        235
+      ],
+      "standover": [
+       229
+      ],
+      "forkOffset": [
+       20
       ]
      },
      "sources": [
       "https://www.kinkbmx.com/products/williams-2027",
       "Cotes en pouces converties en mm",
-      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://kinkbmx.com/products/williams-2027"
      ],
      "frame": {
       "wheel": "20\"",

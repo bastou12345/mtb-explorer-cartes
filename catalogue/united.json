@@ -217,12 +217,22 @@
       ],
       "barRise": [
        178
+      ],
+      "headAngle": [
+       75.0
+      ],
+      "seatAngle": [
+       71.0
+      ],
+      "standover": [
+       171
       ]
      },
      "sources": [
       "https://www.unitedbikeco.com/products/cbun45bk",
       "Cotes en pouces converties en mm",
-      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://unitedbikeco.com/products/cbun45bk"
      ],
      "frame": {
       "wheel": "16\"",
@@ -295,12 +305,25 @@
       ],
       "barRise": [
        197
+      ],
+      "chainstay": [
+       311
+      ],
+      "headAngle": [
+       75.0
+      ],
+      "seatAngle": [
+       71.0
+      ],
+      "standover": [
+       190
       ]
      },
      "sources": [
       "https://www.unitedbikeco.com/products/cbun46bk",
       "Cotes en pouces converties en mm",
-      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié"
+      "Guidon (rise, largeur), potence, manivelles, déport de fourche : lus dans l'équipement d'origine publié",
+      "https://unitedbikeco.com/products/cbun46bk"
      ],
      "frame": {
       "wheel": "18\"",
