@@ -1138,19 +1138,23 @@
   },
   "bunny-hop": {
    "title": "Bunny hop",
-   "video": "coach/bunny-hop.mp4?v=1",
-   "sec": 15,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/bunny-hop.jpg?v=1"
+   "video": "coach/bunny-hop-f.mp4?v=4",
+   "sec": 25,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet.",
+   "poster": "coach/bunny-hop.jpg?v=4",
+   "videoH": "coach/bunny-hop-h.mp4?v=4",
+   "mb": 11.3
   },
   "Bunny hop": {
    "title": "Bunny hop",
-   "video": "coach/bunny-hop.mp4?v=1",
-   "sec": 15,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/bunny-hop.jpg?v=1"
+   "video": "coach/bunny-hop-f.mp4?v=4",
+   "sec": 25,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet.",
+   "poster": "coach/bunny-hop.jpg?v=4",
+   "videoH": "coach/bunny-hop-h.mp4?v=4",
+   "mb": 11.3
   },
   "epingles": {
    "title": "Épingles serrées",
@@ -1444,19 +1448,23 @@
   },
   "alimentation": {
    "title": "Alimentation",
-   "video": "coach/alimentation.mp4?v=1",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/alimentation.jpg?v=1"
+   "video": "coach/alimentation-f.mp4?v=4",
+   "sec": 26,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet.",
+   "poster": "coach/alimentation.jpg?v=4",
+   "videoH": "coach/alimentation-h.mp4?v=4",
+   "mb": 10.9
   },
   "nutrition": {
    "title": "Alimentation",
-   "video": "coach/alimentation.mp4?v=1",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/alimentation.jpg?v=1"
+   "video": "coach/alimentation-f.mp4?v=4",
+   "sec": 26,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet.",
+   "poster": "coach/alimentation.jpg?v=4",
+   "videoH": "coach/alimentation-h.mp4?v=4",
+   "mb": 10.9
   },
   "hydratation": {
    "title": "Hydratation",
@@ -1492,67 +1500,83 @@
   },
   "bmx-depart-grille": {
    "title": "Départs de grille",
-   "video": "coach/bmx-depart-grille.mp4?v=1",
-   "sec": 21,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/bmx-depart-grille.jpg?v=1"
+   "video": "coach/bmx-depart-grille-f.mp4?v=4",
+   "sec": 30,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet.",
+   "poster": "coach/bmx-depart-grille.jpg?v=4",
+   "videoH": "coach/bmx-depart-grille-h.mp4?v=4",
+   "mb": 10.8
   },
   "bmx-manual-bosses": {
    "title": "Manual sur les bosses",
-   "video": "coach/bmx-manual-bosses.mp4?v=1",
-   "sec": 15,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/bmx-manual-bosses.jpg?v=1"
+   "video": "coach/bmx-manual-bosses-f.mp4?v=4",
+   "sec": 23,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet.",
+   "poster": "coach/bmx-manual-bosses.jpg?v=4",
+   "videoH": "coach/bmx-manual-bosses-h.mp4?v=4",
+   "mb": 10.1
   },
   "bmx-position-depart": {
    "title": "Position de départ",
-   "video": "coach/bmx-position-depart.mp4?v=1",
-   "sec": 18,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/bmx-position-depart.jpg?v=1"
+   "video": "coach/bmx-position-depart-f.mp4?v=4",
+   "sec": 33,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet.",
+   "poster": "coach/bmx-position-depart.jpg?v=4",
+   "videoH": "coach/bmx-position-depart-h.mp4?v=4",
+   "mb": 10.7
   },
   "bmx-pump-bosses": {
    "title": "Pumper la section rythmique",
-   "video": "coach/bmx-pump-bosses.mp4?v=1",
-   "sec": 15,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/bmx-pump-bosses.jpg?v=1"
+   "video": "coach/bmx-pump-bosses-f.mp4?v=4",
+   "sec": 24,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet.",
+   "poster": "coach/bmx-pump-bosses.jpg?v=4",
+   "videoH": "coach/bmx-pump-bosses-h.mp4?v=4",
+   "mb": 13.8
   },
   "bmx-sauter-double": {
    "title": "Sauter un double",
-   "video": "coach/bmx-sauter-double.mp4?v=1",
-   "sec": 16,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/bmx-sauter-double.jpg?v=1"
+   "video": "coach/bmx-sauter-double-f.mp4?v=4",
+   "sec": 31,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet.",
+   "poster": "coach/bmx-sauter-double.jpg?v=4",
+   "videoH": "coach/bmx-sauter-double-h.mp4?v=4",
+   "mb": 10.5
   },
   "bmx-sprint-ligne": {
    "title": "Sprint de la première ligne droite",
-   "video": "coach/bmx-sprint-ligne.mp4?v=1",
-   "sec": 18,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/bmx-sprint-ligne.jpg?v=1"
+   "video": "coach/bmx-sprint-ligne-f.mp4?v=4",
+   "sec": 30,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet.",
+   "poster": "coach/bmx-sprint-ligne.jpg?v=4",
+   "videoH": "coach/bmx-sprint-ligne-h.mp4?v=4",
+   "mb": 13.3
   },
   "bmx-tour-chrono": {
    "title": "Tour complet chronométré",
-   "video": "coach/bmx-tour-chrono.mp4?v=1",
-   "sec": 15,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/bmx-tour-chrono.jpg?v=1"
+   "video": "coach/bmx-tour-chrono-f.mp4?v=4",
+   "sec": 29,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet.",
+   "poster": "coach/bmx-tour-chrono.jpg?v=4",
+   "videoH": "coach/bmx-tour-chrono-h.mp4?v=4",
+   "mb": 16.4
   },
   "bmx-virage-releve": {
    "title": "Virages relevés",
-   "video": "coach/bmx-virage-releve.mp4?v=1",
-   "sec": 16,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/bmx-virage-releve.jpg?v=1"
+   "video": "coach/bmx-virage-releve-f.mp4?v=4",
+   "sec": 23,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet.",
+   "poster": "coach/bmx-virage-releve.jpg?v=4",
+   "videoH": "coach/bmx-virage-releve-h.mp4?v=4",
+   "mb": 7.2
   },
   "xc-relances": {
    "title": "Relances",
