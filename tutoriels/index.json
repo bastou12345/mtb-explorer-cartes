@@ -1645,6 +1645,86 @@
    ],
    "loop": false,
    "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange."
+  },
+  "dh-descente-chrono": {
+   "title": "Descentes complètes chronométrées",
+   "video": "coach/dh-descente-chrono-f.mp4?v=4",
+   "videoH": "coach/dh-descente-chrono-h.mp4?v=4",
+   "poster": "coach/dh-descente-chrono.jpg?v=4",
+   "sec": 28,
+   "mb": 11.5,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet."
+  },
+  "dh-drop": {
+   "title": "Drops",
+   "video": "coach/dh-drop-f.mp4?v=4",
+   "videoH": "coach/dh-drop-h.mp4?v=4",
+   "poster": "coach/dh-drop.jpg?v=4",
+   "sec": 26,
+   "mb": 10.8,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet."
+  },
+  "dh-freinage": {
+   "title": "Freiner avant, relâcher dedans",
+   "video": "coach/dh-freinage-f.mp4?v=4",
+   "videoH": "coach/dh-freinage-h.mp4?v=4",
+   "poster": "coach/dh-freinage.jpg?v=4",
+   "sec": 25,
+   "mb": 7.9,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet."
+  },
+  "dh-position-attaque": {
+   "title": "Position d’attaque",
+   "video": "coach/dh-position-attaque-f.mp4?v=4",
+   "videoH": "coach/dh-position-attaque-h.mp4?v=4",
+   "poster": "coach/dh-position-attaque.jpg?v=4",
+   "sec": 28,
+   "mb": 10.5,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet."
+  },
+  "dh-reconnaissance": {
+   "title": "Descente de reconnaissance",
+   "video": "coach/dh-reconnaissance-f.mp4?v=4",
+   "videoH": "coach/dh-reconnaissance-h.mp4?v=4",
+   "poster": "coach/dh-reconnaissance.jpg?v=4",
+   "sec": 26,
+   "mb": 10.6,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet."
+  },
+  "dh-tables": {
+   "title": "Sauts en table",
+   "video": "coach/dh-tables-f.mp4?v=4",
+   "videoH": "coach/dh-tables-h.mp4?v=4",
+   "poster": "coach/dh-tables.jpg?v=4",
+   "sec": 30,
+   "mb": 10.2,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet."
+  },
+  "dh-virage-releve": {
+   "title": "Virages relevés",
+   "video": "coach/dh-virage-releve-f.mp4?v=4",
+   "videoH": "coach/dh-virage-releve-h.mp4?v=4",
+   "poster": "coach/dh-virage-releve.jpg?v=4",
+   "sec": 26,
+   "mb": 8.1,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet."
+  },
+  "enduro-epingles": {
+   "title": "Épingles serrées",
+   "video": "coach/enduro-epingles-f.mp4?v=4",
+   "videoH": "coach/enduro-epingles-h.mp4?v=4",
+   "poster": "coach/enduro-epingles.jpg?v=4",
+   "sec": 24,
+   "mb": 5.8,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet."
   }
  }
 }
