@@ -1218,53 +1218,63 @@
   },
   "marches": {
    "title": "Descendre une marche",
-   "video": "coach/marches.mp4?v=1",
-   "sec": 15,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/marches.jpg?v=1"
+   "video": "coach/marches-f.mp4?v=4",
+   "sec": 29,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet.",
+   "poster": "coach/marches.jpg?v=4",
+   "videoH": "coach/marches-h.mp4?v=4",
+   "mb": 11.6
   },
   "Descendre des marches": {
    "title": "Descendre une marche",
-   "video": "coach/marches.mp4?v=1",
-   "sec": 15,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/marches.jpg?v=1"
+   "video": "coach/marches-f.mp4?v=4",
+   "sec": 29,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet.",
+   "poster": "coach/marches.jpg?v=4",
+   "videoH": "coach/marches-h.mp4?v=4",
+   "mb": 11.6
   },
   "pedalage-rond": {
    "title": "Pédalage rond",
-   "video": "coach/pedalage-rond-f.mp4?v=3",
-   "sec": 38,
+   "video": "coach/pedalage-rond-f.mp4?v=4",
+   "sec": 31,
    "loop": false,
-   "desc": "Le coach explique et te motive, muscles travaillés en orange.",
-   "poster": "coach/pedalage-rond.jpg?v=3",
-   "videoH": "coach/pedalage-rond-h.mp4?v=3"
+   "desc": "Expliqué par le coach, de la mise en place au geste complet.",
+   "poster": "coach/pedalage-rond.jpg?v=4",
+   "videoH": "coach/pedalage-rond-h.mp4?v=4",
+   "mb": 12.2
   },
   "Pédalage rond / cadence": {
    "title": "Pédalage rond",
-   "video": "coach/pedalage-rond-f.mp4?v=3",
-   "sec": 38,
+   "video": "coach/pedalage-rond-f.mp4?v=4",
+   "sec": 31,
    "loop": false,
-   "desc": "Le coach explique et te motive, muscles travaillés en orange.",
-   "poster": "coach/pedalage-rond.jpg?v=3",
-   "videoH": "coach/pedalage-rond-h.mp4?v=3"
+   "desc": "Expliqué par le coach, de la mise en place au geste complet.",
+   "poster": "coach/pedalage-rond.jpg?v=4",
+   "videoH": "coach/pedalage-rond-h.mp4?v=4",
+   "mb": 12.2
   },
   "position-attaque": {
    "title": "Position d’attaque",
-   "video": "coach/position-attaque.mp4?v=1",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/position-attaque.jpg?v=1"
+   "video": "coach/position-attaque-f.mp4?v=4",
+   "sec": 29,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet.",
+   "poster": "coach/position-attaque.jpg?v=4",
+   "videoH": "coach/position-attaque-h.mp4?v=4",
+   "mb": 10.8
   },
   "Position d’attaque": {
    "title": "Position d’attaque",
-   "video": "coach/position-attaque.mp4?v=1",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/position-attaque.jpg?v=1"
+   "video": "coach/position-attaque-f.mp4?v=4",
+   "sec": 29,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet.",
+   "poster": "coach/position-attaque.jpg?v=4",
+   "videoH": "coach/position-attaque-h.mp4?v=4",
+   "mb": 10.8
   },
   "pumper": {
    "title": "Pumper",
@@ -1416,35 +1426,43 @@
   },
   "manual": {
    "title": "Manual (roue arrière)",
-   "video": "coach/manual.mp4?v=1",
-   "sec": 15,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/manual.jpg?v=1"
+   "video": "coach/manual-f.mp4?v=4",
+   "sec": 31,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet.",
+   "poster": "coach/manual.jpg?v=4",
+   "videoH": "coach/manual-h.mp4?v=4",
+   "mb": 13.6
   },
   "Wheeling / manual": {
    "title": "Manual (roue arrière)",
-   "video": "coach/manual.mp4?v=1",
-   "sec": 15,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/manual.jpg?v=1"
+   "video": "coach/manual-f.mp4?v=4",
+   "sec": 31,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet.",
+   "poster": "coach/manual.jpg?v=4",
+   "videoH": "coach/manual-h.mp4?v=4",
+   "mb": 13.6
   },
   "premier-drop": {
    "title": "Premier drop",
-   "video": "coach/premier-drop.mp4?v=1",
-   "sec": 16,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/premier-drop.jpg?v=1"
+   "video": "coach/premier-drop-f.mp4?v=4",
+   "sec": 35,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet.",
+   "poster": "coach/premier-drop.jpg?v=4",
+   "videoH": "coach/premier-drop-h.mp4?v=4",
+   "mb": 14.7
   },
   "Premier drop": {
    "title": "Premier drop",
-   "video": "coach/premier-drop.mp4?v=1",
-   "sec": 16,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/premier-drop.jpg?v=1"
+   "video": "coach/premier-drop-f.mp4?v=4",
+   "sec": 35,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet.",
+   "poster": "coach/premier-drop.jpg?v=4",
+   "videoH": "coach/premier-drop-h.mp4?v=4",
+   "mb": 14.7
   },
   "surplace": {
    "title": "Surplace",
@@ -1484,19 +1502,23 @@
   },
   "hydratation": {
    "title": "Hydratation",
-   "video": "coach/hydratation.mp4?v=1",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/hydratation.jpg?v=1"
+   "video": "coach/hydratation-f.mp4?v=4",
+   "sec": 29,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet.",
+   "poster": "coach/hydratation.jpg?v=4",
+   "videoH": "coach/hydratation-h.mp4?v=4",
+   "mb": 12.0
   },
   "hydration": {
    "title": "Hydratation",
-   "video": "coach/hydratation.mp4?v=1",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/hydratation.jpg?v=1"
+   "video": "coach/hydratation-f.mp4?v=4",
+   "sec": 29,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet.",
+   "poster": "coach/hydratation.jpg?v=4",
+   "videoH": "coach/hydratation-h.mp4?v=4",
+   "mb": 12.0
   },
   "sommeil": {
    "title": "Sommeil et récupération",
@@ -1785,6 +1807,26 @@
    "poster": "coach/enduro-speciale-chrono.jpg?v=4",
    "sec": 29,
    "mb": 12.0,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet."
+  },
+  "pump-doubles": {
+   "title": "Sauter les doubles",
+   "video": "coach/pump-doubles-f.mp4?v=4",
+   "videoH": "coach/pump-doubles-h.mp4?v=4",
+   "poster": "coach/pump-doubles.jpg?v=4",
+   "sec": 30,
+   "mb": 10.6,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet."
+  },
+  "pump-manual": {
+   "title": "Manual entre deux bosses",
+   "video": "coach/pump-manual-f.mp4?v=4",
+   "videoH": "coach/pump-manual-h.mp4?v=4",
+   "poster": "coach/pump-manual.jpg?v=4",
+   "sec": 23,
+   "mb": 10.3,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet."
   }
