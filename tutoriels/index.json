@@ -146,749 +146,233 @@
  "exercises": {
   "Squats et fentes": {
    "title": "Squat",
-   "video": "coach/squat-f.mp4?v=4",
-   "sec": 270,
+   "video": "coach/squat-f.mp4?v=5",
+   "sec": 287,
    "loop": false,
    "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
-   "poster": "coach/squat.jpg?v=4",
-   "videoH": "coach/squat-h.mp4?v=4",
-   "mb": 9.8,
+   "poster": "coach/squat.jpg?v=5",
+   "videoH": "coach/squat-h.mp4?v=5",
+   "mb": 10.3,
    "chapters": [
     [
      0,
      "Démonstration expliquée"
     ],
     [
-     13,
+     28,
      "Série 1 / 3"
     ],
     [
-     57,
+     72,
      "Récupération"
     ],
     [
-     117,
+     132,
      "Série 2 / 3"
     ],
     [
-     161,
+     176,
      "Récupération"
     ],
     [
-     221,
+     237,
      "Série 3 / 3"
     ],
     [
-     265,
+     281,
      "Bilan"
     ]
    ]
   },
   "breath": {
    "title": "Cohérence cardiaque",
-   "video": "coach/respiration-f.mp4?v=4",
+   "video": "coach/respiration-f.mp4?v=5",
    "sec": 214,
    "loop": false,
    "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
-   "poster": "coach/respiration.jpg?v=4",
-   "videoH": "coach/respiration-h.mp4?v=4",
-   "mb": 6.7,
+   "poster": "coach/respiration.jpg?v=5",
+   "videoH": "coach/respiration-h.mp4?v=5",
+   "mb": 6.1,
    "chapters": [
     [
      0,
      "Démonstration expliquée"
     ],
     [
-     208,
+     209,
      "Bilan"
     ]
    ]
   },
   "squat": {
    "title": "Squat",
-   "video": "coach/squat-f.mp4?v=4",
-   "sec": 270,
+   "video": "coach/squat-f.mp4?v=5",
+   "sec": 287,
    "loop": false,
    "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
-   "poster": "coach/squat.jpg?v=4",
-   "videoH": "coach/squat-h.mp4?v=4",
-   "mb": 9.8,
+   "poster": "coach/squat.jpg?v=5",
+   "videoH": "coach/squat-h.mp4?v=5",
+   "mb": 10.3,
    "chapters": [
     [
      0,
      "Démonstration expliquée"
     ],
     [
-     13,
+     28,
      "Série 1 / 3"
     ],
     [
-     57,
+     72,
      "Récupération"
     ],
     [
-     117,
+     132,
      "Série 2 / 3"
     ],
     [
-     161,
+     176,
      "Récupération"
     ],
     [
-     221,
+     237,
      "Série 3 / 3"
     ],
     [
-     265,
+     281,
      "Bilan"
     ]
    ]
   },
   "respiration": {
    "title": "Cohérence cardiaque",
-   "video": "coach/respiration-f.mp4?v=4",
+   "video": "coach/respiration-f.mp4?v=5",
    "sec": 214,
    "loop": false,
    "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
-   "poster": "coach/respiration.jpg?v=4",
-   "videoH": "coach/respiration-h.mp4?v=4",
-   "mb": 6.7,
+   "poster": "coach/respiration.jpg?v=5",
+   "videoH": "coach/respiration-h.mp4?v=5",
+   "mb": 6.1,
    "chapters": [
     [
      0,
      "Démonstration expliquée"
     ],
     [
-     208,
+     209,
      "Bilan"
     ]
    ]
   },
   "planche": {
    "title": "Planche",
-   "video": "coach/planche-f.mp4?v=4",
-   "sec": 292,
+   "video": "coach/planche-f.mp4?v=5",
+   "sec": 308,
    "loop": false,
    "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
-   "poster": "coach/planche.jpg?v=4",
-   "videoH": "coach/planche-h.mp4?v=4",
-   "mb": 7.7,
+   "poster": "coach/planche.jpg?v=5",
+   "videoH": "coach/planche-h.mp4?v=5",
+   "mb": 7.9,
    "chapters": [
     [
      0,
      "Démonstration expliquée"
     ],
     [
-     13,
+     27,
      "Série 1 / 3"
     ],
     [
-     64,
+     78,
      "Récupération"
     ],
     [
-     125,
+     139,
      "Série 2 / 3"
     ],
     [
-     175,
+     190,
      "Récupération"
     ],
     [
-     237,
+     252,
      "Série 3 / 3"
     ],
     [
-     287,
+     302,
      "Bilan"
     ]
    ]
   },
   "gainage-lateral": {
    "title": "Gainage latéral",
-   "video": "coach/gainage-lateral-f.mp4?v=4",
-   "sec": 318,
+   "video": "coach/gainage-lateral-f.mp4?v=5",
+   "sec": 335,
    "loop": false,
    "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
-   "poster": "coach/gainage-lateral.jpg?v=4",
-   "videoH": "coach/gainage-lateral-h.mp4?v=4",
-   "mb": 9.2,
+   "poster": "coach/gainage-lateral.jpg?v=5",
+   "videoH": "coach/gainage-lateral-h.mp4?v=5",
+   "mb": 9.4,
    "chapters": [
     [
      0,
      "Démonstration expliquée"
     ],
     [
-     14,
+     28,
      "Série 1 / 3 · 1er côté"
     ],
     [
-     56,
+     70,
      "Série 1 / 3 · 2e côté"
     ],
     [
-     92,
+     107,
      "Récupération"
     ],
     [
-     125,
+     139,
      "Série 2 / 3 · 1er côté"
     ],
     [
-     166,
+     181,
      "Série 2 / 3 · 2e côté"
     ],
     [
-     203,
+     218,
      "Récupération"
     ],
     [
-     235,
+     251,
      "Série 3 / 3 · 1er côté"
     ],
     [
-     277,
+     293,
      "Série 3 / 3 · 2e côté"
     ],
     [
-     313,
+     329,
      "Bilan"
     ]
    ]
   },
   "pompes": {
    "title": "Pompes",
-   "video": "coach/pompes-f.mp4?v=4",
-   "sec": 230,
+   "video": "coach/pompes-f.mp4?v=5",
+   "sec": 244,
    "loop": false,
    "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
-   "poster": "coach/pompes.jpg?v=4",
-   "videoH": "coach/pompes-h.mp4?v=4",
-   "mb": 6.5,
+   "poster": "coach/pompes.jpg?v=5",
+   "videoH": "coach/pompes-h.mp4?v=5",
+   "mb": 6.9,
    "chapters": [
     [
      0,
      "Démonstration expliquée"
     ],
     [
-     10,
+     23,
      "Série 1 / 3"
-    ],
-    [
-     42,
-     "Récupération"
-    ],
-    [
-     102,
-     "Série 2 / 3"
-    ],
-    [
-     133,
-     "Récupération"
-    ],
-    [
-     193,
-     "Série 3 / 3"
-    ],
-    [
-     224,
-     "Bilan"
-    ]
-   ]
-  },
-  "Gainage (planche, latéral)": {
-   "title": "Planche",
-   "video": "coach/planche-f.mp4?v=4",
-   "sec": 292,
-   "loop": false,
-   "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
-   "poster": "coach/planche.jpg?v=4",
-   "videoH": "coach/planche-h.mp4?v=4",
-   "mb": 7.7,
-   "chapters": [
-    [
-     0,
-     "Démonstration expliquée"
-    ],
-    [
-     13,
-     "Série 1 / 3"
-    ],
-    [
-     64,
-     "Récupération"
-    ],
-    [
-     125,
-     "Série 2 / 3"
-    ],
-    [
-     175,
-     "Récupération"
-    ],
-    [
-     237,
-     "Série 3 / 3"
-    ],
-    [
-     287,
-     "Bilan"
-    ]
-   ]
-  },
-  "Renforcement spécifique VTT": {
-   "title": "Pompes",
-   "video": "coach/pompes-f.mp4?v=4",
-   "sec": 230,
-   "loop": false,
-   "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
-   "poster": "coach/pompes.jpg?v=4",
-   "videoH": "coach/pompes-h.mp4?v=4",
-   "mb": 6.5,
-   "chapters": [
-    [
-     0,
-     "Démonstration expliquée"
-    ],
-    [
-     10,
-     "Série 1 / 3"
-    ],
-    [
-     42,
-     "Récupération"
-    ],
-    [
-     102,
-     "Série 2 / 3"
-    ],
-    [
-     133,
-     "Récupération"
-    ],
-    [
-     193,
-     "Série 3 / 3"
-    ],
-    [
-     224,
-     "Bilan"
-    ]
-   ]
-  },
-  "mollets": {
-   "title": "Mollets",
-   "video": "coach/mollets-f.mp4?v=4",
-   "sec": 99,
-   "loop": false,
-   "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
-   "poster": "coach/mollets.jpg?v=4",
-   "videoH": "coach/mollets-h.mp4?v=4",
-   "mb": 2.9,
-   "chapters": [
-    [
-     0,
-     "Démonstration expliquée"
-    ],
-    [
-     18,
-     "1re jambe"
-    ],
-    [
-     60,
-     "2e jambe"
-    ],
-    [
-     94,
-     "Bilan"
-    ]
-   ]
-  },
-  "quadriceps": {
-   "title": "Quadriceps",
-   "video": "coach/quadriceps-f.mp4?v=4",
-   "sec": 99,
-   "loop": false,
-   "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
-   "poster": "coach/quadriceps.jpg?v=4",
-   "videoH": "coach/quadriceps-h.mp4?v=4",
-   "mb": 2.9,
-   "chapters": [
-    [
-     0,
-     "Démonstration expliquée"
-    ],
-    [
-     18,
-     "1re jambe"
-    ],
-    [
-     60,
-     "2e jambe"
-    ],
-    [
-     94,
-     "Bilan"
-    ]
-   ]
-  },
-  "ischios": {
-   "title": "Ischio-jambiers",
-   "video": "coach/ischios-f.mp4?v=4",
-   "sec": 159,
-   "loop": false,
-   "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
-   "poster": "coach/ischios.jpg?v=4",
-   "videoH": "coach/ischios-h.mp4?v=4",
-   "mb": 4.3,
-   "chapters": [
-    [
-     0,
-     "Démonstration expliquée"
-    ],
-    [
-     18,
-     "1re jambe"
-    ],
-    [
-     90,
-     "2e jambe"
-    ],
-    [
-     154,
-     "Bilan"
-    ]
-   ]
-  },
-  "fessiers": {
-   "title": "Fessiers",
-   "video": "coach/fessiers-f.mp4?v=4",
-   "sec": 99,
-   "loop": false,
-   "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
-   "poster": "coach/fessiers.jpg?v=4",
-   "videoH": "coach/fessiers-h.mp4?v=4",
-   "mb": 2.9,
-   "chapters": [
-    [
-     0,
-     "Démonstration expliquée"
-    ],
-    [
-     18,
-     "1re jambe"
-    ],
-    [
-     60,
-     "2e jambe"
-    ],
-    [
-     94,
-     "Bilan"
-    ]
-   ]
-  },
-  "stretch": {
-   "title": "Quadriceps",
-   "video": "coach/quadriceps-f.mp4?v=4",
-   "sec": 99,
-   "loop": false,
-   "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
-   "poster": "coach/quadriceps.jpg?v=4",
-   "videoH": "coach/quadriceps-h.mp4?v=4",
-   "mb": 2.9,
-   "chapters": [
-    [
-     0,
-     "Démonstration expliquée"
-    ],
-    [
-     18,
-     "1re jambe"
-    ],
-    [
-     60,
-     "2e jambe"
-    ],
-    [
-     94,
-     "Bilan"
-    ]
-   ]
-  },
-  "chat-vache": {
-   "title": "Chat-vache",
-   "video": "coach/chat-vache-f.mp4?v=4",
-   "sec": 50,
-   "loop": false,
-   "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
-   "poster": "coach/chat-vache.jpg?v=4",
-   "videoH": "coach/chat-vache-h.mp4?v=4",
-   "mb": 1.8,
-   "chapters": [
-    [
-     0,
-     "Démonstration expliquée"
-    ],
-    [
-     44,
-     "Bilan"
-    ]
-   ]
-  },
-  "rotations-thoraciques": {
-   "title": "Rotations thoraciques",
-   "video": "coach/rotations-thoraciques-f.mp4?v=4",
-   "sec": 144,
-   "loop": false,
-   "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
-   "poster": "coach/rotations-thoraciques.jpg?v=4",
-   "videoH": "coach/rotations-thoraciques-h.mp4?v=4",
-   "mb": 5.2,
-   "chapters": [
-    [
-     0,
-     "Démonstration expliquée"
-    ],
-    [
-     13,
-     "1er côté"
-    ],
-    [
-     77,
-     "2e côté"
-    ],
-    [
-     138,
-     "Bilan"
-    ]
-   ]
-  },
-  "pigeon": {
-   "title": "Pigeon",
-   "video": "coach/pigeon-f.mp4?v=4",
-   "sec": 160,
-   "loop": false,
-   "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
-   "poster": "coach/pigeon.jpg?v=4",
-   "videoH": "coach/pigeon-h.mp4?v=4",
-   "mb": 4.4,
-   "chapters": [
-    [
-     0,
-     "Démonstration expliquée"
-    ],
-    [
-     16,
-     "1er côté"
-    ],
-    [
-     88,
-     "2e côté"
-    ],
-    [
-     155,
-     "Bilan"
-    ]
-   ]
-  },
-  "mobility": {
-   "title": "Chat-vache",
-   "video": "coach/chat-vache-f.mp4?v=4",
-   "sec": 50,
-   "loop": false,
-   "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
-   "poster": "coach/chat-vache.jpg?v=4",
-   "videoH": "coach/chat-vache-h.mp4?v=4",
-   "mb": 1.8,
-   "chapters": [
-    [
-     0,
-     "Démonstration expliquée"
-    ],
-    [
-     44,
-     "Bilan"
-    ]
-   ]
-  },
-  "squat-saute": {
-   "title": "Squat sauté",
-   "video": "coach/squat-saute-f.mp4?v=4",
-   "sec": 344,
-   "loop": false,
-   "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
-   "poster": "coach/squat-saute.jpg?v=4",
-   "videoH": "coach/squat-saute-h.mp4?v=4",
-   "mb": 10.1,
-   "chapters": [
-    [
-     0,
-     "Démonstration expliquée"
-    ],
-    [
-     11,
-     "Série 1 / 4"
-    ],
-    [
-     26,
-     "Récupération"
-    ],
-    [
-     115,
-     "Série 2 / 4"
-    ],
-    [
-     130,
-     "Récupération"
-    ],
-    [
-     220,
-     "Série 3 / 4"
-    ],
-    [
-     234,
-     "Récupération"
-    ],
-    [
-     324,
-     "Série 4 / 4"
-    ],
-    [
-     339,
-     "Bilan"
-    ]
-   ]
-  },
-  "fentes-sautees": {
-   "title": "Fentes sautées",
-   "video": "coach/fentes-sautees-f.mp4?v=4",
-   "sec": 414,
-   "loop": false,
-   "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
-   "poster": "coach/fentes-sautees.jpg?v=4",
-   "videoH": "coach/fentes-sautees-h.mp4?v=4",
-   "mb": 12.8,
-   "chapters": [
-    [
-     0,
-     "Démonstration expliquée"
-    ],
-    [
-     9,
-     "Série 1 / 4 · 1re jambe"
-    ],
-    [
-     27,
-     "Série 1 / 4 · 2e jambe"
-    ],
-    [
-     42,
-     "Récupération"
-    ],
-    [
-     131,
-     "Série 2 / 4 · 1re jambe"
-    ],
-    [
-     149,
-     "Série 2 / 4 · 2e jambe"
-    ],
-    [
-     164,
-     "Récupération"
-    ],
-    [
-     254,
-     "Série 3 / 4 · 1re jambe"
-    ],
-    [
-     271,
-     "Série 3 / 4 · 2e jambe"
-    ],
-    [
-     286,
-     "Récupération"
-    ],
-    [
-     376,
-     "Série 4 / 4 · 1re jambe"
-    ],
-    [
-     393,
-     "Série 4 / 4 · 2e jambe"
-    ],
-    [
-     408,
-     "Bilan"
-    ]
-   ]
-  },
-  "pompes-explosives": {
-   "title": "Pompes explosives",
-   "video": "coach/pompes-explosives-f.mp4?v=4",
-   "sec": 333,
-   "loop": false,
-   "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
-   "poster": "coach/pompes-explosives.jpg?v=4",
-   "videoH": "coach/pompes-explosives-h.mp4?v=4",
-   "mb": 9.2,
-   "chapters": [
-    [
-     0,
-     "Démonstration expliquée"
-    ],
-    [
-     10,
-     "Série 1 / 4"
-    ],
-    [
-     22,
-     "Récupération"
-    ],
-    [
-     112,
-     "Série 2 / 4"
-    ],
-    [
-     124,
-     "Récupération"
-    ],
-    [
-     214,
-     "Série 3 / 4"
-    ],
-    [
-     226,
-     "Récupération"
-    ],
-    [
-     315,
-     "Série 4 / 4"
-    ],
-    [
-     327,
-     "Bilan"
-    ]
-   ]
-  },
-  "gainage-dynamique": {
-   "title": "Gainage dynamique",
-   "video": "coach/gainage-dynamique-f.mp4?v=4",
-   "sec": 371,
-   "loop": false,
-   "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
-   "poster": "coach/gainage-dynamique.jpg?v=4",
-   "videoH": "coach/gainage-dynamique-h.mp4?v=4",
-   "mb": 12.4,
-   "chapters": [
-    [
-     0,
-     "Démonstration expliquée"
-    ],
-    [
-     11,
-     "Série 1 / 4"
     ],
     [
      55,
@@ -896,38 +380,346 @@
     ],
     [
      115,
-     "Série 2 / 4"
+     "Série 2 / 3"
     ],
     [
-     159,
+     146,
      "Récupération"
     ],
     [
-     218,
-     "Série 3 / 4"
+     207,
+     "Série 3 / 3"
     ],
     [
-     262,
-     "Récupération"
-    ],
-    [
-     322,
-     "Série 4 / 4"
-    ],
-    [
-     365,
+     238,
      "Bilan"
     ]
    ]
   },
-  "tirage": {
-   "title": "Tirage élastique",
-   "video": "coach/tirage-f.mp4?v=4",
-   "sec": 382,
+  "Gainage (planche, latéral)": {
+   "title": "Planche",
+   "video": "coach/planche-f.mp4?v=5",
+   "sec": 308,
    "loop": false,
    "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
-   "poster": "coach/tirage.jpg?v=4",
-   "videoH": "coach/tirage-h.mp4?v=4",
+   "poster": "coach/planche.jpg?v=5",
+   "videoH": "coach/planche-h.mp4?v=5",
+   "mb": 7.9,
+   "chapters": [
+    [
+     0,
+     "Démonstration expliquée"
+    ],
+    [
+     27,
+     "Série 1 / 3"
+    ],
+    [
+     78,
+     "Récupération"
+    ],
+    [
+     139,
+     "Série 2 / 3"
+    ],
+    [
+     190,
+     "Récupération"
+    ],
+    [
+     252,
+     "Série 3 / 3"
+    ],
+    [
+     302,
+     "Bilan"
+    ]
+   ]
+  },
+  "Renforcement spécifique VTT": {
+   "title": "Pompes",
+   "video": "coach/pompes-f.mp4?v=5",
+   "sec": 244,
+   "loop": false,
+   "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
+   "poster": "coach/pompes.jpg?v=5",
+   "videoH": "coach/pompes-h.mp4?v=5",
+   "mb": 6.9,
+   "chapters": [
+    [
+     0,
+     "Démonstration expliquée"
+    ],
+    [
+     23,
+     "Série 1 / 3"
+    ],
+    [
+     55,
+     "Récupération"
+    ],
+    [
+     115,
+     "Série 2 / 3"
+    ],
+    [
+     146,
+     "Récupération"
+    ],
+    [
+     207,
+     "Série 3 / 3"
+    ],
+    [
+     238,
+     "Bilan"
+    ]
+   ]
+  },
+  "mollets": {
+   "title": "Mollets",
+   "video": "coach/mollets-f.mp4?v=5",
+   "sec": 112,
+   "loop": false,
+   "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
+   "poster": "coach/mollets.jpg?v=5",
+   "videoH": "coach/mollets-h.mp4?v=5",
+   "mb": 3.3,
+   "chapters": [
+    [
+     0,
+     "Démonstration expliquée"
+    ],
+    [
+     30,
+     "1re jambe"
+    ],
+    [
+     73,
+     "2e jambe"
+    ],
+    [
+     107,
+     "Bilan"
+    ]
+   ]
+  },
+  "quadriceps": {
+   "title": "Quadriceps",
+   "video": "coach/quadriceps-f.mp4?v=5",
+   "sec": 112,
+   "loop": false,
+   "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
+   "poster": "coach/quadriceps.jpg?v=5",
+   "videoH": "coach/quadriceps-h.mp4?v=5",
+   "mb": 3.3,
+   "chapters": [
+    [
+     0,
+     "Démonstration expliquée"
+    ],
+    [
+     30,
+     "1re jambe"
+    ],
+    [
+     73,
+     "2e jambe"
+    ],
+    [
+     107,
+     "Bilan"
+    ]
+   ]
+  },
+  "ischios": {
+   "title": "Ischio-jambiers",
+   "video": "coach/ischios-f.mp4?v=5",
+   "sec": 172,
+   "loop": false,
+   "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
+   "poster": "coach/ischios.jpg?v=5",
+   "videoH": "coach/ischios-h.mp4?v=5",
+   "mb": 4.7,
+   "chapters": [
+    [
+     0,
+     "Démonstration expliquée"
+    ],
+    [
+     30,
+     "1re jambe"
+    ],
+    [
+     103,
+     "2e jambe"
+    ],
+    [
+     167,
+     "Bilan"
+    ]
+   ]
+  },
+  "fessiers": {
+   "title": "Fessiers",
+   "video": "coach/fessiers-f.mp4?v=5",
+   "sec": 112,
+   "loop": false,
+   "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
+   "poster": "coach/fessiers.jpg?v=5",
+   "videoH": "coach/fessiers-h.mp4?v=5",
+   "mb": 3.2,
+   "chapters": [
+    [
+     0,
+     "Démonstration expliquée"
+    ],
+    [
+     30,
+     "1re jambe"
+    ],
+    [
+     73,
+     "2e jambe"
+    ],
+    [
+     107,
+     "Bilan"
+    ]
+   ]
+  },
+  "stretch": {
+   "title": "Quadriceps",
+   "video": "coach/quadriceps-f.mp4?v=5",
+   "sec": 112,
+   "loop": false,
+   "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
+   "poster": "coach/quadriceps.jpg?v=5",
+   "videoH": "coach/quadriceps-h.mp4?v=5",
+   "mb": 3.3,
+   "chapters": [
+    [
+     0,
+     "Démonstration expliquée"
+    ],
+    [
+     30,
+     "1re jambe"
+    ],
+    [
+     73,
+     "2e jambe"
+    ],
+    [
+     107,
+     "Bilan"
+    ]
+   ]
+  },
+  "chat-vache": {
+   "title": "Chat-vache",
+   "video": "coach/chat-vache-f.mp4?v=5",
+   "sec": 64,
+   "loop": false,
+   "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
+   "poster": "coach/chat-vache.jpg?v=5",
+   "videoH": "coach/chat-vache-h.mp4?v=5",
+   "mb": 2.2,
+   "chapters": [
+    [
+     0,
+     "Démonstration expliquée"
+    ],
+    [
+     59,
+     "Bilan"
+    ]
+   ]
+  },
+  "rotations-thoraciques": {
+   "title": "Rotations thoraciques",
+   "video": "coach/rotations-thoraciques-f.mp4?v=5",
+   "sec": 158,
+   "loop": false,
+   "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
+   "poster": "coach/rotations-thoraciques.jpg?v=5",
+   "videoH": "coach/rotations-thoraciques-h.mp4?v=5",
+   "mb": 5.6,
+   "chapters": [
+    [
+     0,
+     "Démonstration expliquée"
+    ],
+    [
+     26,
+     "1er côté"
+    ],
+    [
+     91,
+     "2e côté"
+    ],
+    [
+     152,
+     "Bilan"
+    ]
+   ]
+  },
+  "pigeon": {
+   "title": "Pigeon",
+   "video": "coach/pigeon-f.mp4?v=5",
+   "sec": 173,
+   "loop": false,
+   "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
+   "poster": "coach/pigeon.jpg?v=5",
+   "videoH": "coach/pigeon-h.mp4?v=5",
+   "mb": 4.7,
+   "chapters": [
+    [
+     0,
+     "Démonstration expliquée"
+    ],
+    [
+     28,
+     "1er côté"
+    ],
+    [
+     101,
+     "2e côté"
+    ],
+    [
+     168,
+     "Bilan"
+    ]
+   ]
+  },
+  "mobility": {
+   "title": "Chat-vache",
+   "video": "coach/chat-vache-f.mp4?v=5",
+   "sec": 64,
+   "loop": false,
+   "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
+   "poster": "coach/chat-vache.jpg?v=5",
+   "videoH": "coach/chat-vache-h.mp4?v=5",
+   "mb": 2.2,
+   "chapters": [
+    [
+     0,
+     "Démonstration expliquée"
+    ],
+    [
+     59,
+     "Bilan"
+    ]
+   ]
+  },
+  "squat-saute": {
+   "title": "Squat sauté",
+   "video": "coach/squat-saute-f.mp4?v=5",
+   "sec": 360,
+   "loop": false,
+   "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
+   "poster": "coach/squat-saute.jpg?v=5",
+   "videoH": "coach/squat-saute-h.mp4?v=5",
    "mb": 10.6,
    "chapters": [
     [
@@ -935,7 +727,119 @@
      "Démonstration expliquée"
     ],
     [
-     12,
+     25,
+     "Série 1 / 4"
+    ],
+    [
+     40,
+     "Récupération"
+    ],
+    [
+     130,
+     "Série 2 / 4"
+    ],
+    [
+     144,
+     "Récupération"
+    ],
+    [
+     234,
+     "Série 3 / 4"
+    ],
+    [
+     249,
+     "Récupération"
+    ],
+    [
+     340,
+     "Série 4 / 4"
+    ],
+    [
+     355,
+     "Bilan"
+    ]
+   ]
+  },
+  "fentes-sautees": {
+   "title": "Fentes sautées",
+   "video": "coach/fentes-sautees-f.mp4?v=5",
+   "sec": 431,
+   "loop": false,
+   "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
+   "poster": "coach/fentes-sautees.jpg?v=5",
+   "videoH": "coach/fentes-sautees-h.mp4?v=5",
+   "mb": 13.4,
+   "chapters": [
+    [
+     0,
+     "Démonstration expliquée"
+    ],
+    [
+     21,
+     "Série 1 / 4 · 1re jambe"
+    ],
+    [
+     40,
+     "Série 1 / 4 · 2e jambe"
+    ],
+    [
+     55,
+     "Récupération"
+    ],
+    [
+     145,
+     "Série 2 / 4 · 1re jambe"
+    ],
+    [
+     163,
+     "Série 2 / 4 · 2e jambe"
+    ],
+    [
+     178,
+     "Récupération"
+    ],
+    [
+     268,
+     "Série 3 / 4 · 1re jambe"
+    ],
+    [
+     286,
+     "Série 3 / 4 · 2e jambe"
+    ],
+    [
+     301,
+     "Récupération"
+    ],
+    [
+     392,
+     "Série 4 / 4 · 1re jambe"
+    ],
+    [
+     411,
+     "Série 4 / 4 · 2e jambe"
+    ],
+    [
+     426,
+     "Bilan"
+    ]
+   ]
+  },
+  "pompes-explosives": {
+   "title": "Pompes explosives",
+   "video": "coach/pompes-explosives-f.mp4?v=5",
+   "sec": 348,
+   "loop": false,
+   "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
+   "poster": "coach/pompes-explosives.jpg?v=5",
+   "videoH": "coach/pompes-explosives-h.mp4?v=5",
+   "mb": 9.7,
+   "chapters": [
+    [
+     0,
+     "Démonstration expliquée"
+    ],
+    [
+     24,
      "Série 1 / 4"
     ],
     [
@@ -947,75 +851,35 @@
      "Série 2 / 4"
     ],
     [
-     150,
+     138,
      "Récupération"
     ],
     [
-     239,
+     228,
      "Série 3 / 4"
     ],
     [
-     263,
+     240,
      "Récupération"
     ],
     [
-     353,
+     331,
      "Série 4 / 4"
     ],
     [
-     377,
+     343,
      "Bilan"
     ]
    ]
   },
-  "pont-fessier": {
-   "title": "Pont fessier",
-   "video": "coach/pont-fessier-f.mp4?v=4",
-   "sec": 306,
+  "gainage-dynamique": {
+   "title": "Gainage dynamique",
+   "video": "coach/gainage-dynamique-f.mp4?v=5",
+   "sec": 387,
    "loop": false,
    "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
-   "poster": "coach/pont-fessier.jpg?v=4",
-   "videoH": "coach/pont-fessier-h.mp4?v=4",
-   "mb": 8.9,
-   "chapters": [
-    [
-     0,
-     "Démonstration expliquée"
-    ],
-    [
-     12,
-     "Série 1 / 3"
-    ],
-    [
-     69,
-     "Récupération"
-    ],
-    [
-     128,
-     "Série 2 / 3"
-    ],
-    [
-     184,
-     "Récupération"
-    ],
-    [
-     244,
-     "Série 3 / 3"
-    ],
-    [
-     300,
-     "Bilan"
-    ]
-   ]
-  },
-  "fentes": {
-   "title": "Fentes",
-   "video": "coach/fentes-f.mp4?v=4",
-   "sec": 376,
-   "loop": false,
-   "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
-   "poster": "coach/fentes.jpg?v=4",
-   "videoH": "coach/fentes-h.mp4?v=4",
+   "poster": "coach/gainage-dynamique.jpg?v=5",
+   "videoH": "coach/gainage-dynamique-h.mp4?v=5",
    "mb": 12.9,
    "chapters": [
     [
@@ -1023,107 +887,243 @@
      "Démonstration expliquée"
     ],
     [
-     12,
+     26,
+     "Série 1 / 4"
+    ],
+    [
+     70,
+     "Récupération"
+    ],
+    [
+     130,
+     "Série 2 / 4"
+    ],
+    [
+     173,
+     "Récupération"
+    ],
+    [
+     233,
+     "Série 3 / 4"
+    ],
+    [
+     277,
+     "Récupération"
+    ],
+    [
+     338,
+     "Série 4 / 4"
+    ],
+    [
+     382,
+     "Bilan"
+    ]
+   ]
+  },
+  "tirage": {
+   "title": "Tirage élastique",
+   "video": "coach/tirage-f.mp4?v=5",
+   "sec": 399,
+   "loop": false,
+   "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
+   "poster": "coach/tirage.jpg?v=5",
+   "videoH": "coach/tirage-h.mp4?v=5",
+   "mb": 11.1,
+   "chapters": [
+    [
+     0,
+     "Démonstration expliquée"
+    ],
+    [
+     27,
+     "Série 1 / 4"
+    ],
+    [
+     51,
+     "Récupération"
+    ],
+    [
+     141,
+     "Série 2 / 4"
+    ],
+    [
+     165,
+     "Récupération"
+    ],
+    [
+     255,
+     "Série 3 / 4"
+    ],
+    [
+     279,
+     "Récupération"
+    ],
+    [
+     370,
+     "Série 4 / 4"
+    ],
+    [
+     394,
+     "Bilan"
+    ]
+   ]
+  },
+  "pont-fessier": {
+   "title": "Pont fessier",
+   "video": "coach/pont-fessier-f.mp4?v=5",
+   "sec": 322,
+   "loop": false,
+   "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
+   "poster": "coach/pont-fessier.jpg?v=5",
+   "videoH": "coach/pont-fessier-h.mp4?v=5",
+   "mb": 9.3,
+   "chapters": [
+    [
+     0,
+     "Démonstration expliquée"
+    ],
+    [
+     27,
+     "Série 1 / 3"
+    ],
+    [
+     84,
+     "Récupération"
+    ],
+    [
+     143,
+     "Série 2 / 3"
+    ],
+    [
+     199,
+     "Récupération"
+    ],
+    [
+     260,
+     "Série 3 / 3"
+    ],
+    [
+     316,
+     "Bilan"
+    ]
+   ]
+  },
+  "fentes": {
+   "title": "Fentes",
+   "video": "coach/fentes-f.mp4?v=5",
+   "sec": 395,
+   "loop": false,
+   "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
+   "poster": "coach/fentes.jpg?v=5",
+   "videoH": "coach/fentes-h.mp4?v=5",
+   "mb": 13.4,
+   "chapters": [
+    [
+     0,
+     "Démonstration expliquée"
+    ],
+    [
+     27,
      "Série 1 / 3 · 1re jambe"
     ],
     [
-     54,
+     69,
      "Série 1 / 3 · 2e jambe"
     ],
     [
-     92,
+     108,
      "Récupération"
     ],
     [
-     152,
+     167,
      "Série 2 / 3 · 1re jambe"
     ],
     [
-     193,
+     209,
      "Série 2 / 3 · 2e jambe"
     ],
     [
-     232,
+     248,
      "Récupération"
     ],
     [
-     291,
+     309,
      "Série 3 / 3 · 1re jambe"
     ],
     [
-     332,
+     350,
      "Série 3 / 3 · 2e jambe"
     ],
     [
-     371,
+     389,
      "Bilan"
     ]
    ]
   },
   "fente-basse": {
    "title": "Fente basse (psoas)",
-   "video": "coach/fente-basse-f.mp4?v=4",
-   "sec": 159,
+   "video": "coach/fente-basse-f.mp4?v=5",
+   "sec": 172,
    "loop": false,
    "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
-   "poster": "coach/fente-basse.jpg?v=4",
-   "videoH": "coach/fente-basse-h.mp4?v=4",
-   "mb": 4.5,
+   "poster": "coach/fente-basse.jpg?v=5",
+   "videoH": "coach/fente-basse-h.mp4?v=5",
+   "mb": 4.8,
    "chapters": [
     [
      0,
      "Démonstration expliquée"
     ],
     [
-     18,
+     30,
      "1er côté"
     ],
     [
-     90,
+     103,
      "2e côté"
     ],
     [
-     154,
+     167,
      "Bilan"
     ]
    ]
   },
   "back": {
    "title": "Pont fessier",
-   "video": "coach/pont-fessier-f.mp4?v=4",
-   "sec": 306,
+   "video": "coach/pont-fessier-f.mp4?v=5",
+   "sec": 322,
    "loop": false,
    "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
-   "poster": "coach/pont-fessier.jpg?v=4",
-   "videoH": "coach/pont-fessier-h.mp4?v=4",
-   "mb": 8.9,
+   "poster": "coach/pont-fessier.jpg?v=5",
+   "videoH": "coach/pont-fessier-h.mp4?v=5",
+   "mb": 9.3,
    "chapters": [
     [
      0,
      "Démonstration expliquée"
     ],
     [
-     12,
+     27,
      "Série 1 / 3"
     ],
     [
-     69,
+     84,
      "Récupération"
     ],
     [
-     128,
+     143,
      "Série 2 / 3"
     ],
     [
-     184,
+     199,
      "Récupération"
     ],
     [
-     244,
+     260,
      "Série 3 / 3"
     ],
     [
-     300,
+     316,
      "Bilan"
     ]
    ]
@@ -1680,46 +1680,46 @@
   },
   "saut-marche": {
    "title": "saut-marche",
-   "video": "coach/saut-marche-f.mp4?v=4",
-   "videoH": "coach/saut-marche-h.mp4?v=4",
-   "poster": "coach/saut-marche.jpg?v=4",
-   "sec": 415,
-   "mb": 11.2,
+   "video": "coach/saut-marche-f.mp4?v=5",
+   "videoH": "coach/saut-marche-h.mp4?v=5",
+   "poster": "coach/saut-marche.jpg?v=5",
+   "sec": 431,
+   "mb": 11.7,
    "chapters": [
     [
      0,
      "Démonstration expliquée"
     ],
     [
-     11,
+     24,
      "Série 1 / 4"
     ],
     [
-     21,
+     34,
      "Récupération"
     ],
     [
-     140,
+     154,
      "Série 2 / 4"
     ],
     [
-     150,
+     164,
      "Récupération"
     ],
     [
-     270,
+     284,
      "Série 3 / 4"
     ],
     [
-     280,
+     294,
      "Récupération"
     ],
     [
-     400,
+     415,
      "Série 4 / 4"
     ],
     [
-     410,
+     426,
      "Bilan"
     ]
    ],
