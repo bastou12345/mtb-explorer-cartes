@@ -52,6 +52,14 @@
   .alert .btns .btn.ghost { background: rgba(255,255,255,.15); color: #fff; }
   @keyframes pulse { from { box-shadow: 0 0 0 0 rgba(198,40,40,.7); } to { box-shadow: 0 0 0 14px rgba(198,40,40,0); } }
   .sound { display: block; width: 100%; margin-top: 10px; background: #2B241F; color: var(--bronze); border: 0; border-radius: 12px; padding: 9px 10px; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; }
+  /* Fiche urgence jointe par le rider (seb, 10/12) */
+  .med { display: none; margin-top: 10px; background: #2B241F; border-radius: 12px; padding: 10px 12px; font-size: 14px; line-height: 1.45; }
+  .med.on { display: block; }
+  .med h3 { margin: 0 0 4px; font-size: 15px; color: #FF8A80; }
+  .med div { margin: 2px 0; } .med b { color: var(--muted); font-weight: 600; }
+  .med a { color: var(--orange); font-weight: 800; }
+  .alert .med { background: rgba(0,0,0,.25); } .alert .med h3 { color: #fff; } .alert .med b { color: #FFD7D2; } .alert .med a { color: #fff; }
+  .medbtn { display: none; } .medbtn.on { display: block; }
   .rider.alert-on { background: #E53935; box-shadow: 0 0 0 10px rgba(229,57,53,.35); }
 </style>
 </head>
@@ -69,10 +77,13 @@
     <a class="btn" id="alertGo" href="#" target="_blank" rel="noopener">Y aller</a>
     <a class="btn ghost" href="tel:112">Appeler le 112</a>
   </div>
+  <div class="med" id="alertMed"></div>
 </div>
 <div class="info" id="info">
   <div class="row"><div class="dot" id="dot"></div><div class="state" id="state">Recherche de la position…</div><div class="ago" id="ago"></div></div>
   <div class="figs" id="figs"></div>
+  <button class="sound medbtn" id="medBtn" type="button">🩺 Voir sa fiche urgence</button>
+  <div class="med" id="med"></div>
   <button class="sound" id="sound" type="button">🔔 Activer les alertes sonores (chute, immobilité)</button>
   <div class="btns">
     <button class="btn main" id="center" type="button">Centrer</button>
@@ -151,6 +162,32 @@
     } else if (sent && Date.now() % 60000 < EVERY) beep(2); // rappel chaque minute tant que l'alerte dure
   };
 
+  // Fiche urgence : seulement si le rider l'a jointe au lien ; montrée d'office dans le bandeau d'alerte.
+  var medOpen = false;
+  $('medBtn').onclick = function () { medOpen = !medOpen; $('med').className = 'med' + (medOpen ? ' on' : ''); $('medBtn').textContent = medOpen ? '🩺 Masquer sa fiche urgence' : '🩺 Voir sa fiche urgence'; };
+  var fillMed = function (box, m) {
+    box.textContent = '';
+    if (!m) return false;
+    var h = document.createElement('h3'); h.textContent = '🩺 Fiche urgence (à dire aux secours)'; box.appendChild(h);
+    var line = function (label, v, tel) {
+      if (!v) return;
+      var d = document.createElement('div'), b = document.createElement('b'); b.textContent = label + ' : '; d.appendChild(b);
+      if (tel) { var a = document.createElement('a'); a.href = 'tel:' + String(v).replace(/[^+\d]/g, ''); a.textContent = v; d.appendChild(a); }
+      else d.appendChild(document.createTextNode(v));
+      box.appendChild(d);
+    };
+    line('Groupe sanguin', m.blood); line('Allergies', m.allergies); line('Traitements', m.meds); line('À savoir', m.notes);
+    line('Contact d’urgence', m.cName); line(m.cName ? 'Son numéro' : 'Contact d’urgence', m.cPhone, true);
+    return true;
+  };
+  var showMed = function (d) {
+    var inAlert = fillMed($('alertMed'), d.alert && d.alert.state ? d.med : null);
+    $('alertMed').className = 'med' + (inAlert ? ' on' : '');
+    var has = !inAlert && fillMed($('med'), d.med); // en alerte, la fiche est déjà dans le bandeau rouge
+    $('medBtn').className = 'sound medbtn' + (has ? ' on' : '');
+    $('med').className = 'med' + (has && medOpen ? ' on' : '');
+  };
+
   var marker = null, trail = L.polyline([], { color: '#F07A2E', weight: 4, opacity: 0.85 }).addTo(map), last = null, follow = true, first = true;
   map.on('dragstart', function () { follow = false; });
   $('center').onclick = function () { follow = true; if (last) map.setView([last.lat, last.lon], Math.max(map.getZoom(), 15)); };
@@ -170,6 +207,7 @@
   var show = function (d) {
     $('who').textContent = d.pseudo || 'Un rider';
     document.title = (d.pseudo || 'Rider') + ' en direct – MTB Explorer';
+    showMed(d);
     if (d.lat == null || d.lon == null) { $('state').textContent = 'En attente de la première position…'; showAlert(d); return; }
     var ll = [d.lat, d.lon];
     if (!last || last.t !== d.t) {
@@ -196,7 +234,7 @@
     }).then(function (j) {
       if (!j || !j.fields) return;
       fails = 0;
-      var f = j.fields, d = { pseudo: val(f.pseudo), lat: val(f.lat), lon: val(f.lon), alt: val(f.alt), kmh: val(f.kmh), t: val(f.t), paused: !!val(f.paused), exp: val(f.exp), alert: val(f.alert) };
+      var f = j.fields, d = { pseudo: val(f.pseudo), lat: val(f.lat), lon: val(f.lon), alt: val(f.alt), kmh: val(f.kmh), t: val(f.t), paused: !!val(f.paused), exp: val(f.exp), alert: val(f.alert), med: val(f.med) };
       if (d.exp && d.exp < Date.now()) { stop('Lien terminé', 'Ce lien de suivi a expiré.'); return; }
       show(d);
     }).catch(function () { fails++; if (fails >= 2) $('ago').textContent = 'connexion perdue, nouvel essai…'; });
