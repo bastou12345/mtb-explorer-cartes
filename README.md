@@ -21,3 +21,9 @@ montage, lus par le Garage de l'appli (`src/bikeCatalog.js`). `catalogue/index.j
 Sources : pages produit des fabricants (pièces, poids, prix, géométrie quand elle est publiée) et Bike Insights
 (géométrie recopiée des tableaux des fabricants). Construit par `scripts/catalog/specs` du dépôt de l'appli.
 À garder lors d'une republication des cartes.
+
+## Site vitrine
+
+`index.html` (accueil public de MTB Explorer), `site/` (style et images) et `mentions-legales/` forment le site
+de présentation de l'appli. À garder lors d'une republication des cartes. Les captures de `site/img/` sont tirées
+des tutoriels vidéo (écran du téléphone recadré).
