@@ -1158,51 +1158,63 @@
   },
   "epingles": {
    "title": "Épingles serrées",
-   "video": "coach/epingles.mp4?v=1",
-   "sec": 18,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/epingles.jpg?v=1"
+   "video": "coach/epingles-f.mp4?v=4",
+   "sec": 28,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet.",
+   "poster": "coach/epingles.jpg?v=4",
+   "videoH": "coach/epingles-h.mp4?v=4",
+   "mb": 6.7
   },
   "Épingles serrées": {
    "title": "Épingles serrées",
-   "video": "coach/epingles.mp4?v=1",
-   "sec": 18,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/epingles.jpg?v=1"
+   "video": "coach/epingles-f.mp4?v=4",
+   "sec": 28,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet.",
+   "poster": "coach/epingles.jpg?v=4",
+   "videoH": "coach/epingles-h.mp4?v=4",
+   "mb": 6.7
   },
   "frein-avant-pente": {
    "title": "Doser le frein avant en pente",
-   "video": "coach/frein-avant-pente.mp4?v=1",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/frein-avant-pente.jpg?v=1"
+   "video": "coach/frein-avant-pente-f.mp4?v=4",
+   "sec": 28,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet.",
+   "poster": "coach/frein-avant-pente.jpg?v=4",
+   "videoH": "coach/frein-avant-pente-h.mp4?v=4",
+   "mb": 8.9
   },
   "Doser le frein avant en pente": {
    "title": "Doser le frein avant en pente",
-   "video": "coach/frein-avant-pente.mp4?v=1",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/frein-avant-pente.jpg?v=1"
+   "video": "coach/frein-avant-pente-f.mp4?v=4",
+   "sec": 28,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet.",
+   "poster": "coach/frein-avant-pente.jpg?v=4",
+   "videoH": "coach/frein-avant-pente-h.mp4?v=4",
+   "mb": 8.9
   },
   "freinage-urgence": {
    "title": "Freinage d’urgence",
-   "video": "coach/freinage-urgence.mp4?v=1",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/freinage-urgence.jpg?v=1"
+   "video": "coach/freinage-urgence-f.mp4?v=4",
+   "sec": 32,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet.",
+   "poster": "coach/freinage-urgence.jpg?v=4",
+   "videoH": "coach/freinage-urgence-h.mp4?v=4",
+   "mb": 12.1
   },
   "Freinage d’urgence": {
    "title": "Freinage d’urgence",
-   "video": "coach/freinage-urgence.mp4?v=1",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/freinage-urgence.jpg?v=1"
+   "video": "coach/freinage-urgence-f.mp4?v=4",
+   "sec": 32,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet.",
+   "poster": "coach/freinage-urgence.jpg?v=4",
+   "videoH": "coach/freinage-urgence-h.mp4?v=4",
+   "mb": 12.1
   },
   "marches": {
    "title": "Descendre une marche",
@@ -1723,6 +1735,56 @@
    "poster": "coach/enduro-epingles.jpg?v=4",
    "sec": 24,
    "mb": 5.8,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet."
+  },
+  "enduro-marches": {
+   "title": "Marches",
+   "video": "coach/enduro-marches-f.mp4?v=4",
+   "videoH": "coach/enduro-marches-h.mp4?v=4",
+   "poster": "coach/enduro-marches.jpg?v=4",
+   "sec": 25,
+   "mb": 9.8,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet."
+  },
+  "enduro-montee-technique": {
+   "title": "Montée technique assise",
+   "video": "coach/enduro-montee-technique-f.mp4?v=4",
+   "videoH": "coach/enduro-montee-technique-h.mp4?v=4",
+   "poster": "coach/enduro-montee-technique.jpg?v=4",
+   "sec": 25,
+   "mb": 8.5,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet."
+  },
+  "enduro-position-attaque": {
+   "title": "Position d’attaque",
+   "video": "coach/enduro-position-attaque-f.mp4?v=4",
+   "videoH": "coach/enduro-position-attaque-h.mp4?v=4",
+   "poster": "coach/enduro-position-attaque.jpg?v=4",
+   "sec": 26,
+   "mb": 9.7,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet."
+  },
+  "enduro-racines": {
+   "title": "Racines et pierriers",
+   "video": "coach/enduro-racines-f.mp4?v=4",
+   "videoH": "coach/enduro-racines-h.mp4?v=4",
+   "poster": "coach/enduro-racines.jpg?v=4",
+   "sec": 27,
+   "mb": 11.1,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet."
+  },
+  "enduro-speciale-chrono": {
+   "title": "Spéciale chronométrée",
+   "video": "coach/enduro-speciale-chrono-f.mp4?v=4",
+   "videoH": "coach/enduro-speciale-chrono-h.mp4?v=4",
+   "poster": "coach/enduro-speciale-chrono.jpg?v=4",
+   "sec": 29,
+   "mb": 12.0,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet."
   }
