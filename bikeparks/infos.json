@@ -1,0 +1,486 @@
+{
+ "version": 1,
+ "maj": "2026-12-10",
+ "avertissement": {
+  "fr": "Résumé tenu à jour par MTB Explorer à partir des sites officiels. Vérifie toujours sur le site officiel avant de partir.",
+  "en": "Summary kept up to date by MTB Explorer from official websites. Always check the official website before you go."
+ },
+ "parks": {
+  "bp-bike-park-les-gets": {
+   "saison": 2026,
+   "debut": "2026-06-19",
+   "fin": "2026-09-13",
+   "periode": {
+    "fr": "Pré-ouverture certains week-ends dès le 22 mai. Mont Chéry et Pointe jusqu’au 30 août.",
+    "en": "Pre-opening on some weekends from 22 May. Mont Chéry and Pointe until 30 August."
+   },
+   "horaires": {
+    "fr": "9 h – 17 h 30 tous les jours",
+    "en": "9am – 5:30pm daily"
+   },
+   "forfait": [
+    {
+     "fr": "Journée adulte, Portes du Soleil (guichet)",
+     "en": "Adult day pass, Portes du Soleil (ticket office)",
+     "prix": 40
+    },
+    {
+     "fr": "Journée enfant 5-15 ans, Portes du Soleil",
+     "en": "Child day pass 5-15, Portes du Soleil",
+     "prix": 30
+    },
+    {
+     "fr": "Passage Les Gets, adulte",
+     "en": "Single ride Les Gets, adult",
+     "prix": 9.3
+    }
+   ],
+   "webcam": "https://www.lesgets.com/webcams/",
+   "sources": [
+    "https://pass.lesgets.com/en/les-gets-bikepark-summer-2026-calendar-opening-hours/",
+    "https://www.lesgets.com/bike/bikepark-les-gets/",
+    "https://hautesavoiemontblanc-tourisme.com/offres/bikepark-les-gets-les-gets-fr-5829422/"
+   ]
+  },
+  "bp-morzine-bike-park-pleney": {
+   "saison": 2026,
+   "debut": "2026-06-12",
+   "fin": "2026-09-13",
+   "periode": {
+    "fr": "Sessions jusqu’à 19 h les mardis et jeudis du 7 juillet au 27 août.",
+    "en": "Sessions until 7pm on Tuesdays and Thursdays from 7 July to 27 August."
+   },
+   "horaires": {
+    "fr": "Télécabine Super Morzine 9 h – 17 h 15",
+    "en": "Super Morzine gondola 9am – 5:15pm"
+   },
+   "webcam": "https://en.morzine-avoriaz.com/your-stay/practice/webcams/",
+   "note": {
+    "fr": "Forfait Portes du Soleil : prix sur le site de la station.",
+    "en": "Portes du Soleil pass: price on the resort website."
+   },
+   "sources": [
+    "https://en.morzine-avoriaz.com/mtb.html",
+    "https://avoriaz.com/en/summer-activities/on-bike/timetables--openings--avoriaz-bike-park-and-portes-du-soleil/"
+   ]
+  },
+  "bp-bike-park-avoriaz": {
+   "saison": 2026,
+   "debut": "2026-06-12",
+   "fin": "2026-09-13",
+   "periode": {
+    "fr": "Ouverture complète du 26 juin au 30 août, partielle avant et après. Nocturnes le vendredi jusqu’à 19 h du 10 juillet au 21 août.",
+    "en": "Fully open 26 June to 30 August, partly before and after. Fridays until 7pm from 10 July to 21 August."
+   },
+   "horaires": {
+    "fr": "9 h – 17 h 15 (Super Morzine), 9 h – 18 h 30 (téléphérique des Prodains, juillet-août)",
+    "en": "9am – 5:15pm (Super Morzine), 9am – 6:30pm (Prodains cable car, July-August)"
+   },
+   "note": {
+    "fr": "Accès au bike park gratuit, seules les remontées sont payantes (forfait Portes du Soleil).",
+    "en": "Bike park access is free, only the lifts are paid (Portes du Soleil pass)."
+   },
+   "sources": [
+    "https://avoriaz.com/en/summer-activities/on-bike/timetables--openings--avoriaz-bike-park-and-portes-du-soleil/"
+   ]
+  },
+  "bp-bike-park-chatel": {
+   "saison": 2026,
+   "debut": "2026-06-26",
+   "fin": "2026-09-12",
+   "periode": {
+    "fr": "Aussi les 13-14 et 19-21 juin. Nocturne le vendredi jusqu’à 19 h 15 du 10 juillet au 21 août.",
+    "en": "Also 13-14 and 19-21 June. Fridays until 7:15pm from 10 July to 21 August."
+   },
+   "horaires": {
+    "fr": "Pierre Longue 9 h – 17 h 15 en juillet-août (dernière montée 16 h 45)",
+    "en": "Pierre Longue 9am – 5:15pm in July-August (last lift 4:45pm)"
+   },
+   "forfait": [
+    {
+     "fr": "Journée adulte « Beast », Portes du Soleil",
+     "en": "Adult day “Beast” pass, Portes du Soleil",
+     "prix": 41
+    },
+    {
+     "fr": "Journée enfant 5-15 ans",
+     "en": "Child day pass 5-15",
+     "prix": 31
+    },
+    {
+     "fr": "Journée jeune 16-25 / senior 65+",
+     "en": "Youth 16-25 / senior 65+ day pass",
+     "prix": 37
+    }
+   ],
+   "webcam": "https://www.chatel.com/en/webcams/",
+   "sources": [
+    "https://www.chatel.com/en/hiking-mountainbiking/mountainbiking/bike-park-opening-dates",
+    "https://www.chatel.com/en/hiking-mountainbiking/mountainbiking/chatel-bike-park/"
+   ]
+  },
+  "bp-les-2-alpes-bike-park": {
+   "saison": 2026,
+   "debut": "2026-06-13",
+   "fin": "2026-08-30",
+   "periode": {
+    "fr": "Secteur de Venosc ouvert dès le 11 avril, puis week-ends de mai et juin.",
+    "en": "Venosc sector open from 11 April, then weekends in May and June."
+   },
+   "webcam": "https://www.les2alpes.com/hiver/live/webcams/",
+   "sources": [
+    "https://www.les2alpes.com/app/uploads/les-deux-alpes/2026/05/CP-VTT-Les-2-Alpes-depuis-le-11-avril-2026.pdf",
+    "https://www.skipass-2alpes.com/en/forfait-ski/1-jour-vtt-les-deux-alpes-775"
+   ]
+  },
+  "bp-alpe-d-huez-bike-park": {
+   "saison": 2026,
+   "debut": "2026-07-04",
+   "fin": "2026-08-30",
+   "periode": {
+    "fr": "Pré-ouverture les 27 et 28 juin.",
+    "en": "Pre-opening on 27 and 28 June."
+   },
+   "webcam": "https://www.alpedhuez.com/en/webcams/",
+   "sources": [
+    "https://skipass.alpedhuez.com/ete/en/all-alpe-dhuez-pass/season-pass",
+    "https://www.alpedhuez.com/en/selections-apidae/ete_vtt-40191-selections-apidae/bike-park-alpe-dhuez-2/"
+   ]
+  },
+  "bp-bike-park-serre-chevalier": {
+   "saison": 2026,
+   "debut": "2026-06-20",
+   "fin": "2026-08-30",
+   "webcam": "https://www.serre-chevalier.com/en/ski-area/webcam-live-serre-chevalier-briancon",
+   "note": {
+    "fr": "Forfaits 1 à plusieurs jours : prix sur le site de la station.",
+    "en": "1-day and multi-day passes: prices on the resort website."
+   },
+   "sources": [
+    "https://www.serre-chevalier.com/en/altitude-area/mtb-bike-park"
+   ]
+  },
+  "bp-bike-park-montgenevre": {
+   "saison": 2026,
+   "debut": "2026-07-04",
+   "fin": "2026-08-30",
+   "periode": {
+    "fr": "Aussi les 27 et 28 juin. Télésiège de Chalvet fermé tout l’été 2026 (travaux).",
+    "en": "Also 27 and 28 June. Chalvet chairlift closed all summer 2026 (works)."
+   },
+   "forfait": [
+    {
+     "fr": "Journée",
+     "en": "Day pass",
+     "prix": 23.6
+    },
+    {
+     "fr": "3 heures",
+     "en": "3 hours",
+     "prix": 20
+    },
+    {
+     "fr": "Montée simple (Chalmettes)",
+     "en": "Single ride (Chalmettes)",
+     "prix": 10.2
+    }
+   ],
+   "webcam": "https://montgenevre.com/hiver/en-direct/webcams-montgenevre",
+   "sources": [
+    "https://skipass.montgenevre.com/en/tarifs-ete",
+    "https://montgenevre.com/en/summer/bike-park/opening-of-ski-lifts"
+   ]
+  },
+  "bp-bike-park-tignes": {
+   "saison": 2026,
+   "debut": "2026-07-04",
+   "fin": "2026-08-30",
+   "horaires": {
+    "fr": "Téléphérique de l’Olympique 9 h 45 – 16 h 45",
+    "en": "Olympique cable car 9:45am – 4:45pm"
+   },
+   "webcam": "https://www.tignes.net/webcams",
+   "note": {
+    "fr": "Domaine commun Tignes – Val d’Isère.",
+    "en": "Shared Tignes – Val d’Isère area."
+   },
+   "sources": [
+    "https://www.valdisere.com/en/offres/bike-park-tignes-val-disere-tignes-en-4358419"
+   ]
+  },
+  "bp-bike-park-val-d-isere": {
+   "saison": 2026,
+   "debut": "2026-07-04",
+   "fin": "2026-08-30",
+   "horaires": {
+    "fr": "Téléphérique de l’Olympique 9 h 45 – 16 h 45",
+    "en": "Olympique cable car 9:45am – 4:45pm"
+   },
+   "webcam": "https://www.valdisere.com/en/live/webcams/",
+   "note": {
+    "fr": "Domaine commun Tignes – Val d’Isère. Accès illimité inclus dans la carte Val Pass.",
+    "en": "Shared Tignes – Val d’Isère area. Unlimited access included in the Val Pass card."
+   },
+   "sources": [
+    "https://www.valdisere.com/en/offres/bike-park-tignes-val-disere-tignes-en-4358419"
+   ]
+  },
+  "bp-bike-park-les-arcs": {
+   "saison": 2026,
+   "debut": "2026-06-13",
+   "fin": "2026-09-13",
+   "periode": {
+    "fr": "Avant-saison jusqu’au 3 juillet, haute saison du 4 juillet au 29 août.",
+    "en": "Early season until 3 July, peak season 4 July to 29 August."
+   },
+   "sources": [
+    "https://www.lesarcs.com/en/what-there-do-les-arcs/summer-activities-les-arcs/les-arcs-peisey-vallandry-bike-park"
+   ]
+  },
+  "bp-bike-park-la-clusaz": {
+   "saison": 2026,
+   "debut": "2026-07-01",
+   "fin": "2026-08-30",
+   "periode": {
+    "fr": "Aussi les week-ends du 13 juin au 20 septembre.",
+    "en": "Also weekends from 13 June to 20 September."
+   },
+   "horaires": {
+    "fr": "9 h 30 – 17 h 30",
+    "en": "9:30am – 5:30pm"
+   },
+   "forfait": [
+    {
+     "fr": "Journée adulte (15 ans et +)",
+     "en": "Adult day pass (15+)",
+     "prix": 23.5
+    },
+    {
+     "fr": "Journée junior 5-14 ans",
+     "en": "Junior day pass 5-14",
+     "prix": 19
+    }
+   ],
+   "webcam": "https://www.laclusaz.com/webcams/",
+   "sources": [
+    "https://www.laclusaz.com/en/mountain-bike/bikepark/",
+    "https://forfait.laclusaz.com/en/forfaits-vtt"
+   ]
+  },
+  "bp-bike-park-pra-loup": {
+   "saison": 2026,
+   "debut": "2026-07-04",
+   "fin": "2026-08-30",
+   "forfait": [
+    {
+     "fr": "Demi-journée",
+     "en": "Half day",
+     "prix": 19.8
+    }
+   ],
+   "webcam": "https://www.praloup.com/webcams/",
+   "note": {
+    "fr": "Accès l’été par le télémix de la Clappe depuis Pra-Loup 1600.",
+    "en": "Summer access via the Clappe gondola from Pra-Loup 1600."
+   },
+   "sources": [
+    "https://www.praloup.com/wp-content/uploads/2026/04/brochure-ete-2026.pdf"
+   ]
+  },
+  "bp-bike-park-les-orres": {
+   "saison": 2026,
+   "debut": "2026-06-20",
+   "fin": "2026-08-30",
+   "periode": {
+    "fr": "Aussi les 13-14 juin et les week-ends des 5-6 et 12-13 septembre.",
+    "en": "Also 13-14 June and the weekends of 5-6 and 12-13 September."
+   },
+   "horaires": {
+    "fr": "9 h – 17 h (week-ends d’ouverture)",
+    "en": "9am – 5pm (opening weekends)"
+   },
+   "forfait": [
+    {
+     "fr": "Journée (prix public)",
+     "en": "Day pass (standard price)",
+     "prix": 28
+    },
+    {
+     "fr": "4 heures (prix public)",
+     "en": "4 hours (standard price)",
+     "prix": 25.5
+    }
+   ],
+   "webcam": "https://www.lesorres.com/en/webcams",
+   "note": {
+    "fr": "−10 % en achetant en ligne 48 h à l’avance.",
+    "en": "10% off when bought online 48 hours ahead."
+   },
+   "sources": [
+    "https://www.lesorres.com/en/activities-and-entertainment/entertainment-program/opening-les-orres-bike-park"
+   ]
+  },
+  "bp-bike-park-chamrousse": {
+   "saison": 2026,
+   "debut": "2026-07-04",
+   "fin": "2026-08-30",
+   "periode": {
+    "fr": "Aussi les week-ends du 6 au 28 juin ; télésiège de la Bérangère du 5 au 27 septembre (selon météo).",
+    "en": "Also weekends from 6 to 28 June; Bérangère chairlift 5 to 27 September (weather permitting)."
+   },
+   "horaires": {
+    "fr": "Télécabine de la Croix 9 h 15 – 17 h",
+    "en": "Croix gondola 9:15am – 5pm"
+   },
+   "webcam": "https://www.chamrousse.com/webcams.html",
+   "sources": [
+    "https://en.chamrousse.com/mtb-tracks-lifts-opening.html"
+   ]
+  },
+  "bp-bike-park-orcieres": {
+   "saison": 2026,
+   "debut": "2026-07-04",
+   "fin": "2026-08-30",
+   "webcam": "https://www.orcieres.com/r/leaflet/webcams/",
+   "sources": [
+    "https://provence-alpes-cotedazur.com/en/offres/champsaur-mtb-school-orcieres-en-2863996",
+    "https://www.orcieres.com/en/activities/summer/mtb/bike-park/"
+   ]
+  },
+  "bp-bike-park-saint-lary": {
+   "saison": 2026,
+   "debut": "2026-07-04",
+   "fin": "2026-08-30",
+   "periode": {
+    "fr": "Pré-ouverture les 27 et 28 juin (télésiège des Bouleaux seul).",
+    "en": "Pre-opening on 27 and 28 June (Bouleaux chairlift only)."
+   },
+   "horaires": {
+    "fr": "10 h – 16 h (dernière montée 15 h 50)",
+    "en": "10am – 4pm (last lift 3:50pm)"
+   },
+   "forfait": [
+    {
+     "fr": "Journée bike park (à partir de)",
+     "en": "Bike park day pass (from)",
+     "prix": 22.5
+    }
+   ],
+   "webcam": "https://www.saintlary.com/hiver/en-live/webcams/",
+   "sources": [
+    "https://saint-lary.altiservice.com/en/ski-passes/bikepark/",
+    "https://www.pyrenees2vallees.com/sites/default/files/2026-06/Remont%C3%A9es%20m%C3%A9caniques%20%C3%A9t%C3%A9%202026.pdf"
+   ]
+  },
+  "bp-super-vtt-bike-park-super-besse": {
+   "saison": 2026,
+   "debut": "2026-06-20",
+   "fin": "2026-09-13",
+   "horaires": {
+    "fr": "Horaires du téléphérique",
+    "en": "Same hours as the cable car"
+   },
+   "forfait": [
+    {
+     "fr": "Journée adulte (16 ans et +)",
+     "en": "Adult day pass (16+)",
+     "prix": 28.5
+    },
+    {
+     "fr": "Journée enfant 5-15 ans",
+     "en": "Child day pass 5-15",
+     "prix": 14.7
+    },
+    {
+     "fr": "4 heures adulte",
+     "en": "4 hours adult",
+     "prix": 19.9
+    }
+   ],
+   "webcam": "https://www.sancy.com/pratique/webcams/",
+   "sources": [
+    "https://www.sancy.com/fr/fiche/equipement/super-vtt-super-besse_TFO4717734/"
+   ]
+  },
+  "bp-bike-park-le-lioran": {
+   "saison": 2026,
+   "debut": "2026-06-13",
+   "fin": "2026-09-13",
+   "periode": {
+    "fr": "Aussi les week-ends de l’Ascension et de la Pentecôte.",
+    "en": "Also the Ascension and Whitsun weekends."
+   },
+   "webcam": "https://www.lelioran.com/hiver/webcam/",
+   "sources": [
+    "https://www.hautesterrestourisme.fr/en/fiche/domaine-skiable/bike-park-du-lioran-le-lioran_TFO4703806/",
+    "https://www.lelioran.com/guide-ete-26/"
+   ]
+  },
+  "bp-bike-park-metabief": {
+   "saison": 2026,
+   "debut": "2026-06-27",
+   "fin": "2026-08-30",
+   "periode": {
+    "fr": "Week-ends et jours fériés en mai-juin et en septembre, fermeture le 27 septembre.",
+    "en": "Weekends and bank holidays in May-June and September, closing on 27 September."
+   },
+   "horaires": {
+    "fr": "Télésiège du Morond 9 h 30 – 17 h 30",
+    "en": "Morond chairlift 9:30am – 5:30pm"
+   },
+   "sources": [
+    "https://www.jds.fr/sports/dernier-jour-d-ouverture-station-de-metabief-1759372_A",
+    "https://en.destination-haut-doubs.com/bike-park-de-metabief-vtt-de-descente.html"
+   ]
+  },
+  "bp-bike-park-la-bresse": {
+   "saison": 2026,
+   "debut": "2026-07-06",
+   "fin": "2026-08-31",
+   "periode": {
+    "fr": "Aussi les week-ends du 1er mai au 20 septembre.",
+    "en": "Also weekends from 1 May to 20 September."
+   },
+   "horaires": {
+    "fr": "9 h 45 – 17 h 30",
+    "en": "9:45am – 5:30pm"
+   },
+   "webcam": "https://www.labresse.net/nos-webcams/",
+   "sources": [
+    "https://booking.labresse.net/bikepark-la-bresse-hohneck-labellemontagne.html"
+   ]
+  },
+  "bp-bike-park-du-lac-blanc": {
+   "saison": 2026,
+   "webcam": "https://www.lac-blanc.com/hiver/ski-et-snowboard/webcams-pistes-ski-vosges/",
+   "note": {
+    "fr": "Avenir incertain : fermeture annoncée après la saison 2026. Vérifie sur le site officiel avant d’y aller.",
+    "en": "Uncertain future: closure announced after the 2026 season. Check the official website before you go."
+   },
+   "sources": [
+    "https://www.vojomag.com/news/decryptage-est-ce-vraiment-la-fin-du-vtt-au-bike-park-du-lac-blanc/",
+    "https://www.lac-blanc.com/ete/velo-vtt-vosges/bike-park-dh-descente/"
+   ]
+  },
+  "bp-vars-bike-park": {
+   "saison": 2026,
+   "note": {
+    "fr": "Depuis le 4 juillet 2026, domaine VTT relié Vars – Risoul « Forêt Verte 360 » (360 km, 6 télésièges, un seul forfait), réservé aux bons pilotes.",
+    "en": "Since 4 July 2026, linked Vars – Risoul MTB area “Forêt Verte 360” (360 km, 6 chairlifts, one pass), for skilled riders."
+   },
+   "sources": [
+    "https://www.vars.com/summer/what-to-do-on-site/the-estate/the-vars-bike-park-2/"
+   ]
+  },
+  "bp-bike-park-risoul": {
+   "saison": 2026,
+   "note": {
+    "fr": "Depuis le 4 juillet 2026, domaine VTT relié Vars – Risoul « Forêt Verte 360 » (360 km, 6 télésièges, un seul forfait), réservé aux bons pilotes.",
+    "en": "Since 4 July 2026, linked Vars – Risoul MTB area “Forêt Verte 360” (360 km, 6 chairlifts, one pass), for skilled riders."
+   },
+   "sources": [
+    "https://www.vars.com/summer/what-to-do-on-site/the-estate/the-vars-bike-park-2/"
+   ]
+  }
+ }
+}
