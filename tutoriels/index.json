@@ -1278,35 +1278,43 @@
   },
   "pumper": {
    "title": "Pumper",
-   "video": "coach/pumper.mp4?v=1",
-   "sec": 15,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/pumper.jpg?v=1"
+   "video": "coach/pumper-f.mp4?v=4",
+   "sec": 29,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet.",
+   "poster": "coach/pumper.jpg?v=4",
+   "videoH": "coach/pumper-h.mp4?v=4",
+   "mb": 16.5
   },
   "Pumper": {
    "title": "Pumper",
-   "video": "coach/pumper.mp4?v=1",
-   "sec": 15,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/pumper.jpg?v=1"
+   "video": "coach/pumper-f.mp4?v=4",
+   "sec": 29,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet.",
+   "poster": "coach/pumper.jpg?v=4",
+   "videoH": "coach/pumper-h.mp4?v=4",
+   "mb": 16.5
   },
   "racines-pierriers": {
    "title": "Racines et pierriers",
-   "video": "coach/racines-pierriers.mp4?v=1",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/racines-pierriers.jpg?v=1"
+   "video": "coach/racines-pierriers-f.mp4?v=4",
+   "sec": 31,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet.",
+   "poster": "coach/racines-pierriers.jpg?v=4",
+   "videoH": "coach/racines-pierriers-h.mp4?v=4",
+   "mb": 12.8
   },
   "Passer des racines et pierriers": {
    "title": "Racines et pierriers",
-   "video": "coach/racines-pierriers.mp4?v=1",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/racines-pierriers.jpg?v=1"
+   "video": "coach/racines-pierriers-f.mp4?v=4",
+   "sec": 31,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet.",
+   "poster": "coach/racines-pierriers.jpg?v=4",
+   "videoH": "coach/racines-pierriers-h.mp4?v=4",
+   "mb": 12.8
   },
   "repetitions-cote": {
    "title": "Répétitions en côte",
@@ -1827,6 +1835,66 @@
    "poster": "coach/pump-manual.jpg?v=4",
    "sec": 23,
    "mb": 10.3,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet."
+  },
+  "pump-position": {
+   "title": "Position active",
+   "video": "coach/pump-position-f.mp4?v=4",
+   "videoH": "coach/pump-position-h.mp4?v=4",
+   "poster": "coach/pump-position.jpg?v=4",
+   "sec": 22,
+   "mb": 12.5,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet."
+  },
+  "pump-pumper": {
+   "title": "Pumper sans pédaler",
+   "video": "coach/pump-pumper-f.mp4?v=4",
+   "videoH": "coach/pump-pumper-h.mp4?v=4",
+   "poster": "coach/pump-pumper.jpg?v=4",
+   "sec": 30,
+   "mb": 16.8,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet."
+  },
+  "pump-tour-chrono": {
+   "title": "Tour chronométré",
+   "video": "coach/pump-tour-chrono-f.mp4?v=4",
+   "videoH": "coach/pump-tour-chrono-h.mp4?v=4",
+   "poster": "coach/pump-tour-chrono.jpg?v=4",
+   "sec": 25,
+   "mb": 14.5,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet."
+  },
+  "pump-virage": {
+   "title": "Virages relevés",
+   "video": "coach/pump-virage-f.mp4?v=4",
+   "videoH": "coach/pump-virage-h.mp4?v=4",
+   "poster": "coach/pump-virage.jpg?v=4",
+   "sec": 25,
+   "mb": 7.9,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet."
+  },
+  "rando-braquet": {
+   "title": "Choisir son braquet",
+   "video": "coach/rando-braquet-f.mp4?v=4",
+   "videoH": "coach/rando-braquet-h.mp4?v=4",
+   "poster": "coach/rando-braquet.jpg?v=4",
+   "sec": 23,
+   "mb": 7.9,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet."
+  },
+  "rando-descente-controle": {
+   "title": "Redescendre en contrôle",
+   "video": "coach/rando-descente-controle-f.mp4?v=4",
+   "videoH": "coach/rando-descente-controle-h.mp4?v=4",
+   "poster": "coach/rando-descente-controle.jpg?v=4",
+   "sec": 23,
+   "mb": 7.2,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet."
   }
