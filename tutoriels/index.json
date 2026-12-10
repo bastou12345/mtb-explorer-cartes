@@ -1384,19 +1384,23 @@
   },
   "echauffement": {
    "title": "Échauffement",
-   "video": "coach/echauffement.mp4?v=1",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/echauffement.jpg?v=1"
+   "video": "coach/echauffement-f.mp4?v=4",
+   "sec": 27,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet.",
+   "poster": "coach/echauffement.jpg?v=4",
+   "videoH": "coach/echauffement-h.mp4?v=4",
+   "mb": 11.5
   },
   "warmup": {
    "title": "Échauffement",
-   "video": "coach/echauffement.mp4?v=1",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/echauffement.jpg?v=1"
+   "video": "coach/echauffement-f.mp4?v=4",
+   "sec": 27,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet.",
+   "poster": "coach/echauffement.jpg?v=4",
+   "videoH": "coach/echauffement-h.mp4?v=4",
+   "mb": 11.5
   },
   "manual": {
    "title": "Manual (roue arrière)",
