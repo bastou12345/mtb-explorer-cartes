@@ -80,7 +80,11 @@
    "source": "https://www.fise.fr/fr",
    "accroche": "Le festival des sports extrêmes : BMX, slopestyle, dirt",
    "accrocheEn": "Extreme sports festival: BMX, slopestyle, dirt",
-   "credit": "Visuel MTB Explorer · infos : www.fise.fr"
+   "credit": "Visuel MTB Explorer · infos : www.fise.fr",
+   "derniere": {
+    "debut": "2026-05-13",
+    "fin": "2026-05-17"
+   }
   },
   {
    "id": "roc-laissagais-2027",
@@ -107,7 +111,11 @@
    "source": "https://www.roclaissagais.com/",
    "accroche": "Rando et marathon VTT mythiques de l'Aveyron",
    "accrocheEn": "Legendary MTB ride and marathon in Aveyron",
-   "credit": "Visuel MTB Explorer · infos : www.roclaissagais.com"
+   "credit": "Visuel MTB Explorer · infos : www.roclaissagais.com",
+   "derniere": {
+    "debut": "2026-05-23",
+    "fin": "2026-05-24"
+   }
   },
   {
    "id": "cdm-les-gets-2027",
@@ -161,7 +169,11 @@
    "source": "https://www.les2alpes.com/summer/discover/a-lively-resort/summer-highlights/mountain-of-hell/",
    "accroche": "Départ en masse depuis le glacier, 2 500 m de descente",
    "accrocheEn": "Mass start from the glacier, 2,500 m of descent",
-   "credit": "Visuel MTB Explorer · infos : www.les2alpes.com"
+   "credit": "Visuel MTB Explorer · infos : www.les2alpes.com",
+   "derniere": {
+    "debut": "2026-06-18",
+    "fin": "2026-06-21"
+   }
   },
   {
    "id": "pass-portes-du-soleil-2027",
@@ -268,7 +280,11 @@
    "source": "https://uk.bike-oisans.com/agenda/megavalanche/",
    "accroche": "Départ du glacier du Pic Blanc, la course de légende",
    "accrocheEn": "Start on the Pic Blanc glacier, the legendary race",
-   "credit": "Visuel MTB Explorer · infos : uk.bike-oisans.com"
+   "credit": "Visuel MTB Explorer · infos : uk.bike-oisans.com",
+   "derniere": {
+    "debut": "2026-07-10",
+    "fin": "2026-07-12"
+   }
   },
   {
    "id": "mondiaux-haute-savoie-2027",
@@ -323,7 +339,11 @@
    "source": "https://www.la-forestiere.com/",
    "accroche": "Raid VTT mythique à travers le Jura",
    "accrocheEn": "Legendary MTB raid across the Jura",
-   "credit": "Visuel MTB Explorer · infos : www.la-forestiere.com"
+   "credit": "Visuel MTB Explorer · infos : www.la-forestiere.com",
+   "derniere": {
+    "debut": "2026-09-19",
+    "fin": "2026-09-20"
+   }
   },
   {
    "id": "transvolcanique-2027",
@@ -350,7 +370,11 @@
    "source": "https://www.transvolcanique.com/",
    "accroche": "Traversée VTT des volcans d'Auvergne",
    "accrocheEn": "MTB crossing of the Auvergne volcanoes",
-   "credit": "Visuel MTB Explorer · infos : www.transvolcanique.com"
+   "credit": "Visuel MTB Explorer · infos : www.transvolcanique.com",
+   "derniere": {
+    "debut": "2026-09-19",
+    "fin": "2026-09-20"
+   }
   },
   {
    "id": "transvesubienne-2027",
@@ -376,7 +400,11 @@
    "source": "https://www.finishers.com/fr/course/transvesubienne",
    "accroche": "Le marathon enduro légendaire, des montagnes à la mer",
    "accrocheEn": "The legendary enduro marathon, from the mountains to the sea",
-   "credit": "Visuel MTB Explorer · infos : cotedazurfrance.com"
+   "credit": "Visuel MTB Explorer · infos : cotedazurfrance.com",
+   "derniere": {
+    "debut": "2026-10-03",
+    "fin": "2026-10-04"
+   }
   },
   {
    "id": "roc-azur-2027",

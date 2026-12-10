@@ -1,0 +1,1805 @@
+{
+ "version": 1,
+ "maj": "2026-12-10",
+ "licence": "Sélection MTB Explorer. Chiffres et dates d'ouverture : sources officielles citées (FFC, départements, offices de tourisme).",
+ "sorties": [
+  {
+   "id": "gt-morvan",
+   "nom": "Grande Traversée du Morvan",
+   "region": "Bourgogne-Franche-Comté",
+   "massif": "Morvan",
+   "type": "traversee",
+   "km": 248,
+   "dplus": 4384,
+   "jours": "7",
+   "disciplines": [
+    "vtt",
+    "vttae"
+   ],
+   "niveau": "sportif",
+   "points": [
+    {
+     "ville": "Avallon",
+     "lat": 47.49,
+     "lon": 3.908
+    },
+    {
+     "ville": "Autun",
+     "lat": 46.951,
+     "lon": 4.299
+    }
+   ],
+   "ouvert": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "ideal": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "accroche": "D'Avallon à Autun par les grands lacs du Morvan et le Haut-Folin, toit de la Bourgogne.",
+   "accrocheEn": "From Avallon to Autun via the Morvan lakes and Haut-Folin, Burgundy's highest point.",
+   "ouverture": "Ouvert toute l'année",
+   "ouvertureEn": "Open all year",
+   "site": "https://www.morvanvtt.fr",
+   "sources": [
+    "https://vtt.tourisme-alpes-haute-provence.com/wp-content/uploads/2023/04/GTVTT_2023_V2.pdf"
+   ]
+  },
+  {
+   "id": "gtj",
+   "nom": "Grande Traversée du Jura (GTJ)",
+   "region": "Bourgogne-Franche-Comté",
+   "massif": "Jura",
+   "type": "traversee",
+   "km": 415,
+   "dplus": 7900,
+   "jours": "2 à 7",
+   "disciplines": [
+    "vtt",
+    "vttae"
+   ],
+   "niveau": "sportif",
+   "points": [
+    {
+     "ville": "Mandeure",
+     "lat": 47.449,
+     "lon": 6.808
+    },
+    {
+     "ville": "Les Rousses",
+     "lat": 46.485,
+     "lon": 6.063
+    },
+    {
+     "ville": "Culoz",
+     "lat": 45.848,
+     "lon": 5.784
+    }
+   ],
+   "ouvert": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "ideal": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "accroche": "La première des traversées VTT de France : gorges du Doubs, Mont d'Or, Hautes-Combes, Grand Colombier.",
+   "accrocheEn": "France's first long-distance MTB traverse: Doubs gorges, Mont d'Or, Hautes-Combes, Grand Colombier.",
+   "ouverture": "Du 1er mai au 15 octobre, sauf enneigement",
+   "ouvertureEn": "1 May to 15 October, unless snow",
+   "note": "Des portions « GTJ-light » contournent les secteurs difficiles.",
+   "noteEn": "“GTJ-light” sections bypass the hardest parts.",
+   "site": "https://www.gtj.asso.fr",
+   "sources": [
+    "https://vtt.tourisme-alpes-haute-provence.com/wp-content/uploads/2023/04/GTVTT_2023_V2.pdf",
+    "https://www.francevelotourisme.com/itineraire/grande-traversee-du-jura-a-vtt"
+   ]
+  },
+  {
+   "id": "ffc-342",
+   "ffc": 342,
+   "nom": "Grand Tour de Besançon",
+   "region": "Bourgogne-Franche-Comté",
+   "massif": "Doubs",
+   "type": "boucle",
+   "jours": "plusieurs",
+   "disciplines": [
+    "vtt"
+   ],
+   "niveau": "sportif",
+   "points": [
+    {
+     "ville": "Besançon",
+     "lat": 47.229,
+     "lon": 6.042
+    }
+   ],
+   "ouvert": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "ideal": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "accroche": "La plus longue boucle VTT-FFC de Franche-Comté autour de Besançon (circuit rouge).",
+   "accrocheEn": "The longest FFC-marked MTB loop in Franche-Comté, around Besançon (red).",
+   "ouverture": "Ouvert toute l'année",
+   "ouvertureEn": "Open all year",
+   "km": 195,
+   "dplus": 5116,
+   "altMax": 604,
+   "gpx": "https://prod-geotrek-ffc-admin.makina-corpus.net/api/en/treks/342/256_grand_tour_besancon_rouge.gpx",
+   "site": "https://parcours-velo.ffc.fr/trek/342",
+   "sources": [
+    "https://parcours-velo.ffc.fr/trek/342"
+   ]
+  },
+  {
+   "id": "gt-creuse",
+   "nom": "Grande Traversée VTT de la Creuse",
+   "region": "Nouvelle-Aquitaine",
+   "massif": "Creuse",
+   "type": "boucle",
+   "km": 264,
+   "dplus": 4400,
+   "jours": "3 à 10",
+   "disciplines": [
+    "vtt",
+    "vttae"
+   ],
+   "niveau": "accessible",
+   "points": [
+    {
+     "ville": "La Souterraine",
+     "lat": 46.238,
+     "lon": 1.487
+    },
+    {
+     "ville": "Guéret",
+     "lat": 46.171,
+     "lon": 1.872
+    },
+    {
+     "ville": "Aubusson",
+     "lat": 45.956,
+     "lon": 2.168
+    }
+   ],
+   "ouvert": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "ideal": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "accroche": "Boucle depuis la gare de La Souterraine par les Monts de Guéret (264 km), ou grande boucle par Aubusson et Vassivière (421 km, 8 100 m D+).",
+   "accrocheEn": "Loop from La Souterraine station via the Monts de Guéret (264 km), or the big loop via Aubusson and Vassivière (421 km).",
+   "ouverture": "Ouvert toute l'année",
+   "ouvertureEn": "Open all year",
+   "site": "https://www.tourisme-creuse.com/r/leaflet/grande-traversee-vtt/",
+   "sources": [
+    "https://vtt.tourisme-alpes-haute-provence.com/wp-content/uploads/2023/04/GTVTT_2023_V2.pdf"
+   ]
+  },
+  {
+   "id": "gt-pays-basque",
+   "nom": "Grande Traversée VTT du Pays basque",
+   "region": "Nouvelle-Aquitaine",
+   "massif": "Pays basque",
+   "type": "traversee",
+   "km": 220,
+   "dplus": 8200,
+   "jours": "6 à 8",
+   "disciplines": [
+    "vtt",
+    "vttae"
+   ],
+   "niveau": "tres-exigeant",
+   "points": [
+    {
+     "ville": "Saint-Palais",
+     "lat": 43.329,
+     "lon": -1.033
+    },
+    {
+     "ville": "Saint-Jean-Pied-de-Port",
+     "lat": 43.163,
+     "lon": -1.237
+    },
+    {
+     "ville": "Hendaye",
+     "lat": 43.359,
+     "lon": -1.774
+    }
+   ],
+   "ouvert": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "ideal": [
+    4,
+    5,
+    6,
+    9,
+    10
+   ],
+   "accroche": "La montagne basque jusqu'à l'Atlantique : crêtes, panoramas et descentes d'enfer. Exigeante physiquement et techniquement.",
+   "accrocheEn": "The Basque mountains down to the Atlantic: ridges, views and wild descents. Physically and technically demanding.",
+   "ouverture": "Ouvert toute l'année, sauf enneigement",
+   "ouvertureEn": "Open all year, unless snow",
+   "site": "https://www.tourisme64.com",
+   "sources": [
+    "https://vtt.tourisme-alpes-haute-provence.com/wp-content/uploads/2023/04/GTVTT_2023_V2.pdf",
+    "https://www.en-pays-basque.fr/en/sit/la-grande-traversee-vtt-du-pays-basque-sare-a-hendaye/"
+   ]
+  },
+  {
+   "id": "gt-pyrenees-64",
+   "nom": "Grande Traversée VTT des Pyrénées (Béarn – Pays basque)",
+   "region": "Nouvelle-Aquitaine",
+   "massif": "Pyrénées",
+   "type": "traversee",
+   "km": 342,
+   "jours": "9",
+   "disciplines": [
+    "vtt"
+   ],
+   "niveau": "tres-exigeant",
+   "haute": true,
+   "points": [
+    {
+     "ville": "Col d'Aubisque",
+     "lat": 42.977,
+     "lon": -0.339
+    },
+    {
+     "ville": "Hendaye",
+     "lat": 43.359,
+     "lon": -1.774
+    }
+   ],
+   "ouvert": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "ideal": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "accroche": "Du col d'Aubisque à l'océan à Hendaye, en 9 jours de haute montagne pyrénéenne.",
+   "accrocheEn": "From the Col d'Aubisque to the ocean at Hendaye: 9 days of high Pyrenean mountains.",
+   "ouverture": "Haute montagne : selon l'enneigement",
+   "ouvertureEn": "High mountain: depends on snow",
+   "site": "https://www.tourisme64.com/en/your-desires-in-the-64/nature/mountain-biking-in-bearn-pays-basque/the-grande-traversee-des-pyrenees-mountain-bike-race/",
+   "sources": [
+    "https://www.tourisme64.com/en/your-desires-in-the-64/nature/mountain-biking-in-bearn-pays-basque/the-grande-traversee-des-pyrenees-mountain-bike-race/"
+   ]
+  },
+  {
+   "id": "gtmc",
+   "nom": "Grande Traversée du Massif Central (GTMC)",
+   "region": "Auvergne-Rhône-Alpes",
+   "regions": [
+    "Bourgogne-Franche-Comté",
+    "Auvergne-Rhône-Alpes",
+    "Occitanie"
+   ],
+   "massif": "Massif central",
+   "type": "traversee",
+   "km": 1400,
+   "dplus": 25000,
+   "jours": "1 mois, ou séjours de 3 à 7",
+   "disciplines": [
+    "vtt",
+    "vttae"
+   ],
+   "niveau": "sportif",
+   "points": [
+    {
+     "ville": "Avallon",
+     "lat": 47.49,
+     "lon": 3.908
+    },
+    {
+     "ville": "Clermont-Ferrand",
+     "lat": 45.778,
+     "lon": 3.087
+    },
+    {
+     "ville": "Le Puy-en-Velay",
+     "lat": 45.043,
+     "lon": 3.885
+    },
+    {
+     "ville": "Millau",
+     "lat": 44.098,
+     "lon": 3.078
+    },
+    {
+     "ville": "Mont Aigoual",
+     "lat": 44.121,
+     "lon": 3.581
+    },
+    {
+     "ville": "Agde",
+     "lat": 43.311,
+     "lon": 3.476
+    }
+   ],
+   "ouvert": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "ideal": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "accroche": "La plus longue Grande Traversée de France, du Morvan à la Méditerranée : volcans d'Auvergne, Aigoual, Navacelles, Causses, Salagou. Se fait par tronçons.",
+   "accrocheEn": "France's longest MTB traverse, from the Morvan to the Mediterranean: Auvergne volcanoes, Aigoual, Causses, Salagou. Ride it in sections.",
+   "ouverture": "Ouvert toute l'année, selon l'enneigement",
+   "ouvertureEn": "Open all year, depending on snow",
+   "site": "https://www.la-gtmc.com",
+   "sources": [
+    "https://vtt.tourisme-alpes-haute-provence.com/wp-content/uploads/2023/04/GTVTT_2023_V2.pdf",
+    "https://www.francevelotourisme.com/itineraire/grande-traversee-du-massif-central-a-vtt"
+   ]
+  },
+  {
+   "id": "gt-haute-loire",
+   "nom": "Grande Traversée de la Haute-Loire à VTT",
+   "region": "Auvergne-Rhône-Alpes",
+   "massif": "Velay, Mézenc",
+   "type": "traversee",
+   "km": 620,
+   "dplus": 13000,
+   "jours": "10 à 14",
+   "disciplines": [
+    "vtt",
+    "vttae"
+   ],
+   "niveau": "sportif",
+   "points": [
+    {
+     "ville": "Aurec-sur-Loire",
+     "lat": 45.37,
+     "lon": 4.2
+    },
+    {
+     "ville": "Brioude",
+     "lat": 45.294,
+     "lon": 3.384
+    },
+    {
+     "ville": "Le Puy-en-Velay",
+     "lat": 45.043,
+     "lon": 3.885
+    }
+   ],
+   "ouvert": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "ideal": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "accroche": "Plus de 600 km à travers 10 sites VTT-FFC, comme un Tour de France, avec hébergements « Respirando ».",
+   "accrocheEn": "Over 600 km through 10 FFC MTB areas, like a Tour de France, with bike-friendly lodges.",
+   "ouverture": "De mars à novembre, selon l'enneigement",
+   "ouvertureEn": "March to November, depending on snow",
+   "site": "https://www.myhauteloire.fr",
+   "sources": [
+    "https://vtt.tourisme-alpes-haute-provence.com/wp-content/uploads/2023/04/GTVTT_2023_V2.pdf"
+   ]
+  },
+  {
+   "id": "gt-rhone",
+   "nom": "Grande Traversée du Rhône (GTR)",
+   "region": "Auvergne-Rhône-Alpes",
+   "massif": "Beaujolais, Monts du Lyonnais, Pilat",
+   "type": "traversee",
+   "km": 233,
+   "dplus": 7000,
+   "jours": "4 à 8",
+   "disciplines": [
+    "vtt",
+    "vttae"
+   ],
+   "niveau": "sportif",
+   "points": [
+    {
+     "ville": "Beaujeu",
+     "lat": 46.154,
+     "lon": 4.587
+    },
+    {
+     "ville": "Condrieu",
+     "lat": 45.463,
+     "lon": 4.767
+    }
+   ],
+   "ouvert": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "ideal": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "accroche": "Du Beaujolais à Condrieu : singles, vignobles et vergers, avec une version « light » plus douce.",
+   "accrocheEn": "From Beaujolais to Condrieu: singletrack, vineyards and orchards, with a gentler “light” version.",
+   "ouverture": "Ouvert toute l'année, de préférence de mars à novembre",
+   "ouvertureEn": "Open all year, best March to November",
+   "site": "https://www.rhone.fr",
+   "sources": [
+    "https://vtt.tourisme-alpes-haute-provence.com/wp-content/uploads/2023/04/GTVTT_2023_V2.pdf"
+   ]
+  },
+  {
+   "id": "ffc-858",
+   "ffc": 858,
+   "nom": "Grand Tour des Monts du Lyonnais",
+   "region": "Auvergne-Rhône-Alpes",
+   "massif": "Monts du Lyonnais",
+   "type": "boucle",
+   "jours": "plusieurs",
+   "disciplines": [
+    "vtt"
+   ],
+   "niveau": "sportif",
+   "points": [
+    {
+     "ville": "Monts du Lyonnais",
+     "lat": 45.672,
+     "lon": 4.755
+    }
+   ],
+   "ouvert": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "ideal": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "accroche": "La grande itinérance des Monts du Lyonnais, reliée à la Grande Traversée du Rhône.",
+   "accrocheEn": "The big Monts du Lyonnais tour, linked to the Grande Traversée du Rhône.",
+   "ouverture": "Ouvert toute l'année",
+   "ouvertureEn": "Open all year",
+   "km": 181,
+   "dplus": 6086,
+   "altMax": 913,
+   "gpx": "https://prod-geotrek-ffc-admin.makina-corpus.net/api/en/treks/858/grand-tour-des-monts-du-lyonnais-2026.gpx",
+   "site": "https://parcours-velo.ffc.fr/trek/858",
+   "sources": [
+    "https://parcours-velo.ffc.fr/trek/858"
+   ]
+  },
+  {
+   "id": "gt-ardeche",
+   "nom": "Grande Traversée de l'Ardèche VTT",
+   "region": "Auvergne-Rhône-Alpes",
+   "massif": "Monts d'Ardèche",
+   "type": "traversee",
+   "km": 310,
+   "dplus": 5569,
+   "jours": "7",
+   "disciplines": [
+    "vtt",
+    "vttae"
+   ],
+   "niveau": "sportif",
+   "points": [
+    {
+     "ville": "Annonay",
+     "lat": 45.24,
+     "lon": 4.671
+    },
+    {
+     "ville": "Les Vans",
+     "lat": 44.405,
+     "lon": 4.131
+    },
+    {
+     "ville": "Vallon-Pont-d'Arc",
+     "lat": 44.407,
+     "lon": 4.394
+    },
+    {
+     "ville": "Bourg-Saint-Andéol",
+     "lat": 44.373,
+     "lon": 4.644
+    }
+   ],
+   "ouvert": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "ideal": [
+    4,
+    5,
+    6,
+    9,
+    10
+   ],
+   "accroche": "D'Annonay à la vallée du Rhône par les Monts d'Ardèche (Géoparc UNESCO), Vallon-Pont-d'Arc et les gorges.",
+   "accrocheEn": "From Annonay to the Rhône valley via the Monts d'Ardèche UNESCO Geopark, Vallon-Pont-d'Arc and the gorges.",
+   "ouverture": "Du 1er avril au 30 octobre, selon l'enneigement",
+   "ouvertureEn": "1 April to 30 October, depending on snow",
+   "site": "https://www.francevelotourisme.com/itineraire/grande-traversee-de-l-ardeche-vtt",
+   "sources": [
+    "https://vtt.tourisme-alpes-haute-provence.com/wp-content/uploads/2023/04/GTVTT_2023_V2.pdf",
+    "https://www.cevennes-ardeche.com/en/?p=7050"
+   ]
+  },
+  {
+   "id": "gt-vercors",
+   "nom": "Grandes Traversées du Vercors (dont les Chemins du Soleil)",
+   "region": "Auvergne-Rhône-Alpes",
+   "massif": "Vercors, Trièves, Diois",
+   "type": "reseau",
+   "km": 760,
+   "dplus": 27900,
+   "jours": "2 à 7",
+   "disciplines": [
+    "vtt",
+    "vttae"
+   ],
+   "niveau": "exigeant",
+   "points": [
+    {
+     "ville": "Grenoble",
+     "lat": 45.188,
+     "lon": 5.724
+    },
+    {
+     "ville": "Villard-de-Lans",
+     "lat": 45.071,
+     "lon": 5.553
+    },
+    {
+     "ville": "Die",
+     "lat": 44.753,
+     "lon": 5.37
+    },
+    {
+     "ville": "Clelles",
+     "lat": 44.828,
+     "lon": 5.62
+    }
+   ],
+   "ouvert": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "ideal": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "accroche": "Grand tour du Vercors (270 km), traversée du Trièves, du Diois (les Chemins du Soleil) et la variante des Hauts-Plateaux, cœur sauvage de la réserve.",
+   "accrocheEn": "The Vercors grand tour (270 km), Trièves and Diois traverses (Chemins du Soleil) and the wild Hauts-Plateaux variant.",
+   "ouverture": "Du 1er avril au 1er novembre, selon les parcours (piémont ou plateau)",
+   "ouvertureEn": "1 April to 1 November, depending on route (foothills or plateau)",
+   "note": "760 km au total avec les liaisons : choisis un des itinéraires.",
+   "noteEn": "760 km in total with links: pick one route.",
+   "site": "https://montourenvercors.com",
+   "sources": [
+    "https://vtt.tourisme-alpes-haute-provence.com/wp-content/uploads/2023/04/GTVTT_2023_V2.pdf"
+   ]
+  },
+  {
+   "id": "ffc-5598",
+   "ffc": 5598,
+   "ffcVttae": 5597,
+   "nom": "Grand Tour des Écrins à VTT",
+   "region": "Auvergne-Rhône-Alpes",
+   "regions": [
+    "Auvergne-Rhône-Alpes",
+    "Provence-Alpes-Côte d'Azur"
+   ],
+   "massif": "Écrins",
+   "type": "boucle",
+   "jours": "11 (VTT) / 16 (VTTAE)",
+   "disciplines": [
+    "vtt",
+    "vttae"
+   ],
+   "niveau": "tres-exigeant",
+   "haute": true,
+   "points": [
+    {
+     "ville": "Le Bourg-d'Oisans",
+     "lat": 45.055,
+     "lon": 6.03
+    },
+    {
+     "ville": "La Grave",
+     "lat": 45.045,
+     "lon": 6.306
+    },
+    {
+     "ville": "Embrun",
+     "lat": 44.551,
+     "lon": 6.484
+    },
+    {
+     "ville": "Gap",
+     "lat": 44.559,
+     "lon": 6.079
+    }
+   ],
+   "ouvert": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "ideal": [
+    7,
+    8,
+    9
+   ],
+   "accroche": "Le tour du Parc national des Écrins : balcons face aux glaciers, Meije et Barre des Écrins, lac de Serre-Ponçon. Réservé aux initiés.",
+   "accrocheEn": "Around the Écrins National Park: balconies facing the glaciers, La Meije, Serre-Ponçon lake. For experienced riders.",
+   "ouverture": "De juin à octobre, selon l'enneigement",
+   "ouvertureEn": "June to October, depending on snow",
+   "note": "VTT interdit dans le cœur du Parc national : reste sur le tracé.",
+   "noteEn": "Bikes are banned in the National Park core: stay on the route.",
+   "site": "https://www.grand-tour-ecrins.fr",
+   "sources": [
+    "https://vtt.tourisme-alpes-haute-provence.com/wp-content/uploads/2023/04/GTVTT_2023_V2.pdf"
+   ],
+   "km": 388,
+   "dplus": 22108,
+   "altMax": 2487,
+   "gpx": "https://prod-geotrek-ffc-admin.makina-corpus.net/api/en/treks/5598/grand-tour-des-ecrins-vtt-grande-traversee-vtt-ffc.gpx",
+   "siteVttae": "https://parcours-velo.ffc.fr/trek/5597"
+  },
+  {
+   "id": "gtha",
+   "nom": "Grande Traversée des Hautes-Alpes à VTT (Alps Epic Track)",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "massif": "Hautes-Alpes",
+   "type": "traversee",
+   "km": 350,
+   "dplus": 17000,
+   "jours": "7 à 10",
+   "disciplines": [
+    "vtt",
+    "vttae"
+   ],
+   "niveau": "tres-exigeant",
+   "haute": true,
+   "points": [
+    {
+     "ville": "La Grave",
+     "lat": 45.045,
+     "lon": 6.306
+    },
+    {
+     "ville": "Briançon",
+     "lat": 44.898,
+     "lon": 6.636
+    },
+    {
+     "ville": "Gap",
+     "lat": 44.559,
+     "lon": 6.079
+    },
+    {
+     "ville": "Laragne-Montéglin",
+     "lat": 44.316,
+     "lon": 5.822
+    }
+   ],
+   "ouvert": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "ideal": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "accroche": "La Grande Traversée la plus haute de France : des glaciers de La Grave à la lavande de Laragne, par les balcons de Serre-Ponçon.",
+   "accrocheEn": "France's highest MTB traverse: from La Grave's glaciers to Laragne's lavender, via the Serre-Ponçon balconies.",
+   "ouverture": "Du 1er mai au 15 octobre, selon l'enneigement",
+   "ouvertureEn": "1 May to 15 October, depending on snow",
+   "site": "https://www.hautes-alpes.net",
+   "sources": [
+    "https://vtt.tourisme-alpes-haute-provence.com/wp-content/uploads/2023/04/GTVTT_2023_V2.pdf"
+   ]
+  },
+  {
+   "id": "ffc-2535",
+   "ffc": 2535,
+   "nom": "Grand Tour VTT du Queyras",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "massif": "Queyras",
+   "type": "boucle",
+   "jours": "plusieurs",
+   "disciplines": [
+    "vtt"
+   ],
+   "niveau": "tres-exigeant",
+   "haute": true,
+   "points": [
+    {
+     "ville": "Queyras",
+     "lat": 44.768,
+     "lon": 6.814
+    }
+   ],
+   "ouvert": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "ideal": [
+    7,
+    8,
+    9
+   ],
+   "accroche": "Le tour du Queyras en altitude (point haut vers 2 700 m), l'un des plus gros D+ des circuits FFC.",
+   "accrocheEn": "The high-altitude Queyras tour (up to about 2,700 m), one of the biggest climbs of any FFC route.",
+   "ouverture": "Haute montagne : selon l'enneigement",
+   "ouvertureEn": "High mountain: depends on snow",
+   "km": 193,
+   "dplus": 10624,
+   "altMax": 2695,
+   "gpx": "https://prod-geotrek-ffc-admin.makina-corpus.net/api/en/treks/2535/gd_tour_vtt_queyras.gpx",
+   "site": "https://parcours-velo.ffc.fr/trek/2535",
+   "sources": [
+    "https://parcours-velo.ffc.fr/trek/2535"
+   ]
+  },
+  {
+   "id": "ffc-5665",
+   "ffc": 5665,
+   "ffcVttae": 5664,
+   "nom": "Tour du lac de Serre-Ponçon à VTT",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "massif": "Serre-Ponçon",
+   "type": "boucle",
+   "jours": "5 (VTT) / 4 (VTTAE)",
+   "disciplines": [
+    "vtt",
+    "vttae"
+   ],
+   "niveau": "exigeant",
+   "points": [
+    {
+     "ville": "Embrun",
+     "lat": 44.55,
+     "lon": 6.48
+    },
+    {
+     "ville": "Savines-le-Lac",
+     "lat": 44.526,
+     "lon": 6.4
+    }
+   ],
+   "ouvert": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "ideal": [
+    5,
+    6,
+    9,
+    10
+   ],
+   "accroche": "Près de 150 km de monotraces au plus près du lac, roulant à la montée et ludique à la descente.",
+   "accrocheEn": "Nearly 150 km of singletrack hugging the lake: rolling climbs, playful descents.",
+   "ouverture": "Selon l'enneigement en altitude",
+   "ouvertureEn": "Depending on snow at altitude",
+   "km": 156,
+   "dplus": 8460,
+   "altMax": 1633,
+   "gpx": "https://prod-geotrek-ffc-admin.makina-corpus.net/api/en/treks/5665/lac-de-serre-poncon-5-day-mountain-bike-tour.gpx",
+   "site": "https://parcours-velo.ffc.fr/trek/5665",
+   "sources": [
+    "https://parcours-velo.ffc.fr/trek/5665"
+   ],
+   "siteVttae": "https://parcours-velo.ffc.fr/trek/5664"
+  },
+  {
+   "id": "gt-alpes-provence",
+   "nom": "Grande Traversée VTT L'Alpes-Provence",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "massif": "Ubaye, Haute-Provence",
+   "type": "traversee",
+   "km": 300,
+   "dplus": 8500,
+   "jours": "7",
+   "disciplines": [
+    "vtt",
+    "vttae"
+   ],
+   "niveau": "exigeant",
+   "points": [
+    {
+     "ville": "Col de Larche",
+     "lat": 44.423,
+     "lon": 6.893
+    },
+    {
+     "ville": "Barcelonnette",
+     "lat": 44.387,
+     "lon": 6.652
+    },
+    {
+     "ville": "Digne-les-Bains",
+     "lat": 44.093,
+     "lon": 6.236
+    },
+    {
+     "ville": "Manosque",
+     "lat": 43.833,
+     "lon": 5.786
+    }
+   ],
+   "ouvert": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "ideal": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "accroche": "Du col de Larche (Mercantour) à Manosque : alpages, Terres Noires et Haute-Provence, majoritairement en singletrack.",
+   "accrocheEn": "From the Col de Larche (Mercantour) to Manosque: alpine pastures, Terres Noires and Haute-Provence, mostly singletrack.",
+   "ouverture": "Ouvert toute l'année, selon l'enneigement (départ vers 2 000 m)",
+   "ouvertureEn": "Open all year, depending on snow (starts around 2,000 m)",
+   "site": "https://www.francevelotourisme.com/itineraire/grande-traversee-vtt-l-alpes-provence",
+   "sources": [
+    "https://vtt.tourisme-alpes-haute-provence.com/wp-content/uploads/2023/04/GTVTT_2023_V2.pdf"
+   ]
+  },
+  {
+   "id": "gt-transverdon",
+   "nom": "Grande Traversée VTT TransVerdon",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "massif": "Verdon",
+   "type": "traversee",
+   "km": 260,
+   "dplus": 7850,
+   "jours": "6",
+   "disciplines": [
+    "vtt",
+    "vttae"
+   ],
+   "niveau": "exigeant",
+   "points": [
+    {
+     "ville": "Col d'Allos",
+     "lat": 44.297,
+     "lon": 6.592
+    },
+    {
+     "ville": "Castellane",
+     "lat": 43.847,
+     "lon": 6.513
+    },
+    {
+     "ville": "Moustiers-Sainte-Marie",
+     "lat": 43.846,
+     "lon": 6.221
+    },
+    {
+     "ville": "Gréoux-les-Bains",
+     "lat": 43.758,
+     "lon": 5.884
+    }
+   ],
+   "ouvert": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "ideal": [
+    6,
+    7,
+    9,
+    10
+   ],
+   "accroche": "De la source du Verdon au col d'Allos (2 247 m) jusqu'aux lacs : gorges, Moustiers, plateaux. Version VTTAE : 225 km, 5 700 m D+.",
+   "accrocheEn": "From the Verdon's source at the Col d'Allos (2,247 m) down to the lakes: gorges, Moustiers, plateaus. E-bike version 225 km.",
+   "ouverture": "Ouvert toute l'année, selon l'enneigement",
+   "ouvertureEn": "Open all year, depending on snow",
+   "site": "https://www.francevelotourisme.com/itineraire/grande-traversee-vtt-transverdon",
+   "sources": [
+    "https://vtt.tourisme-alpes-haute-provence.com/wp-content/uploads/2023/04/GTVTT_2023_V2.pdf"
+   ]
+  },
+  {
+   "id": "gt-vaucluse",
+   "nom": "Grande Traversée VTT de Vaucluse",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "massif": "Ventoux, Dentelles, Luberon",
+   "type": "traversee",
+   "km": 500,
+   "dplus": 12500,
+   "jours": "2 à 10",
+   "disciplines": [
+    "vtt",
+    "vttae"
+   ],
+   "niveau": "exigeant",
+   "points": [
+    {
+     "ville": "Bollène",
+     "lat": 44.281,
+     "lon": 4.749
+    },
+    {
+     "ville": "Vaison-la-Romaine",
+     "lat": 44.241,
+     "lon": 5.075
+    },
+    {
+     "ville": "Fontaine-de-Vaucluse",
+     "lat": 43.922,
+     "lon": 5.128
+    },
+    {
+     "ville": "Mérindol",
+     "lat": 43.755,
+     "lon": 5.204
+    }
+   ],
+   "ouvert": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "ideal": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "feu": true,
+   "accroche": "Massif d'Uchaux, Mont Ventoux, Dentelles de Montmirail, Monts de Vaucluse et Luberon : physique et technique, pour riders aguerris.",
+   "accrocheEn": "Uchaux, Mont Ventoux, Dentelles de Montmirail, Vaucluse hills and Luberon: physical and technical, for seasoned riders.",
+   "ouverture": "Toute l'année, selon l'enneigement du Ventoux ; accès aux massifs réglementé en été",
+   "ouvertureEn": "All year, depending on snow on the Ventoux; summer access to forests is regulated",
+   "site": "https://www.provence-a-velo.fr",
+   "sources": [
+    "https://vtt.tourisme-alpes-haute-provence.com/wp-content/uploads/2023/04/GTVTT_2023_V2.pdf"
+   ]
+  },
+  {
+   "id": "ffc-560",
+   "ffc": 560,
+   "nom": "Tour du Petit Luberon",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "massif": "Luberon",
+   "type": "boucle",
+   "jours": "1 à 2",
+   "disciplines": [
+    "vtt",
+    "vttae"
+   ],
+   "niveau": "tres-exigeant",
+   "points": [
+    {
+     "ville": "Petit Luberon",
+     "lat": 43.84,
+     "lon": 5.133
+    }
+   ],
+   "ouvert": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "ideal": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "feu": true,
+   "accroche": "Le tour noir du Petit Luberon : dalles calcaires, combes rocailleuses et villages perchés.",
+   "accrocheEn": "The black-graded Petit Luberon loop: limestone slabs, rocky gullies and hilltop villages.",
+   "ouverture": "Toute l'année ; accès aux massifs réglementé en été",
+   "ouvertureEn": "All year; summer access to forests is regulated",
+   "km": 71,
+   "dplus": 2519,
+   "altMax": 709,
+   "gpx": "https://prod-geotrek-ffc-admin.makina-corpus.net/api/en/treks/560/286-tour-du-petit-luberon.gpx",
+   "site": "https://parcours-velo.ffc.fr/trek/560",
+   "sources": [
+    "https://parcours-velo.ffc.fr/trek/560"
+   ]
+  },
+  {
+   "id": "ffc-7284",
+   "ffc": 7284,
+   "ffcVttae": 7492,
+   "nom": "Grande Traversée VTT de l'Hérault (Passa Meridia)",
+   "region": "Occitanie",
+   "massif": "Haut-Languedoc, Larzac",
+   "type": "traversee",
+   "jours": "7 à 10",
+   "disciplines": [
+    "vtt",
+    "vttae"
+   ],
+   "niveau": "sportif",
+   "points": [
+    {
+     "ville": "Lunel",
+     "lat": 43.689,
+     "lon": 4.135
+    },
+    {
+     "ville": "Saint-Guilhem-le-Désert",
+     "lat": 43.733,
+     "lon": 3.549
+    },
+    {
+     "ville": "Lac du Salagou",
+     "lat": 43.65,
+     "lon": 3.383
+    },
+    {
+     "ville": "La Salvetat-sur-Agout",
+     "lat": 43.601,
+     "lon": 2.703
+    }
+   ],
+   "ouvert": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "ideal": [
+    3,
+    4,
+    5,
+    10,
+    11
+   ],
+   "feu": true,
+   "accroche": "De la Petite Camargue au Haut-Languedoc : Saint-Guilhem-le-Désert, Salagou, Caroux. Sans grosse difficulté technique, à faire hors été. Variante sud par le Minervois jusqu'à Carcassonne (471 km).",
+   "accrocheEn": "From the Petite Camargue to the Haut-Languedoc: Saint-Guilhem, Salagou, Caroux. Not very technical; best outside summer.",
+   "ouverture": "Ouvert toute l'année (éviter les mois les plus chauds)",
+   "ouvertureEn": "Open all year (avoid the hottest months)",
+   "site": "https://www.herault-tourisme.com/fr/activites/itinerance-slow-tourisme-herault/itinerance-en-vtt/",
+   "sources": [
+    "https://vtt.tourisme-alpes-haute-provence.com/wp-content/uploads/2023/04/GTVTT_2023_V2.pdf"
+   ],
+   "km": 345,
+   "dplus": 9022,
+   "altMax": 1074,
+   "gpx": "https://prod-geotrek-ffc-admin.makina-corpus.net/api/en/treks/7284/grande-traversee-vtt-de-lherault-sur-passa-meridia-integrale-nord-de-lunel-a-la-salvetat.gpx",
+   "alerte": "(information octobre 2026): pour cause de travaux forestiers, l'itinéraire sera dévié sur l'étape 3 du mois de novembre 2026 au mois d'avril 2027. Fiez-vous au balisage temporaire sur le terrain (déviation par la RD122, route de la Font du Griffe aux Lavagnes).",
+   "alerteMaj": "2026-12-10",
+   "siteVttae": "https://parcours-velo.ffc.fr/trek/7492"
+  },
+  {
+   "id": "gt-ariege",
+   "nom": "Grande Traversée VTT Ariège Pyrénées",
+   "region": "Occitanie",
+   "massif": "Pyrénées ariégeoises",
+   "type": "traversee",
+   "km": 203,
+   "dplus": 4165,
+   "jours": "4 à 6",
+   "disciplines": [
+    "vtt"
+   ],
+   "niveau": "exigeant",
+   "points": [
+    {
+     "ville": "Ax-les-Thermes",
+     "lat": 42.72,
+     "lon": 1.838
+    },
+    {
+     "ville": "Montségur",
+     "lat": 42.875,
+     "lon": 1.832
+    },
+    {
+     "ville": "Mirepoix",
+     "lat": 43.088,
+     "lon": 1.874
+    },
+    {
+     "ville": "Saint-Lizier",
+     "lat": 43.002,
+     "lon": 1.137
+    }
+   ],
+   "ouvert": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "ideal": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "accroche": "Chemin des Bonshommes, château de Montségur, tour du lac de Montbel et grotte du Mas d'Azil : portages, singles et panoramas.",
+   "accrocheEn": "Cathar trail, Montségur castle, Lake Montbel and the Mas d'Azil cave: hike-a-bike, singletrack and views.",
+   "ouverture": "Avril/mai selon l'enneigement pour les 3 étapes de montagne ; toute l'année de Lavelanet à Saint-Lizier",
+   "ouvertureEn": "April/May depending on snow for the 3 mountain stages; all year from Lavelanet to Saint-Lizier",
+   "site": "https://www.ariegepyrenees.com/preparer/faire-du-velo/vtt/grande-traversee-vtt/",
+   "sources": [
+    "https://vtt.tourisme-alpes-haute-provence.com/wp-content/uploads/2023/04/GTVTT_2023_V2.pdf"
+   ]
+  },
+  {
+   "id": "ffc-3133",
+   "ffc": 3133,
+   "nom": "Grand Tour VTT « Traversée du Couserans Ouest »",
+   "region": "Occitanie",
+   "massif": "Couserans",
+   "type": "traversee",
+   "jours": "plusieurs",
+   "disciplines": [
+    "vtt"
+   ],
+   "niveau": "exigeant",
+   "points": [
+    {
+     "ville": "Couserans",
+     "lat": 42.981,
+     "lon": 1.094
+    }
+   ],
+   "ouvert": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "ideal": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "accroche": "L'intégrale de la traversée du Couserans, dans les Pyrénées ariégeoises.",
+   "accrocheEn": "The full Couserans traverse in the Ariège Pyrenees.",
+   "ouverture": "Selon l'enneigement",
+   "ouvertureEn": "Depending on snow",
+   "km": 159,
+   "dplus": 6684,
+   "altMax": 1389,
+   "gpx": "https://prod-geotrek-ffc-admin.makina-corpus.net/api/en/treks/3133/grand-tour-vtt-traversee-du-couserans-ouest-integrale.gpx",
+   "site": "https://parcours-velo.ffc.fr/trek/3133",
+   "sources": [
+    "https://parcours-velo.ffc.fr/trek/3133"
+   ]
+  },
+  {
+   "id": "tmv-vosges",
+   "nom": "Traversée du Massif Vosgien à VTT (TMV®)",
+   "region": "Grand Est",
+   "massif": "Vosges",
+   "type": "traversee",
+   "km": 418,
+   "dplus": 9370,
+   "jours": "14 étapes",
+   "disciplines": [
+    "vtt"
+   ],
+   "niveau": "sportif",
+   "points": [
+    {
+     "ville": "Wissembourg",
+     "lat": 49.037,
+     "lon": 7.946
+    },
+    {
+     "ville": "Saverne",
+     "lat": 48.741,
+     "lon": 7.363
+    },
+    {
+     "ville": "Châtenois",
+     "lat": 48.272,
+     "lon": 7.401
+    },
+    {
+     "ville": "Thann",
+     "lat": 47.807,
+     "lon": 7.103
+    }
+   ],
+   "ouvert": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "ideal": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "accroche": "L'Alsace du nord au sud par les Vosges, de Wissembourg à Thann, balisée par la Ligue d'Alsace de cyclotourisme.",
+   "accrocheEn": "Alsace north to south along the Vosges, Wissembourg to Thann, waymarked by the Alsace cycle-touring league.",
+   "ouverture": "Hors neige sur les sommets",
+   "ouvertureEn": "When the summits are free of snow",
+   "site": "https://www.cyclinginalsace.com/mountain-biking/tmv-crossing-the-vosges-mountains-by-mountain-bike/",
+   "sources": [
+    "https://www.cyclinginalsace.com/mountain-biking/tmv-crossing-the-vosges-mountains-by-mountain-bike/"
+   ]
+  },
+  {
+   "id": "ffc-2851",
+   "ffc": 2851,
+   "nom": "Tour de la baie du Mont-Saint-Michel",
+   "region": "Bretagne",
+   "regions": [
+    "Bretagne",
+    "Normandie"
+   ],
+   "massif": "Baie du Mont-Saint-Michel",
+   "type": "boucle",
+   "jours": "1 à 2",
+   "disciplines": [
+    "vtt",
+    "vttae"
+   ],
+   "niveau": "sportif",
+   "points": [
+    {
+     "ville": "Baie du Mont-Saint-Michel",
+     "lat": 48.534,
+     "lon": -1.561
+    }
+   ],
+   "ouvert": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "ideal": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "accroche": "Le tour de la baie face au Mont-Saint-Michel, sur un circuit VTT-FFC balisé.",
+   "accrocheEn": "Around the bay facing Mont-Saint-Michel on a marked FFC route.",
+   "ouverture": "Ouvert toute l'année",
+   "ouvertureEn": "Open all year",
+   "km": 110,
+   "dplus": 1186,
+   "altMax": 113,
+   "gpx": "https://prod-geotrek-ffc-admin.makina-corpus.net/api/en/treks/2851/tour_de_la_baie_du_mont-saint-michel.gpx",
+   "site": "https://parcours-velo.ffc.fr/trek/2851",
+   "sources": [
+    "https://parcours-velo.ffc.fr/trek/2851"
+   ]
+  },
+  {
+   "id": "ffc-1047",
+   "ffc": 1047,
+   "nom": "Tour du Pays de Quimperlé",
+   "region": "Bretagne",
+   "massif": "Finistère sud",
+   "type": "boucle",
+   "jours": "1 à 3",
+   "disciplines": [
+    "vtt"
+   ],
+   "niveau": "sportif",
+   "points": [
+    {
+     "ville": "Pays de Quimperlé",
+     "lat": 47.97,
+     "lon": -3.71
+    }
+   ],
+   "ouvert": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "ideal": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "accroche": "La plus longue boucle VTT-FFC de Bretagne (circuit noir), entre vallées et forêts du Finistère sud.",
+   "accrocheEn": "Brittany's longest FFC MTB loop (black), through south Finistère valleys and forests.",
+   "ouverture": "Ouvert toute l'année",
+   "ouvertureEn": "Open all year",
+   "km": 163,
+   "dplus": 2929,
+   "altMax": 186,
+   "gpx": "https://prod-geotrek-ffc-admin.makina-corpus.net/api/en/treks/1047/274_noir_1_tour-du-pays-de-quimperle.gpx",
+   "site": "https://parcours-velo.ffc.fr/trek/1047",
+   "sources": [
+    "https://parcours-velo.ffc.fr/trek/1047"
+   ]
+  },
+  {
+   "id": "ffc-3937",
+   "ffc": 3937,
+   "nom": "Tour de la vallée de la Sée",
+   "region": "Normandie",
+   "massif": "Sud-Manche",
+   "type": "boucle",
+   "jours": "1 à 3",
+   "disciplines": [
+    "vtt"
+   ],
+   "niveau": "sportif",
+   "points": [
+    {
+     "ville": "Vallée de la Sée",
+     "lat": 48.697,
+     "lon": -1.211
+    }
+   ],
+   "ouvert": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "ideal": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "accroche": "La plus longue boucle VTT-FFC de Normandie (circuit noir), dans le bocage du sud-Manche.",
+   "accrocheEn": "Normandy's longest FFC MTB loop (black), through the south Manche countryside.",
+   "ouverture": "Ouvert toute l'année",
+   "ouvertureEn": "Open all year",
+   "km": 160,
+   "dplus": 3849,
+   "altMax": 356,
+   "gpx": "https://prod-geotrek-ffc-admin.makina-corpus.net/api/en/treks/3937/27-17-noir-tour-de-la-vallee-de-la-see.gpx",
+   "site": "https://parcours-velo.ffc.fr/trek/3937",
+   "sources": [
+    "https://parcours-velo.ffc.fr/trek/3937"
+   ]
+  },
+  {
+   "id": "ffc-3803",
+   "ffc": 3803,
+   "nom": "Tour des Alpes Mancelles",
+   "region": "Pays de la Loire",
+   "massif": "Alpes Mancelles",
+   "type": "boucle",
+   "jours": "1 à 2",
+   "disciplines": [
+    "vtt"
+   ],
+   "niveau": "sportif",
+   "points": [
+    {
+     "ville": "Alpes Mancelles",
+     "lat": 48.36,
+     "lon": -0.078
+    }
+   ],
+   "ouvert": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "ideal": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "accroche": "Le relief étonnant des « Alpes Mancelles » sur la plus longue boucle VTT-FFC des Pays de la Loire.",
+   "accrocheEn": "The surprising “Alpes Mancelles” hills on the longest FFC loop in Pays de la Loire.",
+   "ouverture": "Ouvert toute l'année",
+   "ouvertureEn": "Open all year",
+   "km": 97,
+   "dplus": 1987,
+   "altMax": 276,
+   "gpx": "https://prod-geotrek-ffc-admin.makina-corpus.net/api/en/treks/3803/40-8-le-tour-des-alpes-mancelles.gpx",
+   "site": "https://parcours-velo.ffc.fr/trek/3803",
+   "sources": [
+    "https://parcours-velo.ffc.fr/trek/3803"
+   ]
+  },
+  {
+   "id": "ffc-1564",
+   "ffc": 1564,
+   "nom": "Grand Tour du Ménétou Sancerrois",
+   "region": "Centre-Val de Loire",
+   "massif": "Sancerrois",
+   "type": "boucle",
+   "jours": "2 à 4",
+   "disciplines": [
+    "vtt"
+   ],
+   "niveau": "sportif",
+   "points": [
+    {
+     "ville": "Sancerrois",
+     "lat": 47.197,
+     "lon": 2.399
+    }
+   ],
+   "ouvert": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "ideal": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "accroche": "La plus longue boucle VTT-FFC du Centre-Val de Loire, à travers les vignobles du Sancerrois.",
+   "accrocheEn": "The longest FFC loop in Centre-Val de Loire, through the Sancerre vineyards.",
+   "ouverture": "Ouvert toute l'année",
+   "ouvertureEn": "Open all year",
+   "km": 193,
+   "dplus": 3441,
+   "altMax": 371,
+   "gpx": "https://prod-geotrek-ffc-admin.makina-corpus.net/api/en/treks/1564/233_rouge_grand_tour_menetou_sancerrois.gpx",
+   "site": "https://parcours-velo.ffc.fr/trek/1564",
+   "sources": [
+    "https://parcours-velo.ffc.fr/trek/1564"
+   ]
+  },
+  {
+   "id": "ffc-3401",
+   "ffc": 3401,
+   "nom": "Grand Raid de Seine-et-Marne",
+   "region": "Île-de-France",
+   "massif": "Seine-et-Marne",
+   "type": "boucle",
+   "jours": "1 à 2",
+   "disciplines": [
+    "vtt"
+   ],
+   "niveau": "sportif",
+   "points": [
+    {
+     "ville": "Seine-et-Marne",
+     "lat": 48.789,
+     "lon": 2.908
+    }
+   ],
+   "ouvert": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "ideal": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "accroche": "Le plus long circuit VTT-FFC d'Île-de-France, en Seine-et-Marne.",
+   "accrocheEn": "The longest FFC MTB route in Île-de-France, in Seine-et-Marne.",
+   "ouverture": "Ouvert toute l'année",
+   "ouvertureEn": "Open all year",
+   "km": 106,
+   "dplus": 1199,
+   "altMax": 164,
+   "gpx": "https://prod-geotrek-ffc-admin.makina-corpus.net/api/en/treks/3401/171-20-grand-raid.gpx",
+   "site": "https://parcours-velo.ffc.fr/trek/3401",
+   "sources": [
+    "https://parcours-velo.ffc.fr/trek/3401"
+   ]
+  }
+ ]
+}
