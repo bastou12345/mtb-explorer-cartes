@@ -24,6 +24,7 @@
   .dot { width: 12px; height: 12px; border-radius: 6px; background: var(--ok); box-shadow: 0 0 0 4px rgba(47,180,90,.25); flex: none; }
   .dot.pause { background: var(--warn); box-shadow: 0 0 0 4px rgba(231,169,59,.25); }
   .dot.off { background: #777; box-shadow: none; }
+  .dot.alarm { background: #E53935; box-shadow: 0 0 0 4px rgba(229,57,53,.3); }
   .state { font-weight: 800; font-size: 16px; }
   .ago { color: var(--muted); font-size: 13px; }
   .figs { display: flex; gap: 18px; margin-top: 8px; font-variant-numeric: tabular-nums; }
@@ -41,6 +42,17 @@
   .rider.pause { background: var(--warn); }
   .rider.old { background: #888; }
   .leaflet-control-attribution { font-size: 10px; }
+  /* Alerte d'immobilité envoyée par l'appli (seb, 10/12) */
+  .alert { position: absolute; z-index: 1002; left: 10px; right: 10px; top: calc(max(10px, env(safe-area-inset-top)) + 54px); display: none; background: #C62828; color: #fff; border-radius: 16px; padding: 14px; box-shadow: 0 8px 28px rgba(0,0,0,.55); animation: pulse 1.2s infinite alternate; }
+  .alert.on { display: block; }
+  .alert.wait { background: #E65100; }
+  .alert h2 { margin: 0 0 6px; font-size: 19px; }
+  .alert p { margin: 4px 0; font-size: 14px; line-height: 1.4; }
+  .alert .btns .btn { background: #fff; color: #C62828; }
+  .alert .btns .btn.ghost { background: rgba(255,255,255,.15); color: #fff; }
+  @keyframes pulse { from { box-shadow: 0 0 0 0 rgba(198,40,40,.7); } to { box-shadow: 0 0 0 14px rgba(198,40,40,0); } }
+  .sound { display: block; width: 100%; margin-top: 10px; background: #2B241F; color: var(--bronze); border: 0; border-radius: 12px; padding: 9px 10px; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; }
+  .rider.alert-on { background: #E53935; box-shadow: 0 0 0 10px rgba(229,57,53,.35); }
 </style>
 </head>
 <body>
@@ -50,9 +62,18 @@
   <div class="brand">MTB <span>EXPLORER</span></div>
   <div class="who"><b id="who">…</b>en direct</div>
 </div>
+<div class="alert" id="alert">
+  <h2 id="alertTitle"></h2>
+  <p id="alertText"></p>
+  <div class="btns">
+    <a class="btn" id="alertGo" href="#" target="_blank" rel="noopener">Y aller</a>
+    <a class="btn ghost" href="tel:112">Appeler le 112</a>
+  </div>
+</div>
 <div class="info" id="info">
   <div class="row"><div class="dot" id="dot"></div><div class="state" id="state">Recherche de la position…</div><div class="ago" id="ago"></div></div>
   <div class="figs" id="figs"></div>
+  <button class="sound" id="sound" type="button">🔔 Activer les alertes sonores (chute, immobilité)</button>
   <div class="btns">
     <button class="btn main" id="center" type="button">Centrer</button>
     <button class="btn" id="base" type="button">Plan</button>
@@ -88,26 +109,68 @@
   var bi = 0; BASES[0].layer.addTo(map);
   $('base').onclick = function () { map.removeLayer(BASES[bi].layer); bi = (bi + 1) % BASES.length; BASES[bi].layer.addTo(map); $('base').textContent = BASES[(bi + 1) % BASES.length].name; };
 
+  // Alertes sonores : un navigateur ne joue un son (et ne montre une notification) qu'après un toucher sur la page.
+  var audio = null, soundOn = false, lastAlertKey = '';
+  $('sound').onclick = function () {
+    try { audio = audio || new (window.AudioContext || window.webkitAudioContext)(); audio.resume(); soundOn = true; } catch (e) { soundOn = false; }
+    try { if (window.Notification && Notification.permission === 'default') Notification.requestPermission(); } catch (e) {}
+    $('sound').textContent = soundOn ? '🔔 Alertes sonores activées' : '🔕 Son indisponible';
+    if (soundOn) beep(1);
+  };
+  var beep = function (n) {
+    if (!audio || !soundOn) return;
+    for (var i = 0; i < n; i++) {
+      var o = audio.createOscillator(), g = audio.createGain(), t0 = audio.currentTime + i * 0.45;
+      o.type = 'square'; o.frequency.value = i % 2 ? 660 : 880; g.gain.value = 0.18;
+      o.connect(g); g.connect(audio.destination); o.start(t0); o.stop(t0 + 0.3);
+    }
+  };
+  var hm = function (t) { var d = new Date(t); return d.getHours() + ' h ' + String(d.getMinutes()).padStart(2, '0'); };
+  var showAlert = function (d) {
+    var a = d.alert;
+    if (!a || !a.state) { $('alert').className = 'alert'; lastAlertKey = ''; if (marker) marker.setIcon(icon('')); return; }
+    var who = d.pseudo || 'Le rider';
+    var min = Math.max(1, Math.round((Date.now() - a.since) / 60000));
+    var sent = a.state === 'sent';
+    $('alert').className = 'alert on' + (sent ? '' : ' wait');
+    $('alertTitle').textContent = sent ? '⚠ ALERTE : ' + who + ' ne répond pas' : '⚠ ' + who + ' ne bouge plus';
+    var where = a.lat != null ? 'Dernière position à ' + hm(a.t || a.since) + (a.acc ? ' (±' + a.acc + ' m)' : '') + '.' : 'Position exacte inconnue : regarde le point sur la carte.';
+    $('alertText').textContent = sent
+      ? 'Aucun mouvement depuis ' + min + ' min et pas de réponse à l’alerte de son téléphone (depuis ' + hm(a.until) + '). ' + where + ' Essaie de l’appeler ; sans réponse, appelle le 112.'
+      : 'Aucun mouvement depuis ' + min + ' min. Son téléphone lui demande s’il va bien. ' + where;
+    var lat = a.lat != null ? a.lat : d.lat, lon = a.lon != null ? a.lon : d.lon;
+    $('alertGo').href = lat != null ? 'https://www.google.com/maps/dir/?api=1&destination=' + lat + ',' + lon : '#';
+    if (marker) marker.setIcon(icon('alert-on'));
+    var key = a.state + a.since;
+    if (key !== lastAlertKey) {
+      lastAlertKey = key;
+      beep(sent ? 6 : 3);
+      try { if (navigator.vibrate) navigator.vibrate(sent ? [400, 200, 400, 200, 400] : [300]); } catch (e) {}
+      try { if (window.Notification && Notification.permission === 'granted') new Notification($('alertTitle').textContent, { body: $('alertText').textContent, tag: 'mtb-alerte', requireInteraction: sent }); } catch (e) {}
+      if (lat != null) { follow = true; map.setView([lat, lon], Math.max(map.getZoom(), 16)); }
+    } else if (sent && Date.now() % 60000 < EVERY) beep(2); // rappel chaque minute tant que l'alerte dure
+  };
+
   var marker = null, trail = L.polyline([], { color: '#F07A2E', weight: 4, opacity: 0.85 }).addTo(map), last = null, follow = true, first = true;
   map.on('dragstart', function () { follow = false; });
   $('center').onclick = function () { follow = true; if (last) map.setView([last.lat, last.lon], Math.max(map.getZoom(), 15)); };
 
-  var val = function (f) { if (!f) return null; if ('doubleValue' in f) return f.doubleValue; if ('integerValue' in f) return Number(f.integerValue); if ('booleanValue' in f) return f.booleanValue; if ('stringValue' in f) return f.stringValue; return null; };
+  var val = function (f) { if (!f) return null; if ('mapValue' in f) { var o = {}, m = f.mapValue.fields || {}; for (var k in m) o[k] = val(m[k]); return o; } if ('doubleValue' in f) return f.doubleValue; if ('integerValue' in f) return Number(f.integerValue); if ('booleanValue' in f) return f.booleanValue; if ('stringValue' in f) return f.stringValue; return null; };
   var ago = function (t) { var s = Math.max(0, Math.round((Date.now() - t) / 1000)); return s < 60 ? 'il y a ' + s + ' s' : s < 3600 ? 'il y a ' + Math.round(s / 60) + ' min' : 'il y a ' + Math.floor(s / 3600) + ' h ' + String(Math.round((s % 3600) / 60)).padStart(2, '0'); };
   var tick = function () {
     if (!last) return;
     var old = Date.now() - last.t > OLD;
-    $('dot').className = 'dot' + (old ? ' off' : last.paused ? ' pause' : '');
-    $('state').textContent = old ? 'Pas de nouvelles récentes' : last.paused ? 'En pause' : 'En train de rouler';
+    $('dot').className = 'dot' + (last.alert ? ' alarm' : old ? ' off' : last.paused ? ' pause' : '');
+    $('state').textContent = last.alert ? 'Immobile : alerte en cours' : old ? 'Pas de nouvelles récentes' : last.paused ? 'En pause' : 'En train de rouler';
     $('ago').textContent = 'position ' + ago(last.t);
-    if (marker) marker.setIcon(icon(old ? 'old' : last.paused ? 'pause' : ''));
+    if (marker) marker.setIcon(icon(last.alert ? 'alert-on' : old ? 'old' : last.paused ? 'pause' : ''));
   };
   var icon = function (k) { return L.divIcon({ className: '', html: '<div class="rider ' + k + '"></div>', iconSize: [22, 22], iconAnchor: [11, 11] }); };
 
   var show = function (d) {
     $('who').textContent = d.pseudo || 'Un rider';
     document.title = (d.pseudo || 'Rider') + ' en direct – MTB Explorer';
-    if (d.lat == null || d.lon == null) { $('state').textContent = 'En attente de la première position…'; return; }
+    if (d.lat == null || d.lon == null) { $('state').textContent = 'En attente de la première position…'; showAlert(d); return; }
     var ll = [d.lat, d.lon];
     if (!last || last.t !== d.t) {
       var pts = trail.getLatLngs(); pts.push(L.latLng(ll)); if (pts.length > 200) pts.shift(); trail.setLatLngs(pts);
@@ -121,6 +184,7 @@
     $('figs').innerHTML = figs.join('');
     $('go').href = 'https://www.google.com/maps/dir/?api=1&destination=' + d.lat + ',' + d.lon;
     tick();
+    showAlert(d);
   };
 
   var fails = 0;
@@ -132,7 +196,7 @@
     }).then(function (j) {
       if (!j || !j.fields) return;
       fails = 0;
-      var f = j.fields, d = { pseudo: val(f.pseudo), lat: val(f.lat), lon: val(f.lon), alt: val(f.alt), kmh: val(f.kmh), t: val(f.t), paused: !!val(f.paused), exp: val(f.exp) };
+      var f = j.fields, d = { pseudo: val(f.pseudo), lat: val(f.lat), lon: val(f.lon), alt: val(f.alt), kmh: val(f.kmh), t: val(f.t), paused: !!val(f.paused), exp: val(f.exp), alert: val(f.alert) };
       if (d.exp && d.exp < Date.now()) { stop('Lien terminé', 'Ce lien de suivi a expiré.'); return; }
       show(d);
     }).catch(function () { fails++; if (fails >= 2) $('ago').textContent = 'connexion perdue, nouvel essai…'; });
