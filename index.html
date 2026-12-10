@@ -1,7 +1,311 @@
-<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Cartes sentiers MTB Explorer</title></head>
-<body style="font-family:sans-serif;max-width:640px;margin:2em auto">
-<h1>Cartes « sentiers » de MTB Explorer</h1>
-<p>Données © <a href="https://www.openstreetmap.org/copyright">les contributeurs d'OpenStreetMap</a>, licence <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a>.</p>
-<p>Liste des régions : <a href="regions.json">regions.json</a></p>
-<p>Application MTB Explorer : <a href="confidentialite/">Politique de confidentialité</a> · <a href="suppression-compte/">Supprimer mon compte</a> · <a href="faq/">Questions fréquentes</a> · <a href="assistance/">Assistance</a> · <a href="ajout-lieu/">Faire ajouter un club ou un lieu</a></p>
-</body></html>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MTB Explorer · la carte et le carnet de bord des riders VTT</title>
+<meta name="description" content="MTB Explorer : les sentiers VTT de France colorés par difficulté, relief 3D, itinéraires qui suivent les chemins, sorties GPS, garage et entretien, coach, calendrier des courses et défis entre amis.">
+<meta name="theme-color" content="#0E0A06">
+<link rel="icon" href="legal/logo.png">
+<link rel="apple-touch-icon" href="app/icone-180.png">
+<link rel="canonical" href="https://bastou12345.github.io/mtb-explorer-cartes/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="MTB Explorer · la carte et le carnet de bord des riders VTT">
+<meta property="og:description" content="Sentiers de France colorés par difficulté, relief 3D, sorties GPS, garage, coach et calendrier des courses.">
+<meta property="og:image" content="https://bastou12345.github.io/mtb-explorer-cartes/site/img/apercu-partage.jpg">
+<meta property="og:url" content="https://bastou12345.github.io/mtb-explorer-cartes/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="site/style.css?v=1">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MobileApplication","name":"MTB Explorer","operatingSystem":"Android","applicationCategory":"SportsApplication","inLanguage":"fr","description":"Carte des sentiers VTT de France, sorties GPS, garage, coach et calendrier des courses.","url":"https://bastou12345.github.io/mtb-explorer-cartes/"}
+</script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="MTB Explorer, accueil"><img src="site/img/logo-titre.png" alt="MTB Explorer" width="178" height="80"></a>
+    <nav aria-label="Sections">
+      <a href="#fonctions">Fonctions</a>
+      <a href="#ecrans">Écrans</a>
+      <a href="#tutoriels">Tutoriels</a>
+      <a href="#gratuit">Gratuit</a>
+      <a href="#faq">Questions</a>
+    </nav>
+    <a class="cta" href="#telecharger">Télécharger</a>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" style="padding:0">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Application VTT · France</span>
+      <h1>La carte et le carnet de bord des <em>riders VTT</em></h1>
+      <p class="lead">Les sentiers de France colorés par difficulté sur un relief 3D, des itinéraires qui suivent les chemins, tes sorties au GPS, ton vélo en 3D avec son entretien, un coach et le calendrier des courses.</p>
+      <div class="btns">
+        <a class="btn primary" href="#telecharger">Télécharger l'appli</a>
+        <a class="btn ghost" href="tutoriels/">Voir les tutoriels vidéo</a>
+      </div>
+      <p class="note">Android : en test, bientôt sur Google Play. iPhone : version web en test, sur invitation.</p>
+    </div>
+    <div class="phone"><img src="site/img/carte.jpg" alt="La carte de MTB Explorer : sentiers et lieux autour du massif de l'Étoile, en relief" width="650" height="1392" fetchpriority="high"></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="chips">
+      <div class="chip"><i></i><b>Toute la France</b><span>Sentiers de toutes les régions de France métropolitaine, issus d'OpenStreetMap.</span></div>
+      <div class="chip"><i></i><b>Relief 3D</b><span>Le massif en relief, avec les altitudes de l'IGN.</span></div>
+      <div class="chip"><i></i><b>GPS écran éteint</b><span>La sortie continue téléphone en poche, même sans réseau.</span></div>
+      <div class="chip"><i></i><b>Sans publicité</b><span>Aucune publicité, aucune revente de tes données.</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="fonctions" class="alt">
+  <div class="wrap">
+    <div class="center">
+      <span class="tag">Fonctions</span>
+      <h2>Tout ce qu'il faut pour rouler, au même endroit</h2>
+      <p class="sub">De la préparation de la sortie au réglage des suspensions, MTB Explorer accompagne le XC, l'enduro, la DH, le VTTAE, le BMX et le pumptrack.</p>
+    </div>
+
+    <div class="feat">
+      <div class="txt">
+        <span class="tag">Carte</span>
+        <h3>Trouve où rouler</h3>
+        <p>Chaque chemin est coloré selon sa difficulté : vert, bleu, rouge, noir. Les pistes DFCI et forestières sont en blanc.</p>
+        <ul>
+          <li>Fonds plan, topo ou satellite, relief 3D réglable.</li>
+          <li>Bike parks, pumptracks, clubs de BMX et zones enduro cliquables, avec un lien vers leur site officiel.</li>
+          <li>Une loupe pour retrouver un lieu, une ville ou un réglage.</li>
+          <li>Avis de la communauté sur la difficulté des pistes.</li>
+        </ul>
+      </div>
+      <div class="shot"><div class="phone sm"><img src="site/img/carte.jpg" alt="Carte des sentiers avec les boutons Itinéraire et Enregistrer" width="650" height="1392" loading="lazy"></div></div>
+    </div>
+
+    <div class="feat rev">
+      <div class="txt">
+        <span class="tag">Itinéraires</span>
+        <h3>Prépare ta boucle</h3>
+        <p>Pose tes points sur la carte : le tracé suit les chemins et affiche son profil d'altitude.</p>
+        <ul>
+          <li>« Prépare un itinéraire » propose des boucles par discipline (XC, VTT, DH, VTTAE), niveau et distance, de 10 à 40 km.</li>
+          <li>Les montées trop raides pour être roulées ressortent en orange, avec un avertissement « à pousser ».</li>
+          <li>Export et import GPX vers ton compteur ou un ami.</li>
+        </ul>
+      </div>
+      <div class="shot"><div class="phone sm"><img src="site/img/itineraire.jpg" alt="Nouvel itinéraire avec points de passage et profil d'altitude" width="650" height="1392" loading="lazy"></div></div>
+    </div>
+
+    <div class="feat">
+      <div class="txt">
+        <span class="tag">Sorties</span>
+        <h3>Enregistre chaque sortie</h3>
+        <p>Un bouton rouge « Enregistrer » et c'est parti. Le GPS continue écran éteint, et la sortie s'arrête seule après 30 minutes sans bouger.</p>
+        <ul>
+          <li>Tracé coloré selon l'allure ou la pente, survol 3D de la sortie.</li>
+          <li>Portions chronométrées reconnues dans toutes tes sorties, avec ton meilleur temps.</li>
+          <li>Reprends ton historique : archive Strava, fichiers Komoot et GPX, montre Garmin.</li>
+        </ul>
+      </div>
+      <div class="shot"><div class="phone sm"><img src="site/img/sortie.jpg" alt="Sortie en cours : chrono et distance en haut de la carte" width="650" height="1392" loading="lazy"></div></div>
+    </div>
+
+    <div class="feat rev">
+      <div class="txt">
+        <span class="tag">Garage</span>
+        <h3>Ton vélo en 3D, entretenu à temps</h3>
+        <p>Choisis ta marque et ton modèle dans un catalogue de plus de 120 marques : ton vélo apparaît en 3D avec son équipement d'origine, modifiable pièce par pièce.</p>
+        <ul>
+          <li>Jauges d'entretien qui se remplissent avec tes heures et tes kilomètres, selon les intervalles des fabricants.</li>
+          <li>Réglages de suspension de départ tirés des tableaux FOX, RockShox, Öhlins et Marzocchi selon ton poids.</li>
+          <li>Carnet d'entretien exportable.</li>
+        </ul>
+      </div>
+      <div class="shot"><div class="phone sm"><img src="site/img/garage.jpg" alt="Garage : vélo en 3D devant un décor de montagne" width="650" height="1392" loading="lazy"></div></div>
+    </div>
+
+    <div class="feat">
+      <div class="txt">
+        <span class="tag">Coach</span>
+        <h3>Un coach qui connaît ta discipline</h3>
+        <p>BMX, pumptrack, DH, enduro, XC, randonnée et VTTAE : conseils, séances et programme qui s'adaptent à tes sorties.</p>
+        <ul>
+          <li>Séances au club de BMX ou au pumptrack le plus proche.</li>
+          <li>Catégories d'âge pour le BMX dès 9 ans, sans exercices risqués pour les plus jeunes.</li>
+          <li>Cardio et zones, bien-être et récupération, vidéos d'exercices.</li>
+        </ul>
+      </div>
+      <div class="shot"><div class="phone sm"><img src="site/img/coach.jpg" alt="Coach BMX : séance au club le plus proche" width="650" height="1392" loading="lazy"></div></div>
+    </div>
+
+    <div class="feat rev">
+      <div class="txt">
+        <span class="tag">Calendrier et défis</span>
+        <h3>Ne rate plus une course</h3>
+        <p>Courses FFC, randonnées VTT des clubs et manifestations, filtrées par discipline et par région, mises à jour chaque lundi.</p>
+        <ul>
+          <li>Un défi de la semaine pour tout le monde, calculé avec le GPS de tes sorties.</li>
+          <li>Des coupes à gagner en roulant, bronze, argent, or et légende, dans ta vitrine.</li>
+        </ul>
+      </div>
+      <div class="shot"><div class="phone sm"><img src="site/img/calendrier.jpg" alt="Calendrier des courses de décembre, filtré par discipline et région" width="650" height="1392" loading="lazy"></div></div>
+    </div>
+
+    <div class="feat">
+      <div class="txt">
+        <span class="tag">Amis et Team</span>
+        <h3>Roule en bande</h3>
+        <p>Publie ta sortie avec une photo ou le dessin du tracé : seuls tes amis acceptés la voient et la commentent.</p>
+        <ul>
+          <li>Départ et arrivée masquables pour protéger ton domicile.</li>
+          <li>Team pour les entraînements en groupe et en DH : le Pisteur chronomètre et filme les passages, le Pilote enregistre ses essais.</li>
+        </ul>
+      </div>
+      <div class="shot"><div class="phone sm"><img src="site/img/amis.jpg" alt="Fil des publications des amis avec le tracé d'une sortie" width="650" height="1392" loading="lazy"></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="ecrans">
+  <div class="wrap">
+    <div class="center">
+      <span class="tag">Écrans</span>
+      <h2>Un aperçu de l'appli</h2>
+      <p class="sub">Captures tirées des tutoriels vidéo. Fais glisser pour en voir plus.</p>
+    </div>
+    <div class="gallery">
+      <figure><div class="phone"><img src="site/img/carte.jpg" alt="" width="650" height="1392" loading="lazy"></div><figcaption>La carte</figcaption></figure>
+      <figure><div class="phone"><img src="site/img/itineraire.jpg" alt="" width="650" height="1392" loading="lazy"></div><figcaption>Un itinéraire</figcaption></figure>
+      <figure><div class="phone"><img src="site/img/sortie.jpg" alt="" width="650" height="1392" loading="lazy"></div><figcaption>Sortie en cours</figcaption></figure>
+      <figure><div class="phone"><img src="site/img/garage.jpg" alt="" width="650" height="1392" loading="lazy"></div><figcaption>Le garage 3D</figcaption></figure>
+      <figure><div class="phone"><img src="site/img/reglages.jpg" alt="" width="650" height="1392" loading="lazy"></div><figcaption>Réglages de suspension</figcaption></figure>
+      <figure><div class="phone"><img src="site/img/coach.jpg" alt="" width="650" height="1392" loading="lazy"></div><figcaption>Le coach</figcaption></figure>
+      <figure><div class="phone"><img src="site/img/calendrier.jpg" alt="" width="650" height="1392" loading="lazy"></div><figcaption>Le calendrier</figcaption></figure>
+      <figure><div class="phone"><img src="site/img/pisteur.jpg" alt="" width="650" height="1392" loading="lazy"></div><figcaption>Le Pisteur</figcaption></figure>
+      <figure><div class="phone"><img src="site/img/amis.jpg" alt="" width="650" height="1392" loading="lazy"></div><figcaption>Les amis</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="tutoriels" class="alt">
+  <div class="wrap">
+    <div class="center">
+      <span class="tag">Tutoriels</span>
+      <h2>Apprends en vidéo</h2>
+      <p class="sub">Chaque écran a sa vidéo courte, sous-titrée, avec une voix au choix.</p>
+    </div>
+    <div class="tutos">
+      <a class="tuto" href="tutoriels/"><img src="tutoriels/premiers-pas.jpg?v=5" alt="" loading="lazy"><span>Premiers pas</span></a>
+      <a class="tuto" href="tutoriels/"><img src="tutoriels/carte.jpg?v=5" alt="" loading="lazy"><span>La carte pas à pas</span></a>
+      <a class="tuto" href="tutoriels/"><img src="tutoriels/sortie.jpg?v=5" alt="" loading="lazy"><span>Enregistrer une sortie</span></a>
+      <a class="tuto" href="tutoriels/"><img src="tutoriels/garage.jpg?v=4" alt="" loading="lazy"><span>Le garage</span></a>
+    </div>
+    <p class="center" style="margin-top:28px"><a class="btn ghost" href="tutoriels/">Tous les tutoriels</a></p>
+  </div>
+</section>
+
+<section id="gratuit">
+  <div class="wrap">
+    <div class="center">
+      <span class="tag">Prix et vie privée</span>
+      <h2>Gratuit, et tes données restent à toi</h2>
+    </div>
+    <div class="grid2">
+      <div class="card hl">
+        <div class="k">Gratuit</div>
+        <h3>L'essentiel ne coûte rien</h3>
+        <p>La carte, l'enregistrement des sorties, l'import de tes anciennes sorties, le garage, le calendrier et les amis sont gratuits. Un abonnement facultatif « MTB Explorer Pro » est prévu plus tard pour certaines fonctions avancées.</p>
+      </div>
+      <div class="card">
+        <div class="k">Vie privée</div>
+        <h3>Rien ne part sans ton accord</h3>
+        <p>Tes sorties, vélos et entretiens restent sur ton téléphone. Seul ce que tu choisis de partager quitte l'appareil, et seuls tes amis acceptés le voient. Aucune publicité, aucune revente.</p>
+        <a class="btn ghost" href="confidentialite/">Politique de confidentialité</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="alt">
+  <div class="wrap" style="max-width:820px">
+    <div class="center">
+      <span class="tag">Questions</span>
+      <h2>Questions fréquentes</h2>
+    </div>
+    <details><summary>MTB Explorer existe-t-il sur iPhone ?</summary><p>Pas encore sur l'App Store. En attendant, une version web gratuite tourne dans Safari, réservée pour l'instant aux testeurs invités. Tu te connectes avec le même compte que sur Android.</p></details>
+    <details><summary>Faut-il du réseau pour enregistrer une sortie ?</summary><p>Non. Le GPS fonctionne sans réseau et la sortie est enregistrée sur le téléphone. Il faut en revanche Internet pour charger la carte, le relief, les itinéraires et le calendrier.</p></details>
+    <details><summary>Puis-je reprendre mes sorties Strava, Komoot ou Garmin ?</summary><p>Oui. L'archive Strava et les fichiers GPX de Komoot s'importent d'un coup, sans doublons. Une montre Garmin se relie une fois, ensuite chaque sortie arrive toute seule.</p></details>
+    <details><summary>D'où viennent les cartes et les sentiers ?</summary><p>Des données libres OpenStreetMap, avec le relief et les altitudes de l'IGN. Une correction faite sur OpenStreetMap arrive dans l'appli à la mise à jour suivante des cartes.</p></details>
+    <details><summary>Qui voit mes sorties ?</summary><p>Personne par défaut. Une sortie ne quitte le téléphone que si tu la partages ou la publies, et seuls tes amis acceptés la voient.</p></details>
+    <p class="center" style="margin-top:26px"><a class="btn ghost" href="faq/">Toutes les questions</a></p>
+  </div>
+</section>
+
+<section id="telecharger">
+  <div class="wrap">
+    <div class="center">
+      <span class="tag">Télécharger</span>
+      <h2>Prêt à rouler ?</h2>
+      <p class="sub">L'appli est en phase de test. Elle arrive bientôt sur Google Play, puis sur l'App Store.</p>
+    </div>
+    <div class="grid3">
+      <div class="card hl">
+        <div class="k">Android</div>
+        <h3>Google Play</h3>
+        <p>En test fermé pour l'instant. La fiche Google Play sera publiée ici dès l'ouverture à tous.</p>
+        <span class="btn ghost" aria-disabled="true" style="opacity:.6;cursor:default">Bientôt sur Google Play</span>
+      </div>
+      <div class="card">
+        <div class="k">iPhone</div>
+        <h3>Version web</h3>
+        <p>Gratuite, dans Safari, pour les testeurs invités. À installer sur l'écran d'accueil depuis le bouton Partager.</p>
+        <a class="btn ghost" href="app/">Ouvrir la version web</a>
+      </div>
+      <div class="card">
+        <div class="k">Aide</div>
+        <h3>Besoin d'un coup de main ?</h3>
+        <p>Tutoriels, questions fréquentes et assistance. Un club ou un lieu manque sur la carte ? Demande son ajout.</p>
+        <a class="btn ghost" href="assistance/">Assistance</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <img src="site/img/logo-titre.png" alt="MTB Explorer" width="178" height="80" style="height:48px;width:auto;margin-bottom:12px">
+        <p style="margin:0">La carte et le carnet de bord des riders VTT.</p>
+      </div>
+      <div>
+        <h4>L'appli</h4>
+        <a href="tutoriels/">Tutoriels vidéo</a>
+        <a href="faq/">Questions fréquentes</a>
+        <a href="assistance/">Assistance</a>
+        <a href="ajout-lieu/">Faire ajouter un club ou un lieu</a>
+        <a href="app/">Version web (iPhone)</a>
+      </div>
+      <div>
+        <h4>Informations</h4>
+        <a href="mentions-legales/">Mentions légales</a>
+        <a href="confidentialite/">Politique de confidentialité</a>
+        <a href="suppression-compte/">Supprimer mon compte</a>
+        <a href="regions.json">Cartes sentiers (données)</a>
+      </div>
+    </div>
+    <p class="credits">Données cartographiques © <a href="https://www.openstreetmap.org/copyright">les contributeurs d'OpenStreetMap</a>, licence <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a>. Relief et altitudes : IGN. Aucune garantie d'exactitude ni de praticabilité des chemins : respecte les accès, les autres usagers et la nature.</p>
+  </div>
+</footer>
+
+</body>
+</html>
