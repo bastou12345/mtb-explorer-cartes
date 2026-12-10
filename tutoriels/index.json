@@ -1130,11 +1130,13 @@
   },
   "respiration-3-expirations": {
    "title": "3 expirations longues",
-   "video": "coach/respiration-3-expirations.mp4?v=2",
-   "sec": 32,
-   "loop": true,
-   "desc": "Le mouvement en boucle, muscles travaillés en orange.",
-   "poster": "coach/respiration-3-expirations.jpg?v=2"
+   "video": "coach/respiration-3-expirations-f.mp4?v=4",
+   "sec": 29,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet.",
+   "poster": "coach/respiration-3-expirations.jpg?v=4",
+   "videoH": "coach/respiration-3-expirations-h.mp4?v=4",
+   "mb": 1.9
   },
   "bunny-hop": {
    "title": "Bunny hop",
@@ -1318,99 +1320,123 @@
   },
   "repetitions-cote": {
    "title": "Répétitions en côte",
-   "video": "coach/repetitions-cote.mp4?v=2",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/repetitions-cote.jpg?v=2"
+   "video": "coach/repetitions-cote-f.mp4?v=4",
+   "sec": 31,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet.",
+   "poster": "coach/repetitions-cote.jpg?v=4",
+   "videoH": "coach/repetitions-cote-h.mp4?v=4",
+   "mb": 11.7
   },
   "Répétitions en côte": {
    "title": "Répétitions en côte",
-   "video": "coach/repetitions-cote.mp4?v=2",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/repetitions-cote.jpg?v=2"
+   "video": "coach/repetitions-cote-f.mp4?v=4",
+   "sec": 31,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet.",
+   "poster": "coach/repetitions-cote.jpg?v=4",
+   "videoH": "coach/repetitions-cote-h.mp4?v=4",
+   "mb": 11.7
   },
   "slalom": {
    "title": "Slalom entre plots",
-   "video": "coach/slalom.mp4?v=1",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/slalom.jpg?v=1"
+   "video": "coach/slalom-f.mp4?v=4",
+   "sec": 31,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet.",
+   "poster": "coach/slalom.jpg?v=4",
+   "videoH": "coach/slalom-h.mp4?v=4",
+   "mb": 10.0
   },
   "Slalom entre plots": {
    "title": "Slalom entre plots",
-   "video": "coach/slalom.mp4?v=1",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/slalom.jpg?v=1"
+   "video": "coach/slalom-f.mp4?v=4",
+   "sec": 31,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet.",
+   "poster": "coach/slalom.jpg?v=4",
+   "videoH": "coach/slalom-h.mp4?v=4",
+   "mb": 10.0
   },
   "sortie-longue": {
    "title": "Sortie longue",
-   "video": "coach/sortie-longue.mp4?v=1",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/sortie-longue.jpg?v=1"
+   "video": "coach/sortie-longue-f.mp4?v=4",
+   "sec": 30,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet.",
+   "poster": "coach/sortie-longue.jpg?v=4",
+   "videoH": "coach/sortie-longue-h.mp4?v=4",
+   "mb": 12.4
   },
   "Sortie longue à allure facile": {
    "title": "Sortie longue",
-   "video": "coach/sortie-longue.mp4?v=1",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/sortie-longue.jpg?v=1"
+   "video": "coach/sortie-longue-f.mp4?v=4",
+   "sec": 30,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet.",
+   "poster": "coach/sortie-longue.jpg?v=4",
+   "videoH": "coach/sortie-longue-h.mp4?v=4",
+   "mb": 12.4
   },
   "technique-montee": {
    "title": "Technique de montée",
-   "video": "coach/technique-montee.mp4?v=2",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/technique-montee.jpg?v=2"
+   "video": "coach/technique-montee-f.mp4?v=4",
+   "sec": 30,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet.",
+   "poster": "coach/technique-montee.jpg?v=4",
+   "videoH": "coach/technique-montee-h.mp4?v=4",
+   "mb": 10.3
   },
   "Technique de montée VTT": {
    "title": "Technique de montée",
-   "video": "coach/technique-montee.mp4?v=2",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/technique-montee.jpg?v=2"
+   "video": "coach/technique-montee-f.mp4?v=4",
+   "sec": 30,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet.",
+   "poster": "coach/technique-montee.jpg?v=4",
+   "videoH": "coach/technique-montee-h.mp4?v=4",
+   "mb": 10.3
   },
   "virages": {
    "title": "Virages à plat et relevés",
-   "video": "coach/virages.mp4?v=1",
-   "sec": 16,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/virages.jpg?v=1"
+   "video": "coach/virages-f.mp4?v=4",
+   "sec": 29,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet.",
+   "poster": "coach/virages.jpg?v=4",
+   "videoH": "coach/virages-h.mp4?v=4",
+   "mb": 9.1
   },
   "Virages relevés et à plat": {
    "title": "Virages à plat et relevés",
-   "video": "coach/virages.mp4?v=1",
-   "sec": 16,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/virages.jpg?v=1"
+   "video": "coach/virages-f.mp4?v=4",
+   "sec": 29,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet.",
+   "poster": "coach/virages.jpg?v=4",
+   "videoH": "coach/virages-h.mp4?v=4",
+   "mb": 9.1
   },
   "zone2": {
    "title": "Zone 2 (endurance fondamentale)",
-   "video": "coach/zone2.mp4?v=1",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/zone2.jpg?v=1"
+   "video": "coach/zone2-f.mp4?v=4",
+   "sec": 35,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet.",
+   "poster": "coach/zone2.jpg?v=4",
+   "videoH": "coach/zone2-h.mp4?v=4",
+   "mb": 14.5
   },
   "Endurance fondamentale (zones cardio)": {
    "title": "Zone 2 (endurance fondamentale)",
-   "video": "coach/zone2.mp4?v=1",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/zone2.jpg?v=1"
+   "video": "coach/zone2-f.mp4?v=4",
+   "sec": 35,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet.",
+   "poster": "coach/zone2.jpg?v=4",
+   "videoH": "coach/zone2-h.mp4?v=4",
+   "mb": 14.5
   },
   "echauffement": {
    "title": "Échauffement",
@@ -1474,19 +1500,23 @@
   },
   "surplace": {
    "title": "Surplace",
-   "video": "coach/surplace.mp4?v=1",
-   "sec": 16,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/surplace.jpg?v=1"
+   "video": "coach/surplace-f.mp4?v=4",
+   "sec": 30,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet.",
+   "poster": "coach/surplace.jpg?v=4",
+   "videoH": "coach/surplace-h.mp4?v=4",
+   "mb": 6.9
   },
   "Surplace (track stand)": {
    "title": "Surplace",
-   "video": "coach/surplace.mp4?v=1",
-   "sec": 16,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/surplace.jpg?v=1"
+   "video": "coach/surplace-f.mp4?v=4",
+   "sec": 30,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet.",
+   "poster": "coach/surplace.jpg?v=4",
+   "videoH": "coach/surplace-h.mp4?v=4",
+   "mb": 6.9
   },
   "alimentation": {
    "title": "Alimentation",
@@ -1530,19 +1560,23 @@
   },
   "sommeil": {
    "title": "Sommeil et récupération",
-   "video": "coach/sommeil.mp4?v=1",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/sommeil.jpg?v=1"
+   "video": "coach/sommeil-f.mp4?v=4",
+   "sec": 27,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet.",
+   "poster": "coach/sommeil.jpg?v=4",
+   "videoH": "coach/sommeil-h.mp4?v=4",
+   "mb": 1.9
   },
   "sleep": {
    "title": "Sommeil et récupération",
-   "video": "coach/sommeil.mp4?v=1",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/sommeil.jpg?v=1"
+   "video": "coach/sommeil-f.mp4?v=4",
+   "sec": 27,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet.",
+   "poster": "coach/sommeil.jpg?v=4",
+   "videoH": "coach/sommeil-h.mp4?v=4",
+   "mb": 1.9
   },
   "bmx-depart-grille": {
    "title": "Départs de grille",
@@ -1626,19 +1660,23 @@
   },
   "xc-relances": {
    "title": "Relances",
-   "video": "coach/xc-relances.mp4?v=1",
-   "sec": 16,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/xc-relances.jpg?v=1"
+   "video": "coach/xc-relances-f.mp4?v=4",
+   "sec": 29,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet.",
+   "poster": "coach/xc-relances.jpg?v=4",
+   "videoH": "coach/xc-relances-h.mp4?v=4",
+   "mb": 12.9
   },
   "xc-seuil": {
    "title": "Seuil en côte",
-   "video": "coach/xc-seuil.mp4?v=1",
-   "sec": 14,
-   "loop": true,
-   "desc": "Le geste en boucle, avec les consignes.",
-   "poster": "coach/xc-seuil.jpg?v=1"
+   "video": "coach/xc-seuil-f.mp4?v=4",
+   "sec": 30,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet.",
+   "poster": "coach/xc-seuil.jpg?v=4",
+   "videoH": "coach/xc-seuil-h.mp4?v=4",
+   "mb": 10.9
   },
   "saut-marche": {
    "title": "saut-marche",
@@ -1895,6 +1933,56 @@
    "poster": "coach/rando-descente-controle.jpg?v=4",
    "sec": 23,
    "mb": 7.2,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet."
+  },
+  "rando-montee-reguliere": {
+   "title": "Montée régulière",
+   "video": "coach/rando-montee-reguliere-f.mp4?v=4",
+   "videoH": "coach/rando-montee-reguliere-h.mp4?v=4",
+   "poster": "coach/rando-montee-reguliere.jpg?v=4",
+   "sec": 28,
+   "mb": 9.3,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet."
+  },
+  "rando-montee-technique": {
+   "title": "Passages techniques en montée",
+   "video": "coach/rando-montee-technique-f.mp4?v=4",
+   "videoH": "coach/rando-montee-technique-h.mp4?v=4",
+   "poster": "coach/rando-montee-technique.jpg?v=4",
+   "sec": 25,
+   "mb": 8.3,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet."
+  },
+  "xc-cadence": {
+   "title": "Pédalage rond",
+   "video": "coach/xc-cadence-f.mp4?v=4",
+   "videoH": "coach/xc-cadence-h.mp4?v=4",
+   "poster": "coach/xc-cadence.jpg?v=4",
+   "sec": 29,
+   "mb": 11.4,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet."
+  },
+  "xc-cotes-courtes": {
+   "title": "Répétitions en côte",
+   "video": "coach/xc-cotes-courtes-f.mp4?v=4",
+   "videoH": "coach/xc-cotes-courtes-h.mp4?v=4",
+   "poster": "coach/xc-cotes-courtes.jpg?v=4",
+   "sec": 30,
+   "mb": 11.0,
+   "loop": false,
+   "desc": "Expliqué par le coach, de la mise en place au geste complet."
+  },
+  "xc-montee-assise": {
+   "title": "Position en montée",
+   "video": "coach/xc-montee-assise-f.mp4?v=4",
+   "videoH": "coach/xc-montee-assise-h.mp4?v=4",
+   "poster": "coach/xc-montee-assise.jpg?v=4",
+   "sec": 24,
+   "mb": 8.1,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet."
   }
