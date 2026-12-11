@@ -1,5 +1,13 @@
 # Petites collines, lieux-dits et départs de sentiers
 
+**Toute la France (11/12/2026)** : `index.json` + `c/<clé>.json`, une case de 0,5° par fichier
+(clé = `floor(lat*2)_floor(lon*2)`, même format que ci-dessous). L'appli charge les cases autour de la carte et de
+la position, à la demande (16 en mémoire, 60 gardées sur le téléphone). 875 652 lieux dans 327 cases.
+Sources : BD TOPO de l'IGN (Licence Ouverte Etalab 2.0 : sommets, cols, crêtes tous gardés ; lieux-dits et parkings
+seulement près des bois / garrigue / roche) + la liste OpenStreetMap de Provence (`collines.json`, fusionnée).
+Refaire : `scripts/collines/ign_fetch.py` puis `scripts/collines/france.py` (dépôt de l'appli), changer `maj`.
+`collines.json` (Provence) reste la copie livrée avec l'appli.
+
 Demande de seb (11/12/2026) : un ami a cherché « Pichoris » (Pichauris, Allauch) dans la loupe de l'appli et n'a rien trouvé.
 Ces lieux s'affichent sur la carte (logo bronze un peu plus petit que les massifs, bike parks, pumptracks et BMX,
 dès le zoom 10) et se trouvent dans la loupe, même mal orthographiés.
