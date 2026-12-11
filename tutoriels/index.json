@@ -4,42 +4,42 @@
  "tutorials": [
   {
    "id": "premiers-pas",
-   "video": "premiers-pas-voix-f.mp4?v=2",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/premiers-pas-voix-f.mp4?v=2",
    "poster": "premiers-pas.jpg?v=6",
    "sec": 49,
-   "videoH": "premiers-pas-voix-h.mp4?v=2"
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/premiers-pas-voix-h.mp4?v=2"
   },
   {
    "id": "carte",
-   "video": "carte-voix-f.mp4?v=2",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/carte-voix-f.mp4?v=2",
    "poster": "carte.jpg?v=6",
    "sec": 45,
    "title": "La carte : fonds, lieux, couleurs et relief",
    "desc": "Vue large et lieux, menu Fond et Couleurs, infos qui défilent, loupe, fiche d'un bike park, relief 3D et fiche d'une piste.",
-   "videoH": "carte-voix-h.mp4?v=2"
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/carte-voix-h.mp4?v=2"
   },
   {
    "id": "carte-terrain",
    "title": "Sur le terrain : eau, refuges, hors ligne",
    "desc": "Points d'eau, refuges et toilettes, eau la plus proche en sortie, carte de chaleur, signalements de terrain et cartes hors ligne.",
-   "video": "carte-terrain-voix-f.mp4?v=1",
-   "videoH": "carte-terrain-voix-h.mp4?v=1",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/carte-terrain-voix-f.mp4?v=1",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/carte-terrain-voix-h.mp4?v=1",
    "poster": "carte-terrain.jpg?v=1",
    "sec": 32
   },
   {
    "id": "sortie",
-   "video": "sortie-voix-f.mp4?v=2",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/sortie-voix-f.mp4?v=2",
    "poster": "sortie.jpg?v=6",
    "sec": 36,
-   "videoH": "sortie-voix-h.mp4?v=2"
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/sortie-voix-h.mp4?v=2"
   },
   {
    "id": "securite",
    "title": "Sécurité en sortie",
    "desc": "Suis-moi pour un proche, alerte d'immobilité avec SMS, fiche urgence, détection de chute et dépannage hors réseau.",
-   "video": "securite-voix-f.mp4?v=1",
-   "videoH": "securite-voix-h.mp4?v=1",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/securite-voix-f.mp4?v=1",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/securite-voix-h.mp4?v=1",
    "poster": "securite.jpg?v=1",
    "sec": 31
   },
@@ -47,141 +47,141 @@
    "id": "itineraires",
    "title": "Créer et suivre un itinéraire",
    "desc": "Poser ses points, distance et pentes en direct, boucles proposées, sorties en famille, sorties mythiques, puis Mes itinéraires.",
-   "video": "itineraires-voix-f.mp4?v=2",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/itineraires-voix-f.mp4?v=2",
    "poster": "itineraires.jpg?v=3",
    "sec": 36,
-   "videoH": "itineraires-voix-h.mp4?v=2"
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/itineraires-voix-h.mp4?v=2"
   },
   {
    "id": "import",
-   "video": "import-voix-f.mp4?v=2",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/import-voix-f.mp4?v=2",
    "poster": "import.jpg?v=8",
    "sec": 26,
-   "videoH": "import-voix-h.mp4?v=2"
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/import-voix-h.mp4?v=2"
   },
   {
    "id": "pisteur",
-   "video": "pisteur-voix-f.mp4?v=2",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/pisteur-voix-f.mp4?v=2",
    "poster": "pisteur.jpg?v=5",
    "sec": 35,
-   "videoH": "pisteur-voix-h.mp4?v=2",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/pisteur-voix-h.mp4?v=2",
    "desc": "Team Manager, pisteur et analyse vidéo, session pilote, suivi en direct et compétitions officielles.",
    "title": "Team : pisteur, pilote, direct et compétitions"
   },
   {
    "id": "garage",
-   "video": "garage-voix-f.mp4?v=2",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/garage-voix-f.mp4?v=2",
    "poster": "garage.jpg?v=5",
    "sec": 30,
-   "videoH": "garage-voix-h.mp4?v=2",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/garage-voix-h.mp4?v=2",
    "desc": "Vélo en 3D, ajout d'un vélo, fiche antivol, jauges d'usure, carnet d'entretien et dépannage au bord du sentier."
   },
   {
    "id": "coach",
-   "video": "coach-voix-f.mp4?v=2",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach-voix-f.mp4?v=2",
    "poster": "coach.jpg?v=5",
    "sec": 34,
-   "videoH": "coach-voix-h.mp4?v=2"
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach-voix-h.mp4?v=2"
   },
   {
    "id": "amis",
-   "video": "amis-voix-f.mp4?v=2",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/amis-voix-f.mp4?v=2",
    "poster": "amis.jpg?v=7",
    "sec": 31,
    "title": "Amis et profil",
-   "videoH": "amis-voix-h.mp4?v=2"
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/amis-voix-h.mp4?v=2"
   },
   {
    "id": "reglages",
    "title": "Réglages des suspensions",
-   "video": "reglages-voix-f.mp4?v=2",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/reglages-voix-f.mp4?v=2",
    "poster": "reglages.jpg?v=6",
    "sec": 27,
-   "videoH": "reglages-voix-h.mp4?v=2"
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/reglages-voix-h.mp4?v=2"
   },
   {
    "id": "calendrier",
    "title": "Le calendrier des courses et des sorties",
-   "video": "calendrier-voix-f.mp4?v=2",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/calendrier-voix-f.mp4?v=2",
    "poster": "calendrier.jpg?v=6",
    "sec": 31,
-   "videoH": "calendrier-voix-h.mp4?v=2"
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/calendrier-voix-h.mp4?v=2"
   },
   {
    "id": "defis",
    "title": "Défis, classements et coupes",
    "desc": "Défis de la semaine et du mois, jauge, classement complet, vitrine de coupes, coupes des grands événements et bilan du dimanche.",
-   "video": "defis-voix-f.mp4?v=1",
-   "videoH": "defis-voix-h.mp4?v=1",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/defis-voix-f.mp4?v=1",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/defis-voix-h.mp4?v=1",
    "poster": "defis.jpg?v=1",
    "sec": 30
   },
   {
    "id": "param-aide",
-   "video": "param-aide-voix-f.mp4?v=2",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/param-aide-voix-f.mp4?v=2",
    "poster": "param-aide.jpg?v=2",
    "sec": 17,
-   "videoH": "param-aide-voix-h.mp4?v=2"
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/param-aide-voix-h.mp4?v=2"
   },
   {
    "id": "param-apparence",
-   "video": "param-apparence.mp4?v=1",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/param-apparence.mp4?v=1",
    "poster": "param-apparence.jpg?v=1",
    "sec": 47,
    "hidden": true
   },
   {
    "id": "param-appli",
-   "video": "param-appli-voix-f.mp4?v=2",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/param-appli-voix-f.mp4?v=2",
    "poster": "param-appli.jpg?v=3",
    "sec": 36,
-   "videoH": "param-appli-voix-h.mp4?v=2"
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/param-appli-voix-h.mp4?v=2"
   },
   {
    "id": "param-carte",
-   "video": "param-carte.mp4?v=1",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/param-carte.mp4?v=1",
    "poster": "param-carte.jpg?v=1",
    "sec": 56,
    "hidden": true
   },
   {
    "id": "param-compte",
-   "video": "param-compte-voix-f.mp4?v=2",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/param-compte-voix-f.mp4?v=2",
    "poster": "param-compte.jpg?v=2",
    "sec": 18,
-   "videoH": "param-compte-voix-h.mp4?v=2"
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/param-compte-voix-h.mp4?v=2"
   },
   {
    "id": "param-confidentialite",
-   "video": "param-confidentialite-voix-f.mp4?v=2",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/param-confidentialite-voix-f.mp4?v=2",
    "poster": "param-confidentialite.jpg?v=2",
    "sec": 19,
-   "videoH": "param-confidentialite-voix-h.mp4?v=2"
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/param-confidentialite-voix-h.mp4?v=2"
   },
   {
    "id": "param-donnees",
-   "video": "param-donnees-voix-f.mp4?v=2",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/param-donnees-voix-f.mp4?v=2",
    "poster": "param-donnees.jpg?v=2",
    "sec": 18,
-   "videoH": "param-donnees-voix-h.mp4?v=2"
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/param-donnees-voix-h.mp4?v=2"
   },
   {
    "id": "param-parcours",
-   "video": "param-parcours-voix-f.mp4?v=2",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/param-parcours-voix-f.mp4?v=2",
    "poster": "param-parcours.jpg?v=2",
    "sec": 20,
-   "videoH": "param-parcours-voix-h.mp4?v=2"
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/param-parcours-voix-h.mp4?v=2"
   }
  ],
  "exercises": {
   "Squats et fentes": {
    "title": "Squat",
-   "video": "coach/squat-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/squat-f.mp4?v=5",
    "sec": 287,
    "loop": false,
    "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
    "poster": "coach/squat.jpg?v=5",
-   "videoH": "coach/squat-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/squat-h.mp4?v=5",
    "mb": 10.3,
    "chapters": [
     [
@@ -216,12 +216,12 @@
   },
   "breath": {
    "title": "Cohérence cardiaque",
-   "video": "coach/respiration-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/respiration-f.mp4?v=5",
    "sec": 214,
    "loop": false,
    "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
    "poster": "coach/respiration.jpg?v=5",
-   "videoH": "coach/respiration-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/respiration-h.mp4?v=5",
    "mb": 6.1,
    "chapters": [
     [
@@ -236,12 +236,12 @@
   },
   "squat": {
    "title": "Squat",
-   "video": "coach/squat-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/squat-f.mp4?v=5",
    "sec": 287,
    "loop": false,
    "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
    "poster": "coach/squat.jpg?v=5",
-   "videoH": "coach/squat-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/squat-h.mp4?v=5",
    "mb": 10.3,
    "chapters": [
     [
@@ -276,12 +276,12 @@
   },
   "respiration": {
    "title": "Cohérence cardiaque",
-   "video": "coach/respiration-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/respiration-f.mp4?v=5",
    "sec": 214,
    "loop": false,
    "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
    "poster": "coach/respiration.jpg?v=5",
-   "videoH": "coach/respiration-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/respiration-h.mp4?v=5",
    "mb": 6.1,
    "chapters": [
     [
@@ -296,12 +296,12 @@
   },
   "planche": {
    "title": "Planche",
-   "video": "coach/planche-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/planche-f.mp4?v=5",
    "sec": 308,
    "loop": false,
    "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
    "poster": "coach/planche.jpg?v=5",
-   "videoH": "coach/planche-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/planche-h.mp4?v=5",
    "mb": 7.9,
    "chapters": [
     [
@@ -336,12 +336,12 @@
   },
   "gainage-lateral": {
    "title": "Gainage latéral",
-   "video": "coach/gainage-lateral-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/gainage-lateral-f.mp4?v=5",
    "sec": 335,
    "loop": false,
    "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
    "poster": "coach/gainage-lateral.jpg?v=5",
-   "videoH": "coach/gainage-lateral-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/gainage-lateral-h.mp4?v=5",
    "mb": 9.4,
    "chapters": [
     [
@@ -388,12 +388,12 @@
   },
   "pompes": {
    "title": "Pompes",
-   "video": "coach/pompes-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/pompes-f.mp4?v=5",
    "sec": 244,
    "loop": false,
    "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
    "poster": "coach/pompes.jpg?v=5",
-   "videoH": "coach/pompes-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/pompes-h.mp4?v=5",
    "mb": 6.9,
    "chapters": [
     [
@@ -428,12 +428,12 @@
   },
   "Gainage (planche, latéral)": {
    "title": "Planche",
-   "video": "coach/planche-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/planche-f.mp4?v=5",
    "sec": 308,
    "loop": false,
    "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
    "poster": "coach/planche.jpg?v=5",
-   "videoH": "coach/planche-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/planche-h.mp4?v=5",
    "mb": 7.9,
    "chapters": [
     [
@@ -468,12 +468,12 @@
   },
   "Renforcement spécifique VTT": {
    "title": "Pompes",
-   "video": "coach/pompes-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/pompes-f.mp4?v=5",
    "sec": 244,
    "loop": false,
    "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
    "poster": "coach/pompes.jpg?v=5",
-   "videoH": "coach/pompes-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/pompes-h.mp4?v=5",
    "mb": 6.9,
    "chapters": [
     [
@@ -508,12 +508,12 @@
   },
   "mollets": {
    "title": "Mollets",
-   "video": "coach/mollets-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/mollets-f.mp4?v=5",
    "sec": 112,
    "loop": false,
    "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
    "poster": "coach/mollets.jpg?v=5",
-   "videoH": "coach/mollets-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/mollets-h.mp4?v=5",
    "mb": 3.3,
    "chapters": [
     [
@@ -536,12 +536,12 @@
   },
   "quadriceps": {
    "title": "Quadriceps",
-   "video": "coach/quadriceps-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/quadriceps-f.mp4?v=5",
    "sec": 112,
    "loop": false,
    "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
    "poster": "coach/quadriceps.jpg?v=5",
-   "videoH": "coach/quadriceps-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/quadriceps-h.mp4?v=5",
    "mb": 3.3,
    "chapters": [
     [
@@ -564,12 +564,12 @@
   },
   "ischios": {
    "title": "Ischio-jambiers",
-   "video": "coach/ischios-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/ischios-f.mp4?v=5",
    "sec": 172,
    "loop": false,
    "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
    "poster": "coach/ischios.jpg?v=5",
-   "videoH": "coach/ischios-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/ischios-h.mp4?v=5",
    "mb": 4.7,
    "chapters": [
     [
@@ -592,12 +592,12 @@
   },
   "fessiers": {
    "title": "Fessiers",
-   "video": "coach/fessiers-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/fessiers-f.mp4?v=5",
    "sec": 112,
    "loop": false,
    "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
    "poster": "coach/fessiers.jpg?v=5",
-   "videoH": "coach/fessiers-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/fessiers-h.mp4?v=5",
    "mb": 3.2,
    "chapters": [
     [
@@ -620,12 +620,12 @@
   },
   "stretch": {
    "title": "Quadriceps",
-   "video": "coach/quadriceps-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/quadriceps-f.mp4?v=5",
    "sec": 112,
    "loop": false,
    "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
    "poster": "coach/quadriceps.jpg?v=5",
-   "videoH": "coach/quadriceps-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/quadriceps-h.mp4?v=5",
    "mb": 3.3,
    "chapters": [
     [
@@ -648,12 +648,12 @@
   },
   "chat-vache": {
    "title": "Chat-vache",
-   "video": "coach/chat-vache-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/chat-vache-f.mp4?v=5",
    "sec": 64,
    "loop": false,
    "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
    "poster": "coach/chat-vache.jpg?v=5",
-   "videoH": "coach/chat-vache-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/chat-vache-h.mp4?v=5",
    "mb": 2.2,
    "chapters": [
     [
@@ -668,12 +668,12 @@
   },
   "rotations-thoraciques": {
    "title": "Rotations thoraciques",
-   "video": "coach/rotations-thoraciques-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/rotations-thoraciques-f.mp4?v=5",
    "sec": 158,
    "loop": false,
    "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
    "poster": "coach/rotations-thoraciques.jpg?v=5",
-   "videoH": "coach/rotations-thoraciques-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/rotations-thoraciques-h.mp4?v=5",
    "mb": 5.6,
    "chapters": [
     [
@@ -696,12 +696,12 @@
   },
   "pigeon": {
    "title": "Pigeon",
-   "video": "coach/pigeon-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/pigeon-f.mp4?v=5",
    "sec": 173,
    "loop": false,
    "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
    "poster": "coach/pigeon.jpg?v=5",
-   "videoH": "coach/pigeon-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/pigeon-h.mp4?v=5",
    "mb": 4.7,
    "chapters": [
     [
@@ -724,12 +724,12 @@
   },
   "mobility": {
    "title": "Chat-vache",
-   "video": "coach/chat-vache-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/chat-vache-f.mp4?v=5",
    "sec": 64,
    "loop": false,
    "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
    "poster": "coach/chat-vache.jpg?v=5",
-   "videoH": "coach/chat-vache-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/chat-vache-h.mp4?v=5",
    "mb": 2.2,
    "chapters": [
     [
@@ -744,12 +744,12 @@
   },
   "squat-saute": {
    "title": "Squat sauté",
-   "video": "coach/squat-saute-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/squat-saute-f.mp4?v=5",
    "sec": 360,
    "loop": false,
    "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
    "poster": "coach/squat-saute.jpg?v=5",
-   "videoH": "coach/squat-saute-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/squat-saute-h.mp4?v=5",
    "mb": 10.6,
    "chapters": [
     [
@@ -792,12 +792,12 @@
   },
   "fentes-sautees": {
    "title": "Fentes sautées",
-   "video": "coach/fentes-sautees-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/fentes-sautees-f.mp4?v=5",
    "sec": 431,
    "loop": false,
    "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
    "poster": "coach/fentes-sautees.jpg?v=5",
-   "videoH": "coach/fentes-sautees-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/fentes-sautees-h.mp4?v=5",
    "mb": 13.4,
    "chapters": [
     [
@@ -856,12 +856,12 @@
   },
   "pompes-explosives": {
    "title": "Pompes explosives",
-   "video": "coach/pompes-explosives-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/pompes-explosives-f.mp4?v=5",
    "sec": 348,
    "loop": false,
    "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
    "poster": "coach/pompes-explosives.jpg?v=5",
-   "videoH": "coach/pompes-explosives-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/pompes-explosives-h.mp4?v=5",
    "mb": 9.7,
    "chapters": [
     [
@@ -904,12 +904,12 @@
   },
   "gainage-dynamique": {
    "title": "Gainage dynamique",
-   "video": "coach/gainage-dynamique-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/gainage-dynamique-f.mp4?v=5",
    "sec": 387,
    "loop": false,
    "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
    "poster": "coach/gainage-dynamique.jpg?v=5",
-   "videoH": "coach/gainage-dynamique-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/gainage-dynamique-h.mp4?v=5",
    "mb": 12.9,
    "chapters": [
     [
@@ -952,12 +952,12 @@
   },
   "tirage": {
    "title": "Tirage élastique",
-   "video": "coach/tirage-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/tirage-f.mp4?v=5",
    "sec": 399,
    "loop": false,
    "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
    "poster": "coach/tirage.jpg?v=5",
-   "videoH": "coach/tirage-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/tirage-h.mp4?v=5",
    "mb": 11.1,
    "chapters": [
     [
@@ -1000,12 +1000,12 @@
   },
   "pont-fessier": {
    "title": "Pont fessier",
-   "video": "coach/pont-fessier-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/pont-fessier-f.mp4?v=5",
    "sec": 322,
    "loop": false,
    "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
    "poster": "coach/pont-fessier.jpg?v=5",
-   "videoH": "coach/pont-fessier-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/pont-fessier-h.mp4?v=5",
    "mb": 9.3,
    "chapters": [
     [
@@ -1040,12 +1040,12 @@
   },
   "fentes": {
    "title": "Fentes",
-   "video": "coach/fentes-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/fentes-f.mp4?v=5",
    "sec": 395,
    "loop": false,
    "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
    "poster": "coach/fentes.jpg?v=5",
-   "videoH": "coach/fentes-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/fentes-h.mp4?v=5",
    "mb": 13.4,
    "chapters": [
     [
@@ -1092,12 +1092,12 @@
   },
   "fente-basse": {
    "title": "Fente basse (psoas)",
-   "video": "coach/fente-basse-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/fente-basse-f.mp4?v=5",
    "sec": 172,
    "loop": false,
    "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
    "poster": "coach/fente-basse.jpg?v=5",
-   "videoH": "coach/fente-basse-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/fente-basse-h.mp4?v=5",
    "mb": 4.8,
    "chapters": [
     [
@@ -1120,12 +1120,12 @@
   },
   "back": {
    "title": "Pont fessier",
-   "video": "coach/pont-fessier-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/pont-fessier-f.mp4?v=5",
    "sec": 322,
    "loop": false,
    "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
    "poster": "coach/pont-fessier.jpg?v=5",
-   "videoH": "coach/pont-fessier-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/pont-fessier-h.mp4?v=5",
    "mb": 9.3,
    "chapters": [
     [
@@ -1160,558 +1160,558 @@
   },
   "respiration-3-expirations": {
    "title": "3 expirations longues",
-   "video": "coach/respiration-3-expirations-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/respiration-3-expirations-f.mp4?v=5",
    "sec": 42,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet.",
    "poster": "coach/respiration-3-expirations.jpg?v=5",
-   "videoH": "coach/respiration-3-expirations-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/respiration-3-expirations-h.mp4?v=5",
    "mb": 2.3
   },
   "bunny-hop": {
    "title": "Bunny hop",
-   "video": "coach/bunny-hop-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/bunny-hop-f.mp4?v=5",
    "sec": 30,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet.",
    "poster": "coach/bunny-hop.jpg?v=5",
-   "videoH": "coach/bunny-hop-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/bunny-hop-h.mp4?v=5",
    "mb": 13.5
   },
   "Bunny hop": {
    "title": "Bunny hop",
-   "video": "coach/bunny-hop-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/bunny-hop-f.mp4?v=5",
    "sec": 30,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet.",
    "poster": "coach/bunny-hop.jpg?v=5",
-   "videoH": "coach/bunny-hop-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/bunny-hop-h.mp4?v=5",
    "mb": 13.5
   },
   "epingles": {
    "title": "Épingles serrées",
-   "video": "coach/epingles-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/epingles-f.mp4?v=5",
    "sec": 40,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet.",
    "poster": "coach/epingles.jpg?v=5",
-   "videoH": "coach/epingles-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/epingles-h.mp4?v=5",
    "mb": 9.4
   },
   "Épingles serrées": {
    "title": "Épingles serrées",
-   "video": "coach/epingles-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/epingles-f.mp4?v=5",
    "sec": 40,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet.",
    "poster": "coach/epingles.jpg?v=5",
-   "videoH": "coach/epingles-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/epingles-h.mp4?v=5",
    "mb": 9.4
   },
   "frein-avant-pente": {
    "title": "Doser le frein avant en pente",
-   "video": "coach/frein-avant-pente-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/frein-avant-pente-f.mp4?v=5",
    "sec": 26,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet.",
    "poster": "coach/frein-avant-pente.jpg?v=5",
-   "videoH": "coach/frein-avant-pente-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/frein-avant-pente-h.mp4?v=5",
    "mb": 8.5
   },
   "Doser le frein avant en pente": {
    "title": "Doser le frein avant en pente",
-   "video": "coach/frein-avant-pente-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/frein-avant-pente-f.mp4?v=5",
    "sec": 26,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet.",
    "poster": "coach/frein-avant-pente.jpg?v=5",
-   "videoH": "coach/frein-avant-pente-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/frein-avant-pente-h.mp4?v=5",
    "mb": 8.5
   },
   "freinage-urgence": {
    "title": "Freinage d’urgence",
-   "video": "coach/freinage-urgence-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/freinage-urgence-f.mp4?v=5",
    "sec": 43,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet.",
    "poster": "coach/freinage-urgence.jpg?v=5",
-   "videoH": "coach/freinage-urgence-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/freinage-urgence-h.mp4?v=5",
    "mb": 16.2
   },
   "Freinage d’urgence": {
    "title": "Freinage d’urgence",
-   "video": "coach/freinage-urgence-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/freinage-urgence-f.mp4?v=5",
    "sec": 43,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet.",
    "poster": "coach/freinage-urgence.jpg?v=5",
-   "videoH": "coach/freinage-urgence-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/freinage-urgence-h.mp4?v=5",
    "mb": 16.2
   },
   "marches": {
    "title": "Descendre une marche",
-   "video": "coach/marches-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/marches-f.mp4?v=5",
    "sec": 38,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet.",
    "poster": "coach/marches.jpg?v=5",
-   "videoH": "coach/marches-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/marches-h.mp4?v=5",
    "mb": 14.8
   },
   "Descendre des marches": {
    "title": "Descendre une marche",
-   "video": "coach/marches-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/marches-f.mp4?v=5",
    "sec": 38,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet.",
    "poster": "coach/marches.jpg?v=5",
-   "videoH": "coach/marches-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/marches-h.mp4?v=5",
    "mb": 14.8
   },
   "pedalage-rond": {
    "title": "Pédalage rond",
-   "video": "coach/pedalage-rond-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/pedalage-rond-f.mp4?v=5",
    "sec": 28,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet.",
    "poster": "coach/pedalage-rond.jpg?v=5",
-   "videoH": "coach/pedalage-rond-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/pedalage-rond-h.mp4?v=5",
    "mb": 11.0
   },
   "Pédalage rond / cadence": {
    "title": "Pédalage rond",
-   "video": "coach/pedalage-rond-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/pedalage-rond-f.mp4?v=5",
    "sec": 28,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet.",
    "poster": "coach/pedalage-rond.jpg?v=5",
-   "videoH": "coach/pedalage-rond-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/pedalage-rond-h.mp4?v=5",
    "mb": 11.0
   },
   "position-attaque": {
    "title": "Position d’attaque",
-   "video": "coach/position-attaque-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/position-attaque-f.mp4?v=5",
    "sec": 24,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet.",
    "poster": "coach/position-attaque.jpg?v=5",
-   "videoH": "coach/position-attaque-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/position-attaque-h.mp4?v=5",
    "mb": 9.2
   },
   "Position d’attaque": {
    "title": "Position d’attaque",
-   "video": "coach/position-attaque-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/position-attaque-f.mp4?v=5",
    "sec": 24,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet.",
    "poster": "coach/position-attaque.jpg?v=5",
-   "videoH": "coach/position-attaque-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/position-attaque-h.mp4?v=5",
    "mb": 9.2
   },
   "pumper": {
    "title": "Pumper",
-   "video": "coach/pumper-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/pumper-f.mp4?v=5",
    "sec": 30,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet.",
    "poster": "coach/pumper.jpg?v=5",
-   "videoH": "coach/pumper-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/pumper-h.mp4?v=5",
    "mb": 17.2
   },
   "Pumper": {
    "title": "Pumper",
-   "video": "coach/pumper-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/pumper-f.mp4?v=5",
    "sec": 30,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet.",
    "poster": "coach/pumper.jpg?v=5",
-   "videoH": "coach/pumper-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/pumper-h.mp4?v=5",
    "mb": 17.2
   },
   "racines-pierriers": {
    "title": "Racines et pierriers",
-   "video": "coach/racines-pierriers-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/racines-pierriers-f.mp4?v=5",
    "sec": 29,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet.",
    "poster": "coach/racines-pierriers.jpg?v=5",
-   "videoH": "coach/racines-pierriers-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/racines-pierriers-h.mp4?v=5",
    "mb": 12.0
   },
   "Passer des racines et pierriers": {
    "title": "Racines et pierriers",
-   "video": "coach/racines-pierriers-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/racines-pierriers-f.mp4?v=5",
    "sec": 29,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet.",
    "poster": "coach/racines-pierriers.jpg?v=5",
-   "videoH": "coach/racines-pierriers-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/racines-pierriers-h.mp4?v=5",
    "mb": 12.0
   },
   "repetitions-cote": {
    "title": "Répétitions en côte",
-   "video": "coach/repetitions-cote-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/repetitions-cote-f.mp4?v=5",
    "sec": 27,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet.",
    "poster": "coach/repetitions-cote.jpg?v=5",
-   "videoH": "coach/repetitions-cote-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/repetitions-cote-h.mp4?v=5",
    "mb": 10.1
   },
   "Répétitions en côte": {
    "title": "Répétitions en côte",
-   "video": "coach/repetitions-cote-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/repetitions-cote-f.mp4?v=5",
    "sec": 27,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet.",
    "poster": "coach/repetitions-cote.jpg?v=5",
-   "videoH": "coach/repetitions-cote-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/repetitions-cote-h.mp4?v=5",
    "mb": 10.1
   },
   "slalom": {
    "title": "Slalom entre plots",
-   "video": "coach/slalom-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/slalom-f.mp4?v=5",
    "sec": 32,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet.",
    "poster": "coach/slalom.jpg?v=5",
-   "videoH": "coach/slalom-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/slalom-h.mp4?v=5",
    "mb": 10.1
   },
   "Slalom entre plots": {
    "title": "Slalom entre plots",
-   "video": "coach/slalom-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/slalom-f.mp4?v=5",
    "sec": 32,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet.",
    "poster": "coach/slalom.jpg?v=5",
-   "videoH": "coach/slalom-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/slalom-h.mp4?v=5",
    "mb": 10.1
   },
   "sortie-longue": {
    "title": "Sortie longue",
-   "video": "coach/sortie-longue-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/sortie-longue-f.mp4?v=5",
    "sec": 28,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet.",
    "poster": "coach/sortie-longue.jpg?v=5",
-   "videoH": "coach/sortie-longue-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/sortie-longue-h.mp4?v=5",
    "mb": 11.7
   },
   "Sortie longue à allure facile": {
    "title": "Sortie longue",
-   "video": "coach/sortie-longue-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/sortie-longue-f.mp4?v=5",
    "sec": 28,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet.",
    "poster": "coach/sortie-longue.jpg?v=5",
-   "videoH": "coach/sortie-longue-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/sortie-longue-h.mp4?v=5",
    "mb": 11.7
   },
   "technique-montee": {
    "title": "Technique de montée",
-   "video": "coach/technique-montee-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/technique-montee-f.mp4?v=5",
    "sec": 29,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet.",
    "poster": "coach/technique-montee.jpg?v=5",
-   "videoH": "coach/technique-montee-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/technique-montee-h.mp4?v=5",
    "mb": 9.8
   },
   "Technique de montée VTT": {
    "title": "Technique de montée",
-   "video": "coach/technique-montee-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/technique-montee-f.mp4?v=5",
    "sec": 29,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet.",
    "poster": "coach/technique-montee.jpg?v=5",
-   "videoH": "coach/technique-montee-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/technique-montee-h.mp4?v=5",
    "mb": 9.8
   },
   "virages": {
    "title": "Virages à plat et relevés",
-   "video": "coach/virages-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/virages-f.mp4?v=5",
    "sec": 42,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet.",
    "poster": "coach/virages.jpg?v=5",
-   "videoH": "coach/virages-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/virages-h.mp4?v=5",
    "mb": 13.0
   },
   "Virages relevés et à plat": {
    "title": "Virages à plat et relevés",
-   "video": "coach/virages-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/virages-f.mp4?v=5",
    "sec": 42,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet.",
    "poster": "coach/virages.jpg?v=5",
-   "videoH": "coach/virages-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/virages-h.mp4?v=5",
    "mb": 13.0
   },
   "zone2": {
    "title": "Zone 2 (endurance fondamentale)",
-   "video": "coach/zone2-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/zone2-f.mp4?v=5",
    "sec": 32,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet.",
    "poster": "coach/zone2.jpg?v=5",
-   "videoH": "coach/zone2-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/zone2-h.mp4?v=5",
    "mb": 13.3
   },
   "Endurance fondamentale (zones cardio)": {
    "title": "Zone 2 (endurance fondamentale)",
-   "video": "coach/zone2-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/zone2-f.mp4?v=5",
    "sec": 32,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet.",
    "poster": "coach/zone2.jpg?v=5",
-   "videoH": "coach/zone2-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/zone2-h.mp4?v=5",
    "mb": 13.3
   },
   "echauffement": {
    "title": "Échauffement",
-   "video": "coach/echauffement-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/echauffement-f.mp4?v=5",
    "sec": 26,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet.",
    "poster": "coach/echauffement.jpg?v=5",
-   "videoH": "coach/echauffement-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/echauffement-h.mp4?v=5",
    "mb": 10.9
   },
   "warmup": {
    "title": "Échauffement",
-   "video": "coach/echauffement-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/echauffement-f.mp4?v=5",
    "sec": 26,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet.",
    "poster": "coach/echauffement.jpg?v=5",
-   "videoH": "coach/echauffement-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/echauffement-h.mp4?v=5",
    "mb": 10.9
   },
   "manual": {
    "title": "Manual (roue arrière)",
-   "video": "coach/manual-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/manual-f.mp4?v=5",
    "sec": 40,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet.",
    "poster": "coach/manual.jpg?v=5",
-   "videoH": "coach/manual-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/manual-h.mp4?v=5",
    "mb": 17.5
   },
   "Wheeling / manual": {
    "title": "Manual (roue arrière)",
-   "video": "coach/manual-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/manual-f.mp4?v=5",
    "sec": 40,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet.",
    "poster": "coach/manual.jpg?v=5",
-   "videoH": "coach/manual-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/manual-h.mp4?v=5",
    "mb": 17.5
   },
   "premier-drop": {
    "title": "Premier drop",
-   "video": "coach/premier-drop-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/premier-drop-f.mp4?v=5",
    "sec": 37,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet.",
    "poster": "coach/premier-drop.jpg?v=5",
-   "videoH": "coach/premier-drop-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/premier-drop-h.mp4?v=5",
    "mb": 15.5
   },
   "Premier drop": {
    "title": "Premier drop",
-   "video": "coach/premier-drop-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/premier-drop-f.mp4?v=5",
    "sec": 37,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet.",
    "poster": "coach/premier-drop.jpg?v=5",
-   "videoH": "coach/premier-drop-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/premier-drop-h.mp4?v=5",
    "mb": 15.5
   },
   "surplace": {
    "title": "Surplace",
-   "video": "coach/surplace-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/surplace-f.mp4?v=5",
    "sec": 34,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet.",
    "poster": "coach/surplace.jpg?v=5",
-   "videoH": "coach/surplace-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/surplace-h.mp4?v=5",
    "mb": 7.9
   },
   "Surplace (track stand)": {
    "title": "Surplace",
-   "video": "coach/surplace-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/surplace-f.mp4?v=5",
    "sec": 34,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet.",
    "poster": "coach/surplace.jpg?v=5",
-   "videoH": "coach/surplace-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/surplace-h.mp4?v=5",
    "mb": 7.9
   },
   "alimentation": {
    "title": "Alimentation",
-   "video": "coach/alimentation-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/alimentation-f.mp4?v=5",
    "sec": 25,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet.",
    "poster": "coach/alimentation.jpg?v=5",
-   "videoH": "coach/alimentation-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/alimentation-h.mp4?v=5",
    "mb": 10.4
   },
   "nutrition": {
    "title": "Alimentation",
-   "video": "coach/alimentation-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/alimentation-f.mp4?v=5",
    "sec": 25,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet.",
    "poster": "coach/alimentation.jpg?v=5",
-   "videoH": "coach/alimentation-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/alimentation-h.mp4?v=5",
    "mb": 10.4
   },
   "hydratation": {
    "title": "Hydratation",
-   "video": "coach/hydratation-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/hydratation-f.mp4?v=5",
    "sec": 24,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet.",
    "poster": "coach/hydratation.jpg?v=5",
-   "videoH": "coach/hydratation-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/hydratation-h.mp4?v=5",
    "mb": 10.1
   },
   "hydration": {
    "title": "Hydratation",
-   "video": "coach/hydratation-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/hydratation-f.mp4?v=5",
    "sec": 24,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet.",
    "poster": "coach/hydratation.jpg?v=5",
-   "videoH": "coach/hydratation-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/hydratation-h.mp4?v=5",
    "mb": 10.1
   },
   "sommeil": {
    "title": "Sommeil et récupération",
-   "video": "coach/sommeil-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/sommeil-f.mp4?v=5",
    "sec": 42,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet.",
    "poster": "coach/sommeil.jpg?v=5",
-   "videoH": "coach/sommeil-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/sommeil-h.mp4?v=5",
    "mb": 2.6
   },
   "sleep": {
    "title": "Sommeil et récupération",
-   "video": "coach/sommeil-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/sommeil-f.mp4?v=5",
    "sec": 42,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet.",
    "poster": "coach/sommeil.jpg?v=5",
-   "videoH": "coach/sommeil-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/sommeil-h.mp4?v=5",
    "mb": 2.6
   },
   "bmx-depart-grille": {
    "title": "Départs de grille",
-   "video": "coach/bmx-depart-grille-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/bmx-depart-grille-f.mp4?v=5",
    "sec": 40,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet.",
    "poster": "coach/bmx-depart-grille.jpg?v=5",
-   "videoH": "coach/bmx-depart-grille-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/bmx-depart-grille-h.mp4?v=5",
    "mb": 14.5
   },
   "bmx-manual-bosses": {
    "title": "Manual sur les bosses",
-   "video": "coach/bmx-manual-bosses-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/bmx-manual-bosses-f.mp4?v=5",
    "sec": 28,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet.",
    "poster": "coach/bmx-manual-bosses.jpg?v=5",
-   "videoH": "coach/bmx-manual-bosses-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/bmx-manual-bosses-h.mp4?v=5",
    "mb": 12.0
   },
   "bmx-position-depart": {
    "title": "Position de départ",
-   "video": "coach/bmx-position-depart-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/bmx-position-depart-f.mp4?v=5",
    "sec": 39,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet.",
    "poster": "coach/bmx-position-depart.jpg?v=5",
-   "videoH": "coach/bmx-position-depart-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/bmx-position-depart-h.mp4?v=5",
    "mb": 12.9
   },
   "bmx-pump-bosses": {
    "title": "Pumper la section rythmique",
-   "video": "coach/bmx-pump-bosses-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/bmx-pump-bosses-f.mp4?v=5",
    "sec": 35,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet.",
    "poster": "coach/bmx-pump-bosses.jpg?v=5",
-   "videoH": "coach/bmx-pump-bosses-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/bmx-pump-bosses-h.mp4?v=5",
    "mb": 19.6
   },
   "bmx-sauter-double": {
    "title": "Sauter un double",
-   "video": "coach/bmx-sauter-double-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/bmx-sauter-double-f.mp4?v=5",
    "sec": 33,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet.",
    "poster": "coach/bmx-sauter-double.jpg?v=5",
-   "videoH": "coach/bmx-sauter-double-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/bmx-sauter-double-h.mp4?v=5",
    "mb": 11.2
   },
   "bmx-sprint-ligne": {
    "title": "Sprint de la première ligne droite",
-   "video": "coach/bmx-sprint-ligne-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/bmx-sprint-ligne-f.mp4?v=5",
    "sec": 38,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet.",
    "poster": "coach/bmx-sprint-ligne.jpg?v=5",
-   "videoH": "coach/bmx-sprint-ligne-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/bmx-sprint-ligne-h.mp4?v=5",
    "mb": 16.3
   },
   "bmx-tour-chrono": {
    "title": "Tour complet chronométré",
-   "video": "coach/bmx-tour-chrono-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/bmx-tour-chrono-f.mp4?v=5",
    "sec": 39,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet.",
    "poster": "coach/bmx-tour-chrono.jpg?v=5",
-   "videoH": "coach/bmx-tour-chrono-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/bmx-tour-chrono-h.mp4?v=5",
    "mb": 21.8
   },
   "bmx-virage-releve": {
    "title": "Virages relevés",
-   "video": "coach/bmx-virage-releve-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/bmx-virage-releve-f.mp4?v=5",
    "sec": 49,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet.",
    "poster": "coach/bmx-virage-releve.jpg?v=5",
-   "videoH": "coach/bmx-virage-releve-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/bmx-virage-releve-h.mp4?v=5",
    "mb": 15.0
   },
   "xc-relances": {
    "title": "Relances",
-   "video": "coach/xc-relances-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/xc-relances-f.mp4?v=5",
    "sec": 45,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet.",
    "poster": "coach/xc-relances.jpg?v=5",
-   "videoH": "coach/xc-relances-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/xc-relances-h.mp4?v=5",
    "mb": 20.0
   },
   "xc-seuil": {
    "title": "Seuil en côte",
-   "video": "coach/xc-seuil-f.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/xc-seuil-f.mp4?v=5",
    "sec": 25,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet.",
    "poster": "coach/xc-seuil.jpg?v=5",
-   "videoH": "coach/xc-seuil-h.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/xc-seuil-h.mp4?v=5",
    "mb": 9.4
   },
   "saut-marche": {
    "title": "saut-marche",
-   "video": "coach/saut-marche-f.mp4?v=5",
-   "videoH": "coach/saut-marche-h.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/saut-marche-f.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/saut-marche-h.mp4?v=5",
    "poster": "coach/saut-marche.jpg?v=5",
    "sec": 431,
    "mb": 11.7,
@@ -1758,8 +1758,8 @@
   },
   "dh-descente-chrono": {
    "title": "Descentes complètes chronométrées",
-   "video": "coach/dh-descente-chrono-f.mp4?v=5",
-   "videoH": "coach/dh-descente-chrono-h.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/dh-descente-chrono-f.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/dh-descente-chrono-h.mp4?v=5",
    "poster": "coach/dh-descente-chrono.jpg?v=5",
    "sec": 23,
    "mb": 9.6,
@@ -1768,8 +1768,8 @@
   },
   "dh-drop": {
    "title": "Drops",
-   "video": "coach/dh-drop-f.mp4?v=5",
-   "videoH": "coach/dh-drop-h.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/dh-drop-f.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/dh-drop-h.mp4?v=5",
    "poster": "coach/dh-drop.jpg?v=5",
    "sec": 34,
    "mb": 13.8,
@@ -1778,8 +1778,8 @@
   },
   "dh-freinage": {
    "title": "Freiner avant, relâcher dedans",
-   "video": "coach/dh-freinage-f.mp4?v=5",
-   "videoH": "coach/dh-freinage-h.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/dh-freinage-f.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/dh-freinage-h.mp4?v=5",
    "poster": "coach/dh-freinage.jpg?v=5",
    "sec": 43,
    "mb": 13.3,
@@ -1788,8 +1788,8 @@
   },
   "dh-position-attaque": {
    "title": "Position d’attaque",
-   "video": "coach/dh-position-attaque-f.mp4?v=5",
-   "videoH": "coach/dh-position-attaque-h.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/dh-position-attaque-f.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/dh-position-attaque-h.mp4?v=5",
    "poster": "coach/dh-position-attaque.jpg?v=5",
    "sec": 25,
    "mb": 9.4,
@@ -1798,8 +1798,8 @@
   },
   "dh-reconnaissance": {
    "title": "Descente de reconnaissance",
-   "video": "coach/dh-reconnaissance-f.mp4?v=5",
-   "videoH": "coach/dh-reconnaissance-h.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/dh-reconnaissance-f.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/dh-reconnaissance-h.mp4?v=5",
    "poster": "coach/dh-reconnaissance.jpg?v=5",
    "sec": 23,
    "mb": 9.4,
@@ -1808,8 +1808,8 @@
   },
   "dh-tables": {
    "title": "Sauts en table",
-   "video": "coach/dh-tables-f.mp4?v=5",
-   "videoH": "coach/dh-tables-h.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/dh-tables-f.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/dh-tables-h.mp4?v=5",
    "poster": "coach/dh-tables.jpg?v=5",
    "sec": 35,
    "mb": 11.9,
@@ -1818,8 +1818,8 @@
   },
   "dh-virage-releve": {
    "title": "Virages relevés",
-   "video": "coach/dh-virage-releve-f.mp4?v=5",
-   "videoH": "coach/dh-virage-releve-h.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/dh-virage-releve-f.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/dh-virage-releve-h.mp4?v=5",
    "poster": "coach/dh-virage-releve.jpg?v=5",
    "sec": 43,
    "mb": 13.0,
@@ -1828,8 +1828,8 @@
   },
   "enduro-epingles": {
    "title": "Épingles serrées",
-   "video": "coach/enduro-epingles-f.mp4?v=5",
-   "videoH": "coach/enduro-epingles-h.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/enduro-epingles-f.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/enduro-epingles-h.mp4?v=5",
    "poster": "coach/enduro-epingles.jpg?v=5",
    "sec": 39,
    "mb": 9.2,
@@ -1838,8 +1838,8 @@
   },
   "enduro-marches": {
    "title": "Marches",
-   "video": "coach/enduro-marches-f.mp4?v=5",
-   "videoH": "coach/enduro-marches-h.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/enduro-marches-f.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/enduro-marches-h.mp4?v=5",
    "poster": "coach/enduro-marches.jpg?v=5",
    "sec": 34,
    "mb": 13.1,
@@ -1848,8 +1848,8 @@
   },
   "enduro-montee-technique": {
    "title": "Montée technique assise",
-   "video": "coach/enduro-montee-technique-f.mp4?v=5",
-   "videoH": "coach/enduro-montee-technique-h.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/enduro-montee-technique-f.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/enduro-montee-technique-h.mp4?v=5",
    "poster": "coach/enduro-montee-technique.jpg?v=5",
    "sec": 22,
    "mb": 7.5,
@@ -1858,8 +1858,8 @@
   },
   "enduro-position-attaque": {
    "title": "Position d’attaque",
-   "video": "coach/enduro-position-attaque-f.mp4?v=5",
-   "videoH": "coach/enduro-position-attaque-h.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/enduro-position-attaque-f.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/enduro-position-attaque-h.mp4?v=5",
    "poster": "coach/enduro-position-attaque.jpg?v=5",
    "sec": 23,
    "mb": 8.7,
@@ -1868,8 +1868,8 @@
   },
   "enduro-racines": {
    "title": "Racines et pierriers",
-   "video": "coach/enduro-racines-f.mp4?v=5",
-   "videoH": "coach/enduro-racines-h.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/enduro-racines-f.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/enduro-racines-h.mp4?v=5",
    "poster": "coach/enduro-racines.jpg?v=5",
    "sec": 25,
    "mb": 10.2,
@@ -1878,8 +1878,8 @@
   },
   "enduro-speciale-chrono": {
    "title": "Spéciale chronométrée",
-   "video": "coach/enduro-speciale-chrono-f.mp4?v=5",
-   "videoH": "coach/enduro-speciale-chrono-h.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/enduro-speciale-chrono-f.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/enduro-speciale-chrono-h.mp4?v=5",
    "poster": "coach/enduro-speciale-chrono.jpg?v=5",
    "sec": 28,
    "mb": 11.3,
@@ -1888,8 +1888,8 @@
   },
   "pump-doubles": {
    "title": "Sauter les doubles",
-   "video": "coach/pump-doubles-f.mp4?v=5",
-   "videoH": "coach/pump-doubles-h.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/pump-doubles-f.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/pump-doubles-h.mp4?v=5",
    "poster": "coach/pump-doubles.jpg?v=5",
    "sec": 33,
    "mb": 11.5,
@@ -1898,8 +1898,8 @@
   },
   "pump-manual": {
    "title": "Manual entre deux bosses",
-   "video": "coach/pump-manual-f.mp4?v=5",
-   "videoH": "coach/pump-manual-h.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/pump-manual-f.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/pump-manual-h.mp4?v=5",
    "poster": "coach/pump-manual.jpg?v=5",
    "sec": 33,
    "mb": 14.5,
@@ -1908,8 +1908,8 @@
   },
   "pump-position": {
    "title": "Position active",
-   "video": "coach/pump-position-f.mp4?v=5",
-   "videoH": "coach/pump-position-h.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/pump-position-f.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/pump-position-h.mp4?v=5",
    "poster": "coach/pump-position.jpg?v=5",
    "sec": 28,
    "mb": 15.9,
@@ -1918,8 +1918,8 @@
   },
   "pump-pumper": {
    "title": "Pumper sans pédaler",
-   "video": "coach/pump-pumper-f.mp4?v=5",
-   "videoH": "coach/pump-pumper-h.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/pump-pumper-f.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/pump-pumper-h.mp4?v=5",
    "poster": "coach/pump-pumper.jpg?v=5",
    "sec": 40,
    "mb": 22.4,
@@ -1928,8 +1928,8 @@
   },
   "pump-tour-chrono": {
    "title": "Tour chronométré",
-   "video": "coach/pump-tour-chrono-f.mp4?v=5",
-   "videoH": "coach/pump-tour-chrono-h.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/pump-tour-chrono-f.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/pump-tour-chrono-h.mp4?v=5",
    "poster": "coach/pump-tour-chrono.jpg?v=5",
    "sec": 30,
    "mb": 16.9,
@@ -1938,8 +1938,8 @@
   },
   "pump-virage": {
    "title": "Virages relevés",
-   "video": "coach/pump-virage-f.mp4?v=5",
-   "videoH": "coach/pump-virage-h.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/pump-virage-f.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/pump-virage-h.mp4?v=5",
    "poster": "coach/pump-virage.jpg?v=5",
    "sec": 44,
    "mb": 13.6,
@@ -1948,8 +1948,8 @@
   },
   "rando-braquet": {
    "title": "Choisir son braquet",
-   "video": "coach/rando-braquet-f.mp4?v=5",
-   "videoH": "coach/rando-braquet-h.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/rando-braquet-f.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/rando-braquet-h.mp4?v=5",
    "poster": "coach/rando-braquet.jpg?v=5",
    "sec": 20,
    "mb": 6.9,
@@ -1958,8 +1958,8 @@
   },
   "rando-descente-controle": {
    "title": "Redescendre en contrôle",
-   "video": "coach/rando-descente-controle-f.mp4?v=5",
-   "videoH": "coach/rando-descente-controle-h.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/rando-descente-controle-f.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/rando-descente-controle-h.mp4?v=5",
    "poster": "coach/rando-descente-controle.jpg?v=5",
    "sec": 21,
    "mb": 6.8,
@@ -1968,8 +1968,8 @@
   },
   "rando-montee-reguliere": {
    "title": "Montée régulière",
-   "video": "coach/rando-montee-reguliere-f.mp4?v=5",
-   "videoH": "coach/rando-montee-reguliere-h.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/rando-montee-reguliere-f.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/rando-montee-reguliere-h.mp4?v=5",
    "poster": "coach/rando-montee-reguliere.jpg?v=5",
    "sec": 25,
    "mb": 8.3,
@@ -1978,8 +1978,8 @@
   },
   "rando-montee-technique": {
    "title": "Passages techniques en montée",
-   "video": "coach/rando-montee-technique-f.mp4?v=5",
-   "videoH": "coach/rando-montee-technique-h.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/rando-montee-technique-f.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/rando-montee-technique-h.mp4?v=5",
    "poster": "coach/rando-montee-technique.jpg?v=5",
    "sec": 23,
    "mb": 7.7,
@@ -1988,8 +1988,8 @@
   },
   "xc-cadence": {
    "title": "Pédalage rond",
-   "video": "coach/xc-cadence-f.mp4?v=5",
-   "videoH": "coach/xc-cadence-h.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/xc-cadence-f.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/xc-cadence-h.mp4?v=5",
    "poster": "coach/xc-cadence.jpg?v=5",
    "sec": 26,
    "mb": 10.3,
@@ -1998,8 +1998,8 @@
   },
   "xc-cotes-courtes": {
    "title": "Répétitions en côte",
-   "video": "coach/xc-cotes-courtes-f.mp4?v=5",
-   "videoH": "coach/xc-cotes-courtes-h.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/xc-cotes-courtes-f.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/xc-cotes-courtes-h.mp4?v=5",
    "poster": "coach/xc-cotes-courtes.jpg?v=5",
    "sec": 25,
    "mb": 9.5,
@@ -2008,8 +2008,8 @@
   },
   "xc-montee-assise": {
    "title": "Position en montée",
-   "video": "coach/xc-montee-assise-f.mp4?v=5",
-   "videoH": "coach/xc-montee-assise-h.mp4?v=5",
+   "video": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/xc-montee-assise-f.mp4?v=5",
+   "videoH": "https://cdn.jsdelivr.net/gh/bastou12345/mtb-explorer-cartes@bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/xc-montee-assise-h.mp4?v=5",
    "poster": "coach/xc-montee-assise.jpg?v=5",
    "sec": 22,
    "mb": 7.4,
