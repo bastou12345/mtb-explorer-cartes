@@ -1,0 +1,42 @@
+{
+ "evenements": [
+  {
+   "nom": "Enduro2 Verbier",
+   "pays": "CH", "lieu": "Verbier (Suisse)", "dep": "", "region": "Suisse",
+   "lat": 46.096, "lon": 7.228,
+   "type": "course", "cat": "enduro", "disciplines": ["enduro"],
+   "importance": 3,
+   "debut": "2027-07-03", "fin": "2027-07-05", "datesConfirmees": true, "mois": "2027-07",
+   "site": "https://enduro2.fr/verbier/",
+   "source": "https://enduro2.fr/english/verbier/",
+   "accroche": "Enduro en duo sur 3 jours, 16 spéciales aux 4 Vallées",
+   "accrocheEn": "3-day pairs enduro, 16 stages in the 4 Valleys"
+  },
+  {
+   "nom": "Enduro2 Méribel",
+   "pays": "FR", "lieu": "Méribel", "dep": "73", "region": "Auvergne-Rhône-Alpes",
+   "lat": 45.397, "lon": 6.566,
+   "type": "course", "cat": "enduro", "disciplines": ["enduro"],
+   "importance": 3,
+   "debut": "2027-08-21", "fin": "2027-08-23", "datesConfirmees": true, "mois": "2027-08",
+   "site": "https://enduro2.fr/meribel/",
+   "source": "https://enduro2.fr/english/meribel/",
+   "accroche": "Enduro en duo sur 3 jours dans les 3 Vallées",
+   "accrocheEn": "3-day pairs enduro across the 3 Valleys"
+  },
+  {
+   "nom": "Enduro2 Aletsch",
+   "pays": "CH", "lieu": "Bettmeralp, Aletsch Arena (Suisse)", "dep": "", "region": "Suisse",
+   "lat": 46.391, "lon": 8.064,
+   "type": "course", "cat": "enduro", "disciplines": ["enduro"],
+   "importance": 3,
+   "debut": "2027-09-11", "fin": "2027-09-13", "datesConfirmees": true, "mois": "2027-09",
+   "site": "https://enduro2.fr/aletsch/",
+   "source": "https://enduro2.fr/english/aletsch/",
+   "accroche": "Enduro en duo sur 3 jours face au glacier d'Aletsch",
+   "accrocheEn": "3-day pairs enduro facing the Aletsch glacier"
+  }
+ ],
+ "ecartes": [],
+ "_note": "Enduro2 = circuit d'enduro VTT en équipes de deux (« The Original Pairs-Format Enduro », créé aux Arcs en 2015). Saison 2027 : https://enduro2.fr/english/enduro2-season-2027/ (lue le 11/12/2026). Inscriptions ouvertes depuis le 6 décembre."
+}
