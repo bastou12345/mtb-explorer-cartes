@@ -1,0 +1,906 @@
+{
+ "evenements": [
+  {
+   "nom": "FISE Montpellier",
+   "pays": "FR",
+   "lieu": "Montpellier",
+   "dep": "34",
+   "region": "Occitanie",
+   "lat": 43.611,
+   "lon": 3.877,
+   "type": "festival",
+   "cat": "freestyle",
+   "disciplines": [
+    "freestyle",
+    "bmx",
+    "vtt"
+   ],
+   "importance": 5,
+   "debut": "2027-05-05",
+   "fin": "2027-05-09",
+   "datesConfirmees": true,
+   "mois": "2027-05",
+   "site": "https://fise.fr",
+   "source": "https://www.tourisme-occitanie.com/fr/fiche/fete-et-manifestation/fise-world-montpellier-montpellier_TFOFMALAR0340013712/",
+   "accroche": "Le plus grand festival de sports extrêmes d'Europe",
+   "accrocheEn": "Europe's biggest action sports festival"
+  },
+  {
+   "nom": "FISE Tignes",
+   "pays": "FR",
+   "lieu": "Tignes",
+   "dep": "73",
+   "region": "Auvergne-Rhône-Alpes",
+   "lat": 45.468,
+   "lon": 6.906,
+   "type": "festival",
+   "cat": "freestyle",
+   "disciplines": [
+    "freestyle",
+    "bmx"
+   ],
+   "importance": 3,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-07",
+   "derniere": {
+    "debut": "2026-07-18",
+    "fin": "2026-07-19"
+   },
+   "site": "https://fise.fr",
+   "source": "https://fise.fr/fr/evenements",
+   "accroche": "Étape estivale du FISE en altitude",
+   "accrocheEn": "Summer FISE stop high in the Alps"
+  },
+  {
+   "nom": "FISE Méribel",
+   "pays": "FR",
+   "lieu": "Méribel",
+   "dep": "73",
+   "region": "Auvergne-Rhône-Alpes",
+   "lat": 45.397,
+   "lon": 6.566,
+   "type": "festival",
+   "cat": "freestyle",
+   "disciplines": [
+    "freestyle",
+    "bmx"
+   ],
+   "importance": 3,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-07",
+   "derniere": {
+    "debut": "2026-07-28",
+    "fin": "2026-07-30"
+   },
+   "site": "https://fise.fr",
+   "source": "https://fise.fr/fr/evenements",
+   "accroche": "Le FISE s'invite dans la station de Méribel",
+   "accrocheEn": "FISE comes to the Méribel resort"
+  },
+  {
+   "nom": "FISE Le Havre",
+   "pays": "FR",
+   "lieu": "Le Havre",
+   "dep": "76",
+   "region": "Normandie",
+   "lat": 49.494,
+   "lon": 0.108,
+   "type": "festival",
+   "cat": "freestyle",
+   "disciplines": [
+    "freestyle",
+    "bmx"
+   ],
+   "importance": 3,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-08",
+   "derniere": {
+    "debut": "2026-08-28",
+    "fin": "2026-08-30"
+   },
+   "site": "https://fise.fr",
+   "source": "https://fise.fr/fr/evenements",
+   "accroche": "Étape du FISE en bord de mer au Havre",
+   "accrocheEn": "FISE stop on the Le Havre seafront"
+  },
+  {
+   "nom": "FISE Essonne",
+   "pays": "FR",
+   "lieu": "Évry-Courcouronnes",
+   "dep": "91",
+   "region": "Île-de-France",
+   "lat": 48.629,
+   "lon": 2.441,
+   "type": "festival",
+   "cat": "freestyle",
+   "disciplines": [
+    "freestyle",
+    "bmx"
+   ],
+   "importance": 3,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-09",
+   "derniere": {
+    "debut": "2026-09-18",
+    "fin": "2026-09-20"
+   },
+   "site": "https://fise.fr",
+   "source": "https://fise.fr/fr/evenements",
+   "accroche": "Dernière étape de la tournée française FISE",
+   "accrocheEn": "Final stop of the French FISE tour"
+  },
+  {
+   "nom": "FISE Xperience Reims",
+   "pays": "FR",
+   "lieu": "Reims",
+   "dep": "51",
+   "region": "Grand Est",
+   "lat": 49.258,
+   "lon": 4.032,
+   "type": "festival",
+   "cat": "freestyle",
+   "disciplines": [
+    "freestyle",
+    "bmx"
+   ],
+   "importance": 3,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-06",
+   "derniere": {
+    "debut": "2026-06-26",
+    "fin": "2026-06-28"
+   },
+   "site": "https://fise.fr",
+   "source": "https://www.festivalenfrance.com/festival/fise-xperience-reims",
+   "accroche": "BMX freestyle sur l'esplanade de la Porte de Mars",
+   "accrocheEn": "BMX freestyle at the Porte de Mars esplanade"
+  },
+  {
+   "nom": "FISE Xperience Saint-Raphaël",
+   "pays": "FR",
+   "lieu": "Saint-Raphaël",
+   "dep": "83",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "lat": 43.425,
+   "lon": 6.768,
+   "type": "festival",
+   "cat": "freestyle",
+   "disciplines": [
+    "freestyle",
+    "bmx"
+   ],
+   "importance": 3,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-06",
+   "derniere": {
+    "debut": "2026-06-12",
+    "fin": "2026-06-14"
+   },
+   "site": "https://fise.fr",
+   "source": "https://fise.fr/en/news/fise-announces-2026-international-national-series-dates",
+   "accroche": "Étape varoise de la tournée FISE",
+   "accrocheEn": "FISE French tour stop on the Riviera"
+  },
+  {
+   "nom": "FISE Xperience Baillargues",
+   "pays": "FR",
+   "lieu": "Baillargues",
+   "dep": "34",
+   "region": "Occitanie",
+   "lat": 43.662,
+   "lon": 3.986,
+   "type": "festival",
+   "cat": "freestyle",
+   "disciplines": [
+    "freestyle",
+    "bmx"
+   ],
+   "importance": 2,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-04",
+   "derniere": {
+    "debut": "2026-04-11",
+    "fin": "2026-04-11"
+   },
+   "site": "https://fise.fr",
+   "source": "https://fise.fr/en/news/fise-announces-2026-international-national-series-dates",
+   "accroche": "Étape d'un jour du FISE près de Montpellier",
+   "accrocheEn": "One-day FISE stop near Montpellier"
+  },
+  {
+   "nom": "Evo Jam",
+   "pays": "FR",
+   "lieu": "Digne-les-Bains",
+   "dep": "04",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "lat": 44.092,
+   "lon": 6.236,
+   "type": "jam",
+   "cat": "freestyle",
+   "disciplines": [
+    "freestyle",
+    "descente"
+   ],
+   "importance": 4,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-09",
+   "derniere": {
+    "debut": "2026-09-12",
+    "fin": "2026-09-13"
+   },
+   "site": "https://www.evobikepark.com",
+   "source": "https://provence-alpes-cotedazur.com/que-faire/sortir/toutes-les-sorties/evo-jam-2026-digne-les-bains-fr-3284446/",
+   "accroche": "Jam géant sur la Griffus Line de l'Evo Bike Park",
+   "accrocheEn": "Huge jam on Evo Bike Park's Griffus Line"
+  },
+  {
+   "nom": "Swatch Nines Bike",
+   "pays": "AT",
+   "lieu": "Sölden (Autriche)",
+   "dep": "",
+   "region": "Autriche",
+   "lat": 46.966,
+   "lon": 11.008,
+   "type": "jam",
+   "cat": "freestyle",
+   "disciplines": [
+    "freestyle",
+    "bmx"
+   ],
+   "importance": 4,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-06",
+   "derniere": {
+    "debut": "2026-06-15",
+    "fin": "2026-06-20"
+   },
+   "site": "https://www.swatch.com/fr-be/swatch-nines-2026.html",
+   "source": "https://www.swatch.com/fr-BE/press/sport/next-stop-swatch-heads-to-soelden-for-swatch-nines-bike-2026-to-celebrate-all-things-bike",
+   "accroche": "Session sur invitation, slopestyle VTT et BMX",
+   "accrocheEn": "Invite-only MTB slopestyle and BMX session"
+  },
+  {
+   "nom": "Argus Bike Festival – Dirt Battle Vienna",
+   "pays": "AT",
+   "lieu": "Vienne (Autriche)",
+   "dep": "",
+   "region": "Autriche",
+   "lat": 48.211,
+   "lon": 16.357,
+   "type": "festival",
+   "cat": "freestyle",
+   "disciplines": [
+    "freestyle",
+    "pumptrack"
+   ],
+   "importance": 3,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-03",
+   "derniere": {
+    "debut": "2026-03-28",
+    "fin": "2026-03-29"
+   },
+   "site": "https://www.falter.at/event/1070372/argus-bike-festival-2026",
+   "source": "https://www.falter.at/event/1070372/argus-bike-festival-2026",
+   "accroche": "Contest dirt devant l'hôtel de ville de Vienne",
+   "accrocheEn": "Dirt contest in front of Vienna City Hall"
+  },
+  {
+   "nom": "Championnats d'Europe BMX Racing",
+   "pays": "BE",
+   "lieu": "Heusden-Zolder (Belgique)",
+   "dep": "",
+   "region": "Belgique",
+   "lat": 51.004,
+   "lon": 5.262,
+   "type": "championnat",
+   "cat": "bmx",
+   "disciplines": [
+    "bmx"
+   ],
+   "importance": 4,
+   "debut": "2027-07-09",
+   "fin": "2027-07-11",
+   "datesConfirmees": true,
+   "mois": "2027-07",
+   "site": "https://uec.ch",
+   "source": "https://www.uec.ch/resources/2026%20Events/UEC_calendar_events_2026_2032_v28.05.2026.pdf",
+   "accroche": "Euro BMX sur la piste rénovée du circuit Zolder",
+   "accrocheEn": "European BMX champs on Zolder's renewed track"
+  },
+  {
+   "nom": "Championnats du monde BMX Racing",
+   "pays": "FR",
+   "lieu": "Haute-Savoie (lieu à confirmer, Annecy annoncé)",
+   "dep": "74",
+   "region": "Auvergne-Rhône-Alpes",
+   "lat": 45.899,
+   "lon": 6.129,
+   "type": "championnat",
+   "cat": "bmx",
+   "disciplines": [
+    "bmx"
+   ],
+   "importance": 5,
+   "debut": "2027-08-27",
+   "fin": "2027-08-27",
+   "datesConfirmees": true,
+   "mois": "2027-08",
+   "site": "https://www.uci.org",
+   "source": "https://www.uci.org/pressrelease/discover-the-calendar-for-the-2027-uci-cycling-world-championships-in-haute-savoie-mont-blanc/1tEIUtEoRq13aaef4p3bdx",
+   "accroche": "Finales mondiales BMX lors des Super Mondiaux",
+   "accrocheEn": "BMX world finals at the Super Worlds"
+  },
+  {
+   "nom": "Championnats du monde BMX Freestyle Flatland",
+   "pays": "FR",
+   "lieu": "Cluses",
+   "dep": "74",
+   "region": "Auvergne-Rhône-Alpes",
+   "lat": 46.06,
+   "lon": 6.58,
+   "type": "championnat",
+   "cat": "freestyle",
+   "disciplines": [
+    "bmx",
+    "freestyle"
+   ],
+   "importance": 5,
+   "debut": "2027-08-26",
+   "fin": "2027-08-26",
+   "datesConfirmees": true,
+   "mois": "2027-08",
+   "site": "https://www.uci.org",
+   "source": "https://www.uci.org/pressrelease/discover-the-calendar-for-the-2027-uci-cycling-world-championships-in-haute-savoie-mont-blanc/1tEIUtEoRq13aaef4p3bdx",
+   "accroche": "Finales mondiales de flatland à Cluses",
+   "accrocheEn": "Flatland world finals in Cluses"
+  },
+  {
+   "nom": "Championnats du monde BMX Freestyle Park",
+   "pays": "FR",
+   "lieu": "Cluses",
+   "dep": "74",
+   "region": "Auvergne-Rhône-Alpes",
+   "lat": 46.06,
+   "lon": 6.58,
+   "type": "championnat",
+   "cat": "freestyle",
+   "disciplines": [
+    "bmx",
+    "freestyle"
+   ],
+   "importance": 5,
+   "debut": "2027-09-04",
+   "fin": "2027-09-04",
+   "datesConfirmees": true,
+   "mois": "2027-09",
+   "site": "https://www.uci.org",
+   "source": "https://www.uci.org/pressrelease/discover-the-calendar-for-the-2027-uci-cycling-world-championships-in-haute-savoie-mont-blanc/1tEIUtEoRq13aaef4p3bdx",
+   "accroche": "Finales mondiales de BMX park à Cluses",
+   "accrocheEn": "BMX park world finals in Cluses"
+  },
+  {
+   "nom": "Championnats du monde de Pumptrack UCI",
+   "pays": "FR",
+   "lieu": "Saint-Pierre-en-Faucigny",
+   "dep": "74",
+   "region": "Auvergne-Rhône-Alpes",
+   "lat": 46.06,
+   "lon": 6.373,
+   "type": "championnat",
+   "cat": "pumptrack",
+   "disciplines": [
+    "pumptrack",
+    "bmx"
+   ],
+   "importance": 5,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-08",
+   "derniere": {
+    "debut": "2026-10-17",
+    "fin": "2026-10-17"
+   },
+   "site": "https://pumptrackworldchampionships.com",
+   "source": "https://www.uci.org/pressrelease/the-uci-unveils-the-outline-of-the-2027-uci-cycling-world-championships-in/1ffrMyNyZgFcoJzAmCFygg",
+   "accroche": "Premier Mondial pumptrack aux Super Mondiaux",
+   "accrocheEn": "First pump track worlds at the Super Worlds"
+  },
+  {
+   "nom": "Championnat de France BMX Racing",
+   "pays": "FR",
+   "lieu": "Lieu 2027 non publié (2026 : Besançon)",
+   "dep": "",
+   "region": "",
+   "lat": 46.603,
+   "lon": 2.441,
+   "type": "championnat",
+   "cat": "bmx",
+   "disciplines": [
+    "bmx"
+   ],
+   "importance": 4,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-07",
+   "derniere": {
+    "debut": "2026-07-03",
+    "fin": "2026-07-05"
+   },
+   "site": "https://ffc.fr",
+   "source": "https://front.ffc.fr/ciclefile/Epreuve/BMX/2026/0274/0481/00866342.pdf",
+   "accroche": "Plus de 1 200 pilotes pour les titres nationaux",
+   "accrocheEn": "Over 1,200 riders chasing national titles"
+  },
+  {
+   "nom": "Coupe de France BMX Racing",
+   "pays": "FR",
+   "lieu": "Plusieurs villes (calendrier 2027 non publié)",
+   "dep": "",
+   "region": "",
+   "lat": 46.603,
+   "lon": 2.441,
+   "type": "course",
+   "cat": "bmx",
+   "disciplines": [
+    "bmx"
+   ],
+   "importance": 3,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-03",
+   "derniere": {
+    "debut": "2026-03-28",
+    "fin": "2026-09-20"
+   },
+   "site": "https://ffc.fr",
+   "source": "https://front.ffc.fr/ciclefile/Epreuve/BMX/2026/0274/0468/00863919.pdf",
+   "accroche": "Circuit national de référence du BMX race",
+   "accrocheEn": "France's reference national BMX race series"
+  },
+  {
+   "nom": "Championnats de France BMX Freestyle",
+   "pays": "FR",
+   "lieu": "Lieu 2027 non publié (2026 : Martigues)",
+   "dep": "",
+   "region": "",
+   "lat": 46.603,
+   "lon": 2.441,
+   "type": "championnat",
+   "cat": "freestyle",
+   "disciplines": [
+    "bmx",
+    "freestyle"
+   ],
+   "importance": 3,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-09",
+   "derniere": {
+    "debut": "2026-09-25",
+    "fin": "2026-09-27"
+   },
+   "site": "https://ffc.fr",
+   "source": "https://ffc.fr/ressources/reglement-championnats-de-france-bmx-freestyle",
+   "accroche": "Titres nationaux de BMX park et flatland",
+   "accrocheEn": "National BMX park and flatland titles"
+  },
+  {
+   "nom": "Caen BMX Indoor",
+   "pays": "FR",
+   "lieu": "Caen",
+   "dep": "14",
+   "region": "Normandie",
+   "lat": 49.183,
+   "lon": -0.37,
+   "type": "course",
+   "cat": "bmx",
+   "disciplines": [
+    "bmx"
+   ],
+   "importance": 3,
+   "debut": "2027-02-20",
+   "fin": "2027-02-21",
+   "datesConfirmees": true,
+   "mois": "2027-02",
+   "site": "https://www.caenlamer-tourisme.com/?p=74850",
+   "source": "https://www.caenlamer-tourisme.com/?p=74850",
+   "accroche": "3 500 tonnes de sable au Parc des expositions",
+   "accrocheEn": "3,500 tonnes of sand at the exhibition centre"
+  },
+  {
+   "nom": "Pump Track Worlds – qualif. France",
+   "pays": "FR",
+   "lieu": "Valence",
+   "dep": "26",
+   "region": "Auvergne-Rhône-Alpes",
+   "lat": 44.933,
+   "lon": 4.892,
+   "type": "course",
+   "cat": "pumptrack",
+   "disciplines": [
+    "pumptrack",
+    "bmx"
+   ],
+   "importance": 3,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-08",
+   "derniere": {
+    "debut": "2026-08-01",
+    "fin": "2026-08-01"
+   },
+   "site": "https://pumptrackworldchampionships.com",
+   "source": "https://pumptrackworldchampionships.com/races/",
+   "accroche": "Qualif pour les Mondiaux de pumptrack",
+   "accrocheEn": "Qualifier for the Pump Track World Champs"
+  },
+  {
+   "nom": "Pump Track Worlds – qualif. Belgique",
+   "pays": "BE",
+   "lieu": "Middelkerke (Belgique)",
+   "dep": "",
+   "region": "Belgique",
+   "lat": 51.185,
+   "lon": 2.82,
+   "type": "course",
+   "cat": "pumptrack",
+   "disciplines": [
+    "pumptrack",
+    "bmx"
+   ],
+   "importance": 2,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-07",
+   "derniere": {
+    "debut": "2026-07-12",
+    "fin": "2026-07-12"
+   },
+   "site": "https://pumptrackworldchampionships.com",
+   "source": "https://pumptrackworldchampionships.com/races/",
+   "accroche": "Qualif pour les Mondiaux de pumptrack",
+   "accrocheEn": "Qualifier for the Pump Track World Champs"
+  },
+  {
+   "nom": "Pump Track Worlds – qualif. Pays-Bas",
+   "pays": "NL",
+   "lieu": "Loosdrecht (Pays-Bas)",
+   "dep": "",
+   "region": "Pays-Bas",
+   "lat": 52.2,
+   "lon": 5.08,
+   "type": "course",
+   "cat": "pumptrack",
+   "disciplines": [
+    "pumptrack",
+    "bmx"
+   ],
+   "importance": 2,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-09",
+   "derniere": {
+    "debut": "2026-09-26",
+    "fin": "2026-09-26"
+   },
+   "site": "https://pumptrackworldchampionships.com",
+   "source": "https://pumptrackworldchampionships.com/races/",
+   "accroche": "Qualif pour les Mondiaux de pumptrack",
+   "accrocheEn": "Qualifier for the Pump Track World Champs"
+  },
+  {
+   "nom": "Pump Track Worlds – qualif. Suisse",
+   "pays": "CH",
+   "lieu": "Ilanz (Suisse)",
+   "dep": "",
+   "region": "Suisse",
+   "lat": 46.774,
+   "lon": 9.205,
+   "type": "course",
+   "cat": "pumptrack",
+   "disciplines": [
+    "pumptrack",
+    "bmx"
+   ],
+   "importance": 2,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-09",
+   "derniere": {
+    "debut": "2026-09-19",
+    "fin": "2026-09-19"
+   },
+   "site": "https://pumptrackworldchampionships.com",
+   "source": "https://pumptrackworldchampionships.com/races/",
+   "accroche": "Qualif pour les Mondiaux de pumptrack",
+   "accrocheEn": "Qualifier for the Pump Track World Champs"
+  },
+  {
+   "nom": "Pump Track Worlds – qualif. Italie",
+   "pays": "IT",
+   "lieu": "Gambettola (Italie)",
+   "dep": "",
+   "region": "Italie",
+   "lat": 44.12,
+   "lon": 12.339,
+   "type": "course",
+   "cat": "pumptrack",
+   "disciplines": [
+    "pumptrack",
+    "bmx"
+   ],
+   "importance": 2,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-09",
+   "derniere": {
+    "debut": "2026-09-12",
+    "fin": "2026-09-12"
+   },
+   "site": "https://pumptrackworldchampionships.com",
+   "source": "https://pumptrackworldchampionships.com/races/",
+   "accroche": "Qualif pour les Mondiaux de pumptrack",
+   "accrocheEn": "Qualifier for the Pump Track World Champs"
+  },
+  {
+   "nom": "Pump Track Worlds – qualif. Slovaquie",
+   "pays": "SK",
+   "lieu": "Košice (Slovaquie)",
+   "dep": "",
+   "region": "Slovaquie",
+   "lat": 48.717,
+   "lon": 21.261,
+   "type": "course",
+   "cat": "pumptrack",
+   "disciplines": [
+    "pumptrack",
+    "bmx"
+   ],
+   "importance": 2,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-08",
+   "derniere": {
+    "debut": "2026-08-29",
+    "fin": "2026-08-29"
+   },
+   "site": "https://pumptrackworldchampionships.com",
+   "source": "https://pumptrackworldchampionships.com/races/",
+   "accroche": "Qualif pour les Mondiaux de pumptrack",
+   "accrocheEn": "Qualifier for the Pump Track World Champs"
+  },
+  {
+   "nom": "Pump Track Worlds – qualif. Suède",
+   "pays": "SE",
+   "lieu": "Marma (Suède)",
+   "dep": "",
+   "region": "Suède",
+   "lat": 60.48,
+   "lon": 17.43,
+   "type": "course",
+   "cat": "pumptrack",
+   "disciplines": [
+    "pumptrack",
+    "bmx"
+   ],
+   "importance": 2,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-08",
+   "derniere": {
+    "debut": "2026-08-15",
+    "fin": "2026-08-15"
+   },
+   "site": "https://pumptrackworldchampionships.com",
+   "source": "https://pumptrackworldchampionships.com/races/",
+   "accroche": "Qualif pour les Mondiaux de pumptrack",
+   "accrocheEn": "Qualifier for the Pump Track World Champs"
+  },
+  {
+   "nom": "Pump Track Worlds – qualif. Allemagne",
+   "pays": "DE",
+   "lieu": "Köngen (Allemagne)",
+   "dep": "",
+   "region": "Allemagne",
+   "lat": 48.682,
+   "lon": 9.366,
+   "type": "course",
+   "cat": "pumptrack",
+   "disciplines": [
+    "pumptrack",
+    "bmx"
+   ],
+   "importance": 2,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-06",
+   "derniere": {
+    "debut": "2026-06-20",
+    "fin": "2026-06-20"
+   },
+   "site": "https://pumptrackworldchampionships.com",
+   "source": "https://pumptrackworldchampionships.com/races/",
+   "accroche": "Qualif pour les Mondiaux de pumptrack",
+   "accrocheEn": "Qualifier for the Pump Track World Champs"
+  },
+  {
+   "nom": "Pump Track Worlds – qualif. Royaume-Uni",
+   "pays": "GB",
+   "lieu": "Dalbeattie (Royaume-Uni)",
+   "dep": "",
+   "region": "Royaume-Uni",
+   "lat": 54.932,
+   "lon": -3.821,
+   "type": "course",
+   "cat": "pumptrack",
+   "disciplines": [
+    "pumptrack",
+    "bmx"
+   ],
+   "importance": 2,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-06",
+   "derniere": {
+    "debut": "2026-06-14",
+    "fin": "2026-06-14"
+   },
+   "site": "https://pumptrackworldchampionships.com",
+   "source": "https://pumptrackworldchampionships.com/races/",
+   "accroche": "Qualif pour les Mondiaux de pumptrack",
+   "accrocheEn": "Qualifier for the Pump Track World Champs"
+  },
+  {
+   "nom": "Pump Track Worlds – qualif. Espagne",
+   "pays": "ES",
+   "lieu": "Aínsa (Espagne)",
+   "dep": "",
+   "region": "Espagne",
+   "lat": 42.416,
+   "lon": 0.139,
+   "type": "course",
+   "cat": "pumptrack",
+   "disciplines": [
+    "pumptrack",
+    "bmx"
+   ],
+   "importance": 2,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-05",
+   "derniere": {
+    "debut": "2026-05-02",
+    "fin": "2026-05-02"
+   },
+   "site": "https://pumptrackworldchampionships.com",
+   "source": "https://pumptrackworldchampionships.com/races/",
+   "accroche": "Qualif pour les Mondiaux de pumptrack",
+   "accrocheEn": "Qualifier for the Pump Track World Champs"
+  },
+  {
+   "nom": "Pump Track Worlds – qualif. Autriche",
+   "pays": "AT",
+   "lieu": "AREA 47, Ötztal (Autriche)",
+   "dep": "",
+   "region": "Autriche",
+   "lat": 47.233,
+   "lon": 10.857,
+   "type": "course",
+   "cat": "pumptrack",
+   "disciplines": [
+    "pumptrack",
+    "bmx"
+   ],
+   "importance": 2,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-03",
+   "derniere": {
+    "debut": "2026-03-21",
+    "fin": "2026-03-21"
+   },
+   "site": "https://pumptrackworldchampionships.com",
+   "source": "https://pumptrackworldchampionships.com/races/",
+   "accroche": "Qualif pour les Mondiaux de pumptrack",
+   "accrocheEn": "Qualifier for the Pump Track World Champs"
+  }
+ ],
+ "ecartes": [
+  {
+   "nom": "Red Bull District Ride",
+   "raison": "Événement irrégulier (2022 Nuremberg, puis 24-26 juillet 2026 à Groningue, Pays-Bas) ; aucune édition 2027 annoncée."
+  },
+  {
+   "nom": "Audi Nines MTB",
+   "raison": "Plus d'édition sous ce nom depuis ~2021 ; remplacé par les Swatch Nines (entrée ajoutée, Sölden 2026)."
+  },
+  {
+   "nom": "Crankworx Innsbruck",
+   "raison": "Absent du calendrier Crankworx 2027 (6 étapes, Océanie et Amérique du Nord uniquement, bike-magazin.de 22/10/2026)."
+  },
+  {
+   "nom": "Vienna Air King",
+   "raison": "Aucune trace après 2015 ; le contest dirt de l'Argus Bike Festival s'appelle désormais Dirt Battle Vienna (entrée ajoutée)."
+  },
+  {
+   "nom": "Châtel Mountain Style",
+   "raison": "Sources les plus récentes vers 2010 ; remplacé un temps par le Reboul Jam (vers 2017), aucune édition récente trouvée."
+  },
+  {
+   "nom": "Darkfest",
+   "raison": "Hors Europe (Afrique du Sud), exclu."
+  },
+  {
+   "nom": "iXS Dirt Masters (Winterberg)",
+   "raison": "Le site officiel annonce une pause en 2026 (dernière édition 29 mai-1er juin 2025) ; pas de date 2027."
+  },
+  {
+   "nom": "UCI BMX Racing World Cup – manches européennes 2027",
+   "raison": "Calendrier UCI 2027 : Chine, Sakarya (Turquie, 12-13 juin, côté asiatique), États-Unis x2 ; aucune manche en Europe."
+  },
+  {
+   "nom": "UCI BMX Freestyle World Cup 2027",
+   "raison": "Calendrier 2027 non publié ; en 2026 seule manche européenne = FISE Montpellier (déjà listé)."
+  },
+  {
+   "nom": "Championnats d'Europe BMX Freestyle 2027",
+   "raison": "Aucune attribution 2027 trouvée (2026 : Darmstadt, 21-23 août)."
+  },
+  {
+   "nom": "FISE Paris",
+   "raison": "Annoncé pour les 18-19 décembre 2026 dans le communiqué FISE de nov. 2025 mais absent de la page événements fise.fr ; non confirmé."
+  },
+  {
+   "nom": "FISE Xperience Vendée",
+   "raison": "Communiqué 2026 indique 'Vendée' 3-4 avril sans commune précise ; non localisable."
+  },
+  {
+   "nom": "Indoor BMX Saint-Étienne / Besançon / Mérignac",
+   "raison": "Aucune édition 2025-2026 vérifiée (seul Saint-Étienne nov. 2023 trouvé) ; non retenus."
+  },
+  {
+   "nom": "Coupe de France de pumptrack",
+   "raison": "Aucune Coupe de France FFC de pumptrack trouvée."
+  },
+  {
+   "nom": "Jams dirt locaux / kids jams / contests pumptrack de villes",
+   "raison": "Budget de recherche web épuisé avant de pouvoir les identifier de façon fiable."
+  }
+ ]
+}

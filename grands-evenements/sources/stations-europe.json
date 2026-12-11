@@ -1,0 +1,1361 @@
+{
+ "evenements": [
+  {
+   "nom": "FSA Bike Festival Riva del Garda",
+   "pays": "IT",
+   "lieu": "Riva del Garda (Italie)",
+   "dep": "",
+   "region": "Italie",
+   "lat": 45.886,
+   "lon": 10.842,
+   "type": "festival",
+   "cat": "vtt",
+   "disciplines": [
+    "vtt",
+    "xc",
+    "enduro",
+    "salon"
+   ],
+   "importance": 4,
+   "debut": "2027-04-30",
+   "fin": "2027-05-02",
+   "datesConfirmees": true,
+   "mois": "2027-04",
+   "site": "https://www.bikefestivalriva.com",
+   "source": "https://www.gardatrentino.it/en/events/bike-festival-riva-del-garda_3463",
+   "accroche": "33e édition, expo et courses au bord du lac de Garde",
+   "accrocheEn": "33rd edition, expo and races on Lake Garda"
+  },
+  {
+   "nom": "HERO Südtirol Dolomites",
+   "pays": "IT",
+   "lieu": "Selva di Val Gardena (Italie)",
+   "dep": "",
+   "region": "Italie",
+   "lat": 46.555,
+   "lon": 11.76,
+   "type": "course",
+   "cat": "xc",
+   "disciplines": [
+    "xc"
+   ],
+   "importance": 4,
+   "debut": "2027-06-12",
+   "fin": "2027-06-12",
+   "datesConfirmees": true,
+   "mois": "2027-06",
+   "site": "https://www.herodolomites.com",
+   "source": "https://www.herodolomites.com/",
+   "accroche": "Marathon VTT extrême autour du massif du Sella",
+   "accrocheEn": "Extreme MTB marathon around the Sella massif"
+  },
+  {
+   "nom": "Dolomitica Brenta Bike",
+   "pays": "IT",
+   "lieu": "Pinzolo (Italie)",
+   "dep": "",
+   "region": "Italie",
+   "lat": 46.16,
+   "lon": 10.765,
+   "type": "course",
+   "cat": "xc",
+   "disciplines": [
+    "xc"
+   ],
+   "importance": 3,
+   "debut": "2027-06-26",
+   "fin": "2027-06-26",
+   "datesConfirmees": true,
+   "mois": "2027-06",
+   "site": "https://www.dolomiticasport.com",
+   "source": "https://www.dolomiticasport.com/",
+   "accroche": "Marathon VTT des Dolomites de Brenta, via Campiglio",
+   "accrocheEn": "MTB marathon in the Brenta Dolomites via Campiglio"
+  },
+  {
+   "nom": "Kronplatz King",
+   "pays": "IT",
+   "lieu": "Plan de Corones / Brunico (Italie)",
+   "dep": "",
+   "region": "Italie",
+   "lat": 46.77,
+   "lon": 11.95,
+   "type": "course",
+   "cat": "xc",
+   "disciplines": [
+    "xc"
+   ],
+   "importance": 3,
+   "debut": "2027-07-10",
+   "fin": "2027-07-10",
+   "datesConfirmees": true,
+   "mois": "2027-07",
+   "site": "https://www.kronplatzevents.com",
+   "source": "https://www.kronplatzevents.com/en/Kronplatz-King/REGLEMENT",
+   "accroche": "Marathon VTT avec arrivée au sommet à 2 275 m",
+   "accrocheEn": "MTB marathon with a summit finish at 2,275 m"
+  },
+  {
+   "nom": "Alta Valtellina Bike Marathon",
+   "pays": "IT",
+   "lieu": "Valdidentro / Livigno (Italie)",
+   "dep": "",
+   "region": "Italie",
+   "lat": 46.49,
+   "lon": 10.29,
+   "type": "course",
+   "cat": "xc",
+   "disciplines": [
+    "xc"
+   ],
+   "importance": 3,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-07",
+   "derniere": {
+    "debut": "2026-07-25",
+    "fin": "2026-07-25"
+   },
+   "site": "https://www.altavaltellinabike.it",
+   "source": "https://www.bormio.eu/en/eventi/alta-valtellina-bike-marathon",
+   "accroche": "Marathon VTT de 100 km entre Bormio et Livigno",
+   "accrocheEn": "100 km MTB marathon between Bormio and Livigno"
+  },
+  {
+   "nom": "Assietta Legend",
+   "pays": "IT",
+   "lieu": "Sestriere (Italie)",
+   "dep": "",
+   "region": "Italie",
+   "lat": 44.958,
+   "lon": 6.879,
+   "type": "course",
+   "cat": "xc",
+   "disciplines": [
+    "xc"
+   ],
+   "importance": 2,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-07",
+   "derniere": {
+    "debut": "2026-07-04",
+    "fin": "2026-07-04"
+   },
+   "site": "https://turismotorino.org/visit/events/assietta-legend-2026",
+   "source": "https://turismotorino.org/visit/events/assietta-legend-2026",
+   "accroche": "Marathon VTT et gravel sur la route de l'Assietta",
+   "accrocheEn": "MTB and gravel marathon on the Assietta road"
+  },
+  {
+   "nom": "Capoliveri Legend Cup",
+   "pays": "IT",
+   "lieu": "Capoliveri, île d'Elbe (Italie)",
+   "dep": "",
+   "region": "Italie",
+   "lat": 42.745,
+   "lon": 10.378,
+   "type": "course",
+   "cat": "xc",
+   "disciplines": [
+    "xc"
+   ],
+   "importance": 3,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-05",
+   "derniere": {
+    "debut": "2025-05-10",
+    "fin": "2025-05-11"
+   },
+   "site": "https://www.capoliverilegendcup.it",
+   "source": "https://mtbdata.com/comp/capoliveri-legend-cup-uci-xco-junior-series-10-may-11-may-2025-capoliveri-elba-island",
+   "accroche": "Course XC internationale sur l'île d'Elbe",
+   "accrocheEn": "International XC race on the island of Elba"
+  },
+  {
+   "nom": "GlemmRide Bike Festival",
+   "pays": "AT",
+   "lieu": "Saalbach-Hinterglemm (Autriche)",
+   "dep": "",
+   "region": "Autriche",
+   "lat": 47.391,
+   "lon": 12.636,
+   "type": "festival",
+   "cat": "vtt",
+   "disciplines": [
+    "freestyle",
+    "descente",
+    "vtt"
+   ],
+   "importance": 4,
+   "debut": "2027-07-08",
+   "fin": "2027-07-11",
+   "datesConfirmees": true,
+   "mois": "2027-07",
+   "site": "https://www.saalbach.com/en/events/glemmride",
+   "source": "https://www.saalbach.com/en/events/glemmride",
+   "accroche": "Big air Masters of Dirt, descente et expo à Saalbach",
+   "accrocheEn": "Masters of Dirt big air, downhill and expo"
+  },
+  {
+   "nom": "Gipfeltreffen – Mountain Bike Opening",
+   "pays": "AT",
+   "lieu": "Saalbach-Hinterglemm (Autriche)",
+   "dep": "",
+   "region": "Autriche",
+   "lat": 47.391,
+   "lon": 12.636,
+   "type": "station",
+   "cat": "vtt",
+   "disciplines": [
+    "vtt",
+    "descente"
+   ],
+   "importance": 2,
+   "debut": "2027-06-04",
+   "fin": "2027-06-06",
+   "datesConfirmees": true,
+   "mois": "2027-06",
+   "site": "https://www.saalbach.com/en/events",
+   "source": "https://www.saalbach.com/en/events",
+   "accroche": "Ouverture de la saison bike du Bike Eldorado",
+   "accrocheEn": "Bike season opening at Saalbach's Bike Eldorado"
+  },
+  {
+   "nom": "World Games of Mountainbiking",
+   "pays": "AT",
+   "lieu": "Saalbach-Hinterglemm (Autriche)",
+   "dep": "",
+   "region": "Autriche",
+   "lat": 47.391,
+   "lon": 12.636,
+   "type": "course",
+   "cat": "xc",
+   "disciplines": [
+    "xc",
+    "vtt"
+   ],
+   "importance": 3,
+   "debut": "2027-09-10",
+   "fin": "2027-09-12",
+   "datesConfirmees": true,
+   "mois": "2027-09",
+   "site": "https://www.saalbach.com/en/events",
+   "source": "https://www.saalbach.com/en/events",
+   "accroche": "Rendez-vous VTT historique de fin d'été à Saalbach",
+   "accrocheEn": "Saalbach's long-running late-summer MTB gathering"
+  },
+  {
+   "nom": "BIKE Festival Saalfelden Leogang",
+   "pays": "AT",
+   "lieu": "Leogang (Autriche)",
+   "dep": "",
+   "region": "Autriche",
+   "lat": 47.438,
+   "lon": 12.762,
+   "type": "festival",
+   "cat": "vtt",
+   "disciplines": [
+    "vtt",
+    "descente",
+    "salon"
+   ],
+   "importance": 3,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-10",
+   "derniere": {
+    "debut": "2026-10-02",
+    "fin": "2026-10-04"
+   },
+   "site": "https://bikepark.saalfelden-leogang.com/en/events",
+   "source": "https://www.saalfelden-leogang.com/en/service-info/press/bike-festival-returns-to-saalfelden-leogang-for-the-seventh-time_presse_11421760",
+   "accroche": "Festival de fin de saison et expo au bike park",
+   "accrocheEn": "End-of-season festival and expo at the bike park"
+  },
+  {
+   "nom": "Austrian Gravity Series – finale Leogang",
+   "pays": "AT",
+   "lieu": "Leogang (Autriche)",
+   "dep": "",
+   "region": "Autriche",
+   "lat": 47.438,
+   "lon": 12.762,
+   "type": "station",
+   "cat": "descente",
+   "disciplines": [
+    "descente"
+   ],
+   "importance": 2,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-10",
+   "derniere": {
+    "debut": "2026-10-04",
+    "fin": "2026-10-04"
+   },
+   "site": "https://bikepark.saalfelden-leogang.com/en/events",
+   "source": "https://www.saalfelden-leogang.com/en/news-events/events/auner-austrian-gravity-series_event_10241293",
+   "accroche": "Finale de la coupe d'Autriche de descente",
+   "accrocheEn": "Final round of the Austrian downhill series"
+  },
+  {
+   "nom": "Salzkammergut Trophy",
+   "pays": "AT",
+   "lieu": "Bad Goisern (Autriche)",
+   "dep": "",
+   "region": "Autriche",
+   "lat": 47.643,
+   "lon": 13.62,
+   "type": "course",
+   "cat": "xc",
+   "disciplines": [
+    "xc"
+   ],
+   "importance": 4,
+   "debut": "2027-07-16",
+   "fin": "2027-07-18",
+   "datesConfirmees": true,
+   "mois": "2027-07",
+   "site": "https://www.salzkammergut.at/en/oesterreich-veranstaltung/detail/48220006/salzkammergut-mountainbike-trophy.html",
+   "source": "https://www.salzkammergut.at/en/oesterreich-veranstaltung/detail/48220006/salzkammergut-mountainbike-trophy.html",
+   "accroche": "30e édition du marathon VTT le plus dur d'Autriche",
+   "accrocheEn": "30th edition of Austria's toughest MTB marathon"
+  },
+  {
+   "nom": "Ischgl Ironbike",
+   "pays": "AT",
+   "lieu": "Ischgl (Autriche)",
+   "dep": "",
+   "region": "Autriche",
+   "lat": 47.012,
+   "lon": 10.292,
+   "type": "course",
+   "cat": "xc",
+   "disciplines": [
+    "xc"
+   ],
+   "importance": 3,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-08",
+   "derniere": {
+    "debut": "2026-08-07",
+    "fin": "2026-08-08"
+   },
+   "site": "https://www.ischgl.com",
+   "source": "https://www.ischgl.com/en/press/Ischgl-Ironbike-2026-Mountain-biking-tradition-meets-alpine-challenge_ptd_131428737",
+   "accroche": "Marathon VTT alpin jusqu'à 83 km et 3 360 m D+",
+   "accrocheEn": "Alpine MTB marathon up to 83 km and 3,360 m climb"
+  },
+  {
+   "nom": "3 Länder Enduro Race",
+   "pays": "AT",
+   "lieu": "Nauders (Autriche)",
+   "dep": "",
+   "region": "Autriche",
+   "lat": 46.89,
+   "lon": 10.501,
+   "type": "course",
+   "cat": "enduro",
+   "disciplines": [
+    "enduro"
+   ],
+   "importance": 3,
+   "debut": "2027-09-03",
+   "fin": "2027-09-05",
+   "datesConfirmees": true,
+   "mois": "2027-09",
+   "site": "https://www.3-laenderendurotrails.com/endurorace",
+   "source": "https://www.3-laenderendurotrails.com/endurorace",
+   "accroche": "Enduro entre Autriche, Suisse et Italie",
+   "accrocheEn": "Enduro race across Austria, Switzerland and Italy"
+  },
+  {
+   "nom": "Grand Raid BCVS",
+   "pays": "CH",
+   "lieu": "Verbier (Suisse)",
+   "dep": "",
+   "region": "Suisse",
+   "lat": 46.096,
+   "lon": 7.228,
+   "type": "course",
+   "cat": "xc",
+   "disciplines": [
+    "xc"
+   ],
+   "importance": 4,
+   "debut": "2027-08-21",
+   "fin": "2027-08-21",
+   "datesConfirmees": true,
+   "mois": "2027-08",
+   "site": "https://www.grand-raid-bcvs.ch",
+   "source": "https://www.grand-raid-bcvs.ch/",
+   "accroche": "Le marathon mythique Verbier–Grimentz, 125 km",
+   "accrocheEn": "The legendary 125 km Verbier–Grimentz marathon"
+  },
+  {
+   "nom": "Verbier Bike Festival",
+   "pays": "CH",
+   "lieu": "Verbier (Suisse)",
+   "dep": "",
+   "region": "Suisse",
+   "lat": 46.096,
+   "lon": 7.228,
+   "type": "festival",
+   "cat": "vtt",
+   "disciplines": [
+    "vtt",
+    "enduro"
+   ],
+   "importance": 3,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-08",
+   "derniere": {
+    "debut": "2026-08-13",
+    "fin": "2026-08-16"
+   },
+   "site": "https://www.verbier.ch",
+   "source": "https://www.myswitzerland.com/en/experiences/events/verbier-bike-festival-2026/",
+   "accroche": "Festival VTT, e-bike et gravel au cœur de Verbier",
+   "accrocheEn": "MTB, e-bike and gravel festival in Verbier"
+  },
+  {
+   "nom": "iXS European Downhill Cup Verbier",
+   "pays": "CH",
+   "lieu": "Verbier (Suisse)",
+   "dep": "",
+   "region": "Suisse",
+   "lat": 46.096,
+   "lon": 7.228,
+   "type": "course",
+   "cat": "descente",
+   "disciplines": [
+    "descente"
+   ],
+   "importance": 3,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-09",
+   "derniere": {
+    "debut": "2026-09-11",
+    "fin": "2026-09-13"
+   },
+   "site": "https://www.verbierbikepark.ch",
+   "source": "https://www.uec.ch/resources/2026%20Events/mtb%20continental%20sieres/2026%20UEC%20UCI%20CONTINENTAL%20SERIES%20CALENDAR.pdf",
+   "accroche": "Manche de la coupe d'Europe de descente iXS",
+   "accrocheEn": "Round of the iXS European Downhill Cup"
+  },
+  {
+   "nom": "Swiss Epic",
+   "pays": "CH",
+   "lieu": "Davos (Suisse)",
+   "dep": "",
+   "region": "Suisse",
+   "lat": 46.802,
+   "lon": 9.836,
+   "type": "course",
+   "cat": "xc",
+   "disciplines": [
+    "xc"
+   ],
+   "importance": 4,
+   "debut": "2027-08-17",
+   "fin": "2027-08-21",
+   "datesConfirmees": true,
+   "mois": "2027-08",
+   "site": "https://www.epic-series.com/races/swissepic",
+   "source": "https://www.epic-series.com/races/swissepic",
+   "accroche": "Course par étapes en duo, 5 jours dans les Grisons",
+   "accrocheEn": "Five-day pairs stage race in Graubünden"
+  },
+  {
+   "nom": "Eiger Bike Challenge",
+   "pays": "CH",
+   "lieu": "Grindelwald (Suisse)",
+   "dep": "",
+   "region": "Suisse",
+   "lat": 46.624,
+   "lon": 8.041,
+   "type": "course",
+   "cat": "xc",
+   "disciplines": [
+    "xc"
+   ],
+   "importance": 3,
+   "debut": "2027-08-14",
+   "fin": "2027-08-15",
+   "datesConfirmees": true,
+   "mois": "2027-08",
+   "site": "https://www.eigerbike.ch",
+   "source": "https://www.eigerbike.ch/",
+   "accroche": "Marathon VTT au pied de la face nord de l'Eiger",
+   "accrocheEn": "MTB marathon below the Eiger north face"
+  },
+  {
+   "nom": "Nationalpark Bike-Marathon",
+   "pays": "CH",
+   "lieu": "Scuol (Suisse)",
+   "dep": "",
+   "region": "Suisse",
+   "lat": 46.797,
+   "lon": 10.298,
+   "type": "course",
+   "cat": "xc",
+   "disciplines": [
+    "xc"
+   ],
+   "importance": 3,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-08",
+   "derniere": {
+    "debut": "2026-08-28",
+    "fin": "2026-08-29"
+   },
+   "site": "https://www.bike-marathon.com",
+   "source": "https://www.myswitzerland.com/en-th/experiences/events/25th-national-park-bike-marathon",
+   "accroche": "Marathon VTT classique autour du Parc national suisse",
+   "accrocheEn": "Classic MTB marathon around the Swiss National Park"
+  },
+  {
+   "nom": "Cycle Week Zürich",
+   "pays": "CH",
+   "lieu": "Zurich (Suisse)",
+   "dep": "",
+   "region": "Suisse",
+   "lat": 47.377,
+   "lon": 8.54,
+   "type": "salon",
+   "cat": "vtt",
+   "disciplines": [
+    "vtt",
+    "salon"
+   ],
+   "importance": 3,
+   "debut": "2027-05-20",
+   "fin": "2027-05-23",
+   "datesConfirmees": true,
+   "mois": "2027-05",
+   "site": "https://www.bikedays.ch",
+   "source": "https://www.myswitzerland.com/de-ch/erlebnisse/veranstaltungen/cycle-week/",
+   "accroche": "Le festival national du vélo, entrée gratuite",
+   "accrocheEn": "Switzerland's national bike festival, free entry"
+  },
+  {
+   "nom": "Bike Kingdom Kids Cup Lenzerheide",
+   "pays": "CH",
+   "lieu": "Lenzerheide (Suisse)",
+   "dep": "",
+   "region": "Suisse",
+   "lat": 46.728,
+   "lon": 9.558,
+   "type": "station",
+   "cat": "xc",
+   "disciplines": [
+    "xc"
+   ],
+   "importance": 1,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-06",
+   "derniere": {
+    "debut": "2026-06-07",
+    "fin": "2026-06-07"
+   },
+   "site": "https://www.lenzerheide.com",
+   "source": "https://www.myswitzerland.com/en-ch/experiences/events/bike-kingdom-kids-cup-2026-at-lenzerheide/",
+   "accroche": "Course VTT pour enfants au Bike Kingdom",
+   "accrocheEn": "Kids' MTB race in the Bike Kingdom"
+  },
+  {
+   "nom": "Bikefestival Willingen",
+   "pays": "DE",
+   "lieu": "Willingen (Allemagne)",
+   "dep": "",
+   "region": "Allemagne",
+   "lat": 51.294,
+   "lon": 8.61,
+   "type": "festival",
+   "cat": "vtt",
+   "disciplines": [
+    "vtt",
+    "xc",
+    "salon"
+   ],
+   "importance": 4,
+   "debut": "2027-05-21",
+   "fin": "2027-05-23",
+   "datesConfirmees": true,
+   "mois": "2027-05",
+   "site": "https://event.delius-klasing.de/en/willingen-bike-festival/",
+   "source": "https://event.delius-klasing.de/en/willingen-bike-festival/",
+   "accroche": "Grand festival VTT allemand, expo et marathon",
+   "accrocheEn": "Germany's big MTB festival, expo and marathon"
+  },
+  {
+   "nom": "Black Forest Ultra Bike Marathon",
+   "pays": "DE",
+   "lieu": "Kirchzarten (Allemagne)",
+   "dep": "",
+   "region": "Allemagne",
+   "lat": 47.966,
+   "lon": 7.951,
+   "type": "course",
+   "cat": "xc",
+   "disciplines": [
+    "xc"
+   ],
+   "importance": 4,
+   "debut": "2027-07-23",
+   "fin": "2027-07-25",
+   "datesConfirmees": true,
+   "mois": "2027-07",
+   "site": "https://www.ultra-bike.de",
+   "source": "https://www.ultra-bike.de/",
+   "accroche": "Marathon VTT géant de la Forêt-Noire",
+   "accrocheEn": "The Black Forest's giant MTB marathon"
+  },
+  {
+   "nom": "Sea Otter Europe",
+   "pays": "ES",
+   "lieu": "Gérone (Espagne)",
+   "dep": "",
+   "region": "Espagne",
+   "lat": 41.979,
+   "lon": 2.821,
+   "type": "festival",
+   "cat": "vtt",
+   "disciplines": [
+    "vtt",
+    "xc",
+    "enduro",
+    "salon"
+   ],
+   "importance": 4,
+   "debut": "2027-09-17",
+   "fin": "2027-09-19",
+   "datesConfirmees": true,
+   "mois": "2027-09",
+   "site": "https://www.seaottereurope.com",
+   "source": "https://www.seaottereurope.com/",
+   "accroche": "Festival-salon du vélo, près de 80 000 visiteurs",
+   "accrocheEn": "Bike festival and expo, nearly 80,000 visitors"
+  },
+  {
+   "nom": "Andalucía Bike Race",
+   "pays": "ES",
+   "lieu": "Andalousie (Espagne)",
+   "dep": "",
+   "region": "Espagne",
+   "lat": 37.888,
+   "lon": -4.779,
+   "type": "course",
+   "cat": "xc",
+   "disciplines": [
+    "xc"
+   ],
+   "importance": 4,
+   "debut": "2027-02-22",
+   "fin": "2027-02-27",
+   "datesConfirmees": true,
+   "mois": "2027-02",
+   "site": "https://www.andaluciabikerace.com",
+   "source": "https://www.andaluciabikerace.com/",
+   "accroche": "Course VTT par étapes de référence en hiver",
+   "accrocheEn": "Benchmark winter MTB stage race"
+  },
+  {
+   "nom": "Mediterranean Epic",
+   "pays": "ES",
+   "lieu": "Oropesa del Mar (Espagne)",
+   "dep": "",
+   "region": "Espagne",
+   "lat": 40.094,
+   "lon": 0.141,
+   "type": "course",
+   "cat": "xc",
+   "disciplines": [
+    "xc"
+   ],
+   "importance": 3,
+   "debut": "2027-02-04",
+   "fin": "2027-02-07",
+   "datesConfirmees": true,
+   "mois": "2027-02",
+   "site": "https://www.mediterraneanepic.com",
+   "source": "https://www.mediterraneanepic.com/",
+   "accroche": "Course VTT par étapes entre mer et montagnes",
+   "accrocheEn": "MTB stage race between sea and mountains"
+  },
+  {
+   "nom": "VolCAT",
+   "pays": "ES",
+   "lieu": "Igualada (Espagne)",
+   "dep": "",
+   "region": "Espagne",
+   "lat": 41.58,
+   "lon": 1.617,
+   "type": "course",
+   "cat": "xc",
+   "disciplines": [
+    "xc"
+   ],
+   "importance": 3,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-03",
+   "derniere": {
+    "debut": "2026-04-03",
+    "fin": "2026-04-04"
+   },
+   "site": "https://volcatbtt.com",
+   "source": "https://volcatbtt.com/en/noticias",
+   "accroche": "Classique catalane du VTT disputée à Pâques",
+   "accrocheEn": "Catalan MTB classic raced at Easter"
+  },
+  {
+   "nom": "Transpyr Coast to Coast",
+   "pays": "ES",
+   "lieu": "Roses – Hendaye (Espagne)",
+   "dep": "",
+   "region": "Espagne",
+   "lat": 42.262,
+   "lon": 3.176,
+   "type": "course",
+   "cat": "xc",
+   "disciplines": [
+    "xc"
+   ],
+   "importance": 3,
+   "debut": "2027-05-30",
+   "fin": "2027-06-05",
+   "datesConfirmees": true,
+   "mois": "2027-05",
+   "site": "https://www.transpyr.com",
+   "source": "https://www.transpyr.com/",
+   "accroche": "Traversée des Pyrénées en VTT en 7 étapes",
+   "accrocheEn": "Crossing the Pyrenees by MTB in 7 stages"
+  },
+  {
+   "nom": "iXS European Downhill Cup La Molina",
+   "pays": "ES",
+   "lieu": "La Molina (Espagne)",
+   "dep": "",
+   "region": "Espagne",
+   "lat": 42.337,
+   "lon": 1.94,
+   "type": "course",
+   "cat": "descente",
+   "disciplines": [
+    "descente"
+   ],
+   "importance": 3,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-06",
+   "derniere": {
+    "debut": "2026-06-07",
+    "fin": "2026-06-07"
+   },
+   "site": "https://www.lamolina.cat",
+   "source": "https://www.uec.ch/resources/2026%20Events/mtb%20continental%20sieres/2026%20UEC%20UCI%20CONTINENTAL%20SERIES%20CALENDAR.pdf",
+   "accroche": "Coupe d'Europe de descente dans les Pyrénées",
+   "accrocheEn": "European Downhill Cup round in the Pyrenees"
+  },
+  {
+   "nom": "Trans Madeira – édition d'été",
+   "pays": "PT",
+   "lieu": "Madère (Portugal)",
+   "dep": "",
+   "region": "Portugal",
+   "lat": 32.65,
+   "lon": -16.908,
+   "type": "course",
+   "cat": "enduro",
+   "disciplines": [
+    "enduro"
+   ],
+   "importance": 3,
+   "debut": "2027-05-24",
+   "fin": "2027-05-29",
+   "datesConfirmees": true,
+   "mois": "2027-05",
+   "site": "https://www.trans-madeira.com",
+   "source": "https://www.trans-madeira.com/",
+   "accroche": "Enduro par étapes en aventure sur l'île de Madère",
+   "accrocheEn": "Adventure enduro stage race on Madeira"
+  },
+  {
+   "nom": "Trans Madeira – édition d'automne",
+   "pays": "PT",
+   "lieu": "Madère (Portugal)",
+   "dep": "",
+   "region": "Portugal",
+   "lat": 32.65,
+   "lon": -16.908,
+   "type": "course",
+   "cat": "enduro",
+   "disciplines": [
+    "enduro"
+   ],
+   "importance": 3,
+   "debut": "2027-09-27",
+   "fin": "2027-10-02",
+   "datesConfirmees": true,
+   "mois": "2027-09",
+   "site": "https://www.trans-madeira.com",
+   "source": "https://www.trans-madeira.com/",
+   "accroche": "Enduro par étapes, édition d'automne à Madère",
+   "accrocheEn": "Enduro stage race, autumn edition on Madeira"
+  },
+  {
+   "nom": "iXS European Downhill Cup Santiago de Besteiros",
+   "pays": "PT",
+   "lieu": "Santiago de Besteiros, Tondela (Portugal)",
+   "dep": "",
+   "region": "Portugal",
+   "lat": 40.567,
+   "lon": -8.105,
+   "type": "course",
+   "cat": "descente",
+   "disciplines": [
+    "descente"
+   ],
+   "importance": 3,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-04",
+   "derniere": {
+    "debut": "2026-04-10",
+    "fin": "2026-04-12"
+   },
+   "site": "https://www.uec.ch",
+   "source": "https://www.uec.ch/resources/2026%20Events/mtb%20continental%20sieres/2026%20UEC%20UCI%20CONTINENTAL%20SERIES%20CALENDAR.pdf",
+   "accroche": "Ouverture de la coupe d'Europe de descente",
+   "accrocheEn": "Opening round of the European Downhill Cup"
+  },
+  {
+   "nom": "XCO Vila de Melgaço",
+   "pays": "PT",
+   "lieu": "Melgaço (Portugal)",
+   "dep": "",
+   "region": "Portugal",
+   "lat": 42.113,
+   "lon": -8.259,
+   "type": "course",
+   "cat": "xc",
+   "disciplines": [
+    "xc"
+   ],
+   "importance": 2,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-02",
+   "derniere": {
+    "debut": "2026-02-28",
+    "fin": "2026-03-01"
+   },
+   "site": "https://www.uec.ch",
+   "source": "https://www.uec.ch/resources/2026%20Events/mtb%20continental%20sieres/2026%20UEC%20UCI%20CONTINENTAL%20SERIES%20CALENDAR.pdf",
+   "accroche": "Course XCO UCI internationale en début de saison",
+   "accrocheEn": "Early-season international UCI XCO race"
+  },
+  {
+   "nom": "Ard Rock Enduro",
+   "pays": "GB",
+   "lieu": "Reeth, Yorkshire (Royaume-Uni)",
+   "dep": "",
+   "region": "Royaume-Uni",
+   "lat": 54.388,
+   "lon": -1.943,
+   "type": "festival",
+   "cat": "enduro",
+   "disciplines": [
+    "enduro"
+   ],
+   "importance": 4,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-07",
+   "derniere": {
+    "debut": "2026-07-24",
+    "fin": "2026-07-26"
+   },
+   "site": "https://www.ardrock.co.uk",
+   "source": "https://ibikeride.com/mountain-bike-events/948",
+   "accroche": "L'enduro festival culte des Yorkshire Dales",
+   "accrocheEn": "Cult enduro festival in the Yorkshire Dales"
+  },
+  {
+   "nom": "Red Bull Hardline Wales",
+   "pays": "GB",
+   "lieu": "Dinas Mawddwy, pays de Galles (Royaume-Uni)",
+   "dep": "",
+   "region": "Royaume-Uni",
+   "lat": 52.719,
+   "lon": -3.686,
+   "type": "course",
+   "cat": "descente",
+   "disciplines": [
+    "descente",
+    "freestyle"
+   ],
+   "importance": 4,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-07",
+   "derniere": {
+    "debut": "2025-07-26",
+    "fin": "2025-07-27"
+   },
+   "site": "https://www.redbull.com/gb-en/events/red-bull-hardline",
+   "source": "https://singletrackworld.com/forum/bike-forum/red-bull-hardline-wales/",
+   "accroche": "La descente la plus extrême, retour annoncé en 2027",
+   "accrocheEn": "The most extreme DH race, return announced for 2027"
+  },
+  {
+   "nom": "Malverns Classic",
+   "pays": "GB",
+   "lieu": "Eastnor, Herefordshire (Royaume-Uni)",
+   "dep": "",
+   "region": "Royaume-Uni",
+   "lat": 52.03,
+   "lon": -2.378,
+   "type": "festival",
+   "cat": "vtt",
+   "disciplines": [
+    "vtt",
+    "xc",
+    "salon"
+   ],
+   "importance": 3,
+   "debut": "2027-08-26",
+   "fin": "2027-08-29",
+   "datesConfirmees": true,
+   "mois": "2027-08",
+   "site": "https://www.tickettailor.com/events/malvernsclassicltd/2377961",
+   "source": "https://www.tickettailor.com/events/malvernsclassicltd/2377961",
+   "accroche": "Festival VTT historique et salon du vélo rétro",
+   "accrocheEn": "Historic MTB festival and retro bike show"
+  },
+  {
+   "nom": "Strathpuffer 24",
+   "pays": "GB",
+   "lieu": "Contin, Écosse (Royaume-Uni)",
+   "dep": "",
+   "region": "Royaume-Uni",
+   "lat": 57.57,
+   "lon": -4.585,
+   "type": "course",
+   "cat": "xc",
+   "disciplines": [
+    "xc"
+   ],
+   "importance": 3,
+   "debut": "2027-01-16",
+   "fin": "2027-01-17",
+   "datesConfirmees": true,
+   "mois": "2027-01",
+   "site": "https://strathpuffer.co.uk",
+   "source": "https://strathpuffer.co.uk/",
+   "accroche": "24 h de VTT en plein hiver écossais",
+   "accrocheEn": "24-hour MTB race in the Scottish winter"
+  },
+  {
+   "nom": "Battle on the Beach",
+   "pays": "GB",
+   "lieu": "Pembrey, pays de Galles (Royaume-Uni)",
+   "dep": "",
+   "region": "Royaume-Uni",
+   "lat": 51.68,
+   "lon": -4.3,
+   "type": "course",
+   "cat": "xc",
+   "disciplines": [
+    "xc"
+   ],
+   "importance": 3,
+   "debut": "2027-03-20",
+   "fin": "2027-03-20",
+   "datesConfirmees": true,
+   "mois": "2027-03",
+   "site": "https://acycling.eventrac.co.uk/e/battle-on-the-beach-8733",
+   "source": "https://acycling.eventrac.co.uk/e/battle-on-the-beach-8733",
+   "accroche": "Course VTT sur la plage et en forêt de Pembrey",
+   "accrocheEn": "MTB race on the beach and in Pembrey forest"
+  },
+  {
+   "nom": "iXS European Downhill Cup Fort William",
+   "pays": "GB",
+   "lieu": "Fort William, Écosse (Royaume-Uni)",
+   "dep": "",
+   "region": "Royaume-Uni",
+   "lat": 56.82,
+   "lon": -5.105,
+   "type": "course",
+   "cat": "descente",
+   "disciplines": [
+    "descente"
+   ],
+   "importance": 3,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-05",
+   "derniere": {
+    "debut": "2026-05-15",
+    "fin": "2026-05-17"
+   },
+   "site": "https://www.nevisrange.co.uk",
+   "source": "https://www.uec.ch/resources/2026%20Events/mtb%20continental%20sieres/2026%20UEC%20UCI%20CONTINENTAL%20SERIES%20CALENDAR.pdf",
+   "accroche": "Coupe d'Europe de descente sur la piste mythique",
+   "accrocheEn": "European Downhill Cup on the legendary track"
+  },
+  {
+   "nom": "Scottish Enduro Series – finale Fort William",
+   "pays": "GB",
+   "lieu": "Fort William, Écosse (Royaume-Uni)",
+   "dep": "",
+   "region": "Royaume-Uni",
+   "lat": 56.82,
+   "lon": -5.105,
+   "type": "course",
+   "cat": "enduro",
+   "disciplines": [
+    "enduro"
+   ],
+   "importance": 2,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-10",
+   "derniere": {
+    "debut": "2026-10-03",
+    "fin": "2026-10-04"
+   },
+   "site": "https://www.moredirt.com",
+   "source": "https://www.moredirt.com/article/Scottish-Enduro-Series-2026---Dates--Venues-Announcement/8289/",
+   "accroche": "Finale et championnat d'Écosse d'enduro",
+   "accrocheEn": "Scottish enduro series final and championship"
+  },
+  {
+   "nom": "Roc d'Ardenne",
+   "pays": "BE",
+   "lieu": "Houffalize (Belgique)",
+   "dep": "",
+   "region": "Belgique",
+   "lat": 50.133,
+   "lon": 5.79,
+   "type": "course",
+   "cat": "xc",
+   "disciplines": [
+    "xc",
+    "rando"
+   ],
+   "importance": 4,
+   "debut": "2027-04-30",
+   "fin": "2027-05-02",
+   "datesConfirmees": true,
+   "mois": "2027-04",
+   "site": "https://houffaroc.be",
+   "source": "https://houffaroc.be/",
+   "accroche": "Grand rendez-vous VTT des Ardennes à Houffalize",
+   "accrocheEn": "Major Ardennes MTB gathering in Houffalize"
+  },
+  {
+   "nom": "Åre Bike Festival",
+   "pays": "SE",
+   "lieu": "Åre (Suède)",
+   "dep": "",
+   "region": "Suède",
+   "lat": 63.399,
+   "lon": 13.081,
+   "type": "festival",
+   "cat": "enduro",
+   "disciplines": [
+    "enduro",
+    "descente",
+    "vtt"
+   ],
+   "importance": 4,
+   "debut": "2027-07-07",
+   "fin": "2027-07-11",
+   "datesConfirmees": true,
+   "mois": "2027-07",
+   "site": "https://arebikefestival.com",
+   "source": "https://skistar.com/en/ski-destinations/are/summer-in-are/events/are-bike-festival",
+   "accroche": "Cinq jours de courses et rides au bike park d'Åre",
+   "accrocheEn": "Five days of racing and riding at Åre Bike Park"
+  },
+  {
+   "nom": "Cykelvasan",
+   "pays": "SE",
+   "lieu": "Sälen – Mora (Suède)",
+   "dep": "",
+   "region": "Suède",
+   "lat": 61.005,
+   "lon": 14.537,
+   "type": "course",
+   "cat": "xc",
+   "disciplines": [
+    "xc",
+    "rando"
+   ],
+   "importance": 4,
+   "debut": "2027-08-13",
+   "fin": "2027-08-14",
+   "datesConfirmees": true,
+   "mois": "2027-08",
+   "site": "https://www.vasaloppet.se",
+   "source": "https://vasaloppet.se/en/bike/cykelvasan-30/",
+   "accroche": "Le parcours du Vasaloppet en VTT, 90 km",
+   "accrocheEn": "The Vasaloppet trail by MTB, 90 km"
+  },
+  {
+   "nom": "Gothenburg MTB Race",
+   "pays": "SE",
+   "lieu": "Göteborg, Skatås (Suède)",
+   "dep": "",
+   "region": "Suède",
+   "lat": 57.704,
+   "lon": 12.035,
+   "type": "course",
+   "cat": "xc",
+   "disciplines": [
+    "xc"
+   ],
+   "importance": 2,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-05",
+   "derniere": {
+    "debut": "2026-05-09",
+    "fin": "2026-05-10"
+   },
+   "site": "https://www.uec.ch",
+   "source": "https://www.uec.ch/resources/2026%20Events/mtb%20continental%20sieres/2026%20UEC%20UCI%20CONTINENTAL%20SERIES%20CALENDAR.pdf",
+   "accroche": "Course XCO UCI internationale à Göteborg",
+   "accrocheEn": "International UCI XCO race in Gothenburg"
+  },
+  {
+   "nom": "Birkebeinerrittet",
+   "pays": "NO",
+   "lieu": "Rena – Lillehammer (Norvège)",
+   "dep": "",
+   "region": "Norvège",
+   "lat": 61.115,
+   "lon": 10.466,
+   "type": "course",
+   "cat": "xc",
+   "disciplines": [
+    "xc"
+   ],
+   "importance": 4,
+   "debut": "2027-08-28",
+   "fin": "2027-08-28",
+   "datesConfirmees": true,
+   "mois": "2027-08",
+   "site": "https://birken.no/en/cycling",
+   "source": "https://birken.no/en/cycling",
+   "accroche": "La grande traversée VTT vers Lillehammer",
+   "accrocheEn": "The great MTB crossing to Lillehammer"
+  },
+  {
+   "nom": "Bike Maraton Szklarska Poręba",
+   "pays": "PL",
+   "lieu": "Szklarska Poręba (Pologne)",
+   "dep": "",
+   "region": "Pologne",
+   "lat": 50.828,
+   "lon": 15.523,
+   "type": "course",
+   "cat": "xc",
+   "disciplines": [
+    "xc"
+   ],
+   "importance": 2,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-06",
+   "derniere": {
+    "debut": "2026-06-07",
+    "fin": "2026-06-07"
+   },
+   "site": "https://www.bikemaraton.com.pl",
+   "source": "https://www.bikemaraton.com.pl/",
+   "accroche": "Manche du Bike Maraton dans les monts des Géants",
+   "accrocheEn": "Bike Maraton round in the Giant Mountains"
+  },
+  {
+   "nom": "Bike Maraton Harrachov",
+   "pays": "CZ",
+   "lieu": "Harrachov (Rép. tchèque)",
+   "dep": "",
+   "region": "République tchèque",
+   "lat": 50.772,
+   "lon": 15.428,
+   "type": "course",
+   "cat": "xc",
+   "disciplines": [
+    "xc"
+   ],
+   "importance": 2,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-05",
+   "derniere": {
+    "debut": "2026-05-09",
+    "fin": "2026-05-09"
+   },
+   "site": "https://www.bikemaraton.com.pl",
+   "source": "https://www.bikemaraton.com.pl/",
+   "accroche": "Marathon VTT transfrontalier Harrachov–Jakuszyce",
+   "accrocheEn": "Cross-border MTB marathon Harrachov–Jakuszyce"
+  },
+  {
+   "nom": "iXS European Downhill Cup Szczyrk",
+   "pays": "PL",
+   "lieu": "Szczyrk (Pologne)",
+   "dep": "",
+   "region": "Pologne",
+   "lat": 49.716,
+   "lon": 19.034,
+   "type": "course",
+   "cat": "descente",
+   "disciplines": [
+    "descente"
+   ],
+   "importance": 3,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-07",
+   "derniere": {
+    "debut": "2026-07-31",
+    "fin": "2026-08-02"
+   },
+   "site": "https://www.uec.ch",
+   "source": "https://www.uec.ch/resources/2026%20Events/mtb%20continental%20sieres/2026%20UEC%20UCI%20CONTINENTAL%20SERIES%20CALENDAR.pdf",
+   "accroche": "Coupe d'Europe de descente dans les Beskides",
+   "accrocheEn": "European Downhill Cup in the Beskids"
+  },
+  {
+   "nom": "XCO Drozdovo",
+   "pays": "SK",
+   "lieu": "Topoľčianky, Bike Park Drozdovo (Slovaquie)",
+   "dep": "",
+   "region": "Slovaquie",
+   "lat": 48.42,
+   "lon": 18.41,
+   "type": "course",
+   "cat": "xc",
+   "disciplines": [
+    "xc"
+   ],
+   "importance": 2,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-04",
+   "derniere": {
+    "debut": "2026-04-18",
+    "fin": "2026-04-18"
+   },
+   "site": "https://www.cyklotopolcianky.sk",
+   "source": "https://www.uec.ch/resources/2026%20Events/mtb%20continental%20sieres/2026%20UEC%20UCI%20CONTINENTAL%20SERIES%20CALENDAR.pdf",
+   "accroche": "Course XCO UCI au bike park de Drozdovo",
+   "accrocheEn": "UCI XCO race at Drozdovo bike park"
+  },
+  {
+   "nom": "Triada MTB Cheile Grădiștei",
+   "pays": "RO",
+   "lieu": "Cheile Grădiștei (Roumanie)",
+   "dep": "",
+   "region": "Roumanie",
+   "lat": 45.45,
+   "lon": 25.3,
+   "type": "course",
+   "cat": "xc",
+   "disciplines": [
+    "xc"
+   ],
+   "importance": 2,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-05",
+   "derniere": {
+    "debut": "2026-05-30",
+    "fin": "2026-05-30"
+   },
+   "site": "https://www.procycling.ro",
+   "source": "https://www.uec.ch/resources/2026%20Events/mtb%20continental%20sieres/2026%20UEC%20UCI%20CONTINENTAL%20SERIES%20CALENDAR.pdf",
+   "accroche": "Course XCO UCI dans les Carpates",
+   "accrocheEn": "UCI XCO race in the Carpathians"
+  }
+ ],
+ "ecartes": [
+  {
+   "nom": "Südtirol Dolomiti Superbike (Villabassa)",
+   "raison": "N'a pas eu lieu en 2026 selon la fiche officielle Südtirol ; aucune annonce 2027 trouvée."
+  },
+  {
+   "nom": "iXS Dirt Masters Festival (Winterberg)",
+   "raison": "Le site officiel indique que l'édition 2026 n'a pas lieu (pause) ; dernière édition du 29 mai au 1er juin 2025, rien d'annoncé pour 2027."
+  },
+  {
+   "nom": "Catalunya Bike Race",
+   "raison": "Le site officiel annonce qu'elle n'a pas eu lieu en 2025 ; aucune date 2026/2027."
+  },
+  {
+   "nom": "24h Finale (Finale Ligure)",
+   "raison": "Aucune édition récente trouvée (dernières sources de 2019) ; site officiel illisible."
+  },
+  {
+   "nom": "Engadin Bike Giro",
+   "raison": "Aucune date 2026/2027 vérifiable ; l'événement du 2 au 4 juillet 2027 trouvé (Engadin Cycling Marathon) semble être le marathon sur route."
+  },
+  {
+   "nom": "BIKE Transalp",
+   "raison": "Aucune date 2026/2027 trouvée (dernière confirmée : juillet 2024)."
+  },
+  {
+   "nom": "TweedLove Bike Festival",
+   "raison": "Aucune date 2026/2027 trouvée sur le site officiel."
+  },
+  {
+   "nom": "Mountain Mayhem",
+   "raison": "Statut et dates actuels non vérifiables (format 24 h arrêté en 2017, informations ultérieures contradictoires)."
+  },
+  {
+   "nom": "BikeSide MTB Festival / Iron Bike Race (Einsiedeln)",
+   "raison": "Dates 2026 contradictoires (20 ou 25 septembre) entre sources tierces, rien d'officiel."
+  },
+  {
+   "nom": "Sellaronda Bike Day, KitzAlpBike, enduro.tirol, Hope WMN Enduro",
+   "raison": "Sites officiels inaccessibles ou sans date ; quota de recherche épuisé."
+  }
+ ]
+}
