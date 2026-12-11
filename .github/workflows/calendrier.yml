@@ -4,6 +4,7 @@ name: Calendrier - événements vélo (mise à jour hebdo)
 # MTB Explorer (onglet Calendrier). Le lundi, les fiches Vetete inchangées sont reprises du fichier précédent.
 # Le 1er de chaque mois : passage complet (--full), toutes les fiches relues sans cache, pour rattraper les
 # nouvelles randos et les changements. Si une source ne répond pas, ses événements déjà publiés sont gardés.
+# Puis recalcule competitions/officielles.json (compétitions officielles de l'onglet Team : FFC + liste UCI/UEC sourcée).
 # Aucune donnée inventée, aucun secret : seul le jeton automatique du dépôt sert à enregistrer le fichier.
 on:
   schedule:
@@ -32,17 +33,22 @@ jobs:
             scripts/calendrier
             calendrier
             clubs
+            scripts/competitions
+            competitions
+            grands-evenements
       - name: Lire les calendriers
         run: |
           FULL=""
           if [ "${{ github.event.schedule }}" = "23 3 1 * *" ] || [ "${{ inputs.full }}" = "true" ]; then FULL="--full"; fi
           python3 scripts/calendrier/build_calendar.py --out calendrier/events.json $FULL
+      - name: Compétitions officielles (onglet Team)
+        run: python3 scripts/competitions/build_competitions.py
       - name: Enregistrer
         run: |
-          if git diff --quiet -- calendrier/events.json; then echo "Aucun changement"; exit 0; fi
+          if git diff --quiet -- calendrier/events.json competitions/officielles.json; then echo "Aucun changement"; exit 0; fi
           git config user.name "mtb-explorer-bot"
           git config user.email "mtb-explorer-bot@users.noreply.github.com"
-          git add calendrier/events.json
+          git add calendrier/events.json competitions/officielles.json
           git commit -m "Calendrier : événements vélo mis à jour"
           git pull --rebase origin "${GITHUB_REF_NAME}"
           git push origin "HEAD:${GITHUB_REF_NAME}"
