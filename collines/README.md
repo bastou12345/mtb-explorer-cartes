@@ -5,6 +5,9 @@
 la position, à la demande (16 en mémoire, 60 gardées sur le téléphone). 875 652 lieux dans 327 cases.
 Sources : BD TOPO de l'IGN (Licence Ouverte Etalab 2.0 : sommets, cols, crêtes tous gardés ; lieux-dits et parkings
 seulement près des bois / garrigue / roche) + la liste OpenStreetMap de Provence (`collines.json`, fusionnée).
+Rang (8e champ, seb 11/12 : « seulement les principales ») : 1 = repère principal (carte dès le zoom 13 :
+sommets/pics/cols/montagnes d'importance IGN ≤ 3, crêtes ≤ 2, parcs nommés), 2 = secondaire (dès 14,5 : importance 4,
+grands bois, points de vue, parkings), 3 = loupe seulement (lieux-dits). 8 822 rang 1, 63 790 rang 2.
 Refaire : `scripts/collines/ign_fetch.py` puis `scripts/collines/france.py` (dépôt de l'appli), changer `maj`.
 `collines.json` (Provence) reste la copie livrée avec l'appli.
 
