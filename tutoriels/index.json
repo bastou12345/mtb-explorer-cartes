@@ -78,18 +78,18 @@
   },
   {
    "id": "coach",
-   "video": "coach-voix-f.mp4?v=1",
-   "poster": "coach.jpg?v=4",
-   "sec": 95,
-   "videoH": "coach-voix-h.mp4?v=1"
+   "video": "coach-voix-f.mp4?v=2",
+   "poster": "coach.jpg?v=5",
+   "sec": 34,
+   "videoH": "coach-voix-h.mp4?v=2"
   },
   {
    "id": "amis",
-   "video": "amis-voix-f.mp4?v=1",
-   "poster": "amis.jpg?v=6",
-   "sec": 122,
+   "video": "amis-voix-f.mp4?v=2",
+   "poster": "amis.jpg?v=7",
+   "sec": 31,
    "title": "Amis et profil",
-   "videoH": "amis-voix-h.mp4?v=1"
+   "videoH": "amis-voix-h.mp4?v=2"
   },
   {
    "id": "reglages",
@@ -108,11 +108,20 @@
    "videoH": "calendrier-voix-h.mp4?v=2"
   },
   {
+   "id": "defis",
+   "title": "Défis, classements et coupes",
+   "desc": "Défis de la semaine et du mois, jauge, classement complet, vitrine de coupes, coupes des grands événements et bilan du dimanche.",
+   "video": "defis-voix-f.mp4?v=1",
+   "videoH": "defis-voix-h.mp4?v=1",
+   "poster": "defis.jpg?v=1",
+   "sec": 30
+  },
+  {
    "id": "param-aide",
-   "video": "param-aide-voix-f.mp4?v=1",
-   "poster": "param-aide.jpg?v=1",
-   "sec": 50,
-   "videoH": "param-aide-voix-h.mp4?v=1"
+   "video": "param-aide-voix-f.mp4?v=2",
+   "poster": "param-aide.jpg?v=2",
+   "sec": 17,
+   "videoH": "param-aide-voix-h.mp4?v=2"
   },
   {
    "id": "param-apparence",
@@ -123,10 +132,10 @@
   },
   {
    "id": "param-appli",
-   "video": "param-appli-voix-f.mp4?v=1",
-   "poster": "param-appli.jpg?v=2",
-   "sec": 71,
-   "videoH": "param-appli-voix-h.mp4?v=1"
+   "video": "param-appli-voix-f.mp4?v=2",
+   "poster": "param-appli.jpg?v=3",
+   "sec": 36,
+   "videoH": "param-appli-voix-h.mp4?v=2"
   },
   {
    "id": "param-carte",
@@ -137,31 +146,31 @@
   },
   {
    "id": "param-compte",
-   "video": "param-compte-voix-f.mp4?v=1",
-   "poster": "param-compte.jpg?v=1",
-   "sec": 43,
-   "videoH": "param-compte-voix-h.mp4?v=1"
+   "video": "param-compte-voix-f.mp4?v=2",
+   "poster": "param-compte.jpg?v=2",
+   "sec": 18,
+   "videoH": "param-compte-voix-h.mp4?v=2"
   },
   {
    "id": "param-confidentialite",
-   "video": "param-confidentialite-voix-f.mp4?v=1",
-   "poster": "param-confidentialite.jpg?v=1",
-   "sec": 36,
-   "videoH": "param-confidentialite-voix-h.mp4?v=1"
+   "video": "param-confidentialite-voix-f.mp4?v=2",
+   "poster": "param-confidentialite.jpg?v=2",
+   "sec": 19,
+   "videoH": "param-confidentialite-voix-h.mp4?v=2"
   },
   {
    "id": "param-donnees",
-   "video": "param-donnees-voix-f.mp4?v=1",
-   "poster": "param-donnees.jpg?v=1",
-   "sec": 34,
-   "videoH": "param-donnees-voix-h.mp4?v=1"
+   "video": "param-donnees-voix-f.mp4?v=2",
+   "poster": "param-donnees.jpg?v=2",
+   "sec": 18,
+   "videoH": "param-donnees-voix-h.mp4?v=2"
   },
   {
    "id": "param-parcours",
-   "video": "param-parcours-voix-f.mp4?v=1",
-   "poster": "param-parcours.jpg?v=1",
-   "sec": 43,
-   "videoH": "param-parcours-voix-h.mp4?v=1"
+   "video": "param-parcours-voix-f.mp4?v=2",
+   "poster": "param-parcours.jpg?v=2",
+   "sec": 20,
+   "videoH": "param-parcours-voix-h.mp4?v=2"
   }
  ],
  "exercises": {
