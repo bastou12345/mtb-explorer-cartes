@@ -1,0 +1,135 @@
+{
+ "evenements": [
+  {
+   "nom": "Mondraker Enduro Team Davos",
+   "pays": "CH", "lieu": "Davos Klosters (Suisse)", "dep": "", "region": "Suisse",
+   "lat": 46.802, "lon": 9.836,
+   "type": "course", "cat": "enduro", "disciplines": ["enduro"],
+   "importance": 3,
+   "debut": "2027-09-16", "fin": "2027-09-18", "datesConfirmees": true, "mois": "2027-09",
+   "site": "https://www.enduro-team.ch/",
+   "source": "https://www.enduro-team.ch/",
+   "accroche": "Enduro en équipe de 2 à 6, spéciales dévoilées le jour même",
+   "accrocheEn": "Team enduro (2 to 6 riders), blind stages revealed on race day"
+  },
+  {
+   "nom": "Mondraker Enduro Team Flims Laax",
+   "pays": "CH", "lieu": "Flims Laax (Suisse)", "dep": "", "region": "Suisse",
+   "lat": 46.835, "lon": 9.276,
+   "type": "course", "cat": "enduro", "disciplines": ["enduro"],
+   "importance": 2,
+   "debut": "2027-07-02", "fin": "2027-07-03", "datesConfirmees": true, "mois": "2027-07",
+   "site": "https://www.enduro-team.ch/",
+   "source": "https://www.enduro-team.ch/",
+   "accroche": "1re édition à Laax de l'enduro en équipe de Davos",
+   "accrocheEn": "First Laax edition of the Davos team enduro"
+  },
+  {
+   "nom": "Trans Caledonia",
+   "pays": "GB", "lieu": "Écosse (Aberdeenshire, Highlands, Tweed Valley)", "dep": "", "region": "Royaume-Uni",
+   "lat": 57.195, "lon": -3.825, "rayonKm": 150,
+   "type": "course", "cat": "enduro", "disciplines": ["enduro"],
+   "importance": 3,
+   "debut": "2027-09-05", "fin": "2027-09-12", "datesConfirmees": true, "mois": "2027-09",
+   "site": "https://www.trans-caledonia.com/",
+   "source": "https://singletrackworld.com/2026/10/trans-caledonia-enduro-to-return-for-2027/",
+   "accroche": "6 jours d'enduro à travers l'Écosse, 35 spéciales",
+   "accrocheEn": "6-day enduro across Scotland, 35+ stages"
+  },
+  {
+   "nom": "Transmaurienne Vanoise",
+   "pays": "FR", "lieu": "Aussois, Val Cenis", "dep": "73", "region": "Auvergne-Rhône-Alpes",
+   "lat": 45.229, "lon": 6.742,
+   "type": "course", "cat": "xc", "disciplines": ["xc", "rando"],
+   "importance": 3,
+   "debut": "", "fin": "", "datesConfirmees": false, "mois": "2027-07",
+   "site": "http://www.transmaurienne-vanoise.com/",
+   "source": "https://www.aussois.com/en/transmaurienne-vanoise-2027-aussois-2/",
+   "accroche": "Semaine VTT par étapes en Haute Maurienne Vanoise",
+   "accrocheEn": "A week of MTB stage racing in Haute Maurienne Vanoise"
+  },
+  {
+   "nom": "4Islands MTB Croatia",
+   "pays": "HR", "lieu": "Baška, île de Krk (Croatie)", "dep": "", "region": "Croatie",
+   "lat": 44.970, "lon": 14.753, "rayonKm": 60,
+   "type": "course", "cat": "xc", "disciplines": ["xc"],
+   "importance": 3,
+   "debut": "", "fin": "", "datesConfirmees": false, "mois": "2027-04",
+   "derniere": {"debut": "2026-04-14", "fin": "2026-04-18"},
+   "site": "https://www.epic-series.com/4islands",
+   "source": "https://strambecco.com/event/4-islands-mtb-croatia",
+   "accroche": "Course par étapes en duo sur 4 îles de l'Adriatique",
+   "accrocheEn": "Pairs stage race across 4 Adriatic islands"
+  },
+  {
+   "nom": "Aventyr Trans-Engiadina",
+   "pays": "CH", "lieu": "Engadine (Suisse)", "dep": "", "region": "Suisse",
+   "lat": 46.498, "lon": 9.839, "rayonKm": 60,
+   "type": "course", "cat": "enduro", "disciplines": ["enduro"],
+   "importance": 2,
+   "debut": "", "fin": "", "datesConfirmees": false, "mois": "2027-08",
+   "derniere": {"debut": "2026-08-19", "fin": "2026-08-23"},
+   "site": "https://www.engadin.com/en/news/aventyr-trans-engiadina-2026",
+   "source": "https://www.engadin.com/en/news/aventyr-trans-engiadina-2026",
+   "accroche": "Enduro sur 5 jours, spéciales gardées secrètes",
+   "accrocheEn": "5-day blind enduro across the Engadin"
+  },
+  {
+   "nom": "MB Race",
+   "pays": "FR", "lieu": "Combloux, Megève", "dep": "74", "region": "Auvergne-Rhône-Alpes",
+   "lat": 45.897, "lon": 6.642,
+   "type": "course", "cat": "xc", "disciplines": ["xc", "rando"],
+   "importance": 3,
+   "debut": "", "fin": "", "datesConfirmees": false, "mois": "2027-07",
+   "derniere": {"debut": "2026-07-03", "fin": "2026-07-05"},
+   "site": "https://www.mb-race.com/",
+   "source": "https://www.combloux.com/en/?p=69708",
+   "accroche": "Face au Mont-Blanc, de 32 à 100 km, VTTAE compris",
+   "accrocheEn": "Facing Mont Blanc, 32 to 100 km, e-bikes welcome"
+  },
+  {
+   "nom": "24 heures VTT de la Sainte-Victoire",
+   "pays": "FR", "lieu": "Le Tholonet", "dep": "13", "region": "Provence-Alpes-Côte d'Azur",
+   "lat": 43.521, "lon": 5.510,
+   "type": "course", "cat": "xc", "disciplines": ["xc"],
+   "importance": 2,
+   "debut": "", "fin": "", "datesConfirmees": false, "mois": "2027-04",
+   "site": "https://fr.milesrepublic.com/event/les-24-heures-vtt-de-la-sainte-victoire-13200",
+   "source": "https://fr.milesrepublic.com/event/les-24-heures-vtt-de-la-sainte-victoire-13200",
+   "accroche": "24 h en relais au pied de la Sainte-Victoire, duo ou équipe",
+   "accrocheEn": "24-hour relay below Sainte-Victoire, solo, pairs or teams"
+  },
+  {
+   "nom": "24 heures VTT du Périgord",
+   "pays": "FR", "lieu": "Paussac-et-Saint-Vivien", "dep": "24", "region": "Nouvelle-Aquitaine",
+   "lat": 45.346, "lon": 0.538,
+   "type": "course", "cat": "xc", "disciplines": ["xc"],
+   "importance": 1,
+   "debut": "", "fin": "", "datesConfirmees": false, "mois": "2027-06",
+   "site": "https://www.klikego.com/inscription/24h-vtt-du-perigord-2026/cyclo/vtt/1634076845704-8",
+   "source": "https://fr.milesrepublic.com/event/24-heures-vtt-perigord-11488",
+   "accroche": "24 h en relais, solo ou équipes de 2, 4 ou 6",
+   "accrocheEn": "24-hour relay, solo or teams of 2, 4 or 6"
+  },
+  {
+   "nom": "La Rioja Bike Race",
+   "pays": "ES", "lieu": "Logroño (Espagne)", "dep": "", "region": "Espagne",
+   "lat": 42.465, "lon": -2.445, "rayonKm": 40,
+   "type": "course", "cat": "xc", "disciplines": ["xc"],
+   "importance": 3,
+   "debut": "", "fin": "", "datesConfirmees": false, "mois": "2027-05",
+   "site": "https://mtbdata.com/comp/la-rioja-bike-race-16-may-2026",
+   "source": "https://mtbdata.com/comp/la-rioja-bike-race-16-may-2026",
+   "accroche": "Course par étapes UCI dans les vignes de la Rioja",
+   "accrocheEn": "UCI stage race through the Rioja vineyards"
+  }
+ ],
+ "ecartes": [
+  {"nom": "BIKE Transalp", "raison": "course en duo mythique, mais en pause en 2025 et annulée en 2026 (event.delius-klasing.de/en/bike-transalp/), aucune reprise annoncée"},
+  {"nom": "Costa Blanca Bike Race / Five Continents Race", "raison": "pas d'édition 2027 annoncée"},
+  {"nom": "Maxiavalanche", "raison": "aucun calendrier publié depuis 2025 (ucc-sportevent.com)"},
+  {"nom": "Inferno Mürren", "raison": "course de ski, pas de VTT"},
+  {"nom": "E-Tour du Mont-Blanc", "raison": "aucune édition récente trouvée"}
+ ],
+ "_note": "Recherche du 11/12/2026 (fil « Trouver d'autres événements comme Enduro2 ») : formats par équipe/duo, enduros sur plusieurs jours, courses par étapes, 24 h en relais."
+}

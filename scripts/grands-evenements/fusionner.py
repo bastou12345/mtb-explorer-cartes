@@ -19,7 +19,7 @@ EXCLUS = ROOT / 'grands-evenements' / 'exclus.json'   # { id ou nom normalisé: 
 PAYS = {'FR': 'France', 'CH': 'Suisse', 'IT': 'Italie', 'AT': 'Autriche', 'DE': 'Allemagne', 'ES': 'Espagne',
         'PT': 'Portugal', 'GB': 'Royaume-Uni', 'BE': 'Belgique', 'NL': 'Pays-Bas', 'LU': 'Luxembourg', 'AD': 'Andorre',
         'CZ': 'Tchéquie', 'SK': 'Slovaquie', 'PL': 'Pologne', 'SE': 'Suède', 'NO': 'Norvège', 'RO': 'Roumanie',
-        'SI': 'Slovénie', 'BA': 'Bosnie-Herzégovine', 'DK': 'Danemark', 'FI': 'Finlande', 'IE': 'Irlande'}
+        'SI': 'Slovénie', 'BA': 'Bosnie-Herzégovine', 'DK': 'Danemark', 'FI': 'Finlande', 'IE': 'Irlande', 'HR': 'Croatie'}
 CATS = {'bmx', 'pumptrack', 'enduro', 'descente', 'freestyle', 'xc', 'rando', 'vtt'}
 TYPES = {'course', 'rando', 'festival', 'salon', 'jam', 'championnat', 'station'}
 STOP = set('''de du des la le les l d et en a au aux the of mtb vtt bike festival race coupe cup world uci
