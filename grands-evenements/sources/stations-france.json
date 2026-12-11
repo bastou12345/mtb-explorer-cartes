@@ -1,0 +1,1030 @@
+{
+ "evenements": [
+  {
+   "nom": "Black Garden Party",
+   "pays": "FR",
+   "lieu": "Les 2 Alpes",
+   "dep": "38",
+   "region": "Auvergne-Rhône-Alpes",
+   "lat": 45.007,
+   "lon": 6.124,
+   "type": "station",
+   "cat": "descente",
+   "disciplines": [
+    "descente"
+   ],
+   "importance": 1,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-04",
+   "derniere": {
+    "debut": "2026-04-11",
+    "fin": "2026-04-12"
+   },
+   "site": "https://www.les2alpes.com",
+   "source": "https://www.les2alpes.com/app/uploads/les-deux-alpes/2025/12/CP-N°1-Mountain-of-Hell-du-18-au-21-juin-2026.pdf",
+   "accroche": "Fête de lancement de la saison VTT au printemps",
+   "accrocheEn": "Spring party kicking off the bike season"
+  },
+  {
+   "nom": "Coupe de France DHI Les 2 Alpes",
+   "pays": "FR",
+   "lieu": "Les 2 Alpes",
+   "dep": "38",
+   "region": "Auvergne-Rhône-Alpes",
+   "lat": 45.007,
+   "lon": 6.124,
+   "type": "course",
+   "cat": "descente",
+   "disciplines": [
+    "descente"
+   ],
+   "importance": 3,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-06",
+   "derniere": {
+    "debut": "2026-06-26",
+    "fin": "2026-06-28"
+   },
+   "site": "https://www.les2alpes.com/summer/discover/a-lively-resort/summer-highlights/dhi-mtb-french-cup",
+   "source": "https://www.les2alpes.com/app/uploads/les-deux-alpes/2026/05/CP-VTT-Les-2-Alpes-depuis-le-11-avril-2026.pdf",
+   "accroche": "Manche de Coupe de France de descente sur la piste Fury",
+   "accrocheEn": "French Downhill Cup round on the Fury track"
+  },
+  {
+   "nom": "Girls Shredding Days",
+   "pays": "FR",
+   "lieu": "Les 2 Alpes",
+   "dep": "38",
+   "region": "Auvergne-Rhône-Alpes",
+   "lat": 45.007,
+   "lon": 6.124,
+   "type": "station",
+   "cat": "descente",
+   "disciplines": [
+    "descente",
+    "enduro"
+   ],
+   "importance": 1,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-07",
+   "derniere": {
+    "debut": "2026-07-11",
+    "fin": "2026-07-12"
+   },
+   "site": "https://www.les2alpes.com",
+   "source": "https://www.les2alpes.com/app/uploads/les-deux-alpes/2026/05/CP-VTT-Les-2-Alpes-depuis-le-11-avril-2026.pdf",
+   "accroche": "Week-end 100 % féminin avec Isabeau Courdurier",
+   "accrocheEn": "Women-only riding weekend with Isabeau Courdurier"
+  },
+  {
+   "nom": "Urban DH 1800 District",
+   "pays": "FR",
+   "lieu": "Les 2 Alpes",
+   "dep": "38",
+   "region": "Auvergne-Rhône-Alpes",
+   "lat": 45.007,
+   "lon": 6.124,
+   "type": "station",
+   "cat": "descente",
+   "disciplines": [
+    "descente"
+   ],
+   "importance": 2,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-07",
+   "derniere": {
+    "debut": "2026-07-25",
+    "fin": "2026-07-26"
+   },
+   "site": "https://www.les2alpes.com",
+   "source": "https://www.les2alpes.com/app/uploads/les-deux-alpes/2026/05/CP-VTT-Les-2-Alpes-depuis-le-11-avril-2026.pdf",
+   "accroche": "Descente urbaine spectaculaire au cœur de la station",
+   "accrocheEn": "Spectacular urban downhill through the resort"
+  },
+  {
+   "nom": "DH Kids Cup Les 2 Alpes",
+   "pays": "FR",
+   "lieu": "Les 2 Alpes",
+   "dep": "38",
+   "region": "Auvergne-Rhône-Alpes",
+   "lat": 45.007,
+   "lon": 6.124,
+   "type": "station",
+   "cat": "descente",
+   "disciplines": [
+    "descente"
+   ],
+   "importance": 1,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-08",
+   "derniere": {
+    "debut": "2026-08-22",
+    "fin": "2026-08-23"
+   },
+   "site": "https://www.les2alpes.com/winter/offers/dh-kids-cup-les-deux-alpes-en-winter-4923944",
+   "source": "https://www.les2alpes.com/app/uploads/les-deux-alpes/2026/05/CP-VTT-Les-2-Alpes-depuis-le-11-avril-2026.pdf",
+   "accroche": "Course de descente pour les 7-16 ans",
+   "accrocheEn": "Downhill race for riders aged 7 to 16"
+  },
+  {
+   "nom": "Time 2 Ride",
+   "pays": "FR",
+   "lieu": "Les Gets",
+   "dep": "74",
+   "region": "Auvergne-Rhône-Alpes",
+   "lat": 46.159,
+   "lon": 6.669,
+   "type": "station",
+   "cat": "descente",
+   "disciplines": [
+    "descente"
+   ],
+   "importance": 1,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-05",
+   "derniere": {
+    "debut": "2026-05-23",
+    "fin": "2026-05-23"
+   },
+   "site": "https://www.lesgets.com/en/temps_fort/bikepark-opening/",
+   "source": "https://www.lesgets.com/en/temps_fort/bikepark-opening/",
+   "accroche": "Matinée festive de pré-ouverture du BikePark",
+   "accrocheEn": "Festive bike park pre-opening morning"
+  },
+  {
+   "nom": "DH Kids Cup Les Gets",
+   "pays": "FR",
+   "lieu": "Les Gets",
+   "dep": "74",
+   "region": "Auvergne-Rhône-Alpes",
+   "lat": 46.159,
+   "lon": 6.669,
+   "type": "station",
+   "cat": "descente",
+   "disciplines": [
+    "descente"
+   ],
+   "importance": 1,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-07",
+   "derniere": {
+    "debut": "2026-07-04",
+    "fin": "2026-07-05"
+   },
+   "site": "https://www.lesgets.com",
+   "source": "https://www.lesgets.com/en//ou-dormir/offres-et-bons-plans/BP_SOLEGETS_DHKIDSCUP-en",
+   "accroche": "Descente des 7-14 ans du Vélo Club Les Gets",
+   "accrocheEn": "Kids downhill race (7-14) by Vélo Club Les Gets"
+  },
+  {
+   "nom": "Avoriaz Street Lines",
+   "pays": "FR",
+   "lieu": "Avoriaz",
+   "dep": "74",
+   "region": "Auvergne-Rhône-Alpes",
+   "lat": 46.191,
+   "lon": 6.773,
+   "type": "festival",
+   "cat": "enduro",
+   "disciplines": [
+    "enduro",
+    "freestyle"
+   ],
+   "importance": 2,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-08",
+   "derniere": {
+    "debut": "2026-08-15",
+    "fin": "2026-08-16"
+   },
+   "site": "https://www.avoriaz.com",
+   "source": "https://www.tourisme-haute-savoie.com/actualites-de-haute-savoie/animations-evenements/avoriaz-street-lines-2026/",
+   "accroche": "Festival VTT urbain dans les rues piétonnes",
+   "accrocheEn": "Urban MTB festival in the car-free streets"
+  },
+  {
+   "nom": "Rip Off Worlds",
+   "pays": "FR",
+   "lieu": "Morzine",
+   "dep": "74",
+   "region": "Auvergne-Rhône-Alpes",
+   "lat": 46.179,
+   "lon": 6.709,
+   "type": "station",
+   "cat": "descente",
+   "disciplines": [
+    "descente"
+   ],
+   "importance": 1,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-08",
+   "derniere": {
+    "debut": "2025-08-13",
+    "fin": ""
+   },
+   "site": "https://www.morzine-avoriaz.com",
+   "source": "https://www.auvergnerhonealpes-tourisme.com/fiches/rip-off-worlds/",
+   "accroche": "Course de descente festive et décalée à Morzine",
+   "accrocheEn": "Fun, offbeat downhill race in Morzine"
+  },
+  {
+   "nom": "Pass'Portes Kids",
+   "pays": "FR",
+   "lieu": "Châtel",
+   "dep": "74",
+   "region": "Auvergne-Rhône-Alpes",
+   "lat": 46.268,
+   "lon": 6.84,
+   "type": "station",
+   "cat": "rando",
+   "disciplines": [
+    "rando"
+   ],
+   "importance": 1,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-06",
+   "derniere": {
+    "debut": "2026-06-27",
+    "fin": "2026-06-27"
+   },
+   "site": "https://www.chatel.com",
+   "source": "https://courchevel.com/pt/a/passportes-kids-6285016",
+   "accroche": "Version enfants de la rando des Portes du Soleil",
+   "accrocheEn": "Kids' version of the Portes du Soleil ride"
+  },
+  {
+   "nom": "Vélo Vert Festival",
+   "pays": "FR",
+   "lieu": "Les Arcs / Bourg-Saint-Maurice",
+   "dep": "73",
+   "region": "Auvergne-Rhône-Alpes",
+   "lat": 45.618,
+   "lon": 6.77,
+   "type": "festival",
+   "cat": "vtt",
+   "disciplines": [
+    "enduro",
+    "descente",
+    "xc",
+    "rando"
+   ],
+   "importance": 4,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-06",
+   "derniere": {
+    "debut": "2026-06-12",
+    "fin": "2026-06-14"
+   },
+   "site": "https://www.lesarcs.com",
+   "source": "https://www.jds.fr/bourg-saint-maurice/actu/programme-du-velo-vert-festival-2026-aux-arcs-et-bourg-saint-maurice-epreuves-epreuve-de-la-17e-edition-1582776_A",
+   "accroche": "Grand festival VTT : enduro, mass-start, rando, expo",
+   "accrocheEn": "Big MTB festival: enduro, mass start, rides, expo"
+  },
+  {
+   "nom": "Enduro Series Isola 2000",
+   "pays": "FR",
+   "lieu": "Isola 2000",
+   "dep": "06",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "lat": 44.187,
+   "lon": 7.157,
+   "type": "course",
+   "cat": "enduro",
+   "disciplines": [
+    "enduro"
+   ],
+   "importance": 3,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-07",
+   "derniere": {
+    "debut": "2026-07-11",
+    "fin": "2026-07-12"
+   },
+   "site": "https://cotedazurfrance.com/offers/coupe-de-france-de-vtt-enduro-isola-2000-isola-en-6349503/",
+   "source": "https://provence-alpes-cotedazur.com/en/things-to-do/events/all-events/coupe-de-france-de-vtt-enduro-isola-2000-isola-en-6349514",
+   "accroche": "Ouverture de la Coupe de France d'enduro VTT/VTTAE",
+   "accrocheEn": "Opening round of the French Enduro Cup"
+  },
+  {
+   "nom": "Enduro Series Méribel",
+   "pays": "FR",
+   "lieu": "Méribel",
+   "dep": "73",
+   "region": "Auvergne-Rhône-Alpes",
+   "lat": 45.397,
+   "lon": 6.566,
+   "type": "course",
+   "cat": "enduro",
+   "disciplines": [
+    "enduro"
+   ],
+   "importance": 3,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-07",
+   "derniere": {
+    "debut": "2026-07-25",
+    "fin": "2026-07-26"
+   },
+   "site": "https://fr.milesrepublic.com/en/event/enduro-series-coupe-de-france-enduro-vtt-and-vttae-meribel-10585",
+   "source": "https://fr.milesrepublic.com/event/pack-enduro-series-coupe-de-france-enduro-vtt-and-vttae-10786",
+   "accroche": "Coupe de France d'enduro et manche e-MTB européenne",
+   "accrocheEn": "French Enduro Cup and European e-MTB round"
+  },
+  {
+   "nom": "Enduro Series Valmeinier",
+   "pays": "FR",
+   "lieu": "Valmeinier",
+   "dep": "73",
+   "region": "Auvergne-Rhône-Alpes",
+   "lat": 45.183,
+   "lon": 6.483,
+   "type": "course",
+   "cat": "enduro",
+   "disciplines": [
+    "enduro"
+   ],
+   "importance": 3,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-08",
+   "derniere": {
+    "debut": "2026-08-01",
+    "fin": "2026-08-02"
+   },
+   "site": "https://www.valmeinier.com",
+   "source": "https://www.jds.fr/sports/cyclosportives/coupe-de-france-vtt-vttae-enduro-valmeinier-1480140_A",
+   "accroche": "Manche de Coupe de France d'enduro VTT et VTTAE",
+   "accrocheEn": "French Enduro Cup round, MTB and e-MTB"
+  },
+  {
+   "nom": "Enduro Series Luchon",
+   "pays": "FR",
+   "lieu": "Bagnères-de-Luchon",
+   "dep": "31",
+   "region": "Occitanie",
+   "lat": 42.79,
+   "lon": 0.594,
+   "type": "course",
+   "cat": "enduro",
+   "disciplines": [
+    "enduro"
+   ],
+   "importance": 3,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-09",
+   "derniere": {
+    "debut": "2026-09-19",
+    "fin": "2026-09-20"
+   },
+   "site": "https://fr.milesrepublic.com/event/enduro-series-coupe-de-france-enduro-vtt-vttae-luchon-13142",
+   "source": "https://fr.milesrepublic.com/event/enduro-series-coupe-de-france-enduro-vtt-vttae-luchon-13142",
+   "accroche": "Finale Coupe de France d'enduro dans les Pyrénées",
+   "accrocheEn": "French Enduro Cup final in the Pyrenees"
+  },
+  {
+   "nom": "Coupe de France DHI Métabief",
+   "pays": "FR",
+   "lieu": "Métabief",
+   "dep": "25",
+   "region": "Bourgogne-Franche-Comté",
+   "lat": 46.77,
+   "lon": 6.35,
+   "type": "course",
+   "cat": "descente",
+   "disciplines": [
+    "descente"
+   ],
+   "importance": 3,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-06",
+   "derniere": {
+    "debut": "2026-06-13",
+    "fin": "2026-06-14"
+   },
+   "site": "https://www.macommune.info/le-bike-park-de-metabief-accueille-ce-week-end-une-manche-de-la-coupe-de-france-2026-de-vtt/",
+   "source": "https://www.macommune.info/le-bike-park-de-metabief-accueille-ce-week-end-une-manche-de-la-coupe-de-france-2026-de-vtt/",
+   "accroche": "Coupe de France de descente sur la piste la Rocheuse",
+   "accrocheEn": "French Downhill Cup on La Rocheuse track"
+  },
+  {
+   "nom": "Coupe de France DHI Puy-Saint-Vincent",
+   "pays": "FR",
+   "lieu": "Puy-Saint-Vincent",
+   "dep": "05",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "lat": 44.825,
+   "lon": 6.483,
+   "type": "course",
+   "cat": "descente",
+   "disciplines": [
+    "descente"
+   ],
+   "importance": 3,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-07",
+   "derniere": {
+    "debut": "2026-07-17",
+    "fin": "2026-07-19"
+   },
+   "site": "https://guide-ski.fr/tag/puy-saint-vincent/",
+   "source": "https://guide-ski.fr/tag/puy-saint-vincent/",
+   "accroche": "Manche de Coupe de France de descente",
+   "accrocheEn": "French Downhill Cup round"
+  },
+  {
+   "nom": "Coupe de France XCO Puy-Saint-Vincent",
+   "pays": "FR",
+   "lieu": "Puy-Saint-Vincent",
+   "dep": "05",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "lat": 44.825,
+   "lon": 6.483,
+   "type": "course",
+   "cat": "xc",
+   "disciplines": [
+    "xc"
+   ],
+   "importance": 3,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-07",
+   "derniere": {
+    "debut": "2026-07-24",
+    "fin": "2026-07-26"
+   },
+   "site": "https://www.hautes-alpes.net/en/?p=608132",
+   "source": "https://www.hautes-alpes.net/en/?p=608132",
+   "accroche": "Coupe de France de cross-country au bike park",
+   "accrocheEn": "French XC Cup round at the bike park"
+  },
+  {
+   "nom": "Coupe de France DHI Châtel",
+   "pays": "FR",
+   "lieu": "Châtel",
+   "dep": "74",
+   "region": "Auvergne-Rhône-Alpes",
+   "lat": 46.268,
+   "lon": 6.84,
+   "type": "course",
+   "cat": "descente",
+   "disciplines": [
+    "descente"
+   ],
+   "importance": 3,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-09",
+   "derniere": {
+    "debut": "2026-09-04",
+    "fin": "2026-09-06"
+   },
+   "site": "https://www.chatel.com",
+   "source": "https://unidivers.fr/event/coupe-de-france-de-vtt-descente-dh-chatel-haute-savoie-2026-09-04/",
+   "accroche": "Finale de la Coupe de France de descente",
+   "accrocheEn": "French Downhill Cup season finale"
+  },
+  {
+   "nom": "iXS Downhill Cup Les Orres",
+   "pays": "FR",
+   "lieu": "Les Orres",
+   "dep": "05",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "lat": 44.495,
+   "lon": 6.554,
+   "type": "course",
+   "cat": "descente",
+   "disciplines": [
+    "descente"
+   ],
+   "importance": 3,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-07",
+   "derniere": {
+    "debut": "2026-07-10",
+    "fin": "2026-07-12"
+   },
+   "site": "https://www.lesorres.com",
+   "source": "https://www.lesorres.com/en/activities-and-entertainment/entertainment-program/ixs-downhill-cup-les-orres-0",
+   "accroche": "Coupe d'Europe iXS sur la Black Patrol",
+   "accrocheEn": "iXS European Cup on the Black Patrol track"
+  },
+  {
+   "nom": "RS Cup MTB DH Pra-Loup",
+   "pays": "FR",
+   "lieu": "Pra-Loup",
+   "dep": "04",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "lat": 44.367,
+   "lon": 6.604,
+   "type": "course",
+   "cat": "descente",
+   "disciplines": [
+    "descente"
+   ],
+   "importance": 2,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-08",
+   "derniere": {
+    "debut": "2026-08-01",
+    "fin": "2026-08-02"
+   },
+   "site": "https://www.praloup.com",
+   "source": "https://provence-alpes-cotedazur.com/que-faire/sortir/toutes-les-sorties/rs-cup-mtb-dh-pra-loup-1600-uvernet-fours-fr-6370364/",
+   "accroche": "Manche du championnat régional de descente Alpes du Sud",
+   "accrocheEn": "Southern Alps regional downhill round"
+  },
+  {
+   "nom": "MTB Team Up Vars",
+   "pays": "FR",
+   "lieu": "Vars",
+   "dep": "05",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "lat": 44.58,
+   "lon": 6.7,
+   "type": "station",
+   "cat": "enduro",
+   "disciplines": [
+    "enduro"
+   ],
+   "importance": 2,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-07",
+   "derniere": {
+    "debut": "2026-07-03",
+    "fin": "2026-07-05"
+   },
+   "site": "https://www.vars.com",
+   "source": "https://www.vars.com/summer/offers/mtb-team-up-vars-en-summer-3474916/",
+   "accroche": "Enduro par équipes avec prologue nocturne",
+   "accrocheEn": "Team enduro with a night prologue"
+  },
+  {
+   "nom": "Kids MTB Cup Montgenèvre",
+   "pays": "FR",
+   "lieu": "Montgenèvre",
+   "dep": "05",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "lat": 44.932,
+   "lon": 6.723,
+   "type": "station",
+   "cat": "descente",
+   "disciplines": [
+    "descente",
+    "enduro"
+   ],
+   "importance": 1,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-07",
+   "derniere": {
+    "debut": "2026-07-25",
+    "fin": "2026-07-26"
+   },
+   "site": "https://montgenevre.com",
+   "source": "https://montgenevre.com/en/event/kids-mtb-cup-2026-6609602",
+   "accroche": "DH et enduro pour les 7-14 ans",
+   "accrocheEn": "Downhill and enduro for 7-14 year olds"
+  },
+  {
+   "nom": "Enduro de Montclar Vallée de la Blanche",
+   "pays": "FR",
+   "lieu": "Montclar",
+   "dep": "04",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "lat": 44.397,
+   "lon": 6.35,
+   "type": "course",
+   "cat": "enduro",
+   "disciplines": [
+    "enduro"
+   ],
+   "importance": 2,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-05",
+   "derniere": {
+    "debut": "2026-05-08",
+    "fin": "2026-05-09"
+   },
+   "site": "https://provence-alpes-cotedazur.com/en/things-to-do/events/all-events/2eme-etape-du-trophee-enduro-des-alpes-a-montclar-montclar-en-5462587",
+   "source": "https://www.vojomag.com/news/trophee-enduro-des-alpes-2026-ouverture-des-inscriptions/",
+   "accroche": "Étape du Trophée Enduro des Alpes",
+   "accrocheEn": "Trophée Enduro des Alpes round"
+  },
+  {
+   "nom": "Derby VTT de la Croix de Chamrousse",
+   "pays": "FR",
+   "lieu": "Chamrousse",
+   "dep": "38",
+   "region": "Auvergne-Rhône-Alpes",
+   "lat": 45.124,
+   "lon": 5.875,
+   "type": "course",
+   "cat": "enduro",
+   "disciplines": [
+    "enduro"
+   ],
+   "importance": 2,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-06",
+   "derniere": {
+    "debut": "2026-06-06",
+    "fin": "2026-06-07"
+   },
+   "site": "https://www.chamrousse.com",
+   "source": "https://www.grenoble-tourisme.com/en/discover/whats/whats/detail/derby-vtt-ete-de-la-croix-de-chamrousse-583099",
+   "accroche": "Derby d'été depuis la Croix de Chamrousse",
+   "accrocheEn": "Summer derby from the Croix de Chamrousse"
+  },
+  {
+   "nom": "Enduro Mad'Oz",
+   "pays": "FR",
+   "lieu": "Oz-en-Oisans",
+   "dep": "38",
+   "region": "Auvergne-Rhône-Alpes",
+   "lat": 45.137,
+   "lon": 6.046,
+   "type": "course",
+   "cat": "enduro",
+   "disciplines": [
+    "enduro"
+   ],
+   "importance": 2,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-06",
+   "derniere": {
+    "debut": "2026-06-27",
+    "fin": "2026-06-28"
+   },
+   "site": "https://www.vojomag.com/news/trophee-enduro-des-alpes-2026-ouverture-des-inscriptions/",
+   "source": "https://www.vojomag.com/news/trophee-enduro-des-alpes-2026-ouverture-des-inscriptions/",
+   "accroche": "Enduro de station en Oisans, Trophée des Alpes",
+   "accrocheEn": "Oisans resort enduro, Alps trophy round"
+  },
+  {
+   "nom": "Enduro de Tignes",
+   "pays": "FR",
+   "lieu": "Tignes",
+   "dep": "73",
+   "region": "Auvergne-Rhône-Alpes",
+   "lat": 45.469,
+   "lon": 6.906,
+   "type": "course",
+   "cat": "enduro",
+   "disciplines": [
+    "enduro"
+   ],
+   "importance": 2,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-07",
+   "derniere": {
+    "debut": "2026-07-24",
+    "fin": "2026-07-26"
+   },
+   "site": "https://guide-ski.fr/?p=5563",
+   "source": "https://guide-ski.fr/?p=5563",
+   "accroche": "Enduro de haute altitude sur le bike park Tignes-Val",
+   "accrocheEn": "High-altitude enduro in Tignes"
+  },
+  {
+   "nom": "Enduro des Belleville",
+   "pays": "FR",
+   "lieu": "Les Belleville",
+   "dep": "73",
+   "region": "Auvergne-Rhône-Alpes",
+   "lat": 45.353,
+   "lon": 6.505,
+   "type": "course",
+   "cat": "enduro",
+   "disciplines": [
+    "enduro"
+   ],
+   "importance": 2,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-08",
+   "derniere": {
+    "debut": "2026-08-01",
+    "fin": "2026-08-02"
+   },
+   "site": "https://www.vojomag.com/news/trophee-enduro-des-alpes-2026-ouverture-des-inscriptions/",
+   "source": "https://www.vojomag.com/news/trophee-enduro-des-alpes-2026-ouverture-des-inscriptions/",
+   "accroche": "Enduro des Belleville, Trophée Enduro des Alpes",
+   "accrocheEn": "Belleville valley enduro, Alps trophy round"
+  },
+  {
+   "nom": "Madbike Enduro Valmorel",
+   "pays": "FR",
+   "lieu": "Valmorel",
+   "dep": "73",
+   "region": "Auvergne-Rhône-Alpes",
+   "lat": 45.461,
+   "lon": 6.443,
+   "type": "course",
+   "cat": "enduro",
+   "disciplines": [
+    "enduro"
+   ],
+   "importance": 2,
+   "debut": "2027-08-21",
+   "fin": "2027-08-22",
+   "datesConfirmees": true,
+   "mois": "2027-08",
+   "site": "https://www.valmorel.com/en/madbike-enduro-valmorel",
+   "source": "https://www.valmorel.com/en/madbike-enduro-valmorel",
+   "accroche": "Enduro festif avec courses kids et remontées gratuites",
+   "accrocheEn": "Festive enduro with kids races and free lifts"
+  },
+  {
+   "nom": "Enduro de Réallon Serre-Ponçon",
+   "pays": "FR",
+   "lieu": "Réallon",
+   "dep": "05",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "lat": 44.59,
+   "lon": 6.375,
+   "type": "course",
+   "cat": "enduro",
+   "disciplines": [
+    "enduro"
+   ],
+   "importance": 2,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-09",
+   "derniere": {
+    "debut": "2026-09-05",
+    "fin": "2026-09-06"
+   },
+   "site": "https://www.vojomag.com/news/trophee-enduro-des-alpes-2026-ouverture-des-inscriptions/",
+   "source": "https://www.vojomag.com/news/trophee-enduro-des-alpes-2026-ouverture-des-inscriptions/",
+   "accroche": "Nouvelle étape du Trophée Enduro des Alpes",
+   "accrocheEn": "New stop of the Trophée Enduro des Alpes"
+  },
+  {
+   "nom": "Coupe Auvergne-Rhône-Alpes DH Le Lioran",
+   "pays": "FR",
+   "lieu": "Le Lioran",
+   "dep": "15",
+   "region": "Auvergne-Rhône-Alpes",
+   "lat": 45.088,
+   "lon": 2.751,
+   "type": "course",
+   "cat": "descente",
+   "disciplines": [
+    "descente"
+   ],
+   "importance": 2,
+   "debut": "2027-06-25",
+   "fin": "2027-06-27",
+   "datesConfirmees": true,
+   "mois": "2027-06",
+   "site": "https://www.hautesterrestourisme.fr/en/fiche/fete-et-manifestation/championnat-auvergne-rhone-alpes-de-vtt-dh-le-lioran_TFO7430657",
+   "source": "https://www.hautesterrestourisme.fr/en/fiche/fete-et-manifestation/championnat-auvergne-rhone-alpes-de-vtt-dh-le-lioran_TFO7430657",
+   "accroche": "Descente régionale sur les pentes du Cantal",
+   "accrocheEn": "Regional downhill race in the Cantal"
+  },
+  {
+   "nom": "Gourette Open Ride",
+   "pays": "FR",
+   "lieu": "Gourette (Eaux-Bonnes)",
+   "dep": "64",
+   "region": "Nouvelle-Aquitaine",
+   "lat": 42.958,
+   "lon": -0.336,
+   "type": "station",
+   "cat": "descente",
+   "disciplines": [
+    "descente",
+    "enduro"
+   ],
+   "importance": 1,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-06",
+   "derniere": {
+    "debut": "2026-06-27",
+    "fin": "2026-06-28"
+   },
+   "site": "https://www.gourette.com",
+   "source": "https://www.gourette.com/en/the-blog/page/2/",
+   "accroche": "Course de descente qui lance la saison du bike park",
+   "accrocheEn": "Downhill race opening the bike park season"
+  },
+  {
+   "nom": "Enduro VTT des Hautes-Vosges",
+   "pays": "FR",
+   "lieu": "La Bresse",
+   "dep": "88",
+   "region": "Grand Est",
+   "lat": 48.003,
+   "lon": 6.876,
+   "type": "course",
+   "cat": "enduro",
+   "disciplines": [
+    "enduro"
+   ],
+   "importance": 2,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-06",
+   "derniere": {
+    "debut": "2025-06-08",
+    "fin": "2025-06-08"
+   },
+   "site": "https://www.labresse.net",
+   "source": "https://en.labresse.net/enduro-vtt-des-hautes-vosges-agence-irwego-776005008.html",
+   "accroche": "6 spéciales au bike park La Bresse-Hohneck",
+   "accrocheEn": "6 stages at La Bresse-Hohneck bike park"
+  },
+  {
+   "nom": "Honneur aux dames",
+   "pays": "FR",
+   "lieu": "La Bresse",
+   "dep": "88",
+   "region": "Grand Est",
+   "lat": 48.003,
+   "lon": 6.876,
+   "type": "station",
+   "cat": "descente",
+   "disciplines": [
+    "descente",
+    "xc"
+   ],
+   "importance": 1,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-06",
+   "derniere": {
+    "debut": "2026-06-13",
+    "fin": "2026-06-13"
+   },
+   "site": "https://www.labresse.net",
+   "source": "https://unidivers.fr/event/honneur-aux-dames-vtt-de-descente-et-vtt-cross-country-la-bresse-vosges-2026-06-13/",
+   "accroche": "Journée VTT offerte aux femmes au bike park",
+   "accrocheEn": "Free women's MTB day at the bike park"
+  },
+  {
+   "nom": "Giro'Duro",
+   "pays": "FR",
+   "lieu": "Giromagny / Ballon d'Alsace",
+   "dep": "90",
+   "region": "Bourgogne-Franche-Comté",
+   "lat": 47.742,
+   "lon": 6.828,
+   "type": "course",
+   "cat": "enduro",
+   "disciplines": [
+    "enduro"
+   ],
+   "importance": 1,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-08",
+   "derniere": {
+    "debut": "2026-08-30",
+    "fin": "2026-08-30"
+   },
+   "site": "https://www.ffc-bfc.fr",
+   "source": "https://www.ffc-bfc.fr/uploads/evenements/ccb0a3e8e0c19c64ed2d2ad87e1e6e4a.docx",
+   "accroche": "Enduro de club dans les Vosges du Sud",
+   "accrocheEn": "Club enduro in the southern Vosges"
+  },
+  {
+   "nom": "R'Enduro de clôture Métabief",
+   "pays": "FR",
+   "lieu": "Métabief",
+   "dep": "25",
+   "region": "Bourgogne-Franche-Comté",
+   "lat": 46.77,
+   "lon": 6.35,
+   "type": "station",
+   "cat": "enduro",
+   "disciplines": [
+    "enduro",
+    "rando"
+   ],
+   "importance": 1,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-09",
+   "derniere": {
+    "debut": "2026-09-27",
+    "fin": "2026-09-27"
+   },
+   "site": "https://www.jds.fr/sports/dernier-jour-d-ouverture-station-de-metabief-1759372_A",
+   "source": "https://www.jds.fr/sports/dernier-jour-d-ouverture-station-de-metabief-1759372_A",
+   "accroche": "Rando enduro du dernier week-end du bike park",
+   "accrocheEn": "Enduro ride on the bike park's closing weekend"
+  },
+  {
+   "nom": "Enduro 100% Femmes Semnoz",
+   "pays": "FR",
+   "lieu": "Semnoz",
+   "dep": "74",
+   "region": "Auvergne-Rhône-Alpes",
+   "lat": 45.8,
+   "lon": 6.1,
+   "type": "course",
+   "cat": "enduro",
+   "disciplines": [
+    "enduro"
+   ],
+   "importance": 1,
+   "debut": "",
+   "fin": "",
+   "datesConfirmees": false,
+   "mois": "2027-06",
+   "derniere": {
+    "debut": "2026-06-27",
+    "fin": "2026-06-27"
+   },
+   "site": "https://www.trailforks.com/event/20144/",
+   "source": "https://www.trailforks.com/event/20144/",
+   "accroche": "Enduro réservé aux femmes au Semnoz",
+   "accrocheEn": "Women-only enduro on the Semnoz"
+  }
+ ],
+ "ecartes": [
+  {
+   "nom": "Enduro des Terres Noires (Digne)",
+   "raison": "Biennal : édition 2026 (18-20/09/2026), prochaine attendue en 2028"
+  },
+  {
+   "nom": "Week-end 20 ans du Bike Park du Lac Blanc",
+   "raison": "Événement anniversaire ponctuel (12-14/06/2026), non reconductible"
+  },
+  {
+   "nom": "Enduro d'Aussois",
+   "raison": "Étape TEA 2025 (30-31/08/2025) absente du calendrier 2026 ; suite non vérifiée"
+  },
+  {
+   "nom": "Championnats de France DH Les Menuires 2026",
+   "raison": "Championnat itinérant : lieu 2027 inconnu"
+  },
+  {
+   "nom": "Megavalanche, Mountain of Hell, Pass'Portes du Soleil, Coupe du monde Les Gets/Loudenvielle",
+   "raison": "Grands événements hors périmètre station (couverts par d'autres listes)"
+  },
+  {
+   "nom": "Trilogie Raid PPA Gourette",
+   "raison": "Raid multisport, pas un événement VTT"
+  }
+ ]
+}
