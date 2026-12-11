@@ -54,17 +54,19 @@
   },
   {
    "id": "import",
-   "video": "import-voix-f.mp4?v=1",
-   "poster": "import.jpg?v=7",
-   "sec": 66,
-   "videoH": "import-voix-h.mp4?v=1"
+   "video": "import-voix-f.mp4?v=2",
+   "poster": "import.jpg?v=8",
+   "sec": 26,
+   "videoH": "import-voix-h.mp4?v=2"
   },
   {
    "id": "pisteur",
-   "video": "pisteur-voix-f.mp4?v=1",
-   "poster": "pisteur.jpg?v=4",
-   "sec": 59,
-   "videoH": "pisteur-voix-h.mp4?v=1"
+   "video": "pisteur-voix-f.mp4?v=2",
+   "poster": "pisteur.jpg?v=5",
+   "sec": 35,
+   "videoH": "pisteur-voix-h.mp4?v=2",
+   "desc": "Team Manager, pisteur et analyse vidéo, session pilote, suivi en direct et compétitions officielles.",
+   "title": "Team : pisteur, pilote, direct et compétitions"
   },
   {
    "id": "garage",
@@ -92,18 +94,18 @@
   {
    "id": "reglages",
    "title": "Réglages des suspensions",
-   "video": "reglages-voix-f.mp4?v=1",
-   "poster": "reglages.jpg?v=5",
-   "sec": 161,
-   "videoH": "reglages-voix-h.mp4?v=1"
+   "video": "reglages-voix-f.mp4?v=2",
+   "poster": "reglages.jpg?v=6",
+   "sec": 27,
+   "videoH": "reglages-voix-h.mp4?v=2"
   },
   {
    "id": "calendrier",
    "title": "Le calendrier des courses et des sorties",
-   "video": "calendrier-voix-f.mp4?v=1",
-   "poster": "calendrier.jpg?v=5",
-   "sec": 80,
-   "videoH": "calendrier-voix-h.mp4?v=1"
+   "video": "calendrier-voix-f.mp4?v=2",
+   "poster": "calendrier.jpg?v=6",
+   "sec": 31,
+   "videoH": "calendrier-voix-h.mp4?v=2"
   },
   {
    "id": "param-aide",
