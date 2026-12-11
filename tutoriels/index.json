@@ -4,35 +4,53 @@
  "tutorials": [
   {
    "id": "premiers-pas",
-   "video": "premiers-pas-voix-f.mp4?v=1",
-   "poster": "premiers-pas.jpg?v=5",
-   "sec": 85,
-   "videoH": "premiers-pas-voix-h.mp4?v=1"
+   "video": "premiers-pas-voix-f.mp4?v=2",
+   "poster": "premiers-pas.jpg?v=6",
+   "sec": 49,
+   "videoH": "premiers-pas-voix-h.mp4?v=2"
   },
   {
    "id": "carte",
-   "video": "carte-voix-f.mp4?v=1",
-   "poster": "carte.jpg?v=5",
-   "sec": 131,
-   "title": "La carte : fonds, lieux, couleurs et liseré bronze",
-   "desc": "Le menu ☰ (Fond, Lieux, Couleurs, Affichage), les lieux cliquables qui mènent aux vrais sites, la couleur des pistes, le retour automatique en vue large et le liseré de lumière bronze du dernier point touché.",
-   "videoH": "carte-voix-h.mp4?v=1"
+   "video": "carte-voix-f.mp4?v=2",
+   "poster": "carte.jpg?v=6",
+   "sec": 45,
+   "title": "La carte : fonds, lieux, couleurs et relief",
+   "desc": "Vue large et lieux, menu Fond et Couleurs, infos qui défilent, loupe, fiche d'un bike park, relief 3D et fiche d'une piste.",
+   "videoH": "carte-voix-h.mp4?v=2"
+  },
+  {
+   "id": "carte-terrain",
+   "title": "Sur le terrain : eau, refuges, hors ligne",
+   "desc": "Points d'eau, refuges et toilettes, eau la plus proche en sortie, carte de chaleur, signalements de terrain et cartes hors ligne.",
+   "video": "carte-terrain-voix-f.mp4?v=1",
+   "videoH": "carte-terrain-voix-h.mp4?v=1",
+   "poster": "carte-terrain.jpg?v=1",
+   "sec": 32
   },
   {
    "id": "sortie",
-   "video": "sortie-voix-f.mp4?v=1",
-   "poster": "sortie.jpg?v=5",
-   "sec": 60,
-   "videoH": "sortie-voix-h.mp4?v=1"
+   "video": "sortie-voix-f.mp4?v=2",
+   "poster": "sortie.jpg?v=6",
+   "sec": 36,
+   "videoH": "sortie-voix-h.mp4?v=2"
+  },
+  {
+   "id": "securite",
+   "title": "Sécurité en sortie",
+   "desc": "Suis-moi pour un proche, alerte d'immobilité avec SMS, fiche urgence, détection de chute et dépannage hors réseau.",
+   "video": "securite-voix-f.mp4?v=1",
+   "videoH": "securite-voix-h.mp4?v=1",
+   "poster": "securite.jpg?v=1",
+   "sec": 31
   },
   {
    "id": "itineraires",
    "title": "Créer et suivre un itinéraire",
-   "desc": "Poser tes points sur la carte, enregistrer l’itinéraire, le retrouver dans « Mes itinéraires » et le rouler.",
-   "video": "itineraires-voix-f.mp4?v=1",
-   "poster": "itineraires.jpg?v=2",
-   "sec": 48,
-   "videoH": "itineraires-voix-h.mp4?v=1"
+   "desc": "Poser ses points, distance et pentes en direct, boucles proposées, sorties en famille, sorties mythiques, puis Mes itinéraires.",
+   "video": "itineraires-voix-f.mp4?v=2",
+   "poster": "itineraires.jpg?v=3",
+   "sec": 36,
+   "videoH": "itineraires-voix-h.mp4?v=2"
   },
   {
    "id": "import",
@@ -50,10 +68,11 @@
   },
   {
    "id": "garage",
-   "video": "garage-voix-f.mp4?v=1",
-   "poster": "garage.jpg?v=4",
-   "sec": 65,
-   "videoH": "garage-voix-h.mp4?v=1"
+   "video": "garage-voix-f.mp4?v=2",
+   "poster": "garage.jpg?v=5",
+   "sec": 30,
+   "videoH": "garage-voix-h.mp4?v=2",
+   "desc": "Vélo en 3D, ajout d'un vélo, fiche antivol, jauges d'usure, carnet d'entretien et dépannage au bord du sentier."
   },
   {
    "id": "coach",
