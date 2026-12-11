@@ -105,10 +105,10 @@
   },
   "Cannondale": {
    "file": "cannondale.json",
-   "models": 12,
-   "withGeo": 12,
-   "withBuilds": 8,
-   "builds": 16
+   "models": 13,
+   "withGeo": 13,
+   "withBuilds": 9,
+   "builds": 33
   },
   "Canyon": {
    "file": "canyon.json",
@@ -353,10 +353,10 @@
   },
   "Giant": {
    "file": "giant.json",
-   "models": 25,
-   "withGeo": 18,
-   "withBuilds": 20,
-   "builds": 77,
+   "models": 26,
+   "withGeo": 19,
+   "withBuilds": 21,
+   "builds": 78,
    "bmx": 11
   },
   "Haibike": {
@@ -442,10 +442,10 @@
   },
   "Kona": {
    "file": "kona.json",
-   "models": 27,
-   "withGeo": 27,
-   "withBuilds": 23,
-   "builds": 88
+   "models": 29,
+   "withGeo": 29,
+   "withBuilds": 25,
+   "builds": 95
   },
   "Kuwahara": {
    "file": "kuwahara.json",
@@ -469,6 +469,13 @@
    "withBuilds": 0,
    "builds": 0
   },
+  "Liv": {
+   "file": "liv.json",
+   "models": 1,
+   "withGeo": 1,
+   "withBuilds": 1,
+   "builds": 9
+  },
   "Mankind": {
    "file": "mankind.json",
    "models": 15,
@@ -479,10 +486,10 @@
   },
   "Marin": {
    "file": "marin.json",
-   "models": 19,
-   "withGeo": 19,
-   "withBuilds": 10,
-   "builds": 32
+   "models": 22,
+   "withGeo": 22,
+   "withBuilds": 13,
+   "builds": 44
   },
   "Merida": {
    "file": "merida.json",
@@ -698,6 +705,13 @@
    "builds": 23,
    "bmx": 22
   },
+  "Salsa": {
+   "file": "salsa.json",
+   "models": 3,
+   "withGeo": 3,
+   "withBuilds": 3,
+   "builds": 13
+  },
   "Santa Cruz": {
    "file": "santa-cruz.json",
    "models": 14,
@@ -736,10 +750,10 @@
   },
   "Specialized": {
    "file": "specialized.json",
-   "models": 34,
-   "withGeo": 34,
-   "withBuilds": 29,
-   "builds": 688
+   "models": 36,
+   "withGeo": 36,
+   "withBuilds": 31,
+   "builds": 739
   },
   "State Bicycle Co.": {
    "file": "state-bicycle-co.json",

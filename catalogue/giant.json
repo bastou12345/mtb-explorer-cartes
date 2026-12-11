@@ -2199,6 +2199,143 @@
    ]
   },
   {
+   "model": "Revolt",
+   "type": "Gravel",
+   "geo": [
+    {
+     "id": "vp-giant-revolt-3a0cab",
+     "years": [
+      2025
+     ],
+     "sizes": [
+      "XS",
+      "S",
+      "M",
+      "ML",
+      "L",
+      "XL"
+     ],
+     "geometry": {
+      "seatTube": [
+       430,
+       450,
+       470,
+       490,
+       510,
+       530
+      ],
+      "topTube": [
+       540,
+       550,
+       560,
+       575,
+       585,
+       600
+      ],
+      "headTube": [
+       125,
+       135,
+       150,
+       165,
+       180,
+       195
+      ],
+      "headAngle": [
+       70,
+       71,
+       71.5,
+       72,
+       72,
+       72
+      ],
+      "seatAngle": [
+       74,
+       73.5,
+       73.5,
+       73,
+       73,
+       73
+      ],
+      "chainstay": [
+       430,
+       430,
+       430,
+       430,
+       430,
+       430
+      ],
+      "wheelbase": [
+       1029,
+       1025,
+       1030,
+       1035,
+       1045,
+       1061
+      ],
+      "reach": [
+       381,
+       381,
+       387,
+       391,
+       397,
+       407
+      ],
+      "stack": [
+       556,
+       570,
+       586,
+       602,
+       616,
+       630
+      ]
+     },
+     "frame": {
+      "frame": "Aluminium",
+      "offset": 50
+     },
+     "sources": [
+      "https://velopedia.com/bikes/giant/2025/revolt-2-900001192/",
+      "Cadre : valeurs relevées dans l’équipement d’origine (unanimes sur les versions de ce cadre)"
+     ]
+    }
+   ],
+   "builds": [
+    {
+     "id": "vp8d85bb03",
+     "year": "2025",
+     "build": "Revolt 2",
+     "title": "Revolt 2",
+     "gen": "Revolt",
+     "source": "https://velopedia.com/bikes/giant/2025/revolt-2-900001192/",
+     "specs": {
+      "frame": "ALUXX-grade aluminum, 12x142mm thru-axle, disc, flip chip dropout (Aluminum)",
+      "fork": "Advanced-grade composite, full-composite OverDrive steerer, 12mm thru-axle, disc",
+      "shifter": "Shimano Sora, 2x9",
+      "derailleur": "Shimano Sora, long cage",
+      "crank": "FSA Vero Pro, 32/48 XS:170mm, S:170mm, M:172.5mm, M/L:172.5mm, L:175mm, XL:175mm",
+      "bb": "cartridge",
+      "cassette": "Shimano HG400, 11x34",
+      "chain": "KMC X9 with Missing Link",
+      "brakes": "Tektro MD-C550 mechanical, Giant MPH rotors [F]160mm, [R]160mm",
+      "bar": "Giant Contact XR Ergo-Control, 31.8mm XS:42cm, S:42cm, M:44cm, M/L:44cm, L:46cm, XL:46cm",
+      "stem": "Giant Sport, 8-degree XS:50mm, S:60mm, M:70mm, M/L:80mm, L:80mm, XL:90mm",
+      "saddle": "Giant Approach",
+      "post": "Giant D-Fuse, alloy, 14mm offset",
+      "hubs": "Giant alloy, 12mm thru-axle",
+      "rims": "Giant S-X2 Disc wheelset, alloy",
+      "spokes": "stainless",
+      "tireF": "Giant CrossCut AT 2, 700x38c, tubeless",
+      "tireR": "Giant CrossCut AT 2, 700x38c, tubeless"
+     },
+     "geoId": "vp-giant-revolt-3a0cab",
+     "price": "1400 USD (prix public d’origine, archive Velopedia)"
+    }
+   ],
+   "years": [
+    2025
+   ]
+  },
+  {
    "model": "Stance E+",
    "type": "VTTAE",
    "geo": [
